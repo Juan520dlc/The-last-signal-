@@ -1,6 +1,6 @@
 Documentation Quality Report
 
-**Date :** 2026-12-01 11:01:41
+**Date :** 2026-12-02 17:47:35
 
 # 64/100
 
@@ -33029,7 +33029,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'pack_size128' sans documentation
 
-- **line :** 133
+- **line :** 117
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33039,7 +33039,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'private' sans documentation
 
-- **line :** 169
+- **line :** 121
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -33049,7 +33049,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Sealed for super' sans documentation
 
-- **line :** 173
+- **line :** 125
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -33059,7 +33059,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Sealed for super' sans documentation
 
-- **line :** 174
+- **line :** 126
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -33069,7 +33069,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'read_i16' sans documentation
 
-- **line :** 546
+- **line :** 498
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33079,7 +33079,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'read_i24' sans documentation
 
-- **line :** 568
+- **line :** 520
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33089,7 +33089,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'read_i32' sans documentation
 
-- **line :** 590
+- **line :** 542
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33099,7 +33099,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'read_i48' sans documentation
 
-- **line :** 612
+- **line :** 564
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33109,7 +33109,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'read_i64' sans documentation
 
-- **line :** 634
+- **line :** 586
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33119,7 +33119,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'read_i128' sans documentation
 
-- **line :** 656
+- **line :** 608
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33129,7 +33129,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'read_int' sans documentation
 
-- **line :** 679
+- **line :** 631
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33139,7 +33139,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'read_int128' sans documentation
 
-- **line :** 702
+- **line :** 654
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33149,7 +33149,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'read_f32' sans documentation
 
-- **line :** 725
+- **line :** 677
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33159,7 +33159,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'read_f64' sans documentation
 
-- **line :** 748
+- **line :** 700
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33169,7 +33169,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'write_i16' sans documentation
 
-- **line :** 770
+- **line :** 722
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33179,7 +33179,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'write_i24' sans documentation
 
-- **line :** 792
+- **line :** 744
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33189,7 +33189,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'write_i32' sans documentation
 
-- **line :** 814
+- **line :** 766
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33199,7 +33199,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'write_i48' sans documentation
 
-- **line :** 836
+- **line :** 788
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33209,7 +33209,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'write_i64' sans documentation
 
-- **line :** 858
+- **line :** 810
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33219,7 +33219,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'write_i128' sans documentation
 
-- **line :** 880
+- **line :** 832
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33229,7 +33229,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'write_int' sans documentation
 
-- **line :** 903
+- **line :** 855
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33239,7 +33239,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'write_int128' sans documentation
 
-- **line :** 926
+- **line :** 878
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33249,7 +33249,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'write_f32' sans documentation
 
-- **line :** 949
+- **line :** 901
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33259,7 +33259,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'write_f64' sans documentation
 
-- **line :** 972
+- **line :** 924
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33269,7 +33269,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'read_i16_into' sans documentation
 
-- **line :** 1090
+- **line :** 1042
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33279,7 +33279,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'read_i32_into' sans documentation
 
-- **line :** 1119
+- **line :** 1071
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33289,7 +33289,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'read_i64_into' sans documentation
 
-- **line :** 1148
+- **line :** 1100
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33299,7 +33299,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'read_i128_into' sans documentation
 
-- **line :** 1177
+- **line :** 1129
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33309,7 +33309,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'read_f32_into' sans documentation
 
-- **line :** 1207
+- **line :** 1159
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33319,7 +33319,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'read_f32_into_unchecked' sans documentation
 
-- **line :** 1242
+- **line :** 1194
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33329,7 +33329,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'read_f64_into' sans documentation
 
-- **line :** 1269
+- **line :** 1221
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33339,7 +33339,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'read_f64_into_unchecked' sans documentation
 
-- **line :** 1305
+- **line :** 1272
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33349,7 +33349,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from_slice_i16' sans documentation
 
-- **line :** 1699
+- **line :** 1666
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33359,7 +33359,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from_slice_i32' sans documentation
 
-- **line :** 1724
+- **line :** 1691
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33369,7 +33369,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from_slice_i64' sans documentation
 
-- **line :** 1749
+- **line :** 1716
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33379,7 +33379,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from_slice_i128' sans documentation
 
-- **line :** 1774
+- **line :** 1741
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33389,7 +33389,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'BigEndian' sans documentation
 
-- **line :** 1813
+- **line :** 1780
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -33399,7 +33399,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Default for BigEndian ' sans documentation
 
-- **line :** 1815
+- **line :** 1782
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -33409,7 +33409,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'default' sans documentation
 
-- **line :** 1816
+- **line :** 1783
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33419,7 +33419,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'LittleEndian' sans documentation
 
-- **line :** 1843
+- **line :** 1810
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -33429,7 +33429,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Default for LittleEndian ' sans documentation
 
-- **line :** 1845
+- **line :** 1812
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -33439,7 +33439,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'default' sans documentation
 
-- **line :** 1846
+- **line :** 1813
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33449,7 +33449,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'ByteOrder for BigEndian ' sans documentation
 
-- **line :** 1938
+- **line :** 1905
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -33459,7 +33459,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'read_u16' sans documentation
 
-- **line :** 1940
+- **line :** 1907
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33468,6 +33468,56 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 - **Module :** rust
 - **Message :** Function 'read_u32' sans documentation
+
+- **line :** 1912
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'read_u64' sans documentation
+
+- **line :** 1917
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'read_u128' sans documentation
+
+- **line :** 1922
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'read_uint' sans documentation
+
+- **line :** 1927
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'read_uint128' sans documentation
+
+- **line :** 1936
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'write_u16' sans documentation
 
 - **line :** 1945
 
@@ -33477,7 +33527,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'read_u64' sans documentation
+- **Message :** Function 'write_u32' sans documentation
 
 - **line :** 1950
 
@@ -33487,7 +33537,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'read_u128' sans documentation
+- **Message :** Function 'write_u64' sans documentation
 
 - **line :** 1955
 
@@ -33497,7 +33547,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'read_uint' sans documentation
+- **Message :** Function 'write_u128' sans documentation
 
 - **line :** 1960
 
@@ -33507,19 +33557,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'read_uint128' sans documentation
+- **Message :** Function 'write_uint' sans documentation
 
-- **line :** 1969
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'write_u16' sans documentation
-
-- **line :** 1978
+- **line :** 1965
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33527,19 +33567,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'write_u32' sans documentation
+- **Message :** Function 'write_uint128' sans documentation
 
-- **line :** 1983
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'write_u64' sans documentation
-
-- **line :** 1988
+- **line :** 1979
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33547,7 +33577,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'write_u128' sans documentation
+- **Message :** Function 'read_u16_into' sans documentation
 
 - **line :** 1993
 
@@ -33557,7 +33587,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'write_uint' sans documentation
+- **Message :** Function 'read_u32_into' sans documentation
 
 - **line :** 1998
 
@@ -33567,39 +33597,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'write_uint128' sans documentation
-
-- **line :** 2012
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'read_u16_into' sans documentation
-
-- **line :** 2026
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'read_u32_into' sans documentation
-
-- **line :** 2031
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
 - **Message :** Function 'read_u64_into' sans documentation
 
-- **line :** 2036
+- **line :** 2003
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33609,7 +33609,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'read_u128_into' sans documentation
 
-- **line :** 2041
+- **line :** 2008
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33619,7 +33619,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'write_u16_into' sans documentation
 
-- **line :** 2046
+- **line :** 2013
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33628,6 +33628,56 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 - **Module :** rust
 - **Message :** Function 'write_u32_into' sans documentation
+
+- **line :** 2018
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'write_u64_into' sans documentation
+
+- **line :** 2023
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'write_u128_into' sans documentation
+
+- **line :** 2028
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from_slice_u16' sans documentation
+
+- **line :** 2033
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from_slice_u32' sans documentation
+
+- **line :** 2042
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from_slice_u64' sans documentation
 
 - **line :** 2051
 
@@ -33637,59 +33687,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'write_u64_into' sans documentation
-
-- **line :** 2056
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'write_u128_into' sans documentation
-
-- **line :** 2061
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'from_slice_u16' sans documentation
-
-- **line :** 2066
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'from_slice_u32' sans documentation
-
-- **line :** 2075
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'from_slice_u64' sans documentation
-
-- **line :** 2084
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
 - **Message :** Function 'from_slice_u128' sans documentation
 
-- **line :** 2093
+- **line :** 2060
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33699,7 +33699,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from_slice_f32' sans documentation
 
-- **line :** 2102
+- **line :** 2069
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33709,7 +33709,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from_slice_f64' sans documentation
 
-- **line :** 2114
+- **line :** 2078
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33719,7 +33719,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'ByteOrder for LittleEndian ' sans documentation
 
-- **line :** 2126
+- **line :** 2087
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -33729,7 +33729,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'read_u16' sans documentation
 
-- **line :** 2128
+- **line :** 2089
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33739,7 +33739,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'read_u32' sans documentation
 
-- **line :** 2133
+- **line :** 2094
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33749,7 +33749,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'read_u64' sans documentation
 
-- **line :** 2138
+- **line :** 2099
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33759,7 +33759,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'read_u128' sans documentation
 
-- **line :** 2143
+- **line :** 2104
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33769,7 +33769,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'read_uint' sans documentation
 
-- **line :** 2148
+- **line :** 2109
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33779,7 +33779,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'read_uint128' sans documentation
 
-- **line :** 2156
+- **line :** 2117
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33789,7 +33789,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'write_u16' sans documentation
 
-- **line :** 2164
+- **line :** 2125
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33799,7 +33799,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'write_u32' sans documentation
 
-- **line :** 2169
+- **line :** 2130
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33809,7 +33809,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'write_u64' sans documentation
 
-- **line :** 2174
+- **line :** 2135
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33819,7 +33819,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'write_u128' sans documentation
 
-- **line :** 2179
+- **line :** 2140
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33829,7 +33829,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'write_uint' sans documentation
 
-- **line :** 2184
+- **line :** 2145
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33839,7 +33839,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'write_uint128' sans documentation
 
-- **line :** 2194
+- **line :** 2155
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33849,7 +33849,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'read_u16_into' sans documentation
 
-- **line :** 2204
+- **line :** 2165
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33859,7 +33859,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'read_u32_into' sans documentation
 
-- **line :** 2209
+- **line :** 2170
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33869,7 +33869,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'read_u64_into' sans documentation
 
-- **line :** 2214
+- **line :** 2175
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33879,7 +33879,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'read_u128_into' sans documentation
 
-- **line :** 2219
+- **line :** 2180
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33889,7 +33889,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'write_u16_into' sans documentation
 
-- **line :** 2224
+- **line :** 2185
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33899,7 +33899,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'write_u32_into' sans documentation
 
-- **line :** 2229
+- **line :** 2190
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33909,7 +33909,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'write_u64_into' sans documentation
 
-- **line :** 2234
+- **line :** 2195
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33919,7 +33919,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'write_u128_into' sans documentation
 
-- **line :** 2239
+- **line :** 2200
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33929,7 +33929,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from_slice_u16' sans documentation
 
-- **line :** 2244
+- **line :** 2205
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33939,7 +33939,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from_slice_u32' sans documentation
 
-- **line :** 2253
+- **line :** 2214
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33949,7 +33949,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from_slice_u64' sans documentation
 
-- **line :** 2262
+- **line :** 2223
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33959,7 +33959,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from_slice_u128' sans documentation
 
-- **line :** 2271
+- **line :** 2232
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33969,7 +33969,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from_slice_f32' sans documentation
 
-- **line :** 2280
+- **line :** 2241
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33979,7 +33979,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from_slice_f64' sans documentation
 
-- **line :** 2292
+- **line :** 2250
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -33989,7 +33989,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'test' sans documentation
 
-- **line :** 2305
+- **line :** 2260
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -33999,7 +33999,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'Wi128' sans documentation
 
-- **line :** 2327
+- **line :** 2282
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -34009,7 +34009,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'clone' sans documentation
 
-- **line :** 2330
+- **line :** 2285
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -34019,7 +34019,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'eq' sans documentation
 
-- **line :** 2336
+- **line :** 2291
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -34029,7 +34029,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Arbitrary for Wi128<u128> ' sans documentation
 
-- **line :** 2341
+- **line :** 2296
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -34039,7 +34039,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'arbitrary' sans documentation
 
-- **line :** 2342
+- **line :** 2297
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -34049,7 +34049,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Arbitrary for Wi128<i128> ' sans documentation
 
-- **line :** 2350
+- **line :** 2305
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -34059,7 +34059,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'arbitrary' sans documentation
 
-- **line :** 2351
+- **line :** 2306
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -34069,7 +34069,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'qc_sized' sans documentation
 
-- **line :** 2359
+- **line :** 2314
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -34079,7 +34079,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'big_endian' sans documentation
 
-- **line :** 2379
+- **line :** 2334
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -34089,7 +34089,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'prop' sans documentation
 
-- **line :** 2380
+- **line :** 2335
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -34099,7 +34099,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'little_endian' sans documentation
 
-- **line :** 2389
+- **line :** 2344
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -34109,7 +34109,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'prop' sans documentation
 
-- **line :** 2390
+- **line :** 2345
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -34118,6 +34118,76 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 - **Module :** rust
 - **Message :** Function 'native_endian' sans documentation
+
+- **line :** 2354
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'prop' sans documentation
+
+- **line :** 2355
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'big_endian' sans documentation
+
+- **line :** 2376
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'prop' sans documentation
+
+- **line :** 2377
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'little_endian' sans documentation
+
+- **line :** 2387
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'prop' sans documentation
+
+- **line :** 2388
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'native_endian' sans documentation
+
+- **line :** 2398
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'prop' sans documentation
 
 - **line :** 2399
 
@@ -34127,79 +34197,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'prop' sans documentation
-
-- **line :** 2400
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'big_endian' sans documentation
-
-- **line :** 2421
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'prop' sans documentation
-
-- **line :** 2422
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'little_endian' sans documentation
-
-- **line :** 2432
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'prop' sans documentation
-
-- **line :** 2433
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'native_endian' sans documentation
-
-- **line :** 2443
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'prop' sans documentation
-
-- **line :** 2444
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
 - **Message :** Function 'read_big_endian' sans documentation
 
-- **line :** 2947
+- **line :** 2902
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -34209,7 +34209,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'read_little_endian' sans documentation
 
-- **line :** 2954
+- **line :** 2909
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -34219,7 +34219,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'read_native_endian' sans documentation
 
-- **line :** 2961
+- **line :** 2916
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -34229,7 +34229,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'write_big_endian' sans documentation
 
-- **line :** 2968
+- **line :** 2923
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -34239,7 +34239,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'write_little_endian' sans documentation
 
-- **line :** 2975
+- **line :** 2930
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -34249,7 +34249,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'write_native_endian' sans documentation
 
-- **line :** 2982
+- **line :** 2937
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -34259,7 +34259,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'read_big_endian' sans documentation
 
-- **line :** 2996
+- **line :** 2951
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -34269,7 +34269,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'read_little_endian' sans documentation
 
-- **line :** 3003
+- **line :** 2958
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -34279,7 +34279,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'read_native_endian' sans documentation
 
-- **line :** 3010
+- **line :** 2965
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -34289,7 +34289,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'read_big_endian' sans documentation
 
-- **line :** 3088
+- **line :** 3043
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -34299,7 +34299,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'read_little_endian' sans documentation
 
-- **line :** 3096
+- **line :** 3051
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -34309,7 +34309,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'read_native_endian' sans documentation
 
-- **line :** 3104
+- **line :** 3059
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -34319,7 +34319,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'write_big_endian' sans documentation
 
-- **line :** 3112
+- **line :** 3067
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -34329,7 +34329,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'write_little_endian' sans documentation
 
-- **line :** 3120
+- **line :** 3075
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -34339,7 +34339,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'write_native_endian' sans documentation
 
-- **line :** 3128
+- **line :** 3083
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -34349,7 +34349,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'uint_bigger_buffer' sans documentation
 
-- **line :** 3254
+- **line :** 3209
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -34359,7 +34359,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'regression173_array_impl' sans documentation
 
-- **line :** 3261
+- **line :** 3216
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -34369,7 +34369,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'stdtests' sans documentation
 
-- **line :** 3304
+- **line :** 3259
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -34379,7 +34379,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'qc_unsized' sans documentation
 
-- **line :** 3311
+- **line :** 3266
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -34389,7 +34389,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'big_endian' sans documentation
 
-- **line :** 3339
+- **line :** 3294
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -34399,7 +34399,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'prop' sans documentation
 
-- **line :** 3340
+- **line :** 3295
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -34409,7 +34409,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'little_endian' sans documentation
 
-- **line :** 3351
+- **line :** 3306
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -34419,7 +34419,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'prop' sans documentation
 
-- **line :** 3352
+- **line :** 3307
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -34429,7 +34429,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'native_endian' sans documentation
 
-- **line :** 3362
+- **line :** 3317
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -34439,7 +34439,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'prop' sans documentation
 
-- **line :** 3363
+- **line :** 3318
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -34449,7 +34449,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'big_endian' sans documentation
 
-- **line :** 3390
+- **line :** 3345
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -34459,7 +34459,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'prop' sans documentation
 
-- **line :** 3391
+- **line :** 3346
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -34469,7 +34469,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'little_endian' sans documentation
 
-- **line :** 3401
+- **line :** 3356
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -34479,7 +34479,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'prop' sans documentation
 
-- **line :** 3402
+- **line :** 3357
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -34489,7 +34489,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'native_endian' sans documentation
 
-- **line :** 3412
+- **line :** 3367
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -34499,7 +34499,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'prop' sans documentation
 
-- **line :** 3413
+- **line :** 3368
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -34509,7 +34509,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'big_endian' sans documentation
 
-- **line :** 3887
+- **line :** 3842
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -34519,7 +34519,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'prop' sans documentation
 
-- **line :** 3889
+- **line :** 3844
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -34529,7 +34529,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'little_endian' sans documentation
 
-- **line :** 3908
+- **line :** 3863
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -34539,7 +34539,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'prop' sans documentation
 
-- **line :** 3910
+- **line :** 3865
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -34549,7 +34549,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'native_endian' sans documentation
 
-- **line :** 3929
+- **line :** 3884
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -34559,7 +34559,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'prop' sans documentation
 
-- **line :** 3931
+- **line :** 3886
 
 - **suggestion :** Ajoutez /// avant cette function
 

@@ -665005,7 +665005,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 133,
+        "line": 117,
         "severity": "warning",
         "message": "Function 'pack_size128' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665013,7 +665013,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 169,
+        "line": 121,
         "severity": "warning",
         "message": "Mod 'private' sans documentation",
         "suggestion": "Ajoutez /// avant cette mod",
@@ -665021,7 +665021,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 173,
+        "line": 125,
         "severity": "warning",
         "message": "Impl 'Sealed for super' sans documentation",
         "suggestion": "Ajoutez /// avant cette impl",
@@ -665029,7 +665029,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 174,
+        "line": 126,
         "severity": "warning",
         "message": "Impl 'Sealed for super' sans documentation",
         "suggestion": "Ajoutez /// avant cette impl",
@@ -665037,7 +665037,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 546,
+        "line": 498,
         "severity": "warning",
         "message": "Function 'read_i16' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665045,7 +665045,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 568,
+        "line": 520,
         "severity": "warning",
         "message": "Function 'read_i24' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665053,7 +665053,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 590,
+        "line": 542,
         "severity": "warning",
         "message": "Function 'read_i32' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665061,7 +665061,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 612,
+        "line": 564,
         "severity": "warning",
         "message": "Function 'read_i48' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665069,7 +665069,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 634,
+        "line": 586,
         "severity": "warning",
         "message": "Function 'read_i64' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665077,7 +665077,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 656,
+        "line": 608,
         "severity": "warning",
         "message": "Function 'read_i128' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665085,7 +665085,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 679,
+        "line": 631,
         "severity": "warning",
         "message": "Function 'read_int' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665093,7 +665093,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 702,
+        "line": 654,
         "severity": "warning",
         "message": "Function 'read_int128' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665101,7 +665101,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 725,
+        "line": 677,
         "severity": "warning",
         "message": "Function 'read_f32' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665109,7 +665109,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 748,
+        "line": 700,
         "severity": "warning",
         "message": "Function 'read_f64' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665117,7 +665117,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 770,
+        "line": 722,
         "severity": "warning",
         "message": "Function 'write_i16' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665125,7 +665125,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 792,
+        "line": 744,
         "severity": "warning",
         "message": "Function 'write_i24' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665133,7 +665133,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 814,
+        "line": 766,
         "severity": "warning",
         "message": "Function 'write_i32' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665141,7 +665141,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 836,
+        "line": 788,
         "severity": "warning",
         "message": "Function 'write_i48' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665149,7 +665149,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 858,
+        "line": 810,
         "severity": "warning",
         "message": "Function 'write_i64' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665157,7 +665157,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 880,
+        "line": 832,
         "severity": "warning",
         "message": "Function 'write_i128' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665165,7 +665165,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 903,
+        "line": 855,
         "severity": "warning",
         "message": "Function 'write_int' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665173,7 +665173,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 926,
+        "line": 878,
         "severity": "warning",
         "message": "Function 'write_int128' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665181,7 +665181,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 949,
+        "line": 901,
         "severity": "warning",
         "message": "Function 'write_f32' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665189,7 +665189,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 972,
+        "line": 924,
         "severity": "warning",
         "message": "Function 'write_f64' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665197,7 +665197,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 1090,
+        "line": 1042,
         "severity": "warning",
         "message": "Function 'read_i16_into' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665205,7 +665205,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 1119,
+        "line": 1071,
         "severity": "warning",
         "message": "Function 'read_i32_into' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665213,7 +665213,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 1148,
+        "line": 1100,
         "severity": "warning",
         "message": "Function 'read_i64_into' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665221,7 +665221,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 1177,
+        "line": 1129,
         "severity": "warning",
         "message": "Function 'read_i128_into' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665229,7 +665229,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 1207,
+        "line": 1159,
         "severity": "warning",
         "message": "Function 'read_f32_into' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665237,7 +665237,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 1242,
+        "line": 1194,
         "severity": "warning",
         "message": "Function 'read_f32_into_unchecked' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665245,7 +665245,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 1269,
+        "line": 1221,
         "severity": "warning",
         "message": "Function 'read_f64_into' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665253,7 +665253,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 1305,
+        "line": 1272,
         "severity": "warning",
         "message": "Function 'read_f64_into_unchecked' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665261,7 +665261,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 1699,
+        "line": 1666,
         "severity": "warning",
         "message": "Function 'from_slice_i16' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665269,7 +665269,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 1724,
+        "line": 1691,
         "severity": "warning",
         "message": "Function 'from_slice_i32' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665277,7 +665277,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 1749,
+        "line": 1716,
         "severity": "warning",
         "message": "Function 'from_slice_i64' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665285,7 +665285,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 1774,
+        "line": 1741,
         "severity": "warning",
         "message": "Function 'from_slice_i128' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665293,7 +665293,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 1813,
+        "line": 1780,
         "severity": "warning",
         "message": "Enum 'BigEndian' sans documentation",
         "suggestion": "Ajoutez /// avant cette enum",
@@ -665301,7 +665301,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 1815,
+        "line": 1782,
         "severity": "warning",
         "message": "Impl 'Default for BigEndian ' sans documentation",
         "suggestion": "Ajoutez /// avant cette impl",
@@ -665309,7 +665309,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 1816,
+        "line": 1783,
         "severity": "warning",
         "message": "Function 'default' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665317,7 +665317,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 1843,
+        "line": 1810,
         "severity": "warning",
         "message": "Enum 'LittleEndian' sans documentation",
         "suggestion": "Ajoutez /// avant cette enum",
@@ -665325,7 +665325,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 1845,
+        "line": 1812,
         "severity": "warning",
         "message": "Impl 'Default for LittleEndian ' sans documentation",
         "suggestion": "Ajoutez /// avant cette impl",
@@ -665333,7 +665333,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 1846,
+        "line": 1813,
         "severity": "warning",
         "message": "Function 'default' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665341,7 +665341,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 1938,
+        "line": 1905,
         "severity": "warning",
         "message": "Impl 'ByteOrder for BigEndian ' sans documentation",
         "suggestion": "Ajoutez /// avant cette impl",
@@ -665349,9 +665349,49 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 1940,
+        "line": 1907,
         "severity": "warning",
         "message": "Function 'read_u16' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
+        "line": 1912,
+        "severity": "warning",
+        "message": "Function 'read_u32' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
+        "line": 1917,
+        "severity": "warning",
+        "message": "Function 'read_u64' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
+        "line": 1922,
+        "severity": "warning",
+        "message": "Function 'read_u128' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
+        "line": 1927,
+        "severity": "warning",
+        "message": "Function 'read_uint' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
+        "line": 1936,
+        "severity": "warning",
+        "message": "Function 'read_uint128' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
         "module": "rust"
     },
@@ -665359,7 +665399,7 @@
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
         "line": 1945,
         "severity": "warning",
-        "message": "Function 'read_u32' sans documentation",
+        "message": "Function 'write_u16' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
         "module": "rust"
     },
@@ -665367,7 +665407,7 @@
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
         "line": 1950,
         "severity": "warning",
-        "message": "Function 'read_u64' sans documentation",
+        "message": "Function 'write_u32' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
         "module": "rust"
     },
@@ -665375,7 +665415,7 @@
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
         "line": 1955,
         "severity": "warning",
-        "message": "Function 'read_u128' sans documentation",
+        "message": "Function 'write_u64' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
         "module": "rust"
     },
@@ -665383,39 +665423,23 @@
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
         "line": 1960,
         "severity": "warning",
-        "message": "Function 'read_uint' sans documentation",
+        "message": "Function 'write_u128' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
         "module": "rust"
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 1969,
+        "line": 1965,
         "severity": "warning",
-        "message": "Function 'read_uint128' sans documentation",
+        "message": "Function 'write_uint' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
         "module": "rust"
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 1978,
+        "line": 1979,
         "severity": "warning",
-        "message": "Function 'write_u16' sans documentation",
-        "suggestion": "Ajoutez /// avant cette function",
-        "module": "rust"
-    },
-    {
-        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 1983,
-        "severity": "warning",
-        "message": "Function 'write_u32' sans documentation",
-        "suggestion": "Ajoutez /// avant cette function",
-        "module": "rust"
-    },
-    {
-        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 1988,
-        "severity": "warning",
-        "message": "Function 'write_u64' sans documentation",
+        "message": "Function 'write_uint128' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
         "module": "rust"
     },
@@ -665423,7 +665447,7 @@
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
         "line": 1993,
         "severity": "warning",
-        "message": "Function 'write_u128' sans documentation",
+        "message": "Function 'read_u16_into' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
         "module": "rust"
     },
@@ -665431,37 +665455,13 @@
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
         "line": 1998,
         "severity": "warning",
-        "message": "Function 'write_uint' sans documentation",
-        "suggestion": "Ajoutez /// avant cette function",
-        "module": "rust"
-    },
-    {
-        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2012,
-        "severity": "warning",
-        "message": "Function 'write_uint128' sans documentation",
-        "suggestion": "Ajoutez /// avant cette function",
-        "module": "rust"
-    },
-    {
-        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2026,
-        "severity": "warning",
-        "message": "Function 'read_u16_into' sans documentation",
-        "suggestion": "Ajoutez /// avant cette function",
-        "module": "rust"
-    },
-    {
-        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2031,
-        "severity": "warning",
         "message": "Function 'read_u32_into' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
         "module": "rust"
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2036,
+        "line": 2003,
         "severity": "warning",
         "message": "Function 'read_u64_into' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665469,7 +665469,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2041,
+        "line": 2008,
         "severity": "warning",
         "message": "Function 'read_u128_into' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665477,9 +665477,49 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2046,
+        "line": 2013,
         "severity": "warning",
         "message": "Function 'write_u16_into' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
+        "line": 2018,
+        "severity": "warning",
+        "message": "Function 'write_u32_into' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
+        "line": 2023,
+        "severity": "warning",
+        "message": "Function 'write_u64_into' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
+        "line": 2028,
+        "severity": "warning",
+        "message": "Function 'write_u128_into' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
+        "line": 2033,
+        "severity": "warning",
+        "message": "Function 'from_slice_u16' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
+        "line": 2042,
+        "severity": "warning",
+        "message": "Function 'from_slice_u32' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
         "module": "rust"
     },
@@ -665487,53 +665527,13 @@
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
         "line": 2051,
         "severity": "warning",
-        "message": "Function 'write_u32_into' sans documentation",
-        "suggestion": "Ajoutez /// avant cette function",
-        "module": "rust"
-    },
-    {
-        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2056,
-        "severity": "warning",
-        "message": "Function 'write_u64_into' sans documentation",
-        "suggestion": "Ajoutez /// avant cette function",
-        "module": "rust"
-    },
-    {
-        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2061,
-        "severity": "warning",
-        "message": "Function 'write_u128_into' sans documentation",
-        "suggestion": "Ajoutez /// avant cette function",
-        "module": "rust"
-    },
-    {
-        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2066,
-        "severity": "warning",
-        "message": "Function 'from_slice_u16' sans documentation",
-        "suggestion": "Ajoutez /// avant cette function",
-        "module": "rust"
-    },
-    {
-        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2075,
-        "severity": "warning",
-        "message": "Function 'from_slice_u32' sans documentation",
-        "suggestion": "Ajoutez /// avant cette function",
-        "module": "rust"
-    },
-    {
-        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2084,
-        "severity": "warning",
         "message": "Function 'from_slice_u64' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
         "module": "rust"
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2093,
+        "line": 2060,
         "severity": "warning",
         "message": "Function 'from_slice_u128' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665541,7 +665541,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2102,
+        "line": 2069,
         "severity": "warning",
         "message": "Function 'from_slice_f32' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665549,7 +665549,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2114,
+        "line": 2078,
         "severity": "warning",
         "message": "Function 'from_slice_f64' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665557,7 +665557,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2126,
+        "line": 2087,
         "severity": "warning",
         "message": "Impl 'ByteOrder for LittleEndian ' sans documentation",
         "suggestion": "Ajoutez /// avant cette impl",
@@ -665565,7 +665565,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2128,
+        "line": 2089,
         "severity": "warning",
         "message": "Function 'read_u16' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665573,7 +665573,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2133,
+        "line": 2094,
         "severity": "warning",
         "message": "Function 'read_u32' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665581,7 +665581,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2138,
+        "line": 2099,
         "severity": "warning",
         "message": "Function 'read_u64' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665589,7 +665589,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2143,
+        "line": 2104,
         "severity": "warning",
         "message": "Function 'read_u128' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665597,7 +665597,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2148,
+        "line": 2109,
         "severity": "warning",
         "message": "Function 'read_uint' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665605,7 +665605,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2156,
+        "line": 2117,
         "severity": "warning",
         "message": "Function 'read_uint128' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665613,7 +665613,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2164,
+        "line": 2125,
         "severity": "warning",
         "message": "Function 'write_u16' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665621,7 +665621,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2169,
+        "line": 2130,
         "severity": "warning",
         "message": "Function 'write_u32' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665629,7 +665629,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2174,
+        "line": 2135,
         "severity": "warning",
         "message": "Function 'write_u64' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665637,7 +665637,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2179,
+        "line": 2140,
         "severity": "warning",
         "message": "Function 'write_u128' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665645,7 +665645,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2184,
+        "line": 2145,
         "severity": "warning",
         "message": "Function 'write_uint' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665653,7 +665653,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2194,
+        "line": 2155,
         "severity": "warning",
         "message": "Function 'write_uint128' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665661,7 +665661,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2204,
+        "line": 2165,
         "severity": "warning",
         "message": "Function 'read_u16_into' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665669,7 +665669,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2209,
+        "line": 2170,
         "severity": "warning",
         "message": "Function 'read_u32_into' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665677,7 +665677,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2214,
+        "line": 2175,
         "severity": "warning",
         "message": "Function 'read_u64_into' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665685,7 +665685,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2219,
+        "line": 2180,
         "severity": "warning",
         "message": "Function 'read_u128_into' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665693,7 +665693,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2224,
+        "line": 2185,
         "severity": "warning",
         "message": "Function 'write_u16_into' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665701,7 +665701,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2229,
+        "line": 2190,
         "severity": "warning",
         "message": "Function 'write_u32_into' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665709,7 +665709,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2234,
+        "line": 2195,
         "severity": "warning",
         "message": "Function 'write_u64_into' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665717,7 +665717,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2239,
+        "line": 2200,
         "severity": "warning",
         "message": "Function 'write_u128_into' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665725,7 +665725,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2244,
+        "line": 2205,
         "severity": "warning",
         "message": "Function 'from_slice_u16' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665733,7 +665733,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2253,
+        "line": 2214,
         "severity": "warning",
         "message": "Function 'from_slice_u32' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665741,7 +665741,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2262,
+        "line": 2223,
         "severity": "warning",
         "message": "Function 'from_slice_u64' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665749,7 +665749,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2271,
+        "line": 2232,
         "severity": "warning",
         "message": "Function 'from_slice_u128' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665757,7 +665757,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2280,
+        "line": 2241,
         "severity": "warning",
         "message": "Function 'from_slice_f32' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665765,7 +665765,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2292,
+        "line": 2250,
         "severity": "warning",
         "message": "Function 'from_slice_f64' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665773,7 +665773,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2305,
+        "line": 2260,
         "severity": "warning",
         "message": "Mod 'test' sans documentation",
         "suggestion": "Ajoutez /// avant cette mod",
@@ -665781,7 +665781,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2327,
+        "line": 2282,
         "severity": "warning",
         "message": "Struct 'Wi128' sans documentation",
         "suggestion": "Ajoutez /// avant cette struct",
@@ -665789,7 +665789,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2330,
+        "line": 2285,
         "severity": "warning",
         "message": "Function 'clone' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665797,7 +665797,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2336,
+        "line": 2291,
         "severity": "warning",
         "message": "Function 'eq' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665805,7 +665805,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2341,
+        "line": 2296,
         "severity": "warning",
         "message": "Impl 'Arbitrary for Wi128<u128> ' sans documentation",
         "suggestion": "Ajoutez /// avant cette impl",
@@ -665813,7 +665813,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2342,
+        "line": 2297,
         "severity": "warning",
         "message": "Function 'arbitrary' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665821,7 +665821,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2350,
+        "line": 2305,
         "severity": "warning",
         "message": "Impl 'Arbitrary for Wi128<i128> ' sans documentation",
         "suggestion": "Ajoutez /// avant cette impl",
@@ -665829,7 +665829,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2351,
+        "line": 2306,
         "severity": "warning",
         "message": "Function 'arbitrary' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665837,7 +665837,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2359,
+        "line": 2314,
         "severity": "warning",
         "message": "Function 'qc_sized' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665845,7 +665845,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2379,
+        "line": 2334,
         "severity": "warning",
         "message": "Function 'big_endian' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665853,7 +665853,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2380,
+        "line": 2335,
         "severity": "warning",
         "message": "Function 'prop' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665861,7 +665861,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2389,
+        "line": 2344,
         "severity": "warning",
         "message": "Function 'little_endian' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665869,9 +665869,65 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2390,
+        "line": 2345,
         "severity": "warning",
         "message": "Function 'prop' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
+        "line": 2354,
+        "severity": "warning",
+        "message": "Function 'native_endian' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
+        "line": 2355,
+        "severity": "warning",
+        "message": "Function 'prop' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
+        "line": 2376,
+        "severity": "warning",
+        "message": "Function 'big_endian' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
+        "line": 2377,
+        "severity": "warning",
+        "message": "Function 'prop' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
+        "line": 2387,
+        "severity": "warning",
+        "message": "Function 'little_endian' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
+        "line": 2388,
+        "severity": "warning",
+        "message": "Function 'prop' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
+        "line": 2398,
+        "severity": "warning",
+        "message": "Function 'native_endian' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
         "module": "rust"
     },
@@ -665879,69 +665935,13 @@
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
         "line": 2399,
         "severity": "warning",
-        "message": "Function 'native_endian' sans documentation",
-        "suggestion": "Ajoutez /// avant cette function",
-        "module": "rust"
-    },
-    {
-        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2400,
-        "severity": "warning",
         "message": "Function 'prop' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
         "module": "rust"
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2421,
-        "severity": "warning",
-        "message": "Function 'big_endian' sans documentation",
-        "suggestion": "Ajoutez /// avant cette function",
-        "module": "rust"
-    },
-    {
-        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2422,
-        "severity": "warning",
-        "message": "Function 'prop' sans documentation",
-        "suggestion": "Ajoutez /// avant cette function",
-        "module": "rust"
-    },
-    {
-        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2432,
-        "severity": "warning",
-        "message": "Function 'little_endian' sans documentation",
-        "suggestion": "Ajoutez /// avant cette function",
-        "module": "rust"
-    },
-    {
-        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2433,
-        "severity": "warning",
-        "message": "Function 'prop' sans documentation",
-        "suggestion": "Ajoutez /// avant cette function",
-        "module": "rust"
-    },
-    {
-        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2443,
-        "severity": "warning",
-        "message": "Function 'native_endian' sans documentation",
-        "suggestion": "Ajoutez /// avant cette function",
-        "module": "rust"
-    },
-    {
-        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2444,
-        "severity": "warning",
-        "message": "Function 'prop' sans documentation",
-        "suggestion": "Ajoutez /// avant cette function",
-        "module": "rust"
-    },
-    {
-        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2947,
+        "line": 2902,
         "severity": "warning",
         "message": "Function 'read_big_endian' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665949,7 +665949,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2954,
+        "line": 2909,
         "severity": "warning",
         "message": "Function 'read_little_endian' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665957,7 +665957,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2961,
+        "line": 2916,
         "severity": "warning",
         "message": "Function 'read_native_endian' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665965,7 +665965,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2968,
+        "line": 2923,
         "severity": "warning",
         "message": "Function 'write_big_endian' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665973,7 +665973,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2975,
+        "line": 2930,
         "severity": "warning",
         "message": "Function 'write_little_endian' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665981,7 +665981,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2982,
+        "line": 2937,
         "severity": "warning",
         "message": "Function 'write_native_endian' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665989,7 +665989,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 2996,
+        "line": 2951,
         "severity": "warning",
         "message": "Function 'read_big_endian' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -665997,7 +665997,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 3003,
+        "line": 2958,
         "severity": "warning",
         "message": "Function 'read_little_endian' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -666005,7 +666005,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 3010,
+        "line": 2965,
         "severity": "warning",
         "message": "Function 'read_native_endian' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -666013,7 +666013,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 3088,
+        "line": 3043,
         "severity": "warning",
         "message": "Function 'read_big_endian' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -666021,7 +666021,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 3096,
+        "line": 3051,
         "severity": "warning",
         "message": "Function 'read_little_endian' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -666029,7 +666029,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 3104,
+        "line": 3059,
         "severity": "warning",
         "message": "Function 'read_native_endian' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -666037,7 +666037,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 3112,
+        "line": 3067,
         "severity": "warning",
         "message": "Function 'write_big_endian' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -666045,7 +666045,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 3120,
+        "line": 3075,
         "severity": "warning",
         "message": "Function 'write_little_endian' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -666053,7 +666053,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 3128,
+        "line": 3083,
         "severity": "warning",
         "message": "Function 'write_native_endian' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -666061,7 +666061,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 3254,
+        "line": 3209,
         "severity": "warning",
         "message": "Function 'uint_bigger_buffer' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -666069,7 +666069,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 3261,
+        "line": 3216,
         "severity": "warning",
         "message": "Function 'regression173_array_impl' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -666077,7 +666077,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 3304,
+        "line": 3259,
         "severity": "warning",
         "message": "Mod 'stdtests' sans documentation",
         "suggestion": "Ajoutez /// avant cette mod",
@@ -666085,7 +666085,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 3311,
+        "line": 3266,
         "severity": "warning",
         "message": "Function 'qc_unsized' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -666093,7 +666093,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 3339,
+        "line": 3294,
         "severity": "warning",
         "message": "Function 'big_endian' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -666101,7 +666101,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 3340,
+        "line": 3295,
         "severity": "warning",
         "message": "Function 'prop' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -666109,7 +666109,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 3351,
+        "line": 3306,
         "severity": "warning",
         "message": "Function 'little_endian' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -666117,7 +666117,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 3352,
+        "line": 3307,
         "severity": "warning",
         "message": "Function 'prop' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -666125,7 +666125,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 3362,
+        "line": 3317,
         "severity": "warning",
         "message": "Function 'native_endian' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -666133,7 +666133,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 3363,
+        "line": 3318,
         "severity": "warning",
         "message": "Function 'prop' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -666141,7 +666141,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 3390,
+        "line": 3345,
         "severity": "warning",
         "message": "Function 'big_endian' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -666149,7 +666149,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 3391,
+        "line": 3346,
         "severity": "warning",
         "message": "Function 'prop' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -666157,7 +666157,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 3401,
+        "line": 3356,
         "severity": "warning",
         "message": "Function 'little_endian' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -666165,7 +666165,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 3402,
+        "line": 3357,
         "severity": "warning",
         "message": "Function 'prop' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -666173,7 +666173,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 3412,
+        "line": 3367,
         "severity": "warning",
         "message": "Function 'native_endian' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -666181,7 +666181,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 3413,
+        "line": 3368,
         "severity": "warning",
         "message": "Function 'prop' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -666189,7 +666189,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 3887,
+        "line": 3842,
         "severity": "warning",
         "message": "Function 'big_endian' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -666197,7 +666197,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 3889,
+        "line": 3844,
         "severity": "warning",
         "message": "Function 'prop' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -666205,7 +666205,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 3908,
+        "line": 3863,
         "severity": "warning",
         "message": "Function 'little_endian' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -666213,7 +666213,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 3910,
+        "line": 3865,
         "severity": "warning",
         "message": "Function 'prop' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -666221,7 +666221,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 3929,
+        "line": 3884,
         "severity": "warning",
         "message": "Function 'native_endian' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -666229,7 +666229,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/byteorder/src/lib.rs",
-        "line": 3931,
+        "line": 3886,
         "severity": "warning",
         "message": "Function 'prop' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
