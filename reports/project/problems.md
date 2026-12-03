@@ -1,14 +1,14 @@
 # 📚 Documentation Problems
 
-Generated: 2026-12-02 17:47:45
+Generated: 2026-12-03 11:50:03
 
 ## Summary
 
 |Type|Count|
 |---|---:|
 |❌ Errors|469|
-|⚠️ Warnings|158037|
-|**Total**|**158512**|
+|⚠️ Warnings|158070|
+|**Total**|**158545**|
 
 ---
 
@@ -342094,98 +342094,147 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Function '__assert_not_repr_packed' sans documentation
-- **line :** 611
+- **line :** 619
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'drop' sans documentation
-- **line :** 1313
+- **line :** 1324
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function '__drop_inner' sans documentation
+- **line :** 1358
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'drop' sans documentation
-- **line :** 1336
+- **line :** 1373
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod '__pin_project_has_pinned_drop' sans documentation
+- **line :** 1376
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Marker' sans documentation
+- **line :** 1377
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function '__drop_inner' sans documentation
+- **line :** 1401
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function '__drop_inner' sans documentation
-- **line :** 1347
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function '__drop_inner' sans documentation
-- **line :** 1366
+- **line :** 1407
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Trait 'MustNotImplDrop' sans documentation
-- **line :** 1393
+- **line :** 1436
 - **suggestion :** Ajoutez /// avant cette trait
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod '__private' sans documentation
-- **line :** 1699
+- **line :** 1741
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
+- **Message :** Struct 'DetectDrop' sans documentation
+- **line :** 1761
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'index' sans documentation
+- **line :** 1770
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'deref' sans documentation
+- **line :** 1776
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'verify_drop' sans documentation
+- **line :** 1781
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
 - **Message :** Trait 'PinnedFieldsOfHelperTrait' sans documentation
-- **line :** 1717
+- **line :** 1791
 - **suggestion :** Ajoutez /// avant cette trait
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'PinnedFieldsOfHelperStruct' sans documentation
-- **line :** 1721
+- **line :** 1795
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'AlwaysUnpin' sans documentation
-- **line :** 1728
+- **line :** 1802
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'UnsafeDropInPlaceGuard' sans documentation
-- **line :** 1733
+- **line :** 1807
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'drop' sans documentation
-- **line :** 1741
+- **line :** 1815
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'UnsafeOverwriteGuard' sans documentation
-- **line :** 1753
+- **line :** 1827
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'drop' sans documentation
-- **line :** 1764
+- **line :** 1838
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -342196,7 +342245,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Function 'ui' sans documentation
-- **line :** 7
+- **line :** 6
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -343463,14 +343512,14 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Function 'drop' sans documentation
-- **line :** 114
+- **Message :** Function '__drop_inner' sans documentation
+- **line :** 113
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Function '__drop_inner' sans documentation
+- **Message :** Function 'drop' sans documentation
 - **line :** 115
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -343484,8 +343533,15 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** rust
+- **Message :** Function '__drop_inner' sans documentation
+- **line :** 121
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
 - **Message :** Function 'main' sans documentation
-- **line :** 128
+- **line :** 132
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -343562,14 +343618,14 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Function 'drop' sans documentation
-- **line :** 98
+- **Message :** Function '__drop_inner' sans documentation
+- **line :** 97
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Function '__drop_inner' sans documentation
+- **Message :** Function 'drop' sans documentation
 - **line :** 99
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -343583,15 +343639,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** rust
+- **Message :** Function '__drop_inner' sans documentation
+- **line :** 105
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
 - **Message :** Function '__assert_not_repr_packed' sans documentation
-- **line :** 112
+- **line :** 116
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'main' sans documentation
-- **line :** 117
+- **line :** 121
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -343790,7 +343853,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Function 'expandtest' sans documentation
-- **line :** 7
+- **line :** 6
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -344526,6 +344589,48 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **line :** 676
 - **suggestion :** Ajoutez /// avant cette struct
 
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'pinned_drop_cfg' sans documentation
+- **line :** 702
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Disabled' sans documentation
+- **line :** 705
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'PinnedDrop for Disabled ' sans documentation
+- **line :** 711
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'drop' sans documentation
+- **line :** 712
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Enabled' sans documentation
+- **line :** 720
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'drop' sans documentation
+- **line :** 728
+- **suggestion :** Ajoutez /// avant cette function
+
 ---
 
 # 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/ui-disabled/pin_project/packed.rs
@@ -344585,6 +344690,24 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ---
 
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/ui/not_unpin/invalid.rs
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Foo' sans documentation
+- **line :** 7
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'main' sans documentation
+- **line :** 12
+- **suggestion :** Ajoutez /// avant cette function
+
+---
+
 # 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/ui/not_unpin/negative_impls_stable.rs
 
 ## ⚠️ Warning
@@ -344631,7 +344754,39 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ---
 
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/ui/pin_project/conflict-drop-unsized.rs
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/ui/pin_project/conflict-drop-unsized-slice.rs
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Slice' sans documentation
+- **line :** 6
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'Drop for Slice ' sans documentation
+- **line :** 12
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'drop' sans documentation
+- **line :** 13
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'main' sans documentation
+- **line :** 16
+- **suggestion :** Ajoutez /// avant cette function
+
+---
+
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/ui/pin_project/conflict-drop-unsized-trait-object.rs
 
 ## ⚠️ Warning
 
@@ -344657,29 +344812,8 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Struct 'Slice' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Impl 'Drop for Slice ' sans documentation
-- **line :** 23
-- **suggestion :** Ajoutez /// avant cette impl
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'drop' sans documentation
-- **line :** 24
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
 - **Message :** Function 'main' sans documentation
-- **line :** 27
+- **line :** 16
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -345081,6 +345215,38 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ---
 
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/ui/pinned_drop/cfg-disabled.rs
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Enum 'Enum' sans documentation
+- **line :** 6
+- **suggestion :** Ajoutez /// avant cette enum
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'drop' sans documentation
+- **line :** 12
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'drop' sans documentation
+- **line :** 17
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'main' sans documentation
+- **line :** 20
+- **suggestion :** Ajoutez /// avant cette function
+
+---
+
 # 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/ui/pinned_drop/conditional-drop-impl.rs
 
 ## ⚠️ Warning
@@ -345116,6 +345282,91 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'main' sans documentation
 - **line :** 28
+- **suggestion :** Ajoutez /// avant cette function
+
+---
+
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/ui/pinned_drop/project_replace.rs
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Struct' sans documentation
+- **line :** 7
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'drop' sans documentation
+- **line :** 13
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Enum 'Enum' sans documentation
+- **line :** 19
+- **suggestion :** Ajoutez /// avant cette enum
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'PinnedDrop for Enum ' sans documentation
+- **line :** 24
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'drop' sans documentation
+- **line :** 25
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'main' sans documentation
+- **line :** 29
+- **suggestion :** Ajoutez /// avant cette function
+
+---
+
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/ui/pinned_drop/wrong-type.rs
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Other' sans documentation
+- **line :** 5
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Struct' sans documentation
+- **line :** 10
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'PinnedDrop for Other ' sans documentation
+- **line :** 15
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'drop' sans documentation
+- **line :** 16
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'main' sans documentation
+- **line :** 20
 - **suggestion :** Ajoutez /// avant cette function
 
 ---

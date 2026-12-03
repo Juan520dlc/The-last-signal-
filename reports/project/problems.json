@@ -1144421,7 +1144421,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/expandtest.rs",
-        "line": 7,
+        "line": 6,
         "severity": "warning",
         "message": "Function 'expandtest' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -1144429,7 +1144429,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/compiletest.rs",
-        "line": 7,
+        "line": 6,
         "severity": "warning",
         "message": "Function 'ui' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -1145121,6 +1145121,54 @@
         "severity": "warning",
         "message": "Struct 'Struct3' sans documentation",
         "suggestion": "Ajoutez /// avant cette struct",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/test.rs",
+        "line": 702,
+        "severity": "warning",
+        "message": "Function 'pinned_drop_cfg' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/test.rs",
+        "line": 705,
+        "severity": "warning",
+        "message": "Struct 'Disabled' sans documentation",
+        "suggestion": "Ajoutez /// avant cette struct",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/test.rs",
+        "line": 711,
+        "severity": "warning",
+        "message": "Impl 'PinnedDrop for Disabled ' sans documentation",
+        "suggestion": "Ajoutez /// avant cette impl",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/test.rs",
+        "line": 712,
+        "severity": "warning",
+        "message": "Function 'drop' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/test.rs",
+        "line": 720,
+        "severity": "warning",
+        "message": "Struct 'Enabled' sans documentation",
+        "suggestion": "Ajoutez /// avant cette struct",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/test.rs",
+        "line": 728,
+        "severity": "warning",
+        "message": "Function 'drop' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
         "module": "rust"
     },
     {
@@ -1146133,9 +1146181,9 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/expand/pinned_drop/enum.expanded.rs",
-        "line": 114,
+        "line": 113,
         "severity": "warning",
-        "message": "Function 'drop' sans documentation",
+        "message": "Function '__drop_inner' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
         "module": "rust"
     },
@@ -1146143,7 +1146191,7 @@
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/expand/pinned_drop/enum.expanded.rs",
         "line": 115,
         "severity": "warning",
-        "message": "Function '__drop_inner' sans documentation",
+        "message": "Function 'drop' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
         "module": "rust"
     },
@@ -1146157,7 +1146205,15 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/expand/pinned_drop/enum.expanded.rs",
-        "line": 128,
+        "line": 121,
+        "severity": "warning",
+        "message": "Function '__drop_inner' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/expand/pinned_drop/enum.expanded.rs",
+        "line": 132,
         "severity": "warning",
         "message": "Function 'main' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -1146237,9 +1146293,9 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/expand/pinned_drop/struct.expanded.rs",
-        "line": 98,
+        "line": 97,
         "severity": "warning",
-        "message": "Function 'drop' sans documentation",
+        "message": "Function '__drop_inner' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
         "module": "rust"
     },
@@ -1146247,7 +1146303,7 @@
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/expand/pinned_drop/struct.expanded.rs",
         "line": 99,
         "severity": "warning",
-        "message": "Function '__drop_inner' sans documentation",
+        "message": "Function 'drop' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
         "module": "rust"
     },
@@ -1146261,7 +1146317,15 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/expand/pinned_drop/struct.expanded.rs",
-        "line": 112,
+        "line": 105,
+        "severity": "warning",
+        "message": "Function '__drop_inner' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/expand/pinned_drop/struct.expanded.rs",
+        "line": 116,
         "severity": "warning",
         "message": "Function '__assert_not_repr_packed' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -1146269,7 +1146333,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/expand/pinned_drop/struct.expanded.rs",
-        "line": 117,
+        "line": 121,
         "severity": "warning",
         "message": "Function 'main' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -1146724,6 +1146788,22 @@
         "module": "rust"
     },
     {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/ui/not_unpin/invalid.rs",
+        "line": 7,
+        "severity": "warning",
+        "message": "Struct 'Foo' sans documentation",
+        "suggestion": "Ajoutez /// avant cette struct",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/ui/not_unpin/invalid.rs",
+        "line": 12,
+        "severity": "warning",
+        "message": "Function 'main' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/ui/not_unpin/conflict-unpin.rs",
         "line": 7,
         "severity": "warning",
@@ -1146822,6 +1146902,126 @@
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/ui/pinned_drop/call-drop-inner.rs",
         "line": 17,
+        "severity": "warning",
+        "message": "Function 'main' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/ui/pinned_drop/project_replace.rs",
+        "line": 7,
+        "severity": "warning",
+        "message": "Struct 'Struct' sans documentation",
+        "suggestion": "Ajoutez /// avant cette struct",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/ui/pinned_drop/project_replace.rs",
+        "line": 13,
+        "severity": "warning",
+        "message": "Function 'drop' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/ui/pinned_drop/project_replace.rs",
+        "line": 19,
+        "severity": "warning",
+        "message": "Enum 'Enum' sans documentation",
+        "suggestion": "Ajoutez /// avant cette enum",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/ui/pinned_drop/project_replace.rs",
+        "line": 24,
+        "severity": "warning",
+        "message": "Impl 'PinnedDrop for Enum ' sans documentation",
+        "suggestion": "Ajoutez /// avant cette impl",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/ui/pinned_drop/project_replace.rs",
+        "line": 25,
+        "severity": "warning",
+        "message": "Function 'drop' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/ui/pinned_drop/project_replace.rs",
+        "line": 29,
+        "severity": "warning",
+        "message": "Function 'main' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/ui/pinned_drop/wrong-type.rs",
+        "line": 5,
+        "severity": "warning",
+        "message": "Struct 'Other' sans documentation",
+        "suggestion": "Ajoutez /// avant cette struct",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/ui/pinned_drop/wrong-type.rs",
+        "line": 10,
+        "severity": "warning",
+        "message": "Struct 'Struct' sans documentation",
+        "suggestion": "Ajoutez /// avant cette struct",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/ui/pinned_drop/wrong-type.rs",
+        "line": 15,
+        "severity": "warning",
+        "message": "Impl 'PinnedDrop for Other ' sans documentation",
+        "suggestion": "Ajoutez /// avant cette impl",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/ui/pinned_drop/wrong-type.rs",
+        "line": 16,
+        "severity": "warning",
+        "message": "Function 'drop' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/ui/pinned_drop/wrong-type.rs",
+        "line": 20,
+        "severity": "warning",
+        "message": "Function 'main' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/ui/pinned_drop/cfg-disabled.rs",
+        "line": 6,
+        "severity": "warning",
+        "message": "Enum 'Enum' sans documentation",
+        "suggestion": "Ajoutez /// avant cette enum",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/ui/pinned_drop/cfg-disabled.rs",
+        "line": 12,
+        "severity": "warning",
+        "message": "Function 'drop' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/ui/pinned_drop/cfg-disabled.rs",
+        "line": 17,
+        "severity": "warning",
+        "message": "Function 'drop' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/ui/pinned_drop/cfg-disabled.rs",
+        "line": 20,
         "severity": "warning",
         "message": "Function 'main' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -1147116,6 +1147316,38 @@
         "module": "rust"
     },
     {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/ui/pin_project/conflict-drop-unsized-slice.rs",
+        "line": 6,
+        "severity": "warning",
+        "message": "Struct 'Slice' sans documentation",
+        "suggestion": "Ajoutez /// avant cette struct",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/ui/pin_project/conflict-drop-unsized-slice.rs",
+        "line": 12,
+        "severity": "warning",
+        "message": "Impl 'Drop for Slice ' sans documentation",
+        "suggestion": "Ajoutez /// avant cette impl",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/ui/pin_project/conflict-drop-unsized-slice.rs",
+        "line": 13,
+        "severity": "warning",
+        "message": "Function 'drop' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/ui/pin_project/conflict-drop-unsized-slice.rs",
+        "line": 16,
+        "severity": "warning",
+        "message": "Function 'main' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/ui/pin_project/conflict-drop.rs",
         "line": 6,
         "severity": "warning",
@@ -1147188,7 +1147420,7 @@
         "module": "rust"
     },
     {
-        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/ui/pin_project/conflict-drop-unsized.rs",
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/ui/pin_project/conflict-drop-unsized-trait-object.rs",
         "line": 6,
         "severity": "warning",
         "message": "Struct 'TraitObject' sans documentation",
@@ -1147196,7 +1147428,7 @@
         "module": "rust"
     },
     {
-        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/ui/pin_project/conflict-drop-unsized.rs",
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/ui/pin_project/conflict-drop-unsized-trait-object.rs",
         "line": 12,
         "severity": "warning",
         "message": "Impl 'Drop for TraitObject ' sans documentation",
@@ -1147204,7 +1147436,7 @@
         "module": "rust"
     },
     {
-        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/ui/pin_project/conflict-drop-unsized.rs",
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/ui/pin_project/conflict-drop-unsized-trait-object.rs",
         "line": 13,
         "severity": "warning",
         "message": "Function 'drop' sans documentation",
@@ -1147212,32 +1147444,8 @@
         "module": "rust"
     },
     {
-        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/ui/pin_project/conflict-drop-unsized.rs",
-        "line": 17,
-        "severity": "warning",
-        "message": "Struct 'Slice' sans documentation",
-        "suggestion": "Ajoutez /// avant cette struct",
-        "module": "rust"
-    },
-    {
-        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/ui/pin_project/conflict-drop-unsized.rs",
-        "line": 23,
-        "severity": "warning",
-        "message": "Impl 'Drop for Slice ' sans documentation",
-        "suggestion": "Ajoutez /// avant cette impl",
-        "module": "rust"
-    },
-    {
-        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/ui/pin_project/conflict-drop-unsized.rs",
-        "line": 24,
-        "severity": "warning",
-        "message": "Function 'drop' sans documentation",
-        "suggestion": "Ajoutez /// avant cette function",
-        "module": "rust"
-    },
-    {
-        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/ui/pin_project/conflict-drop-unsized.rs",
-        "line": 27,
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/tests/ui/pin_project/conflict-drop-unsized-trait-object.rs",
+        "line": 16,
         "severity": "warning",
         "message": "Function 'main' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -1147349,7 +1147557,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/src/lib.rs",
-        "line": 611,
+        "line": 619,
         "severity": "warning",
         "message": "Function '__assert_not_repr_packed' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -1147357,7 +1147565,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/src/lib.rs",
-        "line": 1313,
+        "line": 1324,
         "severity": "warning",
         "message": "Function 'drop' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -1147365,7 +1147573,15 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/src/lib.rs",
-        "line": 1336,
+        "line": 1358,
+        "severity": "warning",
+        "message": "Function '__drop_inner' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/src/lib.rs",
+        "line": 1373,
         "severity": "warning",
         "message": "Function 'drop' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -1147373,7 +1147589,23 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/src/lib.rs",
-        "line": 1347,
+        "line": 1376,
+        "severity": "warning",
+        "message": "Mod '__pin_project_has_pinned_drop' sans documentation",
+        "suggestion": "Ajoutez /// avant cette mod",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/src/lib.rs",
+        "line": 1377,
+        "severity": "warning",
+        "message": "Struct 'Marker' sans documentation",
+        "suggestion": "Ajoutez /// avant cette struct",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/src/lib.rs",
+        "line": 1401,
         "severity": "warning",
         "message": "Function '__drop_inner' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -1147381,7 +1147613,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/src/lib.rs",
-        "line": 1366,
+        "line": 1407,
         "severity": "warning",
         "message": "Function '__drop_inner' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -1147389,7 +1147621,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/src/lib.rs",
-        "line": 1393,
+        "line": 1436,
         "severity": "warning",
         "message": "Trait 'MustNotImplDrop' sans documentation",
         "suggestion": "Ajoutez /// avant cette trait",
@@ -1147397,7 +1147629,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/src/lib.rs",
-        "line": 1699,
+        "line": 1741,
         "severity": "warning",
         "message": "Mod '__private' sans documentation",
         "suggestion": "Ajoutez /// avant cette mod",
@@ -1147405,7 +1147637,39 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/src/lib.rs",
-        "line": 1717,
+        "line": 1761,
+        "severity": "warning",
+        "message": "Struct 'DetectDrop' sans documentation",
+        "suggestion": "Ajoutez /// avant cette struct",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/src/lib.rs",
+        "line": 1770,
+        "severity": "warning",
+        "message": "Function 'index' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/src/lib.rs",
+        "line": 1776,
+        "severity": "warning",
+        "message": "Function 'deref' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/src/lib.rs",
+        "line": 1781,
+        "severity": "warning",
+        "message": "Function 'verify_drop' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/src/lib.rs",
+        "line": 1791,
         "severity": "warning",
         "message": "Trait 'PinnedFieldsOfHelperTrait' sans documentation",
         "suggestion": "Ajoutez /// avant cette trait",
@@ -1147413,7 +1147677,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/src/lib.rs",
-        "line": 1721,
+        "line": 1795,
         "severity": "warning",
         "message": "Struct 'PinnedFieldsOfHelperStruct' sans documentation",
         "suggestion": "Ajoutez /// avant cette struct",
@@ -1147421,7 +1147685,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/src/lib.rs",
-        "line": 1728,
+        "line": 1802,
         "severity": "warning",
         "message": "Struct 'AlwaysUnpin' sans documentation",
         "suggestion": "Ajoutez /// avant cette struct",
@@ -1147429,7 +1147693,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/src/lib.rs",
-        "line": 1733,
+        "line": 1807,
         "severity": "warning",
         "message": "Struct 'UnsafeDropInPlaceGuard' sans documentation",
         "suggestion": "Ajoutez /// avant cette struct",
@@ -1147437,7 +1147701,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/src/lib.rs",
-        "line": 1741,
+        "line": 1815,
         "severity": "warning",
         "message": "Function 'drop' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -1147445,7 +1147709,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/src/lib.rs",
-        "line": 1753,
+        "line": 1827,
         "severity": "warning",
         "message": "Struct 'UnsafeOverwriteGuard' sans documentation",
         "suggestion": "Ajoutez /// avant cette struct",
@@ -1147453,7 +1147717,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/pin-project-lite/src/lib.rs",
-        "line": 1764,
+        "line": 1838,
         "severity": "warning",
         "message": "Function 'drop' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
