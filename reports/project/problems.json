@@ -36428,13 +36428,13 @@
     {
         "file": "server_rust/vendor/android_system_properties/CONTRIBUTING.md",
         "severity": "warning",
-        "message": "server_rust/vendor/android_system_properties/CONTRIBUTING.md:33 titre dupliqué (déjà présent dans server_rust/vendor/serde_json/CONTRIBUTING.md:40).",
+        "message": "server_rust/vendor/android_system_properties/CONTRIBUTING.md:35 titre dupliqué (déjà présent dans server_rust/vendor/serde_json/CONTRIBUTING.md:40).",
         "module": "titles"
     },
     {
         "file": "server_rust/vendor/android_system_properties/CONTRIBUTING.md",
         "severity": "warning",
-        "message": "server_rust/vendor/android_system_properties/CONTRIBUTING.md:38 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).",
+        "message": "server_rust/vendor/android_system_properties/CONTRIBUTING.md:42 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).",
         "module": "titles"
     },
     {
@@ -38156,7 +38156,7 @@
     {
         "file": "server_rust/vendor/allocator-api2/README.md",
         "severity": "warning",
-        "message": "server_rust/vendor/allocator-api2/README.md:56 titre dupliqué (déjà présent dans server_rust/vendor/android_system_properties/CONTRIBUTING.md:5).",
+        "message": "server_rust/vendor/allocator-api2/README.md:56 titre dupliqué (déjà présent dans server_rust/vendor/android_system_properties/CONTRIBUTING.md:6).",
         "module": "titles"
     },
     {
@@ -969461,7 +969461,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/android_system_properties/src/lib.rs",
-        "line": 92,
+        "line": 105,
         "severity": "warning",
         "message": "Impl 'AndroidSystemProperties ' sans documentation",
         "suggestion": "Ajoutez /// avant cette impl",
@@ -969469,7 +969469,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/android_system_properties/src/lib.rs",
-        "line": 227,
+        "line": 240,
         "severity": "warning",
         "message": "Impl 'Drop for AndroidSystemProperties ' sans documentation",
         "suggestion": "Ajoutez /// avant cette impl",
@@ -969477,9 +969477,49 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/android_system_properties/src/lib.rs",
-        "line": 228,
+        "line": 241,
         "severity": "warning",
         "message": "Function 'drop' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/android_system_properties/src/lib.rs",
+        "line": 252,
+        "severity": "warning",
+        "message": "Mod 'tests' sans documentation",
+        "suggestion": "Ajoutez /// avant cette mod",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/android_system_properties/src/lib.rs",
+        "line": 256,
+        "severity": "warning",
+        "message": "Struct 'FakeProp' sans documentation",
+        "suggestion": "Ajoutez /// avant cette struct",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/android_system_properties/src/lib.rs",
+        "line": 328,
+        "severity": "warning",
+        "message": "Function 'read_callback_handles_empty_invalid_and_missing_properties' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/android_system_properties/src/lib.rs",
+        "line": 345,
+        "severity": "warning",
+        "message": "Function 'legacy_get_fallback_matches_callback_semantics' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/android_system_properties/src/lib.rs",
+        "line": 365,
+        "severity": "warning",
+        "message": "Function 'non_android_stub_returns_none_and_drops_cleanly' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
         "module": "rust"
     },

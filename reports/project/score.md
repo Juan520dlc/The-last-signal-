@@ -1,6 +1,6 @@
 Documentation Quality Report
 
-**Date :** 2026-12-03 11:49:45
+**Date :** 2026-12-04 08:20:06
 
 # 64/100
 
@@ -15709,7 +15709,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'AndroidSystemProperties ' sans documentation
 
-- **line :** 92
+- **line :** 105
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -15719,7 +15719,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Drop for AndroidSystemProperties ' sans documentation
 
-- **line :** 227
+- **line :** 240
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -15729,7 +15729,57 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'drop' sans documentation
 
-- **line :** 228
+- **line :** 241
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Mod 'tests' sans documentation
+
+- **line :** 252
+
+- **suggestion :** Ajoutez /// avant cette mod
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Struct 'FakeProp' sans documentation
+
+- **line :** 256
+
+- **suggestion :** Ajoutez /// avant cette struct
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'read_callback_handles_empty_invalid_and_missing_properties' sans documentation
+
+- **line :** 328
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'legacy_get_fallback_matches_callback_semantics' sans documentation
+
+- **line :** 345
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'non_android_stub_returns_none_and_drops_cleanly' sans documentation
+
+- **line :** 365
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -1540061,7 +1540111,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/allocator-api2/README.md:56 titre dupliqué (déjà présent dans server_rust/vendor/android_system_properties/CONTRIBUTING.md:5).
+- **Message :** server_rust/vendor/allocator-api2/README.md:56 titre dupliqué (déjà présent dans server_rust/vendor/android_system_properties/CONTRIBUTING.md:6).
 
 - **module :** titles
 
@@ -1540075,13 +1540125,13 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/android_system_properties/CONTRIBUTING.md:33 titre dupliqué (déjà présent dans server_rust/vendor/serde_json/CONTRIBUTING.md:40).
+- **Message :** server_rust/vendor/android_system_properties/CONTRIBUTING.md:35 titre dupliqué (déjà présent dans server_rust/vendor/serde_json/CONTRIBUTING.md:40).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/android_system_properties/CONTRIBUTING.md:38 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/android_system_properties/CONTRIBUTING.md:42 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
 
 - **module :** titles
 
