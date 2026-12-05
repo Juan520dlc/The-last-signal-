@@ -1,14 +1,14 @@
 # 📚 Documentation Problems
 
-Generated: 2026-12-04 17:21:10
+Generated: 2026-12-05 00:14:33
 
 ## Summary
 
 |Type|Count|
 |---|---:|
 |❌ Errors|469|
-|⚠️ Warnings|158075|
-|**Total**|**158550**|
+|⚠️ Warnings|158093|
+|**Total**|**158568**|
 
 ---
 
@@ -31411,203 +31411,210 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Enum 'ProbeKind' sans documentation
-- **line :** 463
+- **line :** 459
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ProbeKind ' sans documentation
-- **line :** 474
+- **line :** 470
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'run' sans documentation
-- **line :** 536
+- **line :** 532
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'spawn_and_wait_for_output' sans documentation
-- **line :** 572
+- **line :** 568
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'run_output' sans documentation
-- **line :** 592
+- **line :** 588
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'spawn' sans documentation
-- **line :** 633
+- **line :** 629
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'ResetStderr' sans documentation
-- **line :** 634
+- **line :** 630
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Drop for ResetStderr<' sans documentation
-- **line :** 636
+- **line :** 632
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'drop' sans documentation
-- **line :** 637
+- **line :** 633
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'CmdAddOutputFileArgs' sans documentation
-- **line :** 672
+- **line :** 668
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'command_add_output_file' sans documentation
-- **line :** 682
+- **line :** 678
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'fmt' sans documentation
-- **line :** 699
+- **line :** 695
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'fmt' sans documentation
-- **line :** 700
+- **line :** 696
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'CommandExt for Command ' sans documentation
-- **line :** 725
+- **line :** 721
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'set_family_detection_env' sans documentation
-- **line :** 726
+- **line :** 722
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'set_flag_supported_env' sans documentation
-- **line :** 732
+- **line :** 728
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'set_ar_detection_env' sans documentation
-- **line :** 737
+- **line :** 733
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'set_cpp_stdlib_detection_env' sans documentation
-- **line :** 743
+- **line :** 739
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'tests' sans documentation
-- **line :** 750
+- **line :** 746
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'stderr_warnings_skips_ignored_line' sans documentation
-- **line :** 754
+- **line :** 750
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'stderr_warnings_keeps_every_line_without_ignored_line' sans documentation
-- **line :** 765
+- **line :** 761
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'source_root_regression_tests' sans documentation
-- **line :** 773
+- **line :** 769
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'object_name' sans documentation
-- **line :** 776
+- **line :** 772
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'external_roots_produce_stable_distinct_names_for_duplicate_basenames' sans documentation
-- **line :** 793
+- **line :** 789
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'source_root_does_not_match_a_sibling_with_the_same_string_prefix' sans documentation
-- **line :** 819
+- **line :** 815
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'source_root_names_do_not_collide_with_out_dir_names' sans documentation
-- **line :** 833
+- **line :** 829
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'manifest_dir_takes_precedence_over_source_root' sans documentation
-- **line :** 846
+- **line :** 842
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'out_dir_and_manifest_dir_do_not_match_a_sibling_with_the_same_string_prefix' sans documentation
+- **line :** 856
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'out_dir_and_manifest_dir_names_do_not_collide' sans documentation
-- **line :** 859
+- **line :** 877
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'same_basename_with_different_extensions_do_not_collide' sans documentation
-- **line :** 873
+- **line :** 891
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -31618,147 +31625,147 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Struct 'CompileCommandCollector' sans documentation
-- **line :** 101
+- **line :** 102
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'CompileCommandCollector ' sans documentation
-- **line :** 108
+- **line :** 109
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'BuildMessageLogger for CompileCommandCollector ' sans documentation
-- **line :** 127
+- **line :** 128
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'log' sans documentation
-- **line :** 128
+- **line :** 129
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'CompileCommands' sans documentation
-- **line :** 156
+- **line :** 153
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Iterator for CompileCommands ' sans documentation
-- **line :** 158
+- **line :** 155
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'next' sans documentation
-- **line :** 161
+- **line :** 158
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'json_compilation_database' sans documentation
-- **line :** 186
+- **line :** 183
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'write_json_compilation_database' sans documentation
-- **line :** 198
+- **line :** 196
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
-- **line :** 230
+- **line :** 228
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
-- **line :** 236
+- **line :** 234
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'JsonWriteExt for fmt' sans documentation
-- **line :** 251
+- **line :** 249
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'write_json_field' sans documentation
-- **line :** 252
+- **line :** 250
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'inner' sans documentation
-- **line :** 253
+- **line :** 251
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'write_json_string' sans documentation
-- **line :** 274
+- **line :** 272
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'tests' sans documentation
-- **line :** 297
+- **line :** 295
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'command' sans documentation
-- **line :** 300
+- **line :** 298
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'json_of_no_commands_is_an_empty_array' sans documentation
-- **line :** 310
+- **line :** 308
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'json_formats_only_once' sans documentation
-- **line :** 316
+- **line :** 314
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'json_escapes_quotes_backslashes_and_control_characters' sans documentation
-- **line :** 323
+- **line :** 321
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'json_replaces_invalid_unicode' sans documentation
-- **line :** 365
+- **line :** 363
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -31831,92 +31838,99 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** rust
+- **Message :** Function 'dwarf_version' sans documentation
+- **line :** 305
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
 - **Message :** Function 'cc_flags' sans documentation
-- **line :** 306
+- **line :** 310
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'tests' sans documentation
-- **line :** 512
+- **line :** 519
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'check' sans documentation
-- **line :** 516
+- **line :** 523
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'linker_plugin_lto_values' sans documentation
-- **line :** 522
+- **line :** 529
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'codegen_type' sans documentation
-- **line :** 550
+- **line :** 557
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'precedence' sans documentation
-- **line :** 562
+- **line :** 569
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'two_valid_prefixes' sans documentation
-- **line :** 573
+- **line :** 580
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'stack_protector' sans documentation
-- **line :** 579
+- **line :** 586
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'three_valid_prefixes' sans documentation
-- **line :** 589
+- **line :** 596
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'all_rustc_flags' sans documentation
-- **line :** 598
+- **line :** 605
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'target_features' sans documentation
-- **line :** 733
+- **line :** 740
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'target_cpu' sans documentation
-- **line :** 753
+- **line :** 760
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'target_feature_cc_flag' sans documentation
-- **line :** 767
+- **line :** 774
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -31927,609 +31941,609 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Mod 'parallel' sans documentation
-- **line :** 400
-- **suggestion :** Ajoutez /// avant cette mod
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Mod 'target' sans documentation
 - **line :** 402
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
+- **Message :** Mod 'target' sans documentation
+- **line :** 404
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
 - **Message :** Enum 'VsVers' sans documentation
-- **line :** 443
+- **line :** 445
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'command_helpers' sans documentation
-- **line :** 485
+- **line :** 487
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'logger' sans documentation
-- **line :** 488
+- **line :** 490
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'compile_commands' sans documentation
-- **line :** 493
-- **suggestion :** Ajoutez /// avant cette mod
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Mod 'build_env' sans documentation
 - **line :** 495
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
+- **Message :** Mod 'build_env' sans documentation
+- **line :** 497
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
 - **Message :** Mod 'tool' sans documentation
-- **line :** 498
+- **line :** 500
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'tempfile' sans documentation
-- **line :** 502
-- **suggestion :** Ajoutez /// avant cette mod
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Mod 'utilities' sans documentation
 - **line :** 504
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
+- **Message :** Mod 'utilities' sans documentation
+- **line :** 506
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
 - **Message :** Mod 'flags' sans documentation
-- **line :** 507
+- **line :** 509
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'CompilerFlag' sans documentation
-- **line :** 513
+- **line :** 515
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'PrefixMapFlag' sans documentation
-- **line :** 527
+- **line :** 538
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'BuildCache' sans documentation
-- **line :** 533
+- **line :** 544
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'Build' sans documentation
-- **line :** 574
+- **line :** 585
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'ErrorKind' sans documentation
-- **line :** 627
+- **line :** 640
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'Error' sans documentation
-- **line :** 655
+- **line :** 668
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Error ' sans documentation
-- **line :** 662
+- **line :** 675
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
-- **line :** 663
+- **line :** 676
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'From<io' sans documentation
-- **line :** 671
+- **line :** 684
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
-- **line :** 672
+- **line :** 685
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Display for Error ' sans documentation
-- **line :** 677
+- **line :** 690
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'fmt' sans documentation
-- **line :** 678
+- **line :** 691
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'std' sans documentation
-- **line :** 683
+- **line :** 696
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'BuildFlag' sans documentation
-- **line :** 688
+- **line :** 701
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'AsRef<OsStr> for BuildFlag ' sans documentation
-- **line :** 693
+- **line :** 706
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'as_ref' sans documentation
-- **line :** 694
+- **line :** 707
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'Object' sans documentation
-- **line :** 705
+- **line :** 718
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Object ' sans documentation
-- **line :** 710
+- **line :** 723
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'shared_flag' sans documentation
-- **line :** 1020
+- **line :** 1039
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'static_flag' sans documentation
-- **line :** 1040
+- **line :** 1059
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'set_envs_snapshot' sans documentation
-- **line :** 1912
+- **line :** 2019
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function '__set_env' sans documentation
-- **line :** 1929
+- **line :** 2036
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'flag_check_src_name' sans documentation
-- **line :** 1977
+- **line :** 2093
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'write_flag_check_src' sans documentation
-- **line :** 1988
+- **line :** 2104
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'ensure_check_file' sans documentation
-- **line :** 1994
+- **line :** 2109
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'check_enabled' sans documentation
-- **line :** 2548
+- **line :** 2692
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'compile_objects' sans documentation
-- **line :** 2558
+- **line :** 2702
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'add_default_flags' sans documentation
-- **line :** 3007
+- **line :** 3155
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'add_inherited_rustflags' sans documentation
-- **line :** 3540
+- **line :** 3695
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'assemble' sans documentation
-- **line :** 3870
+- **line :** 4055
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'assemble_progressive' sans documentation
-- **line :** 3987
+- **line :** 4172
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'apple_flags' sans documentation
-- **line :** 4149
+- **line :** 4334
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'cmd' sans documentation
-- **line :** 4225
+- **line :** 4410
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'get_base_compiler' sans documentation
-- **line :** 4242
+- **line :** 4435
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'get_base_ranlib' sans documentation
-- **line :** 4834
+- **line :** 5030
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'get_base_archiver_variant' sans documentation
-- **line :** 4842
+- **line :** 5038
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'prefix_for_target' sans documentation
-- **line :** 5168
+- **line :** 5364
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'get_target' sans documentation
-- **line :** 5226
+- **line :** 5426
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'get_raw_target' sans documentation
-- **line :** 5249
+- **line :** 5450
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'get_host' sans documentation
-- **line :** 5256
+- **line :** 5461
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'get_is_cross_compile' sans documentation
-- **line :** 5263
+- **line :** 5468
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'get_opt_level' sans documentation
-- **line :** 5268
+- **line :** 5473
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'get_debug_str' sans documentation
-- **line :** 5289
+- **line :** 5494
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'get_shell_escaped_flags' sans documentation
-- **line :** 5296
+- **line :** 5501
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'get_dwarf_version' sans documentation
-- **line :** 5301
+- **line :** 5506
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'get_force_frame_pointer' sans documentation
-- **line :** 5318
+- **line :** 5528
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'get_out_dir' sans documentation
-- **line :** 5322
+- **line :** 5532
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'fix_env_for_apple_os' sans documentation
-- **line :** 5572
+- **line :** 5792
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'apple_sdk_root_inner' sans documentation
-- **line :** 5583
+- **line :** 5803
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'apple_sdk_root' sans documentation
-- **line :** 5633
+- **line :** 5853
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'apple_deployment_target' sans documentation
-- **line :** 5655
+- **line :** 5873
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'wasm_musl_sysroot' sans documentation
-- **line :** 5778
+- **line :** 5994
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'wasi_sysroot' sans documentation
-- **line :** 5789
+- **line :** 6005
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'cuda_file_count' sans documentation
-- **line :** 5800
+- **line :** 6016
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'which' sans documentation
-- **line :** 5807
+- **line :** 6023
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'find_msvc_tools_find' sans documentation
-- **line :** 5862
+- **line :** 6078
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'find_msvc_tools_find_tool' sans documentation
-- **line :** 5867
+- **line :** 6083
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'BuildEnvGetter' sans documentation
-- **line :** 5868
+- **line :** 6084
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'get_env' sans documentation
-- **line :** 5871
+- **line :** 6087
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'pauthtest_sysroot' sans documentation
-- **line :** 5911
+- **line :** 6127
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'pauthtest_resource_dir' sans documentation
-- **line :** 5926
+- **line :** 6142
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Default for Build ' sans documentation
-- **line :** 5942
+- **line :** 6158
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'default' sans documentation
-- **line :** 5943
+- **line :** 6159
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'fail' sans documentation
-- **line :** 6054
+- **line :** 6270
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'android_clang_compiler_uses_target_arg_internally' sans documentation
-- **line :** 6077
+- **line :** 6293
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'is_llvm_mingw_wrapper' sans documentation
-- **line :** 6088
+- **line :** 6304
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'autodetect_android_compiler' sans documentation
-- **line :** 6109
+- **line :** 6325
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'map_darwin_target_from_rust_to_compiler_architecture' sans documentation
-- **line :** 6169
+- **line :** 6385
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'is_arm' sans documentation
-- **line :** 6186
+- **line :** 6402
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'AsmFileExt' sans documentation
-- **line :** 6191
+- **line :** 6407
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'AsmFileExt ' sans documentation
-- **line :** 6199
+- **line :** 6415
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'from_path' sans documentation
-- **line :** 6200
+- **line :** 6416
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'check_exe' sans documentation
-- **line :** 6215
+- **line :** 6431
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'tests' sans documentation
-- **line :** 6235
+- **line :** 6451
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'gnu_prefixes_are_sorted' sans documentation
-- **line :** 6239
+- **line :** 6455
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_android_clang_compiler_uses_target_arg_internally' sans documentation
-- **line :** 6245
+- **line :** 6461
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -32783,147 +32797,147 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Struct 'JobServer' sans documentation
-- **line :** 101
+- **line :** 102
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'JobServer ' sans documentation
-- **line :** 128
+- **line :** 129
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'jobserver_auth' sans documentation
-- **line :** 144
+- **line :** 145
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'jobserver_fd' sans documentation
-- **line :** 154
+- **line :** 155
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'jobserver_semaphore' sans documentation
-- **line :** 176
+- **line :** 177
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'get_global_implicit_token' sans documentation
-- **line :** 191
+- **line :** 192
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'enter_active' sans documentation
-- **line :** 214
+- **line :** 213
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'HelperThread' sans documentation
-- **line :** 224
+- **line :** 223
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'HelperThread ' sans documentation
-- **line :** 240
+- **line :** 239
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
-- **line :** 241
+- **line :** 240
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'pipe' sans documentation
-- **line :** 274
+- **line :** 270
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'try_recv' sans documentation
-- **line :** 293
+- **line :** 289
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'ActiveJobServer' sans documentation
-- **line :** 336
+- **line :** 332
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ActiveJobServer<' sans documentation
-- **line :** 344
+- **line :** 340
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'acquire' sans documentation
-- **line :** 359
+- **line :** 355
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'inprocess_jobserver' sans documentation
-- **line :** 429
+- **line :** 425
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'JobServer' sans documentation
-- **line :** 439
+- **line :** 435
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'JobServer ' sans documentation
-- **line :** 441
+- **line :** 437
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
-- **line :** 442
+- **line :** 438
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'acquire' sans documentation
-- **line :** 455
+- **line :** 451
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'release_token_raw' sans documentation
-- **line :** 471
+- **line :** 467
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -33379,182 +33393,175 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Struct 'Tool' sans documentation
-- **line :** 127
+- **line :** 131
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Tool ' sans documentation
-- **line :** 146
+- **line :** 149
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'from_find_msvc_tools' sans documentation
-- **line :** 147
+- **line :** 150
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
-- **line :** 168
+- **line :** 171
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'with_args' sans documentation
-- **line :** 186
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'with_features' sans documentation
-- **line :** 226
+- **line :** 208
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'is_zig_cc' sans documentation
-- **line :** 235
+- **line :** 216
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'guess_family_from_stdout' sans documentation
-- **line :** 253
+- **line :** 234
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'detect_family_inner' sans documentation
-- **line :** 300
+- **line :** 289
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'env' sans documentation
-- **line :** 615
+- **line :** 611
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'is_xctoolchain_clang' sans documentation
-- **line :** 678
+- **line :** 674
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'is_xctoolchain_clang' sans documentation
-- **line :** 683
+- **line :** 679
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'ToolFamily' sans documentation
-- **line :** 710
+- **line :** 706
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToolFamily ' sans documentation
-- **line :** 720
+- **line :** 716
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'warnings_suppression_flags' sans documentation
-- **line :** 774
+- **line :** 770
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'verbose_stderr' sans documentation
-- **line :** 797
+- **line :** 793
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'tests' sans documentation
-- **line :** 803
+- **line :** 799
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'tool_env_wins_over_inherited_env' sans documentation
-- **line :** 807
+- **line :** 803
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'tool_with_env' sans documentation
-- **line :** 832
+- **line :** 828
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'get_envs_yields_env_in_order' sans documentation
-- **line :** 843
+- **line :** 839
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'env_returns_a_copy_of_env_in_order' sans documentation
-- **line :** 861
+- **line :** 857
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'tool_keeps_auto_traits' sans documentation
-- **line :** 877
+- **line :** 873
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'assert_auto_traits' sans documentation
-- **line :** 880
+- **line :** 876
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'command_key_tells_commands_apart' sans documentation
-- **line :** 885
+- **line :** 881
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'key' sans documentation
-- **line :** 886
+- **line :** 882
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'command_key_tells_unpaired_surrogates_apart' sans documentation
-- **line :** 912
+- **line :** 908
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -33564,267 +33571,337 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Struct 'VecMap' sans documentation
+- **Message :** Trait 'MutexExt' sans documentation
+- **line :** 17
+- **suggestion :** Ajoutez /// avant cette trait
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'unpoisoned_lock' sans documentation
+- **line :** 18
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'unpoisoned_lock' sans documentation
+- **line :** 22
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Trait 'RwLockExt' sans documentation
+- **line :** 27
+- **suggestion :** Ajoutez /// avant cette trait
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'unpoisoned_read' sans documentation
+- **line :** 28
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'unpoisoned_write' sans documentation
+- **line :** 29
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'unpoisoned_read' sans documentation
 - **line :** 33
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'unpoisoned_write' sans documentation
+- **line :** 37
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'VecMap' sans documentation
+- **line :** 58
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'default' sans documentation
-- **line :** 36
+- **line :** 61
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'get' sans documentation
-- **line :** 42
+- **line :** 67
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'get_mut' sans documentation
-- **line :** 56
+- **line :** 81
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'JoinOsStrs' sans documentation
-- **line :** 81
+- **line :** 106
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'fmt' sans documentation
-- **line :** 90
+- **line :** 115
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'OptionOsStrDisplay' sans documentation
-- **line :** 104
+- **line :** 129
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'fmt' sans documentation
-- **line :** 110
+- **line :** 135
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'from_fn' sans documentation
-- **line :** 124
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'FromFn' sans documentation
-- **line :** 128
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 134
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'OnceLock' sans documentation
-- **line :** 142
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'default' sans documentation
 - **line :** 149
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
+- **Message :** Struct 'FromFn' sans documentation
+- **line :** 153
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'fmt' sans documentation
+- **line :** 159
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'OnceLock' sans documentation
+- **line :** 167
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'default' sans documentation
+- **line :** 174
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
 - **Message :** Function 'is_initialized' sans documentation
-- **line :** 164
+- **line :** 189
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'get_or_init' sans documentation
-- **line :** 177
+- **line :** 202
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'get' sans documentation
-- **line :** 184
+- **line :** 209
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
-- **line :** 193
+- **line :** 218
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'clone' sans documentation
-- **line :** 201
+- **line :** 226
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'fmt' sans documentation
-- **line :** 211
+- **line :** 236
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'drop' sans documentation
-- **line :** 229
+- **line :** 254
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'cargo_env_var_os' sans documentation
-- **line :** 248
+- **line :** 273
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'contains_ignore_ascii_case' sans documentation
-- **line :** 256
+- **line :** 281
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'starts_with_ignore_ascii_case' sans documentation
-- **line :** 257
+- **line :** 282
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'ends_with_ignore_ascii_case' sans documentation
-- **line :** 258
+- **line :** 283
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'IgnoreAsciiCase for str ' sans documentation
-- **line :** 261
+- **line :** 286
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'contains_ignore_ascii_case' sans documentation
-- **line :** 262
+- **line :** 287
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'starts_with_ignore_ascii_case' sans documentation
-- **line :** 270
+- **line :** 295
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'ends_with_ignore_ascii_case' sans documentation
-- **line :** 276
+- **line :** 301
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'HashRecorder' sans documentation
-- **line :** 287
+- **line :** 312
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'HashRecorder ' sans documentation
-- **line :** 289
+- **line :** 314
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'into_bytes' sans documentation
-- **line :** 290
+- **line :** 315
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Hasher for HashRecorder ' sans documentation
-- **line :** 295
+- **line :** 320
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'write' sans documentation
-- **line :** 296
+- **line :** 321
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'finish' sans documentation
-- **line :** 300
+- **line :** 325
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'cell_modify' sans documentation
-- **line :** 306
+- **line :** 331
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'cell_push' sans documentation
-- **line :** 318
+- **line :** 343
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'tests' sans documentation
-- **line :** 329
+- **line :** 354
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
+- **Message :** Function 'unpoisoned_mutex_lock' sans documentation
+- **line :** 362
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'unpoisoned_rwlock_read_and_write' sans documentation
+- **line :** 374
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
 - **Message :** Function 'ignore_ascii_case' sans documentation
-- **line :** 333
+- **line :** 386
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -66009,84 +66086,84 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Function 'initialize' sans documentation
-- **line :** 24
+- **line :** 23
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'ComPtr' sans documentation
-- **line :** 34
+- **line :** 33
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'deref' sans documentation
-- **line :** 70
+- **line :** 69
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'clone' sans documentation
-- **line :** 78
+- **line :** 77
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'drop' sans documentation
-- **line :** 89
+- **line :** 88
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'BStr' sans documentation
-- **line :** 95
+- **line :** 94
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'BStr ' sans documentation
-- **line :** 96
+- **line :** 95
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_osstring' sans documentation
-- **line :** 100
+- **line :** 99
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Drop for BStr ' sans documentation
-- **line :** 111
+- **line :** 110
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'drop' sans documentation
-- **line :** 112
+- **line :** 111
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'tests' sans documentation
-- **line :** 118
+- **line :** 117
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'null_bstr_converts_to_empty_osstring' sans documentation
-- **line :** 122
+- **line :** 121
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -66279,406 +66356,406 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Function 'is_amd64_emulation_supported' sans documentation
-- **line :** 409
+- **line :** 406
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'MsvcTool ' sans documentation
-- **line :** 424
+- **line :** 421
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
-- **line :** 425
+- **line :** 422
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'add_sdk' sans documentation
-- **line :** 434
+- **line :** 431
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'into_tool' sans documentation
-- **line :** 440
+- **line :** 437
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Sdk ' sans documentation
-- **line :** 459
+- **line :** 456
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'find_tool' sans documentation
-- **line :** 460
+- **line :** 457
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'find_msbuild_vs18' sans documentation
-- **line :** 556
+- **line :** 553
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'find_msbuild_vs17' sans documentation
-- **line :** 560
+- **line :** 557
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'vs16plus_instances' sans documentation
-- **line :** 565
+- **line :** 562
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'find_tool_in_vs16plus_path' sans documentation
-- **line :** 587
+- **line :** 584
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'find_msbuild_vs16' sans documentation
-- **line :** 615
+- **line :** 612
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'find_llvm_tool' sans documentation
-- **line :** 619
+- **line :** 616
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'find_llvm_tool_vs17plus' sans documentation
-- **line :** 628
+- **line :** 625
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'vs15plus_instances' sans documentation
-- **line :** 674
+- **line :** 671
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'vs15plus_instances_using_com' sans documentation
-- **line :** 679
+- **line :** 676
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'vs15plus_instances_using_vswhere' sans documentation
-- **line :** 688
+- **line :** 685
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse_version' sans documentation
-- **line :** 734
+- **line :** 731
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'find_msvc_15plus' sans documentation
-- **line :** 749
+- **line :** 746
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'find_tool_in_vs15_path' sans documentation
-- **line :** 773
+- **line :** 770
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'tool_from_vs15plus_instance' sans documentation
-- **line :** 812
+- **line :** 809
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'vs15plus_vc_paths' sans documentation
-- **line :** 845
+- **line :** 842
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'vs15plus_vc_read_version' sans documentation
-- **line :** 905
+- **line :** 902
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'use_spectre_mitigated_libs' sans documentation
-- **line :** 963
+- **line :** 960
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'atl_paths' sans documentation
-- **line :** 970
+- **line :** 967
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'find_msvc_14' sans documentation
-- **line :** 980
+- **line :** 977
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'get_sdks' sans documentation
-- **line :** 997
+- **line :** 994
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'add_env' sans documentation
-- **line :** 1043
+- **line :** 1040
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'get_tool' sans documentation
-- **line :** 1059
+- **line :** 1057
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'get_vc_dir' sans documentation
-- **line :** 1088
+- **line :** 1086
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'get_ucrt_dir' sans documentation
-- **line :** 1101
+- **line :** 1099
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'get_sdk10_dir' sans documentation
-- **line :** 1133
+- **line :** 1131
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'get_sdk81_dir' sans documentation
-- **line :** 1169
+- **line :** 1167
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'bin_subdir' sans documentation
-- **line :** 1195
+- **line :** 1193
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'vc_lib_subdir' sans documentation
-- **line :** 1208
+- **line :** 1206
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'host_arch' sans documentation
-- **line :** 1218
+- **line :** 1216
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'SYSTEM_INFO' sans documentation
-- **line :** 1225
+- **line :** 1223
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'GetNativeSystemInfo' sans documentation
-- **line :** 1240
+- **line :** 1238
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'max_version' sans documentation
-- **line :** 1254
+- **line :** 1252
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'has_msbuild_version' sans documentation
-- **line :** 1273
+- **line :** 1271
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'find_devenv' sans documentation
-- **line :** 1305
+- **line :** 1303
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'find_devenv_vs15' sans documentation
-- **line :** 1309
+- **line :** 1307
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'find_msbuild' sans documentation
-- **line :** 1314
+- **line :** 1312
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'find_msbuild_vs15' sans documentation
-- **line :** 1329
+- **line :** 1327
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'find_old_msbuild' sans documentation
-- **line :** 1333
+- **line :** 1331
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'tests' sans documentation
-- **line :** 1357
+- **line :** 1355
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'host_arch_to_string' sans documentation
-- **line :** 1363
+- **line :** 1361
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_find_cl_exe' sans documentation
-- **line :** 1373
+- **line :** 1371
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_find_llvm_tools' sans documentation
-- **line :** 1425
+- **line :** 1423
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'impl_' sans documentation
-- **line :** 1504
+- **line :** 1502
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'find_msbuild' sans documentation
-- **line :** 1513
+- **line :** 1511
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'find_devenv' sans documentation
-- **line :** 1520
+- **line :** 1518
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'find_llvm_tool' sans documentation
-- **line :** 1526
+- **line :** 1524
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'find_msvc_15plus' sans documentation
-- **line :** 1570
+- **line :** 1568
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'find_msvc_14' sans documentation
-- **line :** 1581
+- **line :** 1579
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'has_msbuild_version' sans documentation
-- **line :** 1590
+- **line :** 1588
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'get_ucrt_dir' sans documentation
-- **line :** 1595
+- **line :** 1593
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'get_sdks' sans documentation
-- **line :** 1600
+- **line :** 1598
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -66689,70 +66766,70 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Mod 'find_tools' sans documentation
-- **line :** 5
+- **line :** 7
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'tool' sans documentation
-- **line :** 8
+- **line :** 10
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'windows_link' sans documentation
-- **line :** 13
+- **line :** 15
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'windows_sys' sans documentation
-- **line :** 16
+- **line :** 18
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'windows_sys_bindings' sans documentation
-- **line :** 19
+- **line :** 21
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'registry' sans documentation
-- **line :** 22
+- **line :** 24
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'winapi' sans documentation
-- **line :** 25
-- **suggestion :** Ajoutez /// avant cette mod
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Mod 'com' sans documentation
 - **line :** 27
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Mod 'setup_config' sans documentation
+- **Message :** Mod 'com' sans documentation
 - **line :** 29
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Mod 'vs_instances' sans documentation
+- **Message :** Mod 'setup_config' sans documentation
 - **line :** 31
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'vs_instances' sans documentation
+- **line :** 33
 - **suggestion :** Ajoutez /// avant cette mod
 
 ---
@@ -1097524,7 +1097601,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/adler2/CHANGELOG.md:8 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/adler2/CHANGELOG.md:8 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
@@ -1100110,122 +1100187,107 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:26 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:41 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:33 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:57 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:43 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:64 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:49 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:74 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:60 titre très long (88 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:80 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:75 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:91 titre très long (88 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:103 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:106 titre très long (86 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:124 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:134 titre très long (86 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:144 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:155 titre très long (86 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:163 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:175 titre très long (86 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:173 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:194 titre très long (86 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:196 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:204 titre très long (86 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:210 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:227 titre très long (86 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:228 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:241 titre très long (86 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:242 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:259 titre très long (86 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:249 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:273 titre très long (86 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:256 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:280 titre très long (86 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:263 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:287 titre très long (86 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:279 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:294 titre très long (86 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:285 titre très long (87 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:310 titre très long (86 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:291 titre très long (89 caractères).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:300 titre très long (89 caractères).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:308 titre très long (89 caractères).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:314 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:316 titre très long (87 caractères).
 
 ## ⚠️ Warning
 
@@ -1100235,37 +1100297,37 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:328 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:331 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:337 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:339 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:343 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:345 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:349 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:353 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:360 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:359 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:366 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:368 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:373 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:374 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
@@ -1100275,67 +1100337,67 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:388 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:391 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:395 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:397 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:401 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:404 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:410 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:411 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:417 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:419 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:424 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:426 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:433 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:432 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:439 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:441 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:445 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:448 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:451 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:455 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:458 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:464 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:466 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:470 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:472 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:476 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
@@ -1100345,52 +1100407,57 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:492 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:489 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:501 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:497 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:512 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:503 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:518 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:513 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:526 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:523 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:537 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:532 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:551 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:543 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:562 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:549 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:571 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:557 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:584 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:568 titre très long (89 caractères).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:582 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
@@ -1100400,52 +1100467,42 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:599 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:602 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:605 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:615 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:612 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:624 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:620 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:630 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:628 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:636 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:634 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:643 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:640 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:651 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:646 titre très long (89 caractères).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:652 titre très long (89 caractères).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:658 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:659 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
@@ -1100460,22 +1100517,32 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:680 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:677 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:691 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:683 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:706 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:689 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:714 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:696 titre très long (89 caractères).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:702 titre très long (89 caractères).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:711 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
@@ -1100485,107 +1100552,97 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:728 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:737 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:735 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:745 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:745 titre très long (88 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:753 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:753 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:759 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:761 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:766 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:772 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:776 titre très long (88 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:782 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:784 titre très long (86 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:788 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:792 titre très long (86 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:794 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:803 titre très long (86 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:801 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:813 titre très long (86 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:809 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:819 titre très long (86 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:823 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:825 titre très long (86 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:829 titre très long (87 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:832 titre très long (86 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:840 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:840 titre très long (86 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:847 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:854 titre très long (86 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:853 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:860 titre très long (87 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:861 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:871 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:867 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:878 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:873 titre très long (89 caractères).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:880 titre très long (89 caractères).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:886 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:884 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
@@ -1100620,52 +1100677,47 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:931 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:929 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:937 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:935 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:943 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:942 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:949 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:948 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:955 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:954 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:961 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:962 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:966 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:968 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:971 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:974 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:976 titre très long (89 caractères).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:981 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:980 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
@@ -1100675,102 +1100727,132 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:991 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:992 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:996 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:997 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1002 titre très long (88 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1002 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1007 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1007 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1012 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1012 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1017 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1017 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1022 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1022 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1027 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1027 titre très long (89 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1032 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1033 titre très long (88 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1037 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1038 titre très long (86 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1045 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1043 titre très long (86 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1050 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1048 titre très long (86 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1055 titre très long (88 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1053 titre très long (86 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1060 titre très long (92 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1058 titre très long (86 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1069 titre très long (92 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1063 titre très long (86 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1078 titre très long (92 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1068 titre très long (86 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1083 titre très long (92 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1076 titre très long (86 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1088 titre très long (92 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1081 titre très long (86 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1094 titre très long (92 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1086 titre très long (88 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1099 titre très long (91 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1091 titre très long (92 caractères).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1100 titre très long (92 caractères).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1109 titre très long (92 caractères).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1114 titre très long (92 caractères).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1119 titre très long (92 caractères).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1125 titre très long (92 caractères).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1130 titre très long (91 caractères).
 
 ## ⚠️ Warning
 
@@ -1100780,42 +1100862,32 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:16 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:18 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:28 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:22 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:35 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:43 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:39 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:47 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:45 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:53 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:51 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:55 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:62 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:59 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
@@ -1100825,762 +1100897,792 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:71 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:70 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:77 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:76 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:85 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:82 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:95 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:86 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:105 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:93 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:109 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:97 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:117 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:102 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:126 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:108 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:132 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:116 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:137 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:126 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:146 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:136 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:153 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:140 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:158 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:148 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:165 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:157 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:169 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:163 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:175 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:168 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:179 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:177 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:186 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:184 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:192 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:189 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:198 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:196 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:203 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:200 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:212 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:206 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:217 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:210 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:230 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:217 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:234 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:223 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:238 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:229 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:244 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:234 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:251 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:243 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:258 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:248 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:265 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:261 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:270 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:265 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:281 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:269 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:287 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:275 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:293 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:282 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:302 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:289 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:310 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:296 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:316 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:301 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:324 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:312 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:330 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:318 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:339 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:324 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:345 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:333 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:351 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:341 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:355 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:347 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:362 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:355 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:368 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:361 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:375 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:370 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:382 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:376 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:390 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:382 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:397 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:386 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:403 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:393 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:412 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:399 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:419 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:406 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:426 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:413 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:435 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:421 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:441 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:428 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:447 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:434 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:453 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:443 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:460 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:450 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:468 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:457 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:474 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:466 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:484 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:472 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:494 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:478 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:503 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:484 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:514 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:491 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:520 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:499 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:528 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:505 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:539 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:515 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:544 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:525 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:553 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:534 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:557 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:545 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:564 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:551 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:573 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:559 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:577 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:570 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:586 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:575 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:595 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:584 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:601 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:588 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:607 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:595 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:614 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:604 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:622 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:608 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:630 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:617 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:636 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:626 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:642 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:632 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:648 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:638 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:654 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:645 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:660 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:653 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:667 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:661 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:673 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:667 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:682 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:673 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:693 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:679 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:697 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:685 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:708 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:691 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:716 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:698 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:724 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:704 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:730 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:713 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:737 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:724 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:747 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:728 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:755 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:739 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:763 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:747 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:774 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:755 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:784 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:761 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:790 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:768 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:796 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:778 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:803 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:786 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:811 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:794 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:825 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:805 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:831 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:815 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:835 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:821 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:842 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:827 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:849 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:834 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:855 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:842 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:863 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:856 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:869 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:862 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:875 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:866 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:882 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:873 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:888 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:880 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:894 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:886 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:900 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:894 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:906 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:900 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:913 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:906 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:919 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:913 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:925 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:919 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:933 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:925 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:939 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:931 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:945 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:937 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:951 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:944 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:957 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:950 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:963 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:956 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:968 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:964 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:973 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:970 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:978 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:976 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:983 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:982 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:988 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:988 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:993 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:994 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:998 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:999 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1004 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1004 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1009 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1009 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1014 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1014 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1019 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1019 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1024 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1024 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1029 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1029 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1034 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1035 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1039 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1040 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1047 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1045 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1052 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1050 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1057 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1055 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1062 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1060 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1071 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1065 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1080 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1070 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1085 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1078 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1090 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1083 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1096 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1088 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1101 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1093 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1102 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1111 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1116 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1121 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1127 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1132 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ---
 
@@ -1104079,12 +1104181,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:46 titre très long (114 caractères).
+- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:46 titre très long (115 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:53 titre très long (112 caractères).
+- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:52 titre très long (114 caractères).
 
 ## ⚠️ Warning
 
@@ -1104099,7 +1104201,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:72 titre très long (112 caractères).
+- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:71 titre très long (112 caractères).
 
 ## ⚠️ Warning
 
@@ -1104114,7 +1104216,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:91 titre très long (112 caractères).
+- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:90 titre très long (112 caractères).
 
 ## ⚠️ Warning
 
@@ -1104125,6 +1104227,11 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** titles
 - **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:103 titre très long (112 caractères).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:109 titre très long (112 caractères).
 
 ## ⚠️ Warning
 
@@ -1104144,77 +1104251,82 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:18 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:18 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:24 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:24 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:30 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:30 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:36 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:36 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:42 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:42 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:48 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:48 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:55 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:54 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:61 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:61 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:67 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:67 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:74 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:73 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:80 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:80 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:86 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:86 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:93 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:92 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:99 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:99 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:105 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:105 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:111 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ---
 
@@ -1104257,7 +1104369,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/flate2/CHANGELOG.md:19 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/flate2/CHANGELOG.md:19 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ---
 
@@ -1107613,7 +1107725,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:22 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:22 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
@@ -1110061,7 +1110173,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:352 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:352 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
@@ -1110271,7 +1110383,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:797 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:797 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
@@ -1110311,7 +1110423,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:895 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:895 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
@@ -1110336,7 +1110448,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:946 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:946 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
@@ -1110366,7 +1110478,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:990 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:990 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
@@ -1110396,7 +1110508,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:1035 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:1035 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
@@ -1110416,7 +1110528,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:1059 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:1059 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
@@ -1110451,7 +1110563,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:1160 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:1160 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
@@ -1110461,7 +1110573,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:1197 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:1197 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
@@ -1110476,7 +1110588,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:1221 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:1221 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
@@ -1110491,7 +1110603,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:1257 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:1257 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
@@ -1110516,7 +1110628,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:1313 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:1313 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
@@ -1110536,7 +1110648,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:1351 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:1351 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
@@ -1110576,7 +1110688,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:1399 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:1399 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ---
 
@@ -1110742,7 +1110854,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/log/CHANGELOG.md:14 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/log/CHANGELOG.md:14 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
@@ -1114140,7 +1114252,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:225 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:225 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
@@ -1114160,7 +1114272,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:343 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:343 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
@@ -1114175,7 +1114287,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:360 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:360 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
@@ -1114280,7 +1114392,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:652 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:652 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
@@ -1114743,7 +1114855,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand_core/CHANGELOG.md:93 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/rand_core/CHANGELOG.md:93 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
@@ -1114778,7 +1114890,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand_core/CHANGELOG.md:188 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/rand_core/CHANGELOG.md:188 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
@@ -1114788,7 +1114900,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand_core/CHANGELOG.md:202 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:22).
+- **Message :** server_rust/vendor/rand_core/CHANGELOG.md:202 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
