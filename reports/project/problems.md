@@ -1,14 +1,14 @@
 # 📚 Documentation Problems
 
-Generated: 2026-12-06 07:56:57
+Generated: 2026-12-06 20:15:10
 
 ## Summary
 
 |Type|Count|
 |---|---:|
 |❌ Errors|469|
-|⚠️ Warnings|158093|
-|**Total**|**158568**|
+|⚠️ Warnings|158098|
+|**Total**|**158573**|
 
 ---
 
@@ -268628,21 +268628,21 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Mod 'avx2' sans documentation
-- **line :** 5
+- **line :** 9
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'sse2' sans documentation
-- **line :** 6
+- **line :** 11
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'memchr' sans documentation
-- **line :** 8
+- **line :** 13
 - **suggestion :** Ajoutez /// avant cette mod
 
 ---
@@ -270568,225 +270568,260 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** rust
+- **Message :** Trait 'CmpEq' sans documentation
+- **line :** 59
+- **suggestion :** Ajoutez /// avant cette trait
+
+## ⚠️ Warning
+
+- **Module :** rust
 - **Message :** Struct 'SensibleMoveMask' sans documentation
-- **line :** 118
+- **line :** 132
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'SensibleMoveMask ' sans documentation
-- **line :** 120
+- **line :** 134
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'get_for_offset' sans documentation
-- **line :** 126
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Impl 'MoveMask for SensibleMoveMask ' sans documentation
-- **line :** 138
-- **suggestion :** Ajoutez /// avant cette impl
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'all_zeros_except_least_significant' sans documentation
 - **line :** 140
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Function 'has_non_zero' sans documentation
-- **line :** 146
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'count_ones' sans documentation
-- **line :** 151
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'and' sans documentation
-- **line :** 156
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'or' sans documentation
-- **line :** 161
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'clear_least_significant_bit' sans documentation
-- **line :** 166
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'first_offset' sans documentation
-- **line :** 171
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'last_offset' sans documentation
-- **line :** 182
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Mod 'x86sse2' sans documentation
-- **line :** 195
-- **suggestion :** Ajoutez /// avant cette mod
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Impl 'Vector for __m128i ' sans documentation
-- **line :** 200
-- **suggestion :** Ajoutez /// avant cette impl
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Mod 'x86avx2' sans documentation
-- **line :** 244
-- **suggestion :** Ajoutez /// avant cette mod
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Impl 'Vector for __m256i ' sans documentation
-- **line :** 249
-- **suggestion :** Ajoutez /// avant cette impl
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Mod 'aarch64neon' sans documentation
-- **line :** 293
-- **suggestion :** Ajoutez /// avant cette mod
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Impl 'Vector for uint8x16_t ' sans documentation
-- **line :** 298
-- **suggestion :** Ajoutez /// avant cette impl
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'NeonMoveMask' sans documentation
-- **line :** 387
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Impl 'NeonMoveMask ' sans documentation
-- **line :** 389
-- **suggestion :** Ajoutez /// avant cette impl
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'get_for_offset' sans documentation
-- **line :** 394
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Impl 'MoveMask for NeonMoveMask ' sans documentation
-- **line :** 399
+- **Message :** Impl 'MoveMask for SensibleMoveMask ' sans documentation
+- **line :** 152
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'all_zeros_except_least_significant' sans documentation
-- **line :** 401
+- **line :** 154
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'has_non_zero' sans documentation
-- **line :** 407
+- **line :** 160
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'count_ones' sans documentation
-- **line :** 412
+- **line :** 165
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'and' sans documentation
-- **line :** 417
+- **line :** 170
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'or' sans documentation
-- **line :** 422
+- **line :** 175
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'clear_least_significant_bit' sans documentation
-- **line :** 427
+- **line :** 180
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'first_offset' sans documentation
-- **line :** 432
+- **line :** 185
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'last_offset' sans documentation
-- **line :** 459
+- **line :** 196
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'x86sse2' sans documentation
+- **line :** 209
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'Vector for __m128i ' sans documentation
+- **line :** 214
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'CmpEq for __m128i ' sans documentation
+- **line :** 241
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'x86avx2' sans documentation
+- **line :** 262
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'Vector for __m256i ' sans documentation
+- **line :** 267
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'CmpEq for __m256i ' sans documentation
+- **line :** 294
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'aarch64neon' sans documentation
+- **line :** 315
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'Vector for uint8x16_t ' sans documentation
+- **line :** 320
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'CmpEq for uint8x16_t ' sans documentation
+- **line :** 349
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'NeonMoveMask' sans documentation
+- **line :** 413
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'NeonMoveMask ' sans documentation
+- **line :** 415
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'get_for_offset' sans documentation
+- **line :** 420
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'MoveMask for NeonMoveMask ' sans documentation
+- **line :** 425
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'all_zeros_except_least_significant' sans documentation
+- **line :** 427
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'has_non_zero' sans documentation
+- **line :** 433
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'count_ones' sans documentation
+- **line :** 438
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'and' sans documentation
+- **line :** 443
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'or' sans documentation
+- **line :** 448
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'clear_least_significant_bit' sans documentation
+- **line :** 453
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'first_offset' sans documentation
+- **line :** 458
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'last_offset' sans documentation
+- **line :** 485
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'wasm_simd128' sans documentation
-- **line :** 468
+- **line :** 494
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Vector for v128 ' sans documentation
-- **line :** 473
+- **line :** 499
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'CmpEq for v128 ' sans documentation
+- **line :** 526
 - **suggestion :** Ajoutez /// avant cette impl
 
 ---

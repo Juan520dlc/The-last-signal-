@@ -760719,7 +760719,15 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/memchr/src/vector.rs",
-        "line": 118,
+        "line": 59,
+        "severity": "warning",
+        "message": "Trait 'CmpEq' sans documentation",
+        "suggestion": "Ajoutez /// avant cette trait",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/memchr/src/vector.rs",
+        "line": 132,
         "severity": "warning",
         "message": "Struct 'SensibleMoveMask' sans documentation",
         "suggestion": "Ajoutez /// avant cette struct",
@@ -760727,7 +760735,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/memchr/src/vector.rs",
-        "line": 120,
+        "line": 134,
         "severity": "warning",
         "message": "Impl 'SensibleMoveMask ' sans documentation",
         "suggestion": "Ajoutez /// avant cette impl",
@@ -760735,7 +760743,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/memchr/src/vector.rs",
-        "line": 126,
+        "line": 140,
         "severity": "warning",
         "message": "Function 'get_for_offset' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -760743,7 +760751,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/memchr/src/vector.rs",
-        "line": 138,
+        "line": 152,
         "severity": "warning",
         "message": "Impl 'MoveMask for SensibleMoveMask ' sans documentation",
         "suggestion": "Ajoutez /// avant cette impl",
@@ -760751,7 +760759,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/memchr/src/vector.rs",
-        "line": 140,
+        "line": 154,
         "severity": "warning",
         "message": "Function 'all_zeros_except_least_significant' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -760759,7 +760767,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/memchr/src/vector.rs",
-        "line": 146,
+        "line": 160,
         "severity": "warning",
         "message": "Function 'has_non_zero' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -760767,7 +760775,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/memchr/src/vector.rs",
-        "line": 151,
+        "line": 165,
         "severity": "warning",
         "message": "Function 'count_ones' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -760775,7 +760783,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/memchr/src/vector.rs",
-        "line": 156,
+        "line": 170,
         "severity": "warning",
         "message": "Function 'and' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -760783,7 +760791,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/memchr/src/vector.rs",
-        "line": 161,
+        "line": 175,
         "severity": "warning",
         "message": "Function 'or' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -760791,7 +760799,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/memchr/src/vector.rs",
-        "line": 166,
+        "line": 180,
         "severity": "warning",
         "message": "Function 'clear_least_significant_bit' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -760799,7 +760807,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/memchr/src/vector.rs",
-        "line": 171,
+        "line": 185,
         "severity": "warning",
         "message": "Function 'first_offset' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -760807,7 +760815,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/memchr/src/vector.rs",
-        "line": 182,
+        "line": 196,
         "severity": "warning",
         "message": "Function 'last_offset' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -760815,7 +760823,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/memchr/src/vector.rs",
-        "line": 195,
+        "line": 209,
         "severity": "warning",
         "message": "Mod 'x86sse2' sans documentation",
         "suggestion": "Ajoutez /// avant cette mod",
@@ -760823,7 +760831,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/memchr/src/vector.rs",
-        "line": 200,
+        "line": 214,
         "severity": "warning",
         "message": "Impl 'Vector for __m128i ' sans documentation",
         "suggestion": "Ajoutez /// avant cette impl",
@@ -760831,7 +760839,15 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/memchr/src/vector.rs",
-        "line": 244,
+        "line": 241,
+        "severity": "warning",
+        "message": "Impl 'CmpEq for __m128i ' sans documentation",
+        "suggestion": "Ajoutez /// avant cette impl",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/memchr/src/vector.rs",
+        "line": 262,
         "severity": "warning",
         "message": "Mod 'x86avx2' sans documentation",
         "suggestion": "Ajoutez /// avant cette mod",
@@ -760839,7 +760855,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/memchr/src/vector.rs",
-        "line": 249,
+        "line": 267,
         "severity": "warning",
         "message": "Impl 'Vector for __m256i ' sans documentation",
         "suggestion": "Ajoutez /// avant cette impl",
@@ -760847,7 +760863,15 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/memchr/src/vector.rs",
-        "line": 293,
+        "line": 294,
+        "severity": "warning",
+        "message": "Impl 'CmpEq for __m256i ' sans documentation",
+        "suggestion": "Ajoutez /// avant cette impl",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/memchr/src/vector.rs",
+        "line": 315,
         "severity": "warning",
         "message": "Mod 'aarch64neon' sans documentation",
         "suggestion": "Ajoutez /// avant cette mod",
@@ -760855,7 +760879,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/memchr/src/vector.rs",
-        "line": 298,
+        "line": 320,
         "severity": "warning",
         "message": "Impl 'Vector for uint8x16_t ' sans documentation",
         "suggestion": "Ajoutez /// avant cette impl",
@@ -760863,7 +760887,15 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/memchr/src/vector.rs",
-        "line": 387,
+        "line": 349,
+        "severity": "warning",
+        "message": "Impl 'CmpEq for uint8x16_t ' sans documentation",
+        "suggestion": "Ajoutez /// avant cette impl",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/memchr/src/vector.rs",
+        "line": 413,
         "severity": "warning",
         "message": "Struct 'NeonMoveMask' sans documentation",
         "suggestion": "Ajoutez /// avant cette struct",
@@ -760871,7 +760903,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/memchr/src/vector.rs",
-        "line": 389,
+        "line": 415,
         "severity": "warning",
         "message": "Impl 'NeonMoveMask ' sans documentation",
         "suggestion": "Ajoutez /// avant cette impl",
@@ -760879,7 +760911,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/memchr/src/vector.rs",
-        "line": 394,
+        "line": 420,
         "severity": "warning",
         "message": "Function 'get_for_offset' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -760887,7 +760919,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/memchr/src/vector.rs",
-        "line": 399,
+        "line": 425,
         "severity": "warning",
         "message": "Impl 'MoveMask for NeonMoveMask ' sans documentation",
         "suggestion": "Ajoutez /// avant cette impl",
@@ -760895,7 +760927,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/memchr/src/vector.rs",
-        "line": 401,
+        "line": 427,
         "severity": "warning",
         "message": "Function 'all_zeros_except_least_significant' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -760903,7 +760935,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/memchr/src/vector.rs",
-        "line": 407,
+        "line": 433,
         "severity": "warning",
         "message": "Function 'has_non_zero' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -760911,7 +760943,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/memchr/src/vector.rs",
-        "line": 412,
+        "line": 438,
         "severity": "warning",
         "message": "Function 'count_ones' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -760919,7 +760951,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/memchr/src/vector.rs",
-        "line": 417,
+        "line": 443,
         "severity": "warning",
         "message": "Function 'and' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -760927,7 +760959,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/memchr/src/vector.rs",
-        "line": 422,
+        "line": 448,
         "severity": "warning",
         "message": "Function 'or' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -760935,7 +760967,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/memchr/src/vector.rs",
-        "line": 427,
+        "line": 453,
         "severity": "warning",
         "message": "Function 'clear_least_significant_bit' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -760943,7 +760975,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/memchr/src/vector.rs",
-        "line": 432,
+        "line": 458,
         "severity": "warning",
         "message": "Function 'first_offset' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -760951,7 +760983,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/memchr/src/vector.rs",
-        "line": 459,
+        "line": 485,
         "severity": "warning",
         "message": "Function 'last_offset' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -760959,7 +760991,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/memchr/src/vector.rs",
-        "line": 468,
+        "line": 494,
         "severity": "warning",
         "message": "Mod 'wasm_simd128' sans documentation",
         "suggestion": "Ajoutez /// avant cette mod",
@@ -760967,9 +760999,17 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/memchr/src/vector.rs",
-        "line": 473,
+        "line": 499,
         "severity": "warning",
         "message": "Impl 'Vector for v128 ' sans documentation",
+        "suggestion": "Ajoutez /// avant cette impl",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/memchr/src/vector.rs",
+        "line": 526,
+        "severity": "warning",
+        "message": "Impl 'CmpEq for v128 ' sans documentation",
         "suggestion": "Ajoutez /// avant cette impl",
         "module": "rust"
     },
@@ -764807,7 +764847,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/memchr/src/arch/x86_64/mod.rs",
-        "line": 5,
+        "line": 9,
         "severity": "warning",
         "message": "Mod 'avx2' sans documentation",
         "suggestion": "Ajoutez /// avant cette mod",
@@ -764815,7 +764855,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/memchr/src/arch/x86_64/mod.rs",
-        "line": 6,
+        "line": 11,
         "severity": "warning",
         "message": "Mod 'sse2' sans documentation",
         "suggestion": "Ajoutez /// avant cette mod",
@@ -764823,7 +764863,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/memchr/src/arch/x86_64/mod.rs",
-        "line": 8,
+        "line": 13,
         "severity": "warning",
         "message": "Mod 'memchr' sans documentation",
         "suggestion": "Ajoutez /// avant cette mod",
