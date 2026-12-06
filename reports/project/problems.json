@@ -674663,7 +674663,15 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/build.rs",
-        "line": 3,
+        "line": 7,
+        "severity": "warning",
+        "message": "Mod '__private' sans documentation",
+        "suggestion": "Ajoutez /// avant cette mod",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/build.rs",
+        "line": 19,
         "severity": "warning",
         "message": "Function 'main' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -674943,7 +674951,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 23,
+        "line": 25,
         "severity": "warning",
         "message": "Mod 'macros' sans documentation",
         "suggestion": "Ajoutez /// avant cette mod",
@@ -674951,7 +674959,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 67,
+        "line": 71,
         "severity": "warning",
         "message": "Enum 'Animal' sans documentation",
         "suggestion": "Ajoutez /// avant cette enum",
@@ -674959,17 +674967,9 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 75,
+        "line": 79,
         "severity": "warning",
         "message": "Struct 'Inner' sans documentation",
-        "suggestion": "Ajoutez /// avant cette struct",
-        "module": "rust"
-    },
-    {
-        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 82,
-        "severity": "warning",
-        "message": "Struct 'Outer' sans documentation",
         "suggestion": "Ajoutez /// avant cette struct",
         "module": "rust"
     },
@@ -674977,13 +674977,21 @@
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
         "line": 86,
         "severity": "warning",
+        "message": "Struct 'Outer' sans documentation",
+        "suggestion": "Ajoutez /// avant cette struct",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
+        "line": 90,
+        "severity": "warning",
         "message": "Function 'test_encode_ok' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
         "module": "rust"
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 102,
+        "line": 106,
         "severity": "warning",
         "message": "Function 'test_pretty_encode_ok' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -674991,7 +674999,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 119,
+        "line": 123,
         "severity": "warning",
         "message": "Function 'test_write_null' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -674999,7 +675007,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 126,
+        "line": 130,
         "severity": "warning",
         "message": "Function 'test_write_u64' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675007,7 +675015,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 133,
+        "line": 137,
         "severity": "warning",
         "message": "Function 'test_write_i64' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675015,7 +675023,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 145,
+        "line": 149,
         "severity": "warning",
         "message": "Function 'test_write_f64' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675023,7 +675031,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 160,
+        "line": 164,
         "severity": "warning",
         "message": "Function 'test_encode_nonfinite_float_yields_null' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675031,7 +675039,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 187,
+        "line": 191,
         "severity": "warning",
         "message": "Function 'test_write_str' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675039,7 +675047,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 194,
+        "line": 198,
         "severity": "warning",
         "message": "Function 'test_write_bool' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675047,7 +675055,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 201,
+        "line": 205,
         "severity": "warning",
         "message": "Function 'test_write_char' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675055,7 +675063,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 220,
+        "line": 224,
         "severity": "warning",
         "message": "Function 'test_write_list' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675063,7 +675071,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 270,
+        "line": 274,
         "severity": "warning",
         "message": "Function 'test_write_object' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675071,7 +675079,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 482,
+        "line": 486,
         "severity": "warning",
         "message": "Function 'test_write_tuple' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675079,7 +675087,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 493,
+        "line": 497,
         "severity": "warning",
         "message": "Function 'test_write_enum' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675087,7 +675095,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 559,
+        "line": 563,
         "severity": "warning",
         "message": "Function 'test_write_option' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675095,7 +675103,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 576,
+        "line": 580,
         "severity": "warning",
         "message": "Function 'test_write_newtype_struct' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675103,7 +675111,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 578,
+        "line": 582,
         "severity": "warning",
         "message": "Struct 'Newtype' sans documentation",
         "suggestion": "Ajoutez /// avant cette struct",
@@ -675111,7 +675119,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 589,
+        "line": 593,
         "severity": "warning",
         "message": "Function 'test_deserialize_number_to_untagged_enum' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675119,7 +675127,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 592,
+        "line": 596,
         "severity": "warning",
         "message": "Enum 'E' sans documentation",
         "suggestion": "Ajoutez /// avant cette enum",
@@ -675127,7 +675135,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 599,
+        "line": 603,
         "severity": "warning",
         "message": "Function 'test_parse_ok' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675135,7 +675143,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 645,
+        "line": 649,
         "severity": "warning",
         "message": "Function 'test_parse_unusual_ok' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675143,7 +675151,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 665,
+        "line": 669,
         "severity": "warning",
         "message": "Function 'test_parse_err' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675151,7 +675159,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 675,
+        "line": 679,
         "severity": "warning",
         "message": "Function 'test_parse_slice_err' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675159,7 +675167,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 684,
+        "line": 688,
         "severity": "warning",
         "message": "Function 'test_fromstr_parse_err' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675167,7 +675175,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 696,
+        "line": 700,
         "severity": "warning",
         "message": "Function 'test_parse_null' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675175,7 +675183,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 707,
+        "line": 711,
         "severity": "warning",
         "message": "Function 'test_parse_bool' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675183,7 +675191,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 726,
+        "line": 730,
         "severity": "warning",
         "message": "Function 'test_parse_char' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675191,7 +675199,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 755,
+        "line": 759,
         "severity": "warning",
         "message": "Function 'test_parse_number_errors' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675199,7 +675207,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 810,
+        "line": 814,
         "severity": "warning",
         "message": "Function 'test_parse_i64' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675207,7 +675215,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 821,
+        "line": 825,
         "severity": "warning",
         "message": "Function 'test_parse_u64' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675215,7 +675223,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 831,
+        "line": 835,
         "severity": "warning",
         "message": "Function 'test_parse_negative_zero' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675223,7 +675231,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 854,
+        "line": 858,
         "severity": "warning",
         "message": "Function 'test_negative_zero_value' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675231,7 +675239,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 875,
+        "line": 879,
         "severity": "warning",
         "message": "Function 'test_parse_f64' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675239,7 +675247,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 968,
+        "line": 972,
         "severity": "warning",
         "message": "Function 'test_value_as_f64' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675247,7 +675255,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 982,
+        "line": 986,
         "severity": "warning",
         "message": "Function 'test_roundtrip_f64' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675255,7 +675263,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1005,
+        "line": 1009,
         "severity": "warning",
         "message": "Function 'test_roundtrip_f32' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675263,7 +675271,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1015,
+        "line": 1019,
         "severity": "warning",
         "message": "Function 'test_serialize_char' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675271,7 +675279,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1028,
+        "line": 1032,
         "severity": "warning",
         "message": "Function 'test_malicious_number' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675279,7 +675287,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1031,
+        "line": 1035,
         "severity": "warning",
         "message": "Struct 'S' sans documentation",
         "suggestion": "Ajoutez /// avant cette struct",
@@ -675287,7 +675295,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1043,
+        "line": 1047,
         "severity": "warning",
         "message": "Function 'test_parse_number' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675295,7 +675303,15 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1088,
+        "line": 1093,
+        "severity": "warning",
+        "message": "Function 'test_number_from_value_precision' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
+        "line": 1099,
         "severity": "warning",
         "message": "Function 'test_parse_string' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675303,7 +675319,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1162,
+        "line": 1173,
         "severity": "warning",
         "message": "Function 'test_parse_list' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675311,7 +675327,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1196,
+        "line": 1207,
         "severity": "warning",
         "message": "Function 'test_parse_object' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675319,7 +675335,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1241,
+        "line": 1252,
         "severity": "warning",
         "message": "Function 'test_parse_struct' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675327,7 +675343,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1311,
+        "line": 1322,
         "severity": "warning",
         "message": "Function 'test_parse_option' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675335,7 +675351,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1318,
+        "line": 1329,
         "severity": "warning",
         "message": "Struct 'Foo' sans documentation",
         "suggestion": "Ajoutez /// avant cette struct",
@@ -675343,7 +675359,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1332,
+        "line": 1343,
         "severity": "warning",
         "message": "Function 'test_parse_enum_errors' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675351,7 +675367,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1363,
+        "line": 1374,
         "severity": "warning",
         "message": "Function 'test_parse_enum' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675359,7 +675375,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1415,
+        "line": 1426,
         "severity": "warning",
         "message": "Function 'test_parse_trailing_whitespace' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675367,7 +675383,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1425,
+        "line": 1436,
         "severity": "warning",
         "message": "Function 'test_multiline_errors' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675375,7 +675391,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1433,
+        "line": 1444,
         "severity": "warning",
         "message": "Function 'test_missing_option_field' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675383,7 +675399,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1435,
+        "line": 1446,
         "severity": "warning",
         "message": "Struct 'Foo' sans documentation",
         "suggestion": "Ajoutez /// avant cette struct",
@@ -675391,7 +675407,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1453,
+        "line": 1464,
         "severity": "warning",
         "message": "Function 'test_missing_nonoption_field' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675399,7 +675415,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1455,
+        "line": 1466,
         "severity": "warning",
         "message": "Struct 'Foo' sans documentation",
         "suggestion": "Ajoutez /// avant cette struct",
@@ -675407,7 +675423,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1463,
+        "line": 1474,
         "severity": "warning",
         "message": "Function 'test_missing_renamed_field' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675415,7 +675431,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1465,
+        "line": 1476,
         "severity": "warning",
         "message": "Struct 'Foo' sans documentation",
         "suggestion": "Ajoutez /// avant cette struct",
@@ -675423,7 +675439,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1484,
+        "line": 1495,
         "severity": "warning",
         "message": "Function 'test_serialize_seq_with_no_len' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675431,7 +675447,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1486,
+        "line": 1497,
         "severity": "warning",
         "message": "Struct 'MyVec' sans documentation",
         "suggestion": "Ajoutez /// avant cette struct",
@@ -675439,7 +675455,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1492,
+        "line": 1503,
         "severity": "warning",
         "message": "Function 'serialize' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675447,7 +675463,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1504,
+        "line": 1515,
         "severity": "warning",
         "message": "Struct 'Visitor' sans documentation",
         "suggestion": "Ajoutez /// avant cette struct",
@@ -675455,7 +675471,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1514,
+        "line": 1525,
         "severity": "warning",
         "message": "Function 'expecting' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675463,7 +675479,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1518,
+        "line": 1529,
         "severity": "warning",
         "message": "Function 'visit_unit' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675471,7 +675487,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1525,
+        "line": 1536,
         "severity": "warning",
         "message": "Function 'visit_seq' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675479,7 +675495,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1543,
+        "line": 1554,
         "severity": "warning",
         "message": "Function 'deserialize' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675487,7 +675503,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1566,
+        "line": 1577,
         "severity": "warning",
         "message": "Function 'test_serialize_map_with_no_len' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675495,7 +675511,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1568,
+        "line": 1579,
         "severity": "warning",
         "message": "Struct 'MyMap' sans documentation",
         "suggestion": "Ajoutez /// avant cette struct",
@@ -675503,7 +675519,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1575,
+        "line": 1586,
         "severity": "warning",
         "message": "Function 'serialize' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675511,7 +675527,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1587,
+        "line": 1598,
         "severity": "warning",
         "message": "Struct 'Visitor' sans documentation",
         "suggestion": "Ajoutez /// avant cette struct",
@@ -675519,7 +675535,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1598,
+        "line": 1609,
         "severity": "warning",
         "message": "Function 'expecting' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675527,7 +675543,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1602,
+        "line": 1613,
         "severity": "warning",
         "message": "Function 'visit_unit' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675535,7 +675551,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1609,
+        "line": 1620,
         "severity": "warning",
         "message": "Function 'visit_map' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675543,7 +675559,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1628,
+        "line": 1639,
         "severity": "warning",
         "message": "Function 'deserialize' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675551,7 +675567,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1655,
+        "line": 1666,
         "severity": "warning",
         "message": "Function 'test_deserialize_from_stream' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675559,7 +675575,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1661,
+        "line": 1672,
         "severity": "warning",
         "message": "Struct 'Message' sans documentation",
         "suggestion": "Ajoutez /// avant cette struct",
@@ -675567,7 +675583,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1695,
+        "line": 1706,
         "severity": "warning",
         "message": "Function 'test_serialize_rejects_adt_keys' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675575,7 +675591,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1707,
+        "line": 1718,
         "severity": "warning",
         "message": "Function 'test_bytes_ser' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675583,7 +675599,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1718,
+        "line": 1729,
         "severity": "warning",
         "message": "Function 'test_byte_buf_ser' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675591,7 +675607,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1727,
+        "line": 1738,
         "severity": "warning",
         "message": "Function 'test_byte_buf_de' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675599,7 +675615,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1738,
+        "line": 1749,
         "severity": "warning",
         "message": "Function 'test_byte_buf_de_invalid_surrogates' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675607,7 +675623,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1784,
+        "line": 1795,
         "severity": "warning",
         "message": "Function 'test_byte_buf_de_surrogate_pair' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675615,7 +675631,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1798,
+        "line": 1809,
         "severity": "warning",
         "message": "Function 'test_raw_de_invalid_surrogates' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675623,7 +675639,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1815,
+        "line": 1826,
         "severity": "warning",
         "message": "Function 'test_raw_de_surrogate_pair' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675631,7 +675647,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1822,
+        "line": 1833,
         "severity": "warning",
         "message": "Function 'test_byte_buf_de_multiple' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675639,7 +675655,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1830,
+        "line": 1841,
         "severity": "warning",
         "message": "Function 'test_json_pointer' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675647,7 +675663,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1867,
+        "line": 1878,
         "severity": "warning",
         "message": "Function 'test_json_pointer_mut' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675655,7 +675671,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1926,
+        "line": 1937,
         "severity": "warning",
         "message": "Function 'test_stack_overflow' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675663,7 +675679,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1939,
+        "line": 1950,
         "severity": "warning",
         "message": "Function 'test_disable_recursion_limit' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675671,7 +675687,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1951,
+        "line": 1962,
         "severity": "warning",
         "message": "Function 'test_integer_key' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675679,7 +675695,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1987,
+        "line": 1998,
         "severity": "warning",
         "message": "Function 'test_integer128_key' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675687,7 +675703,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1997,
+        "line": 2008,
         "severity": "warning",
         "message": "Function 'test_float_key' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675695,7 +675711,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 1999,
+        "line": 2010,
         "severity": "warning",
         "message": "Struct 'Float' sans documentation",
         "suggestion": "Ajoutez /// avant cette struct",
@@ -675703,7 +675719,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2000,
+        "line": 2011,
         "severity": "warning",
         "message": "Impl 'Serialize for Float ' sans documentation",
         "suggestion": "Ajoutez /// avant cette impl",
@@ -675711,7 +675727,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2001,
+        "line": 2012,
         "severity": "warning",
         "message": "Function 'serialize' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675719,7 +675735,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2009,
+        "line": 2020,
         "severity": "warning",
         "message": "Function 'deserialize' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675727,7 +675743,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2032,
+        "line": 2043,
         "severity": "warning",
         "message": "Function 'test_deny_non_finite_f32_key' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675735,7 +675751,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2037,
+        "line": 2048,
         "severity": "warning",
         "message": "Struct 'F32Bits' sans documentation",
         "suggestion": "Ajoutez /// avant cette struct",
@@ -675743,7 +675759,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2038,
+        "line": 2049,
         "severity": "warning",
         "message": "Impl 'Serialize for F32Bits ' sans documentation",
         "suggestion": "Ajoutez /// avant cette impl",
@@ -675751,7 +675767,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2039,
+        "line": 2050,
         "severity": "warning",
         "message": "Function 'serialize' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675759,7 +675775,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2061,
+        "line": 2072,
         "severity": "warning",
         "message": "Function 'test_deny_non_finite_f64_key' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675767,7 +675783,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2066,
+        "line": 2077,
         "severity": "warning",
         "message": "Struct 'F64Bits' sans documentation",
         "suggestion": "Ajoutez /// avant cette struct",
@@ -675775,7 +675791,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2067,
+        "line": 2078,
         "severity": "warning",
         "message": "Impl 'Serialize for F64Bits ' sans documentation",
         "suggestion": "Ajoutez /// avant cette impl",
@@ -675783,7 +675799,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2068,
+        "line": 2079,
         "severity": "warning",
         "message": "Function 'serialize' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675791,7 +675807,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2090,
+        "line": 2101,
         "severity": "warning",
         "message": "Function 'test_boolean_key' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675799,7 +675815,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2098,
+        "line": 2109,
         "severity": "warning",
         "message": "Function 'test_borrowed_key' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675807,7 +675823,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2104,
+        "line": 2115,
         "severity": "warning",
         "message": "Struct 'NewtypeStr' sans documentation",
         "suggestion": "Ajoutez /// avant cette struct",
@@ -675815,7 +675831,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2112,
+        "line": 2123,
         "severity": "warning",
         "message": "Function 'test_effectively_string_keys' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675823,7 +675839,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2114,
+        "line": 2125,
         "severity": "warning",
         "message": "Enum 'Enum' sans documentation",
         "suggestion": "Ajoutez /// avant cette enum",
@@ -675831,7 +675847,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2127,
+        "line": 2138,
         "severity": "warning",
         "message": "Struct 'Wrapper' sans documentation",
         "suggestion": "Ajoutez /// avant cette struct",
@@ -675839,7 +675855,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2138,
+        "line": 2149,
         "severity": "warning",
         "message": "Function 'test_json_macro' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675847,7 +675863,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2163,
+        "line": 2174,
         "severity": "warning",
         "message": "Function 'issue_220' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675855,7 +675871,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2165,
+        "line": 2176,
         "severity": "warning",
         "message": "Enum 'E' sans documentation",
         "suggestion": "Ajoutez /// avant cette enum",
@@ -675863,7 +675879,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2175,
+        "line": 2186,
         "severity": "warning",
         "message": "Function 'test_partialeq_number' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675871,7 +675887,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2199,
+        "line": 2210,
         "severity": "warning",
         "message": "Function 'test_partialeq_f32_out_of_range' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675879,7 +675895,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2212,
+        "line": 2223,
         "severity": "warning",
         "message": "Function 'test_partialeq_string' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675887,7 +675903,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2222,
+        "line": 2233,
         "severity": "warning",
         "message": "Function 'test_partialeq_bool' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675895,7 +675911,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2232,
+        "line": 2243,
         "severity": "warning",
         "message": "Struct 'FailReader' sans documentation",
         "suggestion": "Ajoutez /// avant cette struct",
@@ -675903,7 +675919,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2234,
+        "line": 2245,
         "severity": "warning",
         "message": "Impl 'io' sans documentation",
         "suggestion": "Ajoutez /// avant cette impl",
@@ -675911,7 +675927,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2235,
+        "line": 2246,
         "severity": "warning",
         "message": "Function 'read' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675919,7 +675935,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2241,
+        "line": 2252,
         "severity": "warning",
         "message": "Function 'test_category' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675927,7 +675943,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2281,
+        "line": 2292,
         "severity": "warning",
         "message": "Function 'test_into_io_error' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675935,7 +675951,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2282,
+        "line": 2293,
         "severity": "warning",
         "message": "Function 'io_error' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675943,7 +675959,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2299,
+        "line": 2310,
         "severity": "warning",
         "message": "Function 'test_borrow' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675951,7 +675967,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2308,
+        "line": 2319,
         "severity": "warning",
         "message": "Function 'null_invalid_type' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675959,7 +675975,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2317,
+        "line": 2328,
         "severity": "warning",
         "message": "Function 'test_integer128' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675967,7 +675983,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2354,
+        "line": 2365,
         "severity": "warning",
         "message": "Function 'test_integer128_to_value' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675975,7 +675991,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2376,
+        "line": 2387,
         "severity": "warning",
         "message": "Function 'test_borrowed_raw_value' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675983,7 +675999,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2378,
+        "line": 2389,
         "severity": "warning",
         "message": "Struct 'Wrapper' sans documentation",
         "suggestion": "Ajoutez /// avant cette struct",
@@ -675991,7 +676007,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2408,
+        "line": 2419,
         "severity": "warning",
         "message": "Function 'test_raw_value_in_map_key' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -675999,7 +676015,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2411,
+        "line": 2422,
         "severity": "warning",
         "message": "Struct 'RawMapKey' sans documentation",
         "suggestion": "Ajoutez /// avant cette struct",
@@ -676007,7 +676023,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2416,
+        "line": 2427,
         "severity": "warning",
         "message": "Function 'deserialize' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -676015,7 +676031,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2425,
+        "line": 2436,
         "severity": "warning",
         "message": "Impl 'PartialEq for RawMapKey ' sans documentation",
         "suggestion": "Ajoutez /// avant cette impl",
@@ -676023,7 +676039,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2426,
+        "line": 2437,
         "severity": "warning",
         "message": "Function 'eq' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -676031,7 +676047,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2431,
+        "line": 2442,
         "severity": "warning",
         "message": "Impl 'Eq for RawMapKey ' sans documentation",
         "suggestion": "Ajoutez /// avant cette impl",
@@ -676039,7 +676055,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2433,
+        "line": 2444,
         "severity": "warning",
         "message": "Impl 'Hash for RawMapKey ' sans documentation",
         "suggestion": "Ajoutez /// avant cette impl",
@@ -676047,7 +676063,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2434,
+        "line": 2445,
         "severity": "warning",
         "message": "Function 'hash' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -676055,7 +676071,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2448,
+        "line": 2459,
         "severity": "warning",
         "message": "Function 'test_boxed_raw_value' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -676063,7 +676079,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2450,
+        "line": 2461,
         "severity": "warning",
         "message": "Struct 'Wrapper' sans documentation",
         "suggestion": "Ajoutez /// avant cette struct",
@@ -676071,7 +676087,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2494,
+        "line": 2505,
         "severity": "warning",
         "message": "Function 'test_raw_value_from_string_unchecked' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -676079,7 +676095,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2496,
+        "line": 2507,
         "severity": "warning",
         "message": "Struct 'Wrapper' sans documentation",
         "suggestion": "Ajoutez /// avant cette struct",
@@ -676087,7 +676103,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2531,
+        "line": 2542,
         "severity": "warning",
         "message": "Function 'test_raw_value_from_string_unchecked_debug_asserts_whitespace' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -676095,7 +676111,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2538,
+        "line": 2549,
         "severity": "warning",
         "message": "Function 'test_raw_value_from_string_unchecked_debug_asserts_well_formed' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -676103,7 +676119,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2544,
+        "line": 2555,
         "severity": "warning",
         "message": "Function 'test_raw_invalid_utf8' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -676111,7 +676127,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2561,
+        "line": 2572,
         "severity": "warning",
         "message": "Function 'test_serialize_unsized_value_to_raw_value' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -676119,7 +676135,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2569,
+        "line": 2580,
         "severity": "warning",
         "message": "Function 'test_borrow_in_map_key' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -676127,7 +676143,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2571,
+        "line": 2582,
         "severity": "warning",
         "message": "Struct 'Outer' sans documentation",
         "suggestion": "Ajoutez /// avant cette struct",
@@ -676135,7 +676151,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2577,
+        "line": 2588,
         "severity": "warning",
         "message": "Struct 'MyMapKey' sans documentation",
         "suggestion": "Ajoutez /// avant cette struct",
@@ -676143,7 +676159,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2580,
+        "line": 2591,
         "severity": "warning",
         "message": "Function 'deserialize' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -676151,7 +676167,39 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2595,
+        "line": 2606,
+        "severity": "warning",
+        "message": "Function 'test_value_display' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
+        "line": 2614,
+        "severity": "warning",
+        "message": "Struct 'Fail' sans documentation",
+        "suggestion": "Ajoutez /// avant cette struct",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
+        "line": 2616,
+        "severity": "warning",
+        "message": "Impl 'fmt' sans documentation",
+        "suggestion": "Ajoutez /// avant cette impl",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
+        "line": 2617,
+        "severity": "warning",
+        "message": "Function 'write_str' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
+        "line": 2629,
         "severity": "warning",
         "message": "Function 'test_value_into_deserializer' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -676159,7 +676207,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2597,
+        "line": 2631,
         "severity": "warning",
         "message": "Struct 'Outer' sans documentation",
         "suggestion": "Ajoutez /// avant cette struct",
@@ -676167,7 +676215,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2602,
+        "line": 2636,
         "severity": "warning",
         "message": "Struct 'Inner' sans documentation",
         "suggestion": "Ajoutez /// avant cette struct",
@@ -676175,7 +676223,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2620,
+        "line": 2654,
         "severity": "warning",
         "message": "Function 'hash_positive_and_negative_zero' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -676183,7 +676231,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/test.rs",
-        "line": 2635,
+        "line": 2669,
         "severity": "warning",
         "message": "Function 'test_control_character_search' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -676874,6 +676922,30 @@
         "line": 4,
         "severity": "warning",
         "message": "Function 'test' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/regression/issue1364.rs",
+        "line": 4,
+        "severity": "warning",
+        "message": "Function 'map_key_deserialize_bool_keeps_full_key' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/regression/issue1364.rs",
+        "line": 18,
+        "severity": "warning",
+        "message": "Function 'map_key_deserialize_bool_multibyte_key_is_valid_utf8' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/regression/issue1364.rs",
+        "line": 33,
+        "severity": "warning",
+        "message": "Function 'map_key_deserialize_bool_true_still_works' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
         "module": "rust"
     },
@@ -681583,7 +681655,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/de.rs",
-        "line": 2279,
+        "line": 2281,
         "severity": "warning",
         "message": "Function 'deserialize_option' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -681591,7 +681663,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/de.rs",
-        "line": 2288,
+        "line": 2290,
         "severity": "warning",
         "message": "Function 'deserialize_newtype_struct' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -681599,7 +681671,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/de.rs",
-        "line": 2304,
+        "line": 2306,
         "severity": "warning",
         "message": "Function 'deserialize_enum' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -681607,7 +681679,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/de.rs",
-        "line": 2317,
+        "line": 2319,
         "severity": "warning",
         "message": "Function 'deserialize_bytes' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -681615,7 +681687,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/de.rs",
-        "line": 2325,
+        "line": 2327,
         "severity": "warning",
         "message": "Function 'deserialize_byte_buf' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -681623,7 +681695,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/de.rs",
-        "line": 2428,
+        "line": 2430,
         "severity": "warning",
         "message": "Function 'peek_end_of_value' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -681631,7 +681703,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/de.rs",
-        "line": 2451,
+        "line": 2453,
         "severity": "warning",
         "message": "Function 'next' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -681639,7 +681711,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/de.rs",
-        "line": 2507,
+        "line": 2509,
         "severity": "warning",
         "message": "Function 'from_trait' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -681647,7 +681719,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/de.rs",
-        "line": 2624,
+        "line": 2626,
         "severity": "warning",
         "message": "Function 'from_reader' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -681745,6 +681817,14 @@
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
         "line": 345,
         "severity": "warning",
+        "message": "Trait 'NumberTestingExt' sans documentation",
+        "suggestion": "Ajoutez /// avant cette trait",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
+        "line": 346,
+        "severity": "warning",
         "message": "Function 'from_string_unchecked' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
         "module": "rust"
@@ -681753,32 +681833,32 @@
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
         "line": 350,
         "severity": "warning",
+        "message": "Impl 'NumberTestingExt for Number ' sans documentation",
+        "suggestion": "Ajoutez /// avant cette impl",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
+        "line": 351,
+        "severity": "warning",
+        "message": "Function 'from_string_unchecked' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
+        "line": 356,
+        "severity": "warning",
         "message": "Impl 'Display for Number ' sans documentation",
         "suggestion": "Ajoutez /// avant cette impl",
         "module": "rust"
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
-        "line": 352,
+        "line": 358,
         "severity": "warning",
         "message": "Function 'fmt' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
-        "module": "rust"
-    },
-    {
-        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
-        "line": 361,
-        "severity": "warning",
-        "message": "Function 'fmt' sans documentation",
-        "suggestion": "Ajoutez /// avant cette function",
-        "module": "rust"
-    },
-    {
-        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
-        "line": 366,
-        "severity": "warning",
-        "message": "Impl 'Debug for Number ' sans documentation",
-        "suggestion": "Ajoutez /// avant cette impl",
         "module": "rust"
     },
     {
@@ -681793,13 +681873,29 @@
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
         "line": 372,
         "severity": "warning",
+        "message": "Impl 'Debug for Number ' sans documentation",
+        "suggestion": "Ajoutez /// avant cette impl",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
+        "line": 373,
+        "severity": "warning",
+        "message": "Function 'fmt' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
+        "line": 378,
+        "severity": "warning",
         "message": "Impl 'Serialize for Number ' sans documentation",
         "suggestion": "Ajoutez /// avant cette impl",
         "module": "rust"
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
-        "line": 374,
+        "line": 380,
         "severity": "warning",
         "message": "Function 'serialize' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -681807,7 +681903,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
-        "line": 386,
+        "line": 392,
         "severity": "warning",
         "message": "Function 'serialize' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -681815,7 +681911,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
-        "line": 400,
+        "line": 406,
         "severity": "warning",
         "message": "Function 'deserialize' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -681823,7 +681919,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
-        "line": 404,
+        "line": 410,
         "severity": "warning",
         "message": "Struct 'NumberVisitor' sans documentation",
         "suggestion": "Ajoutez /// avant cette struct",
@@ -681831,7 +681927,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
-        "line": 409,
+        "line": 415,
         "severity": "warning",
         "message": "Function 'expecting' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -681839,7 +681935,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
-        "line": 413,
+        "line": 419,
         "severity": "warning",
         "message": "Function 'visit_i64' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -681847,7 +681943,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
-        "line": 417,
+        "line": 423,
         "severity": "warning",
         "message": "Function 'visit_i128' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -681855,7 +681951,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
-        "line": 425,
+        "line": 431,
         "severity": "warning",
         "message": "Function 'visit_u64' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -681863,7 +681959,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
-        "line": 429,
+        "line": 435,
         "severity": "warning",
         "message": "Function 'visit_u128' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -681871,7 +681967,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
-        "line": 437,
+        "line": 443,
         "severity": "warning",
         "message": "Function 'visit_f64' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -681879,7 +681975,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
-        "line": 445,
+        "line": 451,
         "severity": "warning",
         "message": "Function 'visit_map' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -681887,7 +681983,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
-        "line": 463,
+        "line": 469,
         "severity": "warning",
         "message": "Struct 'NumberKey' sans documentation",
         "suggestion": "Ajoutez /// avant cette struct",
@@ -681895,7 +681991,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
-        "line": 467,
+        "line": 473,
         "severity": "warning",
         "message": "Function 'deserialize' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -681903,7 +681999,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
-        "line": 471,
+        "line": 477,
         "severity": "warning",
         "message": "Struct 'FieldVisitor' sans documentation",
         "suggestion": "Ajoutez /// avant cette struct",
@@ -681911,7 +682007,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
-        "line": 476,
+        "line": 482,
         "severity": "warning",
         "message": "Function 'expecting' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -681919,7 +682015,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
-        "line": 480,
+        "line": 486,
         "severity": "warning",
         "message": "Function 'visit_str' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -681927,7 +682023,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
-        "line": 498,
+        "line": 504,
         "severity": "warning",
         "message": "Struct 'NumberFromString' sans documentation",
         "suggestion": "Ajoutez /// avant cette struct",
@@ -681935,7 +682031,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
-        "line": 504,
+        "line": 510,
         "severity": "warning",
         "message": "Function 'deserialize' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -681943,7 +682039,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
-        "line": 508,
+        "line": 514,
         "severity": "warning",
         "message": "Struct 'Visitor' sans documentation",
         "suggestion": "Ajoutez /// avant cette struct",
@@ -681951,7 +682047,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
-        "line": 513,
+        "line": 519,
         "severity": "warning",
         "message": "Function 'expecting' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -681959,7 +682055,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
-        "line": 517,
+        "line": 523,
         "severity": "warning",
         "message": "Function 'visit_str' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -681967,7 +682063,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
-        "line": 531,
+        "line": 537,
         "severity": "warning",
         "message": "Function 'invalid_number' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -681975,7 +682071,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
-        "line": 538,
+        "line": 544,
         "severity": "warning",
         "message": "Function 'deserialize_any' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -681983,7 +682079,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
-        "line": 550,
+        "line": 556,
         "severity": "warning",
         "message": "Function 'deserialize_any' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -681991,7 +682087,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
-        "line": 653,
+        "line": 659,
         "severity": "warning",
         "message": "Struct 'NumberDeserializer' sans documentation",
         "suggestion": "Ajoutez /// avant cette struct",
@@ -681999,7 +682095,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
-        "line": 661,
+        "line": 667,
         "severity": "warning",
         "message": "Function 'next_key_seed' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -682007,7 +682103,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
-        "line": 671,
+        "line": 677,
         "severity": "warning",
         "message": "Function 'next_value_seed' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -682015,7 +682111,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
-        "line": 680,
+        "line": 686,
         "severity": "warning",
         "message": "Struct 'NumberFieldDeserializer' sans documentation",
         "suggestion": "Ajoutez /// avant cette struct",
@@ -682023,7 +682119,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
-        "line": 686,
+        "line": 692,
         "severity": "warning",
         "message": "Function 'deserialize_any' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -682031,7 +682127,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
-        "line": 700,
+        "line": 706,
         "severity": "warning",
         "message": "Impl 'From<ParserNumber> for Number ' sans documentation",
         "suggestion": "Ajoutez /// avant cette impl",
@@ -682039,7 +682135,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
-        "line": 701,
+        "line": 707,
         "severity": "warning",
         "message": "Function 'from' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -682047,7 +682143,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
-        "line": 745,
+        "line": 751,
         "severity": "warning",
         "message": "Impl 'From<' sans documentation",
         "suggestion": "Ajoutez /// avant cette impl",
@@ -682055,7 +682151,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
-        "line": 746,
+        "line": 752,
         "severity": "warning",
         "message": "Function 'from' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -682063,7 +682159,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
-        "line": 767,
+        "line": 773,
         "severity": "warning",
         "message": "Impl 'From<' sans documentation",
         "suggestion": "Ajoutez /// avant cette impl",
@@ -682071,7 +682167,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
-        "line": 768,
+        "line": 774,
         "severity": "warning",
         "message": "Function 'from' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -682079,7 +682175,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
-        "line": 798,
+        "line": 804,
         "severity": "warning",
         "message": "Impl 'Number ' sans documentation",
         "suggestion": "Ajoutez /// avant cette impl",
@@ -682087,7 +682183,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
-        "line": 801,
+        "line": 807,
         "severity": "warning",
         "message": "Function 'unexpected' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -682095,7 +682191,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/number.rs",
-        "line": 811,
+        "line": 817,
         "severity": "warning",
         "message": "Function 'unexpected' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -682159,33 +682255,9 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/lib.rs",
-        "line": 420,
+        "line": 391,
         "severity": "warning",
-        "message": "Mod 'macros' sans documentation",
-        "suggestion": "Ajoutez /// avant cette mod",
-        "module": "rust"
-    },
-    {
-        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/lib.rs",
-        "line": 422,
-        "severity": "warning",
-        "message": "Mod 'de' sans documentation",
-        "suggestion": "Ajoutez /// avant cette mod",
-        "module": "rust"
-    },
-    {
-        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/lib.rs",
-        "line": 423,
-        "severity": "warning",
-        "message": "Mod 'error' sans documentation",
-        "suggestion": "Ajoutez /// avant cette mod",
-        "module": "rust"
-    },
-    {
-        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/lib.rs",
-        "line": 424,
-        "severity": "warning",
-        "message": "Mod 'map' sans documentation",
+        "message": "Mod 'private' sans documentation",
         "suggestion": "Ajoutez /// avant cette mod",
         "module": "rust"
     },
@@ -682193,7 +682265,7 @@
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/lib.rs",
         "line": 427,
         "severity": "warning",
-        "message": "Mod 'ser' sans documentation",
+        "message": "Mod 'macros' sans documentation",
         "suggestion": "Ajoutez /// avant cette mod",
         "module": "rust"
     },
@@ -682201,7 +682273,7 @@
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/lib.rs",
         "line": 429,
         "severity": "warning",
-        "message": "Mod 'ser' sans documentation",
+        "message": "Mod 'de' sans documentation",
         "suggestion": "Ajoutez /// avant cette mod",
         "module": "rust"
     },
@@ -682209,15 +682281,15 @@
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/lib.rs",
         "line": 430,
         "severity": "warning",
-        "message": "Mod 'value' sans documentation",
+        "message": "Mod 'error' sans documentation",
         "suggestion": "Ajoutez /// avant cette mod",
         "module": "rust"
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/lib.rs",
-        "line": 432,
+        "line": 431,
         "severity": "warning",
-        "message": "Mod 'io' sans documentation",
+        "message": "Mod 'map' sans documentation",
         "suggestion": "Ajoutez /// avant cette mod",
         "module": "rust"
     },
@@ -682225,7 +682297,7 @@
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/lib.rs",
         "line": 434,
         "severity": "warning",
-        "message": "Mod 'iter' sans documentation",
+        "message": "Mod 'ser' sans documentation",
         "suggestion": "Ajoutez /// avant cette mod",
         "module": "rust"
     },
@@ -682233,7 +682305,7 @@
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/lib.rs",
         "line": 436,
         "severity": "warning",
-        "message": "Mod 'lexical' sans documentation",
+        "message": "Mod 'ser' sans documentation",
         "suggestion": "Ajoutez /// avant cette mod",
         "module": "rust"
     },
@@ -682241,13 +682313,45 @@
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/lib.rs",
         "line": 437,
         "severity": "warning",
+        "message": "Mod 'value' sans documentation",
+        "suggestion": "Ajoutez /// avant cette mod",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/lib.rs",
+        "line": 439,
+        "severity": "warning",
+        "message": "Mod 'io' sans documentation",
+        "suggestion": "Ajoutez /// avant cette mod",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/lib.rs",
+        "line": 441,
+        "severity": "warning",
+        "message": "Mod 'iter' sans documentation",
+        "suggestion": "Ajoutez /// avant cette mod",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/lib.rs",
+        "line": 443,
+        "severity": "warning",
+        "message": "Mod 'lexical' sans documentation",
+        "suggestion": "Ajoutez /// avant cette mod",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/lib.rs",
+        "line": 444,
+        "severity": "warning",
         "message": "Mod 'number' sans documentation",
         "suggestion": "Ajoutez /// avant cette mod",
         "module": "rust"
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/lib.rs",
-        "line": 438,
+        "line": 445,
         "severity": "warning",
         "message": "Mod 'read' sans documentation",
         "suggestion": "Ajoutez /// avant cette mod",
@@ -682255,7 +682359,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/lib.rs",
-        "line": 441,
+        "line": 448,
         "severity": "warning",
         "message": "Mod 'raw' sans documentation",
         "suggestion": "Ajoutez /// avant cette mod",
@@ -685559,7 +685663,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/value/mod.rs",
-        "line": 223,
+        "line": 225,
         "severity": "warning",
         "message": "Struct 'WriterFormatter' sans documentation",
         "suggestion": "Ajoutez /// avant cette struct",
@@ -685567,7 +685671,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/value/mod.rs",
-        "line": 228,
+        "line": 232,
         "severity": "warning",
         "message": "Function 'write' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -685575,7 +685679,15 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/value/mod.rs",
-        "line": 236,
+        "line": 238,
+        "severity": "warning",
+        "message": "Function 'write_all' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/value/mod.rs",
+        "line": 250,
         "severity": "warning",
         "message": "Function 'flush' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -685583,7 +685695,15 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/value/mod.rs",
-        "line": 241,
+        "line": 256,
+        "severity": "warning",
+        "message": "Function 'write_str' sans documentation",
+        "suggestion": "Ajoutez /// avant cette function",
+        "module": "rust"
+    },
+    {
+        "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/value/mod.rs",
+        "line": 263,
         "severity": "warning",
         "message": "Function 'io_error' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -685591,7 +685711,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/value/mod.rs",
-        "line": 259,
+        "line": 286,
         "severity": "warning",
         "message": "Function 'parse_index' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -685599,7 +685719,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/value/mod.rs",
-        "line": 266,
+        "line": 293,
         "severity": "warning",
         "message": "Impl 'Value ' sans documentation",
         "suggestion": "Ajoutez /// avant cette impl",
@@ -685607,7 +685727,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/value/mod.rs",
-        "line": 922,
+        "line": 949,
         "severity": "warning",
         "message": "Function 'default' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -685615,7 +685735,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/value/mod.rs",
-        "line": 927,
+        "line": 954,
         "severity": "warning",
         "message": "Impl 'Default for ' sans documentation",
         "suggestion": "Ajoutez /// avant cette impl",
@@ -685623,7 +685743,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/value/mod.rs",
-        "line": 928,
+        "line": 955,
         "severity": "warning",
         "message": "Function 'default' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",
@@ -685631,7 +685751,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/value/mod.rs",
-        "line": 934,
+        "line": 961,
         "severity": "warning",
         "message": "Mod 'de' sans documentation",
         "suggestion": "Ajoutez /// avant cette mod",
@@ -685639,7 +685759,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/value/mod.rs",
-        "line": 935,
+        "line": 962,
         "severity": "warning",
         "message": "Mod 'from' sans documentation",
         "suggestion": "Ajoutez /// avant cette mod",
@@ -685647,7 +685767,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/value/mod.rs",
-        "line": 936,
+        "line": 963,
         "severity": "warning",
         "message": "Mod 'index' sans documentation",
         "suggestion": "Ajoutez /// avant cette mod",
@@ -685655,7 +685775,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/value/mod.rs",
-        "line": 937,
+        "line": 964,
         "severity": "warning",
         "message": "Mod 'partial_eq' sans documentation",
         "suggestion": "Ajoutez /// avant cette mod",
@@ -685663,7 +685783,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/value/mod.rs",
-        "line": 938,
+        "line": 965,
         "severity": "warning",
         "message": "Mod 'ser' sans documentation",
         "suggestion": "Ajoutez /// avant cette mod",
@@ -685671,7 +685791,7 @@
     },
     {
         "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/src/value/mod.rs",
-        "line": 995,
+        "line": 1022,
         "severity": "warning",
         "message": "Function 'to_value' sans documentation",
         "suggestion": "Ajoutez /// avant cette function",

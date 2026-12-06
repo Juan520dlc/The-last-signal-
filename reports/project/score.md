@@ -1,6 +1,6 @@
 Documentation Quality Report
 
-**Date :** 2026-12-06 20:14:58
+**Date :** 2026-12-06 23:44:16
 
 # 64/100
 
@@ -567871,9 +567871,19 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
+- **Message :** Mod '__private' sans documentation
+
+- **line :** 7
+
+- **suggestion :** Ajoutez /// avant cette mod
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
 - **Message :** Function 'main' sans documentation
 
-- **line :** 3
+- **line :** 19
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -568835,7 +568845,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_option' sans documentation
 
-- **line :** 2279
+- **line :** 2281
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -568845,7 +568855,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_newtype_struct' sans documentation
 
-- **line :** 2288
+- **line :** 2290
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -568855,7 +568865,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_enum' sans documentation
 
-- **line :** 2304
+- **line :** 2306
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -568865,7 +568875,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_bytes' sans documentation
 
-- **line :** 2317
+- **line :** 2319
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -568875,7 +568885,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_byte_buf' sans documentation
 
-- **line :** 2325
+- **line :** 2327
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -568885,7 +568895,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'peek_end_of_value' sans documentation
 
-- **line :** 2428
+- **line :** 2430
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -568895,7 +568905,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'next' sans documentation
 
-- **line :** 2451
+- **line :** 2453
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -568905,7 +568915,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from_trait' sans documentation
 
-- **line :** 2507
+- **line :** 2509
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -568915,7 +568925,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from_reader' sans documentation
 
-- **line :** 2624
+- **line :** 2626
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -571239,47 +571249,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
+- **Message :** Mod 'private' sans documentation
+
+- **line :** 391
+
+- **suggestion :** Ajoutez /// avant cette mod
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
 - **Message :** Mod 'macros' sans documentation
-
-- **line :** 420
-
-- **suggestion :** Ajoutez /// avant cette mod
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Mod 'de' sans documentation
-
-- **line :** 422
-
-- **suggestion :** Ajoutez /// avant cette mod
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Mod 'error' sans documentation
-
-- **line :** 423
-
-- **suggestion :** Ajoutez /// avant cette mod
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Mod 'map' sans documentation
-
-- **line :** 424
-
-- **suggestion :** Ajoutez /// avant cette mod
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Mod 'ser' sans documentation
 
 - **line :** 427
 
@@ -571289,7 +571269,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'ser' sans documentation
+- **Message :** Mod 'de' sans documentation
 
 - **line :** 429
 
@@ -571299,7 +571279,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'value' sans documentation
+- **Message :** Mod 'error' sans documentation
 
 - **line :** 430
 
@@ -571309,9 +571289,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'io' sans documentation
+- **Message :** Mod 'map' sans documentation
 
-- **line :** 432
+- **line :** 431
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -571319,7 +571299,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'iter' sans documentation
+- **Message :** Mod 'ser' sans documentation
 
 - **line :** 434
 
@@ -571329,7 +571309,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'lexical' sans documentation
+- **Message :** Mod 'ser' sans documentation
 
 - **line :** 436
 
@@ -571339,7 +571319,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'number' sans documentation
+- **Message :** Mod 'value' sans documentation
 
 - **line :** 437
 
@@ -571349,9 +571329,49 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
+- **Message :** Mod 'io' sans documentation
+
+- **line :** 439
+
+- **suggestion :** Ajoutez /// avant cette mod
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Mod 'iter' sans documentation
+
+- **line :** 441
+
+- **suggestion :** Ajoutez /// avant cette mod
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Mod 'lexical' sans documentation
+
+- **line :** 443
+
+- **suggestion :** Ajoutez /// avant cette mod
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Mod 'number' sans documentation
+
+- **line :** 444
+
+- **suggestion :** Ajoutez /// avant cette mod
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
 - **Message :** Mod 'read' sans documentation
 
-- **line :** 438
+- **line :** 445
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -571361,7 +571381,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'raw' sans documentation
 
-- **line :** 441
+- **line :** 448
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -572303,9 +572323,19 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'from_string_unchecked' sans documentation
+- **Message :** Trait 'NumberTestingExt' sans documentation
 
 - **line :** 345
+
+- **suggestion :** Ajoutez /// avant cette trait
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from_string_unchecked' sans documentation
+
+- **line :** 346
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -572313,7 +572343,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Impl 'Display for Number ' sans documentation
+- **Message :** Impl 'NumberTestingExt for Number ' sans documentation
 
 - **line :** 350
 
@@ -572323,19 +572353,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'fmt' sans documentation
+- **Message :** Function 'from_string_unchecked' sans documentation
 
-- **line :** 352
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-
-- **line :** 361
+- **line :** 351
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -572343,11 +572363,21 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Impl 'Debug for Number ' sans documentation
+- **Message :** Impl 'Display for Number ' sans documentation
 
-- **line :** 366
+- **line :** 356
 
 - **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'fmt' sans documentation
+
+- **line :** 358
+
+- **suggestion :** Ajoutez /// avant cette function
 
 - **module :** rust
 
@@ -572363,7 +572393,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Impl 'Serialize for Number ' sans documentation
+- **Message :** Impl 'Debug for Number ' sans documentation
 
 - **line :** 372
 
@@ -572373,9 +572403,29 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
+- **Message :** Function 'fmt' sans documentation
+
+- **line :** 373
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Serialize for Number ' sans documentation
+
+- **line :** 378
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
 - **Message :** Function 'serialize' sans documentation
 
-- **line :** 374
+- **line :** 380
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -572385,7 +572435,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
 
-- **line :** 386
+- **line :** 392
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -572395,7 +572445,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize' sans documentation
 
-- **line :** 400
+- **line :** 406
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -572405,7 +572455,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'NumberVisitor' sans documentation
 
-- **line :** 404
+- **line :** 410
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -572415,7 +572465,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'expecting' sans documentation
 
-- **line :** 409
+- **line :** 415
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -572425,7 +572475,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'visit_i64' sans documentation
 
-- **line :** 413
+- **line :** 419
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -572435,7 +572485,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'visit_i128' sans documentation
 
-- **line :** 417
+- **line :** 423
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -572445,7 +572495,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'visit_u64' sans documentation
 
-- **line :** 425
+- **line :** 431
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -572455,7 +572505,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'visit_u128' sans documentation
 
-- **line :** 429
+- **line :** 435
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -572465,7 +572515,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'visit_f64' sans documentation
 
-- **line :** 437
+- **line :** 443
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -572475,7 +572525,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'visit_map' sans documentation
 
-- **line :** 445
+- **line :** 451
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -572485,7 +572535,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'NumberKey' sans documentation
 
-- **line :** 463
+- **line :** 469
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -572495,7 +572545,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize' sans documentation
 
-- **line :** 467
+- **line :** 473
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -572505,7 +572555,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'FieldVisitor' sans documentation
 
-- **line :** 471
+- **line :** 477
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -572515,7 +572565,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'expecting' sans documentation
 
-- **line :** 476
+- **line :** 482
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -572525,7 +572575,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'visit_str' sans documentation
 
-- **line :** 480
+- **line :** 486
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -572535,7 +572585,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'NumberFromString' sans documentation
 
-- **line :** 498
+- **line :** 504
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -572545,7 +572595,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize' sans documentation
 
-- **line :** 504
+- **line :** 510
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -572555,7 +572605,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'Visitor' sans documentation
 
-- **line :** 508
+- **line :** 514
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -572565,7 +572615,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'expecting' sans documentation
 
-- **line :** 513
+- **line :** 519
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -572575,7 +572625,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'visit_str' sans documentation
 
-- **line :** 517
+- **line :** 523
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -572585,7 +572635,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'invalid_number' sans documentation
 
-- **line :** 531
+- **line :** 537
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -572595,7 +572645,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_any' sans documentation
 
-- **line :** 538
+- **line :** 544
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -572605,7 +572655,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_any' sans documentation
 
-- **line :** 550
+- **line :** 556
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -572615,7 +572665,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'NumberDeserializer' sans documentation
 
-- **line :** 653
+- **line :** 659
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -572625,7 +572675,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'next_key_seed' sans documentation
 
-- **line :** 661
+- **line :** 667
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -572635,7 +572685,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'next_value_seed' sans documentation
 
-- **line :** 671
+- **line :** 677
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -572645,7 +572695,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'NumberFieldDeserializer' sans documentation
 
-- **line :** 680
+- **line :** 686
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -572655,7 +572705,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_any' sans documentation
 
-- **line :** 686
+- **line :** 692
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -572665,7 +572715,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'From<ParserNumber> for Number ' sans documentation
 
-- **line :** 700
+- **line :** 706
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -572675,7 +572725,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
 
-- **line :** 701
+- **line :** 707
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -572685,7 +572735,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'From<' sans documentation
 
-- **line :** 745
+- **line :** 751
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -572695,7 +572745,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
 
-- **line :** 746
+- **line :** 752
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -572705,7 +572755,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'From<' sans documentation
 
-- **line :** 767
+- **line :** 773
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -572715,7 +572765,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
 
-- **line :** 768
+- **line :** 774
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -572725,7 +572775,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Number ' sans documentation
 
-- **line :** 798
+- **line :** 804
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -572735,7 +572785,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'unexpected' sans documentation
 
-- **line :** 801
+- **line :** 807
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -572745,7 +572795,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'unexpected' sans documentation
 
-- **line :** 811
+- **line :** 817
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -578179,7 +578229,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'WriterFormatter' sans documentation
 
-- **line :** 223
+- **line :** 225
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -578189,7 +578239,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'write' sans documentation
 
-- **line :** 228
+- **line :** 232
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'write_all' sans documentation
+
+- **line :** 238
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -578199,7 +578259,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'flush' sans documentation
 
-- **line :** 236
+- **line :** 250
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'write_str' sans documentation
+
+- **line :** 256
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -578209,7 +578279,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'io_error' sans documentation
 
-- **line :** 241
+- **line :** 263
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -578219,7 +578289,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'parse_index' sans documentation
 
-- **line :** 259
+- **line :** 286
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -578229,7 +578299,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Value ' sans documentation
 
-- **line :** 266
+- **line :** 293
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -578239,7 +578309,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'default' sans documentation
 
-- **line :** 922
+- **line :** 949
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -578249,7 +578319,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Default for ' sans documentation
 
-- **line :** 927
+- **line :** 954
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -578259,7 +578329,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'default' sans documentation
 
-- **line :** 928
+- **line :** 955
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -578269,7 +578339,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'de' sans documentation
 
-- **line :** 934
+- **line :** 961
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -578279,7 +578349,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'from' sans documentation
 
-- **line :** 935
+- **line :** 962
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -578289,7 +578359,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'index' sans documentation
 
-- **line :** 936
+- **line :** 963
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -578299,7 +578369,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'partial_eq' sans documentation
 
-- **line :** 937
+- **line :** 964
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -578309,7 +578379,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'ser' sans documentation
 
-- **line :** 938
+- **line :** 965
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -578319,7 +578389,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'to_value' sans documentation
 
-- **line :** 995
+- **line :** 1022
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581007,6 +581077,38 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **module :** rust
 
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/regression/issue1364.rs
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'map_key_deserialize_bool_keeps_full_key' sans documentation
+
+- **line :** 4
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'map_key_deserialize_bool_multibyte_key_is_valid_utf8' sans documentation
+
+- **line :** 18
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'map_key_deserialize_bool_true_still_works' sans documentation
+
+- **line :** 33
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
 # 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/serde_json/tests/regression/issue520.rs
 
 ## ⚠️ Warning
@@ -581355,7 +581457,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'macros' sans documentation
 
-- **line :** 23
+- **line :** 25
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -581365,7 +581467,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'Animal' sans documentation
 
-- **line :** 67
+- **line :** 71
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -581375,7 +581477,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'Inner' sans documentation
 
-- **line :** 75
+- **line :** 79
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -581385,7 +581487,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'Outer' sans documentation
 
-- **line :** 82
+- **line :** 86
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -581395,7 +581497,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_encode_ok' sans documentation
 
-- **line :** 86
+- **line :** 90
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581405,7 +581507,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_pretty_encode_ok' sans documentation
 
-- **line :** 102
+- **line :** 106
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581415,7 +581517,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_write_null' sans documentation
 
-- **line :** 119
+- **line :** 123
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581425,7 +581527,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_write_u64' sans documentation
 
-- **line :** 126
+- **line :** 130
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581435,7 +581537,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_write_i64' sans documentation
 
-- **line :** 133
+- **line :** 137
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581445,7 +581547,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_write_f64' sans documentation
 
-- **line :** 145
+- **line :** 149
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581455,7 +581557,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_encode_nonfinite_float_yields_null' sans documentation
 
-- **line :** 160
+- **line :** 164
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581465,7 +581567,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_write_str' sans documentation
 
-- **line :** 187
+- **line :** 191
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581475,7 +581577,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_write_bool' sans documentation
 
-- **line :** 194
+- **line :** 198
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581485,7 +581587,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_write_char' sans documentation
 
-- **line :** 201
+- **line :** 205
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581495,7 +581597,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_write_list' sans documentation
 
-- **line :** 220
+- **line :** 224
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581505,7 +581607,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_write_object' sans documentation
 
-- **line :** 270
+- **line :** 274
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581515,7 +581617,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_write_tuple' sans documentation
 
-- **line :** 482
+- **line :** 486
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581525,7 +581627,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_write_enum' sans documentation
 
-- **line :** 493
+- **line :** 497
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581535,7 +581637,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_write_option' sans documentation
 
-- **line :** 559
+- **line :** 563
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581545,7 +581647,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_write_newtype_struct' sans documentation
 
-- **line :** 576
+- **line :** 580
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581555,7 +581657,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'Newtype' sans documentation
 
-- **line :** 578
+- **line :** 582
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -581565,7 +581667,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_deserialize_number_to_untagged_enum' sans documentation
 
-- **line :** 589
+- **line :** 593
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581575,7 +581677,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'E' sans documentation
 
-- **line :** 592
+- **line :** 596
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -581585,7 +581687,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_parse_ok' sans documentation
 
-- **line :** 599
+- **line :** 603
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581595,7 +581697,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_parse_unusual_ok' sans documentation
 
-- **line :** 645
+- **line :** 649
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581605,7 +581707,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_parse_err' sans documentation
 
-- **line :** 665
+- **line :** 669
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581615,7 +581717,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_parse_slice_err' sans documentation
 
-- **line :** 675
+- **line :** 679
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581625,7 +581727,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_fromstr_parse_err' sans documentation
 
-- **line :** 684
+- **line :** 688
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581635,7 +581737,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_parse_null' sans documentation
 
-- **line :** 696
+- **line :** 700
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581645,7 +581747,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_parse_bool' sans documentation
 
-- **line :** 707
+- **line :** 711
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581655,7 +581757,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_parse_char' sans documentation
 
-- **line :** 726
+- **line :** 730
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581665,7 +581767,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_parse_number_errors' sans documentation
 
-- **line :** 755
+- **line :** 759
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581675,7 +581777,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_parse_i64' sans documentation
 
-- **line :** 810
+- **line :** 814
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581685,7 +581787,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_parse_u64' sans documentation
 
-- **line :** 821
+- **line :** 825
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581695,7 +581797,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_parse_negative_zero' sans documentation
 
-- **line :** 831
+- **line :** 835
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581705,7 +581807,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_negative_zero_value' sans documentation
 
-- **line :** 854
+- **line :** 858
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581715,7 +581817,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_parse_f64' sans documentation
 
-- **line :** 875
+- **line :** 879
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581725,7 +581827,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_value_as_f64' sans documentation
 
-- **line :** 968
+- **line :** 972
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581735,7 +581837,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_roundtrip_f64' sans documentation
 
-- **line :** 982
+- **line :** 986
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581745,7 +581847,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_roundtrip_f32' sans documentation
 
-- **line :** 1005
+- **line :** 1009
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581755,7 +581857,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_serialize_char' sans documentation
 
-- **line :** 1015
+- **line :** 1019
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581765,7 +581867,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_malicious_number' sans documentation
 
-- **line :** 1028
+- **line :** 1032
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581775,7 +581877,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'S' sans documentation
 
-- **line :** 1031
+- **line :** 1035
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -581785,7 +581887,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_parse_number' sans documentation
 
-- **line :** 1043
+- **line :** 1047
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'test_number_from_value_precision' sans documentation
+
+- **line :** 1093
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581795,7 +581907,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_parse_string' sans documentation
 
-- **line :** 1088
+- **line :** 1099
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581805,7 +581917,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_parse_list' sans documentation
 
-- **line :** 1162
+- **line :** 1173
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581815,7 +581927,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_parse_object' sans documentation
 
-- **line :** 1196
+- **line :** 1207
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581825,7 +581937,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_parse_struct' sans documentation
 
-- **line :** 1241
+- **line :** 1252
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581835,7 +581947,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_parse_option' sans documentation
 
-- **line :** 1311
+- **line :** 1322
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581845,7 +581957,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'Foo' sans documentation
 
-- **line :** 1318
+- **line :** 1329
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -581855,7 +581967,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_parse_enum_errors' sans documentation
 
-- **line :** 1332
+- **line :** 1343
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581865,7 +581977,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_parse_enum' sans documentation
 
-- **line :** 1363
+- **line :** 1374
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581875,7 +581987,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_parse_trailing_whitespace' sans documentation
 
-- **line :** 1415
+- **line :** 1426
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581885,7 +581997,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_multiline_errors' sans documentation
 
-- **line :** 1425
+- **line :** 1436
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581895,7 +582007,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_missing_option_field' sans documentation
 
-- **line :** 1433
+- **line :** 1444
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581905,7 +582017,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'Foo' sans documentation
 
-- **line :** 1435
+- **line :** 1446
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -581915,7 +582027,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_missing_nonoption_field' sans documentation
 
-- **line :** 1453
+- **line :** 1464
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581925,7 +582037,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'Foo' sans documentation
 
-- **line :** 1455
+- **line :** 1466
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -581935,7 +582047,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_missing_renamed_field' sans documentation
 
-- **line :** 1463
+- **line :** 1474
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581945,7 +582057,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'Foo' sans documentation
 
-- **line :** 1465
+- **line :** 1476
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -581955,7 +582067,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_serialize_seq_with_no_len' sans documentation
 
-- **line :** 1484
+- **line :** 1495
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581965,7 +582077,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'MyVec' sans documentation
 
-- **line :** 1486
+- **line :** 1497
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -581975,7 +582087,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
 
-- **line :** 1492
+- **line :** 1503
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -581985,7 +582097,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'Visitor' sans documentation
 
-- **line :** 1504
+- **line :** 1515
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -581994,26 +582106,6 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 - **Module :** rust
 - **Message :** Function 'expecting' sans documentation
-
-- **line :** 1514
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'visit_unit' sans documentation
-
-- **line :** 1518
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'visit_seq' sans documentation
 
 - **line :** 1525
 
@@ -582023,9 +582115,29 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
+- **Message :** Function 'visit_unit' sans documentation
+
+- **line :** 1529
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'visit_seq' sans documentation
+
+- **line :** 1536
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
 - **Message :** Function 'deserialize' sans documentation
 
-- **line :** 1543
+- **line :** 1554
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582035,7 +582147,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_serialize_map_with_no_len' sans documentation
 
-- **line :** 1566
+- **line :** 1577
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582045,7 +582157,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'MyMap' sans documentation
 
-- **line :** 1568
+- **line :** 1579
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -582055,7 +582167,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
 
-- **line :** 1575
+- **line :** 1586
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582065,7 +582177,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'Visitor' sans documentation
 
-- **line :** 1587
+- **line :** 1598
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -582075,7 +582187,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'expecting' sans documentation
 
-- **line :** 1598
+- **line :** 1609
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582085,7 +582197,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'visit_unit' sans documentation
 
-- **line :** 1602
+- **line :** 1613
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582095,7 +582207,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'visit_map' sans documentation
 
-- **line :** 1609
+- **line :** 1620
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582105,7 +582217,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize' sans documentation
 
-- **line :** 1628
+- **line :** 1639
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582115,7 +582227,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_deserialize_from_stream' sans documentation
 
-- **line :** 1655
+- **line :** 1666
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582125,7 +582237,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'Message' sans documentation
 
-- **line :** 1661
+- **line :** 1672
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -582135,7 +582247,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_serialize_rejects_adt_keys' sans documentation
 
-- **line :** 1695
+- **line :** 1706
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582145,7 +582257,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_bytes_ser' sans documentation
 
-- **line :** 1707
+- **line :** 1718
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582155,7 +582267,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_byte_buf_ser' sans documentation
 
-- **line :** 1718
+- **line :** 1729
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582165,7 +582277,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_byte_buf_de' sans documentation
 
-- **line :** 1727
+- **line :** 1738
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582175,7 +582287,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_byte_buf_de_invalid_surrogates' sans documentation
 
-- **line :** 1738
+- **line :** 1749
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582185,7 +582297,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_byte_buf_de_surrogate_pair' sans documentation
 
-- **line :** 1784
+- **line :** 1795
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582195,7 +582307,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_raw_de_invalid_surrogates' sans documentation
 
-- **line :** 1798
+- **line :** 1809
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582205,7 +582317,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_raw_de_surrogate_pair' sans documentation
 
-- **line :** 1815
+- **line :** 1826
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582215,7 +582327,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_byte_buf_de_multiple' sans documentation
 
-- **line :** 1822
+- **line :** 1833
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582225,7 +582337,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_json_pointer' sans documentation
 
-- **line :** 1830
+- **line :** 1841
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582235,7 +582347,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_json_pointer_mut' sans documentation
 
-- **line :** 1867
+- **line :** 1878
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582245,7 +582357,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_stack_overflow' sans documentation
 
-- **line :** 1926
+- **line :** 1937
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582255,7 +582367,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_disable_recursion_limit' sans documentation
 
-- **line :** 1939
+- **line :** 1950
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582265,7 +582377,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_integer_key' sans documentation
 
-- **line :** 1951
+- **line :** 1962
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582275,7 +582387,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_integer128_key' sans documentation
 
-- **line :** 1987
+- **line :** 1998
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582285,7 +582397,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_float_key' sans documentation
 
-- **line :** 1997
+- **line :** 2008
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582295,7 +582407,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'Float' sans documentation
 
-- **line :** 1999
+- **line :** 2010
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -582305,7 +582417,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Serialize for Float ' sans documentation
 
-- **line :** 2000
+- **line :** 2011
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -582315,7 +582427,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
 
-- **line :** 2001
+- **line :** 2012
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582325,7 +582437,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize' sans documentation
 
-- **line :** 2009
+- **line :** 2020
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582335,7 +582447,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_deny_non_finite_f32_key' sans documentation
 
-- **line :** 2032
+- **line :** 2043
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582345,7 +582457,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'F32Bits' sans documentation
 
-- **line :** 2037
+- **line :** 2048
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -582355,7 +582467,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Serialize for F32Bits ' sans documentation
 
-- **line :** 2038
+- **line :** 2049
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -582365,7 +582477,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
 
-- **line :** 2039
+- **line :** 2050
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582375,7 +582487,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_deny_non_finite_f64_key' sans documentation
 
-- **line :** 2061
+- **line :** 2072
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582385,7 +582497,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'F64Bits' sans documentation
 
-- **line :** 2066
+- **line :** 2077
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -582395,7 +582507,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Serialize for F64Bits ' sans documentation
 
-- **line :** 2067
+- **line :** 2078
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -582405,7 +582517,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
 
-- **line :** 2068
+- **line :** 2079
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582415,7 +582527,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_boolean_key' sans documentation
 
-- **line :** 2090
+- **line :** 2101
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582425,7 +582537,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_borrowed_key' sans documentation
 
-- **line :** 2098
+- **line :** 2109
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582435,7 +582547,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'NewtypeStr' sans documentation
 
-- **line :** 2104
+- **line :** 2115
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -582445,7 +582557,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_effectively_string_keys' sans documentation
 
-- **line :** 2112
+- **line :** 2123
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582455,7 +582567,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'Enum' sans documentation
 
-- **line :** 2114
+- **line :** 2125
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -582465,7 +582577,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'Wrapper' sans documentation
 
-- **line :** 2127
+- **line :** 2138
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -582475,7 +582587,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_json_macro' sans documentation
 
-- **line :** 2138
+- **line :** 2149
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582485,7 +582597,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'issue_220' sans documentation
 
-- **line :** 2163
+- **line :** 2174
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582495,7 +582607,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'E' sans documentation
 
-- **line :** 2165
+- **line :** 2176
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -582505,7 +582617,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_partialeq_number' sans documentation
 
-- **line :** 2175
+- **line :** 2186
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582515,7 +582627,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_partialeq_f32_out_of_range' sans documentation
 
-- **line :** 2199
+- **line :** 2210
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582525,7 +582637,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_partialeq_string' sans documentation
 
-- **line :** 2212
+- **line :** 2223
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582535,7 +582647,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_partialeq_bool' sans documentation
 
-- **line :** 2222
+- **line :** 2233
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582545,7 +582657,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'FailReader' sans documentation
 
-- **line :** 2232
+- **line :** 2243
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -582555,7 +582667,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'io' sans documentation
 
-- **line :** 2234
+- **line :** 2245
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -582565,7 +582677,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'read' sans documentation
 
-- **line :** 2235
+- **line :** 2246
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582575,7 +582687,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_category' sans documentation
 
-- **line :** 2241
+- **line :** 2252
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582585,7 +582697,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_into_io_error' sans documentation
 
-- **line :** 2281
+- **line :** 2292
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582595,7 +582707,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'io_error' sans documentation
 
-- **line :** 2282
+- **line :** 2293
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582605,7 +582717,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_borrow' sans documentation
 
-- **line :** 2299
+- **line :** 2310
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582615,7 +582727,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'null_invalid_type' sans documentation
 
-- **line :** 2308
+- **line :** 2319
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582625,7 +582737,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_integer128' sans documentation
 
-- **line :** 2317
+- **line :** 2328
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582635,7 +582747,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_integer128_to_value' sans documentation
 
-- **line :** 2354
+- **line :** 2365
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582645,7 +582757,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_borrowed_raw_value' sans documentation
 
-- **line :** 2376
+- **line :** 2387
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582655,7 +582767,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'Wrapper' sans documentation
 
-- **line :** 2378
+- **line :** 2389
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -582665,7 +582777,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_raw_value_in_map_key' sans documentation
 
-- **line :** 2408
+- **line :** 2419
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582675,7 +582787,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'RawMapKey' sans documentation
 
-- **line :** 2411
+- **line :** 2422
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -582685,7 +582797,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize' sans documentation
 
-- **line :** 2416
+- **line :** 2427
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582695,7 +582807,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'PartialEq for RawMapKey ' sans documentation
 
-- **line :** 2425
+- **line :** 2436
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -582705,7 +582817,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'eq' sans documentation
 
-- **line :** 2426
+- **line :** 2437
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582715,7 +582827,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Eq for RawMapKey ' sans documentation
 
-- **line :** 2431
+- **line :** 2442
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -582725,7 +582837,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Hash for RawMapKey ' sans documentation
 
-- **line :** 2433
+- **line :** 2444
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -582735,7 +582847,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'hash' sans documentation
 
-- **line :** 2434
+- **line :** 2445
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582745,7 +582857,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_boxed_raw_value' sans documentation
 
-- **line :** 2448
+- **line :** 2459
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582755,7 +582867,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'Wrapper' sans documentation
 
-- **line :** 2450
+- **line :** 2461
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -582765,7 +582877,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_raw_value_from_string_unchecked' sans documentation
 
-- **line :** 2494
+- **line :** 2505
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582775,7 +582887,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'Wrapper' sans documentation
 
-- **line :** 2496
+- **line :** 2507
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -582785,7 +582897,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_raw_value_from_string_unchecked_debug_asserts_whitespace' sans documentation
 
-- **line :** 2531
+- **line :** 2542
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582795,7 +582907,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_raw_value_from_string_unchecked_debug_asserts_well_formed' sans documentation
 
-- **line :** 2538
+- **line :** 2549
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582805,7 +582917,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_raw_invalid_utf8' sans documentation
 
-- **line :** 2544
+- **line :** 2555
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582815,7 +582927,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_serialize_unsized_value_to_raw_value' sans documentation
 
-- **line :** 2561
+- **line :** 2572
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582825,7 +582937,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_borrow_in_map_key' sans documentation
 
-- **line :** 2569
+- **line :** 2580
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582835,7 +582947,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'Outer' sans documentation
 
-- **line :** 2571
+- **line :** 2582
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -582845,7 +582957,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'MyMapKey' sans documentation
 
-- **line :** 2577
+- **line :** 2588
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -582855,7 +582967,47 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize' sans documentation
 
-- **line :** 2580
+- **line :** 2591
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'test_value_display' sans documentation
+
+- **line :** 2606
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Struct 'Fail' sans documentation
+
+- **line :** 2614
+
+- **suggestion :** Ajoutez /// avant cette struct
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'fmt' sans documentation
+
+- **line :** 2616
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'write_str' sans documentation
+
+- **line :** 2617
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582865,7 +583017,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_value_into_deserializer' sans documentation
 
-- **line :** 2595
+- **line :** 2629
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582875,7 +583027,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'Outer' sans documentation
 
-- **line :** 2597
+- **line :** 2631
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -582885,7 +583037,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'Inner' sans documentation
 
-- **line :** 2602
+- **line :** 2636
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -582895,7 +583047,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'hash_positive_and_negative_zero' sans documentation
 
-- **line :** 2620
+- **line :** 2654
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -582905,7 +583057,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_control_character_search' sans documentation
 
-- **line :** 2635
+- **line :** 2669
 
 - **suggestion :** Ajoutez /// avant cette function
 
