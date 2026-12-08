@@ -1,6 +1,6 @@
 Documentation Quality Report
 
-**Date :** 2026-12-07 08:20:35
+**Date :** 2026-12-08 07:55:13
 
 # 64/100
 
@@ -28367,7 +28367,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_data' sans documentation
 
-- **line :** 250
+- **line :** 252
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -28377,7 +28377,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'set' sans documentation
 
-- **line :** 261
+- **line :** 263
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -28387,7 +28387,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'size' sans documentation
 
-- **line :** 273
+- **line :** 275
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -28397,7 +28397,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'remaining' sans documentation
 
-- **line :** 279
+- **line :** 281
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -28407,7 +28407,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
 
-- **line :** 325
+- **line :** 327
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -28417,7 +28417,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'digest_pad' sans documentation
 
-- **line :** 366
+- **line :** 368
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -28427,7 +28427,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'len64_padding_be' sans documentation
 
-- **line :** 405
+- **line :** 407
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -28437,7 +28437,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'len64_padding_le' sans documentation
 
-- **line :** 412
+- **line :** 414
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -28447,7 +28447,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'len128_padding_be' sans documentation
 
-- **line :** 419
+- **line :** 421
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -28457,7 +28457,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'zeroize' sans documentation
 
-- **line :** 427
+- **line :** 429
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -28467,7 +28467,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'drop' sans documentation
 
-- **line :** 435
+- **line :** 437
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -28477,7 +28477,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'drop' sans documentation
 
-- **line :** 448
+- **line :** 450
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -28619,16 +28619,6 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'get_pos' sans documentation
-
-- **line :** 22
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
 - **Message :** Function 'set_pos' sans documentation
 
 - **line :** 24
@@ -28644,16 +28634,6 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **line :** 34
 
 - **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_pos' sans documentation
-
-- **line :** 39
-
-- **suggestion :** Ajoutez /// avant cette function
 
 - **module :** rust
 
@@ -28694,16 +28674,6 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **line :** 71
 
 - **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_pos' sans documentation
-
-- **line :** 76
-
-- **suggestion :** Ajoutez /// avant cette function
 
 - **module :** rust
 
@@ -142447,7 +142417,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'getentropy' sans documentation
 
-- **line :** 58
+- **line :** 57
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -142457,7 +142427,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'use_file' sans documentation
 
-- **line :** 105
+- **line :** 104
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -142467,7 +142437,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'linux_android_with_fallback' sans documentation
 
-- **line :** 106
+- **line :** 105
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -142477,7 +142447,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'getrandom' sans documentation
 
-- **line :** 120
+- **line :** 121
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -142487,7 +142457,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'solaris' sans documentation
 
-- **line :** 123
+- **line :** 124
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -142497,7 +142467,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'netbsd' sans documentation
 
-- **line :** 126
+- **line :** 127
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -142507,7 +142477,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'fuchsia' sans documentation
 
-- **line :** 129
+- **line :** 130
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -142515,9 +142485,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'apple_other' sans documentation
+- **Message :** Mod 'apple' sans documentation
 
-- **line :** 137
+- **line :** 139
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -142527,7 +142497,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'wasi_p1' sans documentation
 
-- **line :** 142
+- **line :** 144
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -142537,7 +142507,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'wasi_p2_3' sans documentation
 
-- **line :** 145
+- **line :** 147
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -142547,7 +142517,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'hermit' sans documentation
 
-- **line :** 150
+- **line :** 152
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -142557,7 +142527,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'rdrand' sans documentation
 
-- **line :** 153
+- **line :** 155
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -142567,7 +142537,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'vxworks' sans documentation
 
-- **line :** 156
+- **line :** 158
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -142577,7 +142547,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'solid' sans documentation
 
-- **line :** 159
+- **line :** 161
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -142587,7 +142557,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'windows_legacy' sans documentation
 
-- **line :** 162
+- **line :** 164
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -142597,17 +142567,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'windows' sans documentation
 
-- **line :** 165
-
-- **suggestion :** Ajoutez /// avant cette mod
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Mod 'rdrand' sans documentation
-
-- **line :** 168
+- **line :** 167
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -142617,13 +142577,13 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'wasm_js' sans documentation
 
-- **line :** 173
+- **line :** 172
 
 - **suggestion :** Ajoutez /// avant cette mod
 
 - **module :** rust
 
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/getrandom/src/backends/apple_other.rs
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/getrandom/src/backends/apple.rs
 
 ## ⚠️ Warning
 - **Module :** rust
@@ -142632,16 +142592,6 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **line :** 8
 
 - **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Error ' sans documentation
-
-- **line :** 18
-
-- **suggestion :** Ajoutez /// avant cette impl
 
 - **module :** rust
 
@@ -142699,16 +142649,6 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **module :** rust
 
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Error ' sans documentation
-
-- **line :** 119
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
 # 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/getrandom/src/backends/esp_idf.rs
 
 ## ⚠️ Warning
@@ -142743,26 +142683,6 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **module :** rust
 
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'inner_u32' sans documentation
-
-- **line :** 11
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'inner_u64' sans documentation
-
-- **line :** 17
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
 # 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/getrandom/src/backends/fuchsia.rs
 
 ## ⚠️ Warning
@@ -142791,7 +142711,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'utils' sans documentation
 
-- **line :** 20
+- **line :** 19
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -142801,7 +142721,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'fill_inner' sans documentation
 
-- **line :** 23
+- **line :** 22
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -143129,16 +143049,6 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **module :** rust
 
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Error ' sans documentation
-
-- **line :** 196
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
 # 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/getrandom/src/backends/rndr.rs
 
 ## ⚠️ Warning
@@ -143198,16 +143108,6 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **line :** 135
 
 - **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Error ' sans documentation
-
-- **line :** 143
-
-- **suggestion :** Ajoutez /// avant cette impl
 
 - **module :** rust
 
@@ -143273,7 +143173,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'fill_inner' sans documentation
 
-- **line :** 44
+- **line :** 43
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -143283,7 +143183,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'open_or_wait' sans documentation
 
-- **line :** 71
+- **line :** 70
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -143293,7 +143193,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'open_fd' sans documentation
 
-- **line :** 106
+- **line :** 105
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -143303,7 +143203,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'sync' sans documentation
 
-- **line :** 115
+- **line :** 114
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -143313,7 +143213,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'sync' sans documentation
 
-- **line :** 138
+- **line :** 137
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -143323,7 +143223,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'wait_until_rng_ready' sans documentation
 
-- **line :** 196
+- **line :** 195
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -143348,16 +143248,6 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **line :** 27
 
 - **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Error ' sans documentation
-
-- **line :** 53
-
-- **suggestion :** Ajoutez /// avant cette impl
 
 - **module :** rust
 
@@ -143457,16 +143347,6 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **module :** rust
 
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Error ' sans documentation
-
-- **line :** 69
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
 # 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/getrandom/src/backends/windows.rs
 
 ## ⚠️ Warning
@@ -143511,23 +143391,13 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **module :** rust
 
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Error ' sans documentation
-
-- **line :** 45
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
 # 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/getrandom/src/error.rs
 
 ## ⚠️ Warning
 - **Module :** rust
 - **Message :** Struct 'Error' sans documentation
 
-- **line :** 45
+- **line :** 43
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -143537,7 +143407,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Error ' sans documentation
 
-- **line :** 47
+- **line :** 45
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -143547,7 +143417,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from_errno' sans documentation
 
-- **line :** 65
+- **line :** 63
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -143557,7 +143427,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from_neg_error_code' sans documentation
 
-- **line :** 81
+- **line :** 79
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -143567,7 +143437,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from_uefi_code' sans documentation
 
-- **line :** 93
+- **line :** 91
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -143577,7 +143447,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'raw_os_error' sans documentation
 
-- **line :** 115
+- **line :** 113
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -143587,9 +143457,19 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'internal_desc' sans documentation
 
-- **line :** 166
+- **line :** 164
 
 - **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Error ' sans documentation
+
+- **line :** 220
+
+- **suggestion :** Ajoutez /// avant cette impl
 
 - **module :** rust
 
@@ -143597,7 +143477,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'core' sans documentation
 
-- **line :** 210
+- **line :** 278
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -143607,7 +143487,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'fmt' sans documentation
 
-- **line :** 212
+- **line :** 280
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -143617,7 +143497,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'fmt' sans documentation
 
-- **line :** 213
+- **line :** 281
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -143627,7 +143507,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'fmt' sans documentation
 
-- **line :** 229
+- **line :** 297
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -143637,7 +143517,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'fmt' sans documentation
 
-- **line :** 230
+- **line :** 298
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -143671,7 +143551,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'backends' sans documentation
 
-- **line :** 20
+- **line :** 21
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -143681,7 +143561,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'error' sans documentation
 
-- **line :** 21
+- **line :** 22
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -143691,7 +143571,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'util' sans documentation
 
-- **line :** 22
+- **line :** 23
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -143701,7 +143581,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'error_std_impls' sans documentation
 
-- **line :** 25
+- **line :** 26
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -143711,7 +143591,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'sys_rng' sans documentation
 
-- **line :** 29
+- **line :** 30
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -143721,7 +143601,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'implementation' sans documentation
 
-- **line :** 61
+- **line :** 62
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -143731,7 +143611,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'fill' sans documentation
 
-- **line :** 87
+- **line :** 88
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -143741,7 +143621,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'fill_uninit' sans documentation
 
-- **line :** 118
+- **line :** 119
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -143751,7 +143631,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__msan_unpoison' sans documentation
 
-- **line :** 125
+- **line :** 126
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -143761,7 +143641,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'u32' sans documentation
 
-- **line :** 143
+- **line :** 144
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -143771,7 +143651,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'u64' sans documentation
 
-- **line :** 157
+- **line :** 158
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -144007,7 +143887,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_zero' sans documentation
 
-- **line :** 13
+- **line :** 6
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -144017,7 +143897,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Trait 'DiffBits' sans documentation
 
-- **line :** 20
+- **line :** 13
 
 - **suggestion :** Ajoutez /// avant cette trait
 
@@ -144027,7 +143907,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'diff_bits' sans documentation
 
-- **line :** 21
+- **line :** 14
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -144037,7 +143917,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'DiffBits for u8 ' sans documentation
 
-- **line :** 24
+- **line :** 17
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -144047,7 +143927,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'diff_bits' sans documentation
 
-- **line :** 25
+- **line :** 18
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -144057,7 +143937,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'DiffBits for u32 ' sans documentation
 
-- **line :** 30
+- **line :** 23
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -144067,7 +143947,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'diff_bits' sans documentation
 
-- **line :** 31
+- **line :** 24
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -144077,7 +143957,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'DiffBits for u64 ' sans documentation
 
-- **line :** 36
+- **line :** 29
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -144087,7 +143967,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'diff_bits' sans documentation
 
-- **line :** 37
+- **line :** 30
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -144097,7 +143977,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'num_diff_bits' sans documentation
 
-- **line :** 43
+- **line :** 36
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -144107,7 +143987,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_diff' sans documentation
 
-- **line :** 50
+- **line :** 43
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -144117,7 +143997,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_diff_u32' sans documentation
 
-- **line :** 75
+- **line :** 68
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -144127,7 +144007,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_diff_u64' sans documentation
 
-- **line :** 94
+- **line :** 87
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -144137,7 +144017,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_small' sans documentation
 
-- **line :** 113
+- **line :** 106
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -144147,7 +144027,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_small_uninit' sans documentation
 
-- **line :** 141
+- **line :** 134
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -144157,7 +144037,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_huge' sans documentation
 
-- **line :** 170
+- **line :** 163
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -144167,7 +144047,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_huge_uninit' sans documentation
 
-- **line :** 176
+- **line :** 169
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -144177,7 +144057,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_multithreading' sans documentation
 
-- **line :** 188
+- **line :** 181
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -495831,9 +495711,19 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
+- **Message :** Function 'description' sans documentation
+
+- **line :** 656
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
 - **Message :** Impl 'From<Status> for Result<Status, Status> ' sans documentation
 
-- **line :** 657
+- **line :** 711
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -495843,7 +495733,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
 
-- **line :** 658
+- **line :** 712
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'core' sans documentation
+
+- **line :** 721
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'fmt' sans documentation
+
+- **line :** 722
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -495853,7 +495763,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Guid ' sans documentation
 
-- **line :** 667
+- **line :** 730
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -495863,7 +495773,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'tests' sans documentation
 
-- **line :** 765
+- **line :** 828
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -495873,7 +495783,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'hash' sans documentation
 
-- **line :** 770
+- **line :** 833
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -495883,7 +495793,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'type_size_and_alignment' sans documentation
 
-- **line :** 782
+- **line :** 845
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -495893,7 +495803,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'eficall' sans documentation
 
-- **line :** 872
+- **line :** 935
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -495903,7 +495813,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'booleans' sans documentation
 
-- **line :** 894
+- **line :** 957
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'status' sans documentation
+
+- **line :** 1030
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -495913,7 +495833,39 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'guid' sans documentation
 
-- **line :** 967
+- **line :** 1045
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/r-efi/src/gpt.rs
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Struct 'PartitionEntry' sans documentation
+
+- **line :** 13
+
+- **suggestion :** Ajoutez /// avant cette struct
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Mod 'test' sans documentation
+
+- **line :** 23
+
+- **suggestion :** Ajoutez /// avant cette mod
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'layout' sans documentation
+
+- **line :** 30
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -497301,13 +497253,117 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **module :** rust
 
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/r-efi/src/industry.rs
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Mod 'smbios' sans documentation
+
+- **line :** 6
+
+- **suggestion :** Ajoutez /// avant cette mod
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Mod 'usb' sans documentation
+
+- **line :** 7
+
+- **suggestion :** Ajoutez /// avant cette mod
+
+- **module :** rust
+
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/r-efi/src/industry/usb.rs
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Struct 'DeviceRequest' sans documentation
+
+- **line :** 5
+
+- **suggestion :** Ajoutez /// avant cette struct
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Struct 'DeviceDescriptor' sans documentation
+
+- **line :** 15
+
+- **suggestion :** Ajoutez /// avant cette struct
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Struct 'ConfigDescriptor' sans documentation
+
+- **line :** 34
+
+- **suggestion :** Ajoutez /// avant cette struct
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Struct 'InterfaceDescriptor' sans documentation
+
+- **line :** 47
+
+- **suggestion :** Ajoutez /// avant cette struct
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Struct 'EndpointDescriptor' sans documentation
+
+- **line :** 61
+
+- **suggestion :** Ajoutez /// avant cette struct
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Mod 'test' sans documentation
+
+- **line :** 71
+
+- **suggestion :** Ajoutez /// avant cette mod
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'layout' sans documentation
+
+- **line :** 78
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
 # 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/r-efi/src/lib.rs
 
 ## ⚠️ Warning
 - **Module :** rust
 - **Message :** Mod 'base' sans documentation
 
-- **line :** 163
+- **line :** 204
+
+- **suggestion :** Ajoutez /// avant cette mod
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Mod 'gpt' sans documentation
+
+- **line :** 207
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -497317,7 +497373,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'hii' sans documentation
 
-- **line :** 165
+- **line :** 210
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -497327,7 +497383,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'system' sans documentation
 
-- **line :** 167
+- **line :** 213
+
+- **suggestion :** Ajoutez /// avant cette mod
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Mod 'industry' sans documentation
+
+- **line :** 217
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -497337,7 +497403,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'protocols' sans documentation
 
-- **line :** 173
+- **line :** 224
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -497347,7 +497413,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'vendor' sans documentation
 
-- **line :** 177
+- **line :** 229
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -497387,7 +497453,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'debug_support' sans documentation
+- **Message :** Mod 'component_name' sans documentation
 
 - **line :** 10
 
@@ -497397,7 +497463,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'debugport' sans documentation
+- **Message :** Mod 'component_name2' sans documentation
 
 - **line :** 11
 
@@ -497407,7 +497473,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'decompress' sans documentation
+- **Message :** Mod 'debug_support' sans documentation
 
 - **line :** 12
 
@@ -497417,7 +497483,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'device_path' sans documentation
+- **Message :** Mod 'debugport' sans documentation
 
 - **line :** 13
 
@@ -497427,7 +497493,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'device_path_from_text' sans documentation
+- **Message :** Mod 'decompress' sans documentation
 
 - **line :** 14
 
@@ -497437,7 +497503,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'device_path_to_text' sans documentation
+- **Message :** Mod 'device_path' sans documentation
 
 - **line :** 15
 
@@ -497447,7 +497513,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'device_path_utilities' sans documentation
+- **Message :** Mod 'device_path_from_text' sans documentation
 
 - **line :** 16
 
@@ -497457,7 +497523,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'disk_io' sans documentation
+- **Message :** Mod 'device_path_to_text' sans documentation
 
 - **line :** 17
 
@@ -497467,7 +497533,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'disk_io2' sans documentation
+- **Message :** Mod 'device_path_utilities' sans documentation
 
 - **line :** 18
 
@@ -497477,7 +497543,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'driver_binding' sans documentation
+- **Message :** Mod 'disk_io' sans documentation
 
 - **line :** 19
 
@@ -497487,7 +497553,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'driver_diagnostics2' sans documentation
+- **Message :** Mod 'disk_io2' sans documentation
 
 - **line :** 20
 
@@ -497497,7 +497563,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'driver_family_override' sans documentation
+- **Message :** Mod 'driver_binding' sans documentation
 
 - **line :** 21
 
@@ -497507,7 +497573,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'file' sans documentation
+- **Message :** Mod 'driver_diagnostics2' sans documentation
 
 - **line :** 22
 
@@ -497517,7 +497583,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'graphics_output' sans documentation
+- **Message :** Mod 'driver_family_override' sans documentation
 
 - **line :** 23
 
@@ -497527,7 +497593,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'hii_database' sans documentation
+- **Message :** Mod 'driver_supported_efi_version' sans documentation
 
 - **line :** 24
 
@@ -497537,7 +497603,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'hii_font' sans documentation
+- **Message :** Mod 'file' sans documentation
 
 - **line :** 25
 
@@ -497547,7 +497613,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'hii_font_ex' sans documentation
+- **Message :** Mod 'graphics_output' sans documentation
 
 - **line :** 26
 
@@ -497557,7 +497623,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'hii_package_list' sans documentation
+- **Message :** Mod 'hii_database' sans documentation
 
 - **line :** 27
 
@@ -497567,7 +497633,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'hii_string' sans documentation
+- **Message :** Mod 'hii_font' sans documentation
 
 - **line :** 28
 
@@ -497577,7 +497643,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'ip4' sans documentation
+- **Message :** Mod 'hii_font_ex' sans documentation
 
 - **line :** 29
 
@@ -497587,7 +497653,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'ip6' sans documentation
+- **Message :** Mod 'hii_package_list' sans documentation
 
 - **line :** 30
 
@@ -497597,7 +497663,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'load_file' sans documentation
+- **Message :** Mod 'hii_string' sans documentation
 
 - **line :** 31
 
@@ -497607,7 +497673,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'load_file2' sans documentation
+- **Message :** Mod 'ip4' sans documentation
 
 - **line :** 32
 
@@ -497617,7 +497683,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'loaded_image' sans documentation
+- **Message :** Mod 'ip6' sans documentation
 
 - **line :** 33
 
@@ -497627,7 +497693,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'loaded_image_device_path' sans documentation
+- **Message :** Mod 'load_file' sans documentation
 
 - **line :** 34
 
@@ -497637,7 +497703,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'managed_network' sans documentation
+- **Message :** Mod 'load_file2' sans documentation
 
 - **line :** 35
 
@@ -497647,7 +497713,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'memory_attribute' sans documentation
+- **Message :** Mod 'loaded_image' sans documentation
 
 - **line :** 36
 
@@ -497657,7 +497723,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'mp_services' sans documentation
+- **Message :** Mod 'loaded_image_device_path' sans documentation
 
 - **line :** 37
 
@@ -497667,7 +497733,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'pci_io' sans documentation
+- **Message :** Mod 'managed_network' sans documentation
 
 - **line :** 38
 
@@ -497677,7 +497743,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'platform_driver_override' sans documentation
+- **Message :** Mod 'memory_attribute' sans documentation
 
 - **line :** 39
 
@@ -497687,7 +497753,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'rng' sans documentation
+- **Message :** Mod 'mp_services' sans documentation
 
 - **line :** 40
 
@@ -497697,7 +497763,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'service_binding' sans documentation
+- **Message :** Mod 'partition_info' sans documentation
 
 - **line :** 41
 
@@ -497707,7 +497773,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'shell' sans documentation
+- **Message :** Mod 'pci_io' sans documentation
 
 - **line :** 42
 
@@ -497717,7 +497783,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'shell_dynamic_command' sans documentation
+- **Message :** Mod 'platform_driver_override' sans documentation
 
 - **line :** 43
 
@@ -497727,7 +497793,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'shell_parameters' sans documentation
+- **Message :** Mod 'rng' sans documentation
 
 - **line :** 44
 
@@ -497737,7 +497803,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'simple_file_system' sans documentation
+- **Message :** Mod 'service_binding' sans documentation
 
 - **line :** 45
 
@@ -497747,7 +497813,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'simple_network' sans documentation
+- **Message :** Mod 'shell' sans documentation
 
 - **line :** 46
 
@@ -497757,7 +497823,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'simple_text_input' sans documentation
+- **Message :** Mod 'shell_dynamic_command' sans documentation
 
 - **line :** 47
 
@@ -497767,7 +497833,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'simple_text_input_ex' sans documentation
+- **Message :** Mod 'shell_parameters' sans documentation
 
 - **line :** 48
 
@@ -497777,7 +497843,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'simple_text_output' sans documentation
+- **Message :** Mod 'simple_file_system' sans documentation
 
 - **line :** 49
 
@@ -497787,7 +497853,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'tcp4' sans documentation
+- **Message :** Mod 'simple_network' sans documentation
 
 - **line :** 50
 
@@ -497797,7 +497863,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'tcp6' sans documentation
+- **Message :** Mod 'simple_text_input' sans documentation
 
 - **line :** 51
 
@@ -497807,7 +497873,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'timestamp' sans documentation
+- **Message :** Mod 'simple_text_input_ex' sans documentation
 
 - **line :** 52
 
@@ -497817,7 +497883,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'udp4' sans documentation
+- **Message :** Mod 'simple_text_output' sans documentation
 
 - **line :** 53
 
@@ -497827,9 +497893,69 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'udp6' sans documentation
+- **Message :** Mod 'smbios' sans documentation
 
 - **line :** 54
+
+- **suggestion :** Ajoutez /// avant cette mod
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Mod 'tcp4' sans documentation
+
+- **line :** 55
+
+- **suggestion :** Ajoutez /// avant cette mod
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Mod 'tcp6' sans documentation
+
+- **line :** 56
+
+- **suggestion :** Ajoutez /// avant cette mod
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Mod 'timestamp' sans documentation
+
+- **line :** 57
+
+- **suggestion :** Ajoutez /// avant cette mod
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Mod 'udp4' sans documentation
+
+- **line :** 58
+
+- **suggestion :** Ajoutez /// avant cette mod
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Mod 'udp6' sans documentation
+
+- **line :** 59
+
+- **suggestion :** Ajoutez /// avant cette mod
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Mod 'usb_io' sans documentation
+
+- **line :** 60
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -497896,6 +498022,30 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Message :** Struct 'Protocol' sans documentation
 
 - **line :** 30
+
+- **suggestion :** Ajoutez /// avant cette struct
+
+- **module :** rust
+
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/r-efi/src/protocols/component_name.rs
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Struct 'Protocol' sans documentation
+
+- **line :** 34
+
+- **suggestion :** Ajoutez /// avant cette struct
+
+- **module :** rust
+
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/r-efi/src/protocols/component_name2.rs
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Struct 'Protocol' sans documentation
+
+- **line :** 34
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -498230,6 +498380,18 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Message :** Struct 'Protocol' sans documentation
 
 - **line :** 21
+
+- **suggestion :** Ajoutez /// avant cette struct
+
+- **module :** rust
+
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/r-efi/src/protocols/driver_supported_efi_version.rs
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Struct 'Protocol' sans documentation
+
+- **line :** 19
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -498828,6 +498990,38 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **line :** 113
 
 - **suggestion :** Ajoutez /// avant cette struct
+
+- **module :** rust
+
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/r-efi/src/protocols/partition_info.rs
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Struct 'Protocol' sans documentation
+
+- **line :** 28
+
+- **suggestion :** Ajoutez /// avant cette struct
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Mod 'test' sans documentation
+
+- **line :** 37
+
+- **suggestion :** Ajoutez /// avant cette mod
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'layout' sans documentation
+
+- **line :** 44
+
+- **suggestion :** Ajoutez /// avant cette function
 
 - **module :** rust
 
@@ -499505,6 +499699,18 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **module :** rust
 
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/r-efi/src/protocols/usb_io.rs
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Struct 'Protocol' sans documentation
+
+- **line :** 140
+
+- **suggestion :** Ajoutez /// avant cette struct
+
+- **module :** rust
+
 # 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/r-efi/src/system.rs
 
 ## ⚠️ Warning
@@ -499581,7 +499787,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'CapsuleBlockDescriptor' sans documentation
 
-- **line :** 157
+- **line :** 181
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -499591,7 +499797,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'CapsuleHeader' sans documentation
 
-- **line :** 168
+- **line :** 192
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -499601,7 +499807,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'CapsuleResultVariableHeader' sans documentation
 
-- **line :** 194
+- **line :** 218
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -499611,7 +499817,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'CapsuleResultVariableFMP' sans documentation
 
-- **line :** 204
+- **line :** 228
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -499621,7 +499827,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'MemoryDescriptor' sans documentation
 
-- **line :** 375
+- **line :** 399
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -499631,7 +499837,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'OpenProtocolInformationEntry' sans documentation
 
-- **line :** 411
+- **line :** 435
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -499641,7 +499847,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'ConfigurationTable' sans documentation
 
-- **line :** 427
+- **line :** 451
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -499651,7 +499857,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'RtPropertiesTable' sans documentation
 
-- **line :** 460
+- **line :** 484
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -499661,7 +499867,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'PropertiesTable' sans documentation
 
-- **line :** 481
+- **line :** 505
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -499671,7 +499877,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'MemoryAttributesTable' sans documentation
 
-- **line :** 500
+- **line :** 526
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -499681,7 +499887,37 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'ConformanceProfilesTable' sans documentation
 
-- **line :** 530
+- **line :** 556
+
+- **suggestion :** Ajoutez /// avant cette struct
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Struct 'DebugImageInfoTableHeader' sans documentation
+
+- **line :** 575
+
+- **suggestion :** Ajoutez /// avant cette struct
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Struct 'DebugImageInfoNormal' sans documentation
+
+- **line :** 590
+
+- **suggestion :** Ajoutez /// avant cette struct
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Struct 'SystemTablePointer' sans documentation
+
+- **line :** 605
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -499691,7 +499927,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'TableHeader' sans documentation
 
-- **line :** 646
+- **line :** 721
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -499701,7 +499937,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'RuntimeServices' sans documentation
 
-- **line :** 743
+- **line :** 818
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -499711,7 +499947,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'BootServices' sans documentation
 
-- **line :** 1034
+- **line :** 1109
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -499721,7 +499957,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'SystemTable' sans documentation
 
-- **line :** 1113
+- **line :** 1188
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -568499,7 +568735,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'ignore_integer' sans documentation
 
-- **line :** 1217
+- **line :** 1214
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -568509,7 +568745,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'ignore_decimal' sans documentation
 
-- **line :** 1242
+- **line :** 1239
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -568519,7 +568755,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'ignore_exponent' sans documentation
 
-- **line :** 1261
+- **line :** 1258
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -568529,7 +568765,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_raw_value' sans documentation
 
-- **line :** 1285
+- **line :** 1282
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'ignore_raw_value' sans documentation
+
+- **line :** 1295
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -568539,7 +568785,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'FromStr for Number ' sans documentation
 
-- **line :** 1296
+- **line :** 1414
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -568549,7 +568795,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from_str' sans documentation
 
-- **line :** 1299
+- **line :** 1417
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -568559,7 +568805,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_any' sans documentation
 
-- **line :** 1393
+- **line :** 1511
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -568569,7 +568815,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_bool' sans documentation
 
-- **line :** 1469
+- **line :** 1587
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -568579,7 +568825,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_char' sans documentation
 
-- **line :** 1517
+- **line :** 1635
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -568589,7 +568835,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_str' sans documentation
 
-- **line :** 1524
+- **line :** 1642
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -568599,7 +568845,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_string' sans documentation
 
-- **line :** 1553
+- **line :** 1671
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -568609,7 +568855,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_byte_buf' sans documentation
 
-- **line :** 1664
+- **line :** 1782
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -568619,7 +568865,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_option' sans documentation
 
-- **line :** 1673
+- **line :** 1791
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -568629,7 +568875,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_unit' sans documentation
 
-- **line :** 1687
+- **line :** 1805
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -568639,7 +568885,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_unit_struct' sans documentation
 
-- **line :** 1713
+- **line :** 1831
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -568649,7 +568895,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_newtype_struct' sans documentation
 
-- **line :** 1722
+- **line :** 1840
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -568659,7 +568905,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_seq' sans documentation
 
-- **line :** 1737
+- **line :** 1855
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -568669,7 +568915,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_tuple' sans documentation
 
-- **line :** 1769
+- **line :** 1887
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -568679,7 +568925,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_tuple_struct' sans documentation
 
-- **line :** 1776
+- **line :** 1894
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -568689,7 +568935,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_map' sans documentation
 
-- **line :** 1788
+- **line :** 1906
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -568699,7 +568945,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_struct' sans documentation
 
-- **line :** 1820
+- **line :** 1938
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -568709,7 +568955,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_enum' sans documentation
 
-- **line :** 1871
+- **line :** 1989
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -568719,7 +568965,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_identifier' sans documentation
 
-- **line :** 1903
+- **line :** 2021
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -568729,7 +568975,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_ignored_any' sans documentation
 
-- **line :** 1910
+- **line :** 2028
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -568738,96 +568984,6 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 - **Module :** rust
 - **Message :** Struct 'SeqAccess' sans documentation
-
-- **line :** 1919
-
-- **suggestion :** Ajoutez /// avant cette struct
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 1925
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'next_element_seed' sans documentation
-
-- **line :** 1933
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'has_next_element' sans documentation
-
-- **line :** 1937
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Struct 'MapAccess' sans documentation
-
-- **line :** 1972
-
-- **suggestion :** Ajoutez /// avant cette struct
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 1978
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'next_key_seed' sans documentation
-
-- **line :** 1986
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'has_next_key' sans documentation
-
-- **line :** 1990
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'next_value_seed' sans documentation
-
-- **line :** 2027
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Struct 'VariantAccess' sans documentation
 
 - **line :** 2037
 
@@ -568839,7 +568995,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
 
-- **line :** 2042
+- **line :** 2043
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -568847,7 +569003,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'variant_seed' sans documentation
+- **Message :** Function 'next_element_seed' sans documentation
 
 - **line :** 2051
 
@@ -568857,19 +569013,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'unit_variant' sans documentation
+- **Message :** Function 'has_next_element' sans documentation
 
-- **line :** 2074
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'newtype_variant_seed' sans documentation
-
-- **line :** 2078
+- **line :** 2055
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -568877,29 +569023,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'tuple_variant' sans documentation
+- **Message :** Struct 'MapAccess' sans documentation
 
-- **line :** 2085
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'struct_variant' sans documentation
-
-- **line :** 2092
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Struct 'UnitVariantAccess' sans documentation
-
-- **line :** 2100
+- **line :** 2090
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -568909,7 +569035,57 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
 
-- **line :** 2105
+- **line :** 2096
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'next_key_seed' sans documentation
+
+- **line :** 2104
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'has_next_key' sans documentation
+
+- **line :** 2108
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'next_value_seed' sans documentation
+
+- **line :** 2145
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Struct 'VariantAccess' sans documentation
+
+- **line :** 2155
+
+- **suggestion :** Ajoutez /// avant cette struct
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 2160
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -568919,7 +569095,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'variant_seed' sans documentation
 
-- **line :** 2114
+- **line :** 2169
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -568929,7 +569105,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'unit_variant' sans documentation
 
-- **line :** 2126
+- **line :** 2192
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -568939,7 +569115,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'newtype_variant_seed' sans documentation
 
-- **line :** 2130
+- **line :** 2196
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -568949,7 +569125,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'tuple_variant' sans documentation
 
-- **line :** 2140
+- **line :** 2203
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -568959,7 +569135,77 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'struct_variant' sans documentation
 
-- **line :** 2150
+- **line :** 2210
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Struct 'UnitVariantAccess' sans documentation
+
+- **line :** 2218
+
+- **suggestion :** Ajoutez /// avant cette struct
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 2223
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'variant_seed' sans documentation
+
+- **line :** 2232
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'unit_variant' sans documentation
+
+- **line :** 2244
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'newtype_variant_seed' sans documentation
+
+- **line :** 2248
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'tuple_variant' sans documentation
+
+- **line :** 2258
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'struct_variant' sans documentation
+
+- **line :** 2268
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -568969,7 +569215,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_any' sans documentation
 
-- **line :** 2215
+- **line :** 2333
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -568979,7 +569225,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_bool' sans documentation
 
-- **line :** 2243
+- **line :** 2361
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -568989,7 +569235,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_option' sans documentation
 
-- **line :** 2281
+- **line :** 2399
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -568999,7 +569245,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_newtype_struct' sans documentation
 
-- **line :** 2290
+- **line :** 2408
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -569009,7 +569255,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_enum' sans documentation
 
-- **line :** 2306
+- **line :** 2424
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -569019,7 +569265,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_bytes' sans documentation
 
-- **line :** 2319
+- **line :** 2437
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -569029,7 +569275,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_byte_buf' sans documentation
 
-- **line :** 2327
+- **line :** 2445
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -569039,7 +569285,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'peek_end_of_value' sans documentation
 
-- **line :** 2430
+- **line :** 2548
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -569049,7 +569295,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'next' sans documentation
 
-- **line :** 2453
+- **line :** 2571
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -569059,7 +569305,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from_trait' sans documentation
 
-- **line :** 2509
+- **line :** 2627
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -569069,7 +569315,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from_reader' sans documentation
 
-- **line :** 2626
+- **line :** 2744
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -569091,7 +569337,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'io_error_kind' sans documentation
 
-- **line :** 155
+- **line :** 157
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -569101,7 +569347,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'Category' sans documentation
 
-- **line :** 166
+- **line :** 168
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -569111,7 +569357,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'From<Error> for io' sans documentation
 
-- **line :** 189
+- **line :** 191
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -569121,7 +569367,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'ErrorImpl' sans documentation
 
-- **line :** 230
+- **line :** 232
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -569131,7 +569377,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'ErrorCode' sans documentation
 
-- **line :** 236
+- **line :** 238
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -569141,7 +569387,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Error ' sans documentation
 
-- **line :** 313
+- **line :** 323
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -569151,7 +569397,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'syntax' sans documentation
 
-- **line :** 315
+- **line :** 325
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -569161,7 +569407,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'io' sans documentation
 
-- **line :** 326
+- **line :** 336
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -569171,7 +569417,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'fix_position' sans documentation
 
-- **line :** 337
+- **line :** 347
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -569181,7 +569427,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Display for ErrorCode ' sans documentation
 
-- **line :** 349
+- **line :** 359
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -569191,7 +569437,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'fmt' sans documentation
 
-- **line :** 350
+- **line :** 360
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -569201,7 +569447,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'serde' sans documentation
 
-- **line :** 389
+- **line :** 405
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -569211,7 +569457,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'source' sans documentation
 
-- **line :** 391
+- **line :** 407
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -569221,7 +569467,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Display for Error ' sans documentation
 
-- **line :** 399
+- **line :** 415
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -569231,7 +569477,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'fmt' sans documentation
 
-- **line :** 400
+- **line :** 416
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -569240,26 +569486,6 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 - **Module :** rust
 - **Message :** Impl 'Display for ErrorImpl ' sans documentation
-
-- **line :** 405
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-
-- **line :** 406
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Debug for Error ' sans documentation
 
 - **line :** 421
 
@@ -569279,9 +569505,29 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
+- **Message :** Impl 'Debug for Error ' sans documentation
+
+- **line :** 437
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'fmt' sans documentation
+
+- **line :** 438
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
 - **Message :** Impl 'de' sans documentation
 
-- **line :** 433
+- **line :** 449
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -569291,7 +569537,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'custom' sans documentation
 
-- **line :** 435
+- **line :** 451
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -569301,7 +569547,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'invalid_type' sans documentation
 
-- **line :** 440
+- **line :** 456
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -569311,7 +569557,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'invalid_value' sans documentation
 
-- **line :** 449
+- **line :** 465
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -569321,7 +569567,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'ser' sans documentation
 
-- **line :** 458
+- **line :** 474
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -569331,7 +569577,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'custom' sans documentation
 
-- **line :** 460
+- **line :** 476
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -569341,7 +569587,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'JsonUnexpected' sans documentation
 
-- **line :** 465
+- **line :** 481
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -569351,7 +569597,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'fmt' sans documentation
 
-- **line :** 468
+- **line :** 484
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -569361,7 +569607,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'make_error' sans documentation
 
-- **line :** 483
+- **line :** 499
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -569371,7 +569617,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'parse_line_col' sans documentation
 
-- **line :** 494
+- **line :** 510
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -569381,7 +569627,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'starts_with_digit' sans documentation
 
-- **line :** 536
+- **line :** 552
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -572969,9 +573215,29 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
+- **Message :** Function 'from_borrowed' sans documentation
+
+- **line :** 122
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
 - **Message :** Function 'from_owned' sans documentation
 
-- **line :** 126
+- **line :** 137
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from_already_validated_owned' sans documentation
+
+- **line :** 142
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -572981,7 +573247,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'into_owned' sans documentation
 
-- **line :** 130
+- **line :** 146
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -572991,7 +573257,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Clone for Box<RawValue> ' sans documentation
 
-- **line :** 135
+- **line :** 151
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -573001,7 +573267,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'clone' sans documentation
 
-- **line :** 136
+- **line :** 152
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573011,7 +573277,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'ToOwned for RawValue ' sans documentation
 
-- **line :** 141
+- **line :** 157
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -573021,7 +573287,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'to_owned' sans documentation
 
-- **line :** 144
+- **line :** 160
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573031,7 +573297,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Default for Box<RawValue> ' sans documentation
 
-- **line :** 149
+- **line :** 165
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -573041,7 +573307,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'default' sans documentation
 
-- **line :** 150
+- **line :** 166
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573051,7 +573317,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Debug for RawValue ' sans documentation
 
-- **line :** 155
+- **line :** 171
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -573061,7 +573327,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'fmt' sans documentation
 
-- **line :** 156
+- **line :** 172
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573071,7 +573337,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Display for RawValue ' sans documentation
 
-- **line :** 164
+- **line :** 180
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -573081,7 +573347,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'fmt' sans documentation
 
-- **line :** 165
+- **line :** 181
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573091,7 +573357,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'RawValue ' sans documentation
 
-- **line :** 170
+- **line :** 186
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -573101,7 +573367,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'From<Box<RawValue>> for Box<str> ' sans documentation
 
-- **line :** 275
+- **line :** 291
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -573111,7 +573377,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
 
-- **line :** 276
+- **line :** 292
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573121,7 +573387,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'to_raw_value' sans documentation
 
-- **line :** 334
+- **line :** 350
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573131,7 +573397,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Serialize for RawValue ' sans documentation
 
-- **line :** 344
+- **line :** 360
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -573141,7 +573407,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
 
-- **line :** 345
+- **line :** 361
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573151,7 +573417,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize' sans documentation
 
-- **line :** 356
+- **line :** 372
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573161,7 +573427,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'ReferenceVisitor' sans documentation
 
-- **line :** 360
+- **line :** 376
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -573171,7 +573437,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'expecting' sans documentation
 
-- **line :** 365
+- **line :** 381
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573181,7 +573447,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'visit_map' sans documentation
 
-- **line :** 369
+- **line :** 385
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573191,7 +573457,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize' sans documentation
 
-- **line :** 386
+- **line :** 402
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573201,7 +573467,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'BoxedVisitor' sans documentation
 
-- **line :** 390
+- **line :** 406
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -573211,7 +573477,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'expecting' sans documentation
 
-- **line :** 395
+- **line :** 411
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573221,7 +573487,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'visit_map' sans documentation
 
-- **line :** 399
+- **line :** 415
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573231,7 +573497,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'RawKey' sans documentation
 
-- **line :** 415
+- **line :** 431
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -573241,7 +573507,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize' sans documentation
 
-- **line :** 418
+- **line :** 434
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573251,7 +573517,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'FieldVisitor' sans documentation
 
-- **line :** 422
+- **line :** 438
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -573261,7 +573527,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'expecting' sans documentation
 
-- **line :** 427
+- **line :** 443
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573271,7 +573537,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'visit_str' sans documentation
 
-- **line :** 431
+- **line :** 447
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573281,7 +573547,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'ReferenceFromString' sans documentation
 
-- **line :** 448
+- **line :** 464
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -573291,7 +573557,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize' sans documentation
 
-- **line :** 453
+- **line :** 469
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573301,7 +573567,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'expecting' sans documentation
 
-- **line :** 464
+- **line :** 480
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573311,7 +573577,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'visit_borrowed_str' sans documentation
 
-- **line :** 468
+- **line :** 484
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573321,7 +573587,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'BoxedFromString' sans documentation
 
-- **line :** 476
+- **line :** 492
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -573331,7 +573597,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize' sans documentation
 
-- **line :** 481
+- **line :** 497
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573341,7 +573607,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'expecting' sans documentation
 
-- **line :** 492
+- **line :** 508
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573351,7 +573617,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'visit_str' sans documentation
 
-- **line :** 496
+- **line :** 512
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573361,7 +573627,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'visit_string' sans documentation
 
-- **line :** 504
+- **line :** 520
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573371,7 +573637,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'RawKeyDeserializer' sans documentation
 
-- **line :** 512
+- **line :** 528
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -573381,7 +573647,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_any' sans documentation
 
-- **line :** 517
+- **line :** 533
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573391,7 +573657,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'OwnedRawDeserializer' sans documentation
 
-- **line :** 531
+- **line :** 547
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -573401,7 +573667,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'next_key_seed' sans documentation
 
-- **line :** 538
+- **line :** 554
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573411,7 +573677,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'next_value_seed' sans documentation
 
-- **line :** 548
+- **line :** 564
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573421,7 +573687,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'BorrowedRawDeserializer' sans documentation
 
-- **line :** 556
+- **line :** 572
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -573431,7 +573697,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'next_key_seed' sans documentation
 
-- **line :** 563
+- **line :** 579
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573441,7 +573707,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'next_value_seed' sans documentation
 
-- **line :** 573
+- **line :** 589
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573451,7 +573717,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'into_deserializer' sans documentation
 
-- **line :** 584
+- **line :** 600
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573461,7 +573727,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_any' sans documentation
 
-- **line :** 592
+- **line :** 608
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573471,7 +573737,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_bool' sans documentation
 
-- **line :** 599
+- **line :** 615
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573481,7 +573747,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_i8' sans documentation
 
-- **line :** 606
+- **line :** 622
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573491,7 +573757,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_i16' sans documentation
 
-- **line :** 613
+- **line :** 629
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573501,7 +573767,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_i32' sans documentation
 
-- **line :** 620
+- **line :** 636
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573511,7 +573777,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_i64' sans documentation
 
-- **line :** 627
+- **line :** 643
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573521,7 +573787,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_i128' sans documentation
 
-- **line :** 634
+- **line :** 650
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573531,7 +573797,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_u8' sans documentation
 
-- **line :** 641
+- **line :** 657
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573541,7 +573807,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_u16' sans documentation
 
-- **line :** 648
+- **line :** 664
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573551,7 +573817,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_u32' sans documentation
 
-- **line :** 655
+- **line :** 671
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573561,7 +573827,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_u64' sans documentation
 
-- **line :** 662
+- **line :** 678
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573571,7 +573837,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_u128' sans documentation
 
-- **line :** 669
+- **line :** 685
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573581,7 +573847,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_f32' sans documentation
 
-- **line :** 676
+- **line :** 692
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573591,7 +573857,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_f64' sans documentation
 
-- **line :** 683
+- **line :** 699
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573601,7 +573867,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_char' sans documentation
 
-- **line :** 690
+- **line :** 706
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573611,7 +573877,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_str' sans documentation
 
-- **line :** 697
+- **line :** 713
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573621,7 +573887,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_string' sans documentation
 
-- **line :** 704
+- **line :** 720
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573631,7 +573897,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_bytes' sans documentation
 
-- **line :** 711
+- **line :** 727
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573641,7 +573907,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_byte_buf' sans documentation
 
-- **line :** 718
+- **line :** 734
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573651,7 +573917,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_option' sans documentation
 
-- **line :** 725
+- **line :** 741
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573661,7 +573927,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_unit' sans documentation
 
-- **line :** 732
+- **line :** 748
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573671,7 +573937,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_unit_struct' sans documentation
 
-- **line :** 739
+- **line :** 755
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573681,7 +573947,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_newtype_struct' sans documentation
 
-- **line :** 746
+- **line :** 762
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573691,7 +573957,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_seq' sans documentation
 
-- **line :** 757
+- **line :** 773
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573701,7 +573967,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_tuple' sans documentation
 
-- **line :** 764
+- **line :** 780
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573711,7 +573977,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_tuple_struct' sans documentation
 
-- **line :** 771
+- **line :** 787
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573721,7 +573987,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_map' sans documentation
 
-- **line :** 783
+- **line :** 799
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573731,7 +573997,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_struct' sans documentation
 
-- **line :** 790
+- **line :** 806
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573741,7 +574007,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_enum' sans documentation
 
-- **line :** 802
+- **line :** 818
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573751,7 +574017,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_identifier' sans documentation
 
-- **line :** 814
+- **line :** 830
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -573761,7 +574027,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deserialize_ignored_any' sans documentation
 
-- **line :** 821
+- **line :** 837
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -574291,9 +574557,19 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
+- **Message :** Function 'starts_with_ascii_token' sans documentation
+
+- **line :** 714
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
 - **Message :** Function 'next' sans documentation
 
-- **line :** 718
+- **line :** 748
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -574302,66 +574578,6 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 - **Module :** rust
 - **Message :** Function 'peek' sans documentation
-
-- **line :** 723
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'discard' sans documentation
-
-- **line :** 728
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'position' sans documentation
-
-- **line :** 732
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'peek_position' sans documentation
-
-- **line :** 736
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'byte_offset' sans documentation
-
-- **line :** 740
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'parse_str' sans documentation
-
-- **line :** 744
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'parse_str_raw' sans documentation
 
 - **line :** 753
 
@@ -574371,79 +574587,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'ignore_str' sans documentation
-
-- **line :** 760
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'decode_hex_escape' sans documentation
-
-- **line :** 764
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'begin_raw_buffering' sans documentation
-
-- **line :** 769
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'end_raw_buffering' sans documentation
-
-- **line :** 774
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_failed' sans documentation
-
-- **line :** 788
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'next' sans documentation
-
-- **line :** 801
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'peek' sans documentation
-
-- **line :** 805
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
 - **Message :** Function 'discard' sans documentation
 
-- **line :** 809
+- **line :** 758
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -574453,7 +574599,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'position' sans documentation
 
-- **line :** 813
+- **line :** 762
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -574463,7 +574609,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'peek_position' sans documentation
 
-- **line :** 817
+- **line :** 766
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -574473,7 +574619,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'byte_offset' sans documentation
 
-- **line :** 821
+- **line :** 770
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -574483,7 +574629,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'parse_str' sans documentation
 
-- **line :** 825
+- **line :** 774
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -574493,7 +574639,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'parse_str_raw' sans documentation
 
-- **line :** 829
+- **line :** 783
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -574503,7 +574649,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'ignore_str' sans documentation
 
-- **line :** 836
+- **line :** 790
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -574513,7 +574659,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'decode_hex_escape' sans documentation
 
-- **line :** 840
+- **line :** 794
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -574523,7 +574669,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'begin_raw_buffering' sans documentation
 
-- **line :** 845
+- **line :** 799
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -574533,7 +574679,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'end_raw_buffering' sans documentation
 
-- **line :** 850
+- **line :** 804
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -574543,6 +574689,86 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'set_failed' sans documentation
 
+- **line :** 818
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'next' sans documentation
+
+- **line :** 831
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'peek' sans documentation
+
+- **line :** 835
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'discard' sans documentation
+
+- **line :** 839
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'position' sans documentation
+
+- **line :** 843
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'peek_position' sans documentation
+
+- **line :** 847
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'byte_offset' sans documentation
+
+- **line :** 851
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'parse_str' sans documentation
+
+- **line :** 855
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'parse_str_raw' sans documentation
+
 - **line :** 859
 
 - **suggestion :** Ajoutez /// avant cette function
@@ -574551,9 +574777,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'is_escape' sans documentation
+- **Message :** Function 'ignore_str' sans documentation
 
-- **line :** 871
+- **line :** 866
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -574561,7 +574787,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'next_or_eof' sans documentation
+- **Message :** Function 'decode_hex_escape' sans documentation
+
+- **line :** 870
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'begin_raw_buffering' sans documentation
 
 - **line :** 875
 
@@ -574571,9 +574807,49 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
+- **Message :** Function 'end_raw_buffering' sans documentation
+
+- **line :** 880
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_failed' sans documentation
+
+- **line :** 889
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'is_escape' sans documentation
+
+- **line :** 901
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'next_or_eof' sans documentation
+
+- **line :** 905
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
 - **Message :** Function 'peek_or_eof' sans documentation
 
-- **line :** 885
+- **line :** 915
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -574583,7 +574859,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'error' sans documentation
 
-- **line :** 895
+- **line :** 925
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -574593,7 +574869,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'as_str' sans documentation
 
-- **line :** 903
+- **line :** 933
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -574603,7 +574879,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'parse_unicode_escape' sans documentation
 
-- **line :** 951
+- **line :** 981
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -574613,7 +574889,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'push_wtf8_codepoint' sans documentation
 
-- **line :** 1029
+- **line :** 1059
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -574623,7 +574899,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'decode_four_hex_digits' sans documentation
 
-- **line :** 1126
+- **line :** 1156
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -583079,59 +583355,19 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'test_borrow_in_map_key' sans documentation
-
-- **line :** 2580
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Struct 'Outer' sans documentation
+- **Message :** Function 'test_invalid_fake_raw_value' sans documentation
 
 - **line :** 2582
 
-- **suggestion :** Ajoutez /// avant cette struct
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Struct 'MyMapKey' sans documentation
-
-- **line :** 2588
-
-- **suggestion :** Ajoutez /// avant cette struct
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'deserialize' sans documentation
-
-- **line :** 2591
-
 - **suggestion :** Ajoutez /// avant cette function
 
 - **module :** rust
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'test_value_display' sans documentation
+- **Message :** Struct 'Envelope' sans documentation
 
-- **line :** 2606
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Struct 'Fail' sans documentation
-
-- **line :** 2614
+- **line :** 2593
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -583139,17 +583375,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Impl 'fmt' sans documentation
-
-- **line :** 2616
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'write_str' sans documentation
+- **Message :** Function 'test_nested_fake_raw_value' sans documentation
 
 - **line :** 2617
 
@@ -583159,9 +583385,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'test_value_into_deserializer' sans documentation
+- **Message :** Function 'test_borrow_in_map_key' sans documentation
 
-- **line :** 2629
+- **line :** 2631
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -583171,7 +583397,87 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'Outer' sans documentation
 
-- **line :** 2631
+- **line :** 2633
+
+- **suggestion :** Ajoutez /// avant cette struct
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Struct 'MyMapKey' sans documentation
+
+- **line :** 2639
+
+- **suggestion :** Ajoutez /// avant cette struct
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'deserialize' sans documentation
+
+- **line :** 2642
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'test_value_display' sans documentation
+
+- **line :** 2657
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Struct 'Fail' sans documentation
+
+- **line :** 2665
+
+- **suggestion :** Ajoutez /// avant cette struct
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'fmt' sans documentation
+
+- **line :** 2667
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'write_str' sans documentation
+
+- **line :** 2668
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'test_value_into_deserializer' sans documentation
+
+- **line :** 2680
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Struct 'Outer' sans documentation
+
+- **line :** 2682
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -583181,7 +583487,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'Inner' sans documentation
 
-- **line :** 2636
+- **line :** 2687
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -583191,7 +583497,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'hash_positive_and_negative_zero' sans documentation
 
-- **line :** 2654
+- **line :** 2705
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -583201,7 +583507,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_control_character_search' sans documentation
 
-- **line :** 2669
+- **line :** 2720
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -1542321,13 +1542627,13 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:23 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:20 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:48 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:29 titre sans ligne vide avant.
 
 - **module :** titles
 
@@ -1542351,7 +1542657,13 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:77 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:72 titre sans ligne vide avant.
+
+- **module :** titles
+
+## ⚠️ Warning
+- **Module :** titles
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:83 titre sans ligne vide avant.
 
 - **module :** titles
 
@@ -1542363,49 +1542675,49 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:8 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:8 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:14 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:14 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:17 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:20 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:23 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:23 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:29 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:29 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:36 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:35 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:48 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:42 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:54 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:54 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
@@ -1542417,31 +1542729,37 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:66 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:66 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:71 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:72 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:77 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:77 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:81 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:83 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:84 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:87 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+
+- **module :** titles
+
+## ⚠️ Warning
+- **Module :** titles
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:90 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
 
 - **module :** titles
 
@@ -1550275,19 +1550593,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:238 titre sans ligne vide avant.
-
-- **module :** titles
-
-## ⚠️ Warning
-- **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:248 titre sans ligne vide avant.
-
-- **module :** titles
-
-## ⚠️ Warning
-- **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:255 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:41 titre sans ligne vide avant.
 
 - **module :** titles
 
@@ -1550299,103 +1550605,103 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:278 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:281 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:293 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:288 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:310 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:304 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:323 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:311 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:334 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:326 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:385 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:343 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:411 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:356 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:427 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:367 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:438 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:418 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:451 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:444 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:468 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:460 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:479 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:471 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:488 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:484 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:509 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:501 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:538 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:512 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:551 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:521 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:560 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:542 titre sans ligne vide avant.
 
 - **module :** titles
 
@@ -1550407,55 +1550713,73 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:592 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:584 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:599 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:593 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:607 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:604 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:619 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:625 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:637 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:632 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:644 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:640 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:669 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:652 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:676 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:670 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:689 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:677 titre sans ligne vide avant.
+
+- **module :** titles
+
+## ⚠️ Warning
+- **Module :** titles
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:702 titre sans ligne vide avant.
+
+- **module :** titles
+
+## ⚠️ Warning
+- **Module :** titles
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:709 titre sans ligne vide avant.
+
+- **module :** titles
+
+## ⚠️ Warning
+- **Module :** titles
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:722 titre sans ligne vide avant.
 
 - **module :** titles
 
@@ -1550473,175 +1550797,157 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:11 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:12 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:20 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:19 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:23 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:25 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:34 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:41 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:42 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:44 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:49 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:53 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:80 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:56 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:84 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:67 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:91 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:75 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:108 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:82 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:112 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:113 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:124 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:117 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:133 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:124 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:143 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:141 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:165 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:145 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:173 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:106).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:157 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:175 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:166 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:179 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:176 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:188 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:198 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:200 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:206 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:106).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:210 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:208 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:237 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:7).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:212 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:238 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:221 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:247 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:16).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:233 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:248 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:243 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:254 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:23).
-
-- **module :** titles
-
-## ⚠️ Warning
-- **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:255 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
-
-- **module :** titles
-
-## ⚠️ Warning
-- **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:258 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
-
-- **module :** titles
-
-## ⚠️ Warning
-- **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:270 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:38).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:270 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:7).
 
 - **module :** titles
 
@@ -1550653,379 +1550959,379 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:277 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:44).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:280 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:16).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:278 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:281 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:283 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:287 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:23).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:292 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:58).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:288 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:293 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:291 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:296 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:303 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:38).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:300 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:304 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:309 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:74).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:310 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:44).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:310 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:311 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:313 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:316 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:322 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:86).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:325 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:58).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:323 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:326 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:326 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:329 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:333 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:96).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:333 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:334 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:342 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:74).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:343 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:106).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:343 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:346 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:346 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:349 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:355 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:86).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:384 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:146).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:356 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:385 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:359 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:389 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:366 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:96).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:392 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:367 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:395 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:231).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:376 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:106).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:410 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:171).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:379 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:411 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:382 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:414 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:417 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:146).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:417 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:231).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:418 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:426 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:186).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:422 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:427 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:425 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:430 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:428 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:231).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:437 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:196).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:443 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:171).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:438 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:444 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:441 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:447 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:450 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:208).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:450 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:231).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:451 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:459 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:186).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:456 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:460 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:467 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:224).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:463 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:468 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:470 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:196).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:478 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:234).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:471 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:479 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:474 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:487 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:242).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:483 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:208).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:488 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:484 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:492 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:489 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:495 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:500 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:224).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:508 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:262).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:501 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:509 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:263).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:511 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:234).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:517 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:106).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:512 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:537 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:290).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:520 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:242).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:538 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:521 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:542 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:525 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:550 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:302).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:528 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:551 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:541 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:262).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:559 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:310).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:542 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:263).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:560 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:550 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:106).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:570 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:320).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:570 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:290).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:571 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:571 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:574 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:575 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:580 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:583 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:302).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:591 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:340).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:584 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:592 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:592 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:310).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:598 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:346).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:593 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:599 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:603 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:320).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:606 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:353).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:604 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
@@ -1551037,151 +1551343,193 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:611 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:613 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:618 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:364).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:624 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:340).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:619 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:625 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:625 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:631 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:346).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:636 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:381).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:632 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:637 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:639 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:353).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:643 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:387).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:640 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:644 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:644 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:649 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:651 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:364).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:654 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:652 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:657 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:658 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:668 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:411).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:669 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:381).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:669 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:670 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:675 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:417).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:676 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:387).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:676 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:677 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:680 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:682 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:688 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:429).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:687 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:689 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:690 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:13).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:693 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:701 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:411).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:697 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:702 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:717 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:457).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:708 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:417).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:723 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:461).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:709 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:728 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:464).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:713 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:733 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:467).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:721 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:429).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:738 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:470).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:722 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+
+- **module :** titles
+
+## ⚠️ Warning
+- **Module :** titles
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:726 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+
+- **module :** titles
+
+## ⚠️ Warning
+- **Module :** titles
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:730 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+
+- **module :** titles
+
+## ⚠️ Warning
+- **Module :** titles
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:750 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:457).
+
+- **module :** titles
+
+## ⚠️ Warning
+- **Module :** titles
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:756 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:461).
+
+- **module :** titles
+
+## ⚠️ Warning
+- **Module :** titles
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:761 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:464).
+
+- **module :** titles
+
+## ⚠️ Warning
+- **Module :** titles
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:766 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:467).
+
+- **module :** titles
+
+## ⚠️ Warning
+- **Module :** titles
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:771 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:470).
 
 - **module :** titles
 
@@ -1551195,31 +1551543,31 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/README.md:131 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/getrandom/README.md:132 saut de niveau H1 → H3.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/README.md:197 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/getrandom/README.md:198 saut de niveau H1 → H3.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/README.md:229 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/getrandom/README.md:225 saut de niveau H1 → H3.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/README.md:109 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/getrandom/README.md:110 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/README.md:211 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/getrandom/README.md:213 titre sans ligne vide avant.
 
 - **module :** titles
 
@@ -1551231,37 +1551579,37 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/README.md:68 titre dupliqué (déjà présent dans server_rust/vendor/rand/README.md:94).
+- **Message :** server_rust/vendor/getrandom/README.md:69 titre dupliqué (déjà présent dans server_rust/vendor/rand/README.md:94).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/README.md:182 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/README.md:152).
+- **Message :** server_rust/vendor/getrandom/README.md:183 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/README.md:153).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/README.md:238 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:364).
+- **Message :** server_rust/vendor/getrandom/README.md:234 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:364).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/README.md:325 titre dupliqué (déjà présent dans server_rust/vendor/log/CHANGELOG.md:313).
+- **Message :** server_rust/vendor/getrandom/README.md:321 titre dupliqué (déjà présent dans server_rust/vendor/log/CHANGELOG.md:313).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/README.md:336 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/getrandom/README.md:332 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/README.md:345 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/getrandom/README.md:341 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
 
 - **module :** titles
 
