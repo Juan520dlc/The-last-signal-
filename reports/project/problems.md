@@ -1,14 +1,14 @@
 # 📚 Documentation Problems
 
-Generated: 2026-12-09 06:04:46
+Generated: 2026-12-11 03:43:23
 
 ## Summary
 
 |Type|Count|
 |---|---:|
 |❌ Errors|469|
-|⚠️ Warnings|158166|
-|**Total**|**158641**|
+|⚠️ Warnings|158214|
+|**Total**|**158689**|
 
 ---
 
@@ -53291,21 +53291,88 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ---
 
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/cpufeatures/build.rs
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'main' sans documentation
+- **line :** 21
+- **suggestion :** Ajoutez /// avant cette function
+
+---
+
 # 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/cpufeatures/src/aarch64.rs
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'getauxval_hwcap' sans documentation
-- **line :** 36
+- **line :** 57
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'getauxval_hwcap2' sans documentation
+- **line :** 64
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'getauxval' sans documentation
+- **line :** 69
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'is_exynos9810' sans documentation
+- **line :** 76
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'hwcaps' sans documentation
-- **line :** 84
+- **line :** 213
 - **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'sysctlbyname' sans documentation
+- **line :** 512
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'sysctlbyname_with' sans documentation
+- **line :** 530
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'tests' sans documentation
+- **line :** 547
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'sysctl_reads_existing_and_missing_keys' sans documentation
+- **line :** 552
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'sysctl_results' sans documentation
+- **line :** 559
+- **suggestion :** Ajoutez /// avant cette function
 
 ---
 
@@ -53315,77 +53382,77 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Mod 'aarch64' sans documentation
-- **line :** 11
+- **line :** 10
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'loongarch64' sans documentation
-- **line :** 16
+- **line :** 15
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'x86' sans documentation
-- **line :** 20
+- **line :** 18
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'miri' sans documentation
-- **line :** 23
+- **line :** 21
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'InitToken' sans documentation
-- **line :** 45
+- **line :** 43
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'InitToken ' sans documentation
-- **line :** 47
+- **line :** 45
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'get' sans documentation
-- **line :** 60
+- **line :** 58
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'init_get' sans documentation
-- **line :** 72
+- **line :** 70
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'init_inner' sans documentation
-- **line :** 76
+- **line :** 74
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'init' sans documentation
-- **line :** 98
+- **line :** 96
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'get' sans documentation
-- **line :** 104
+- **line :** 102
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -53424,6 +53491,41 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **line :** 14
 - **suggestion :** Ajoutez /// avant cette function
 
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'neon_and_crc' sans documentation
+- **line :** 21
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'capability_masks' sans documentation
+- **line :** 46
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'fp8_query_with_strict_lints' sans documentation
+- **line :** 154
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'apple_extension_keys' sans documentation
+- **line :** 178
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'optional_sve_components' sans documentation
+- **line :** 227
+- **suggestion :** Ajoutez /// avant cette function
+
 ---
 
 # 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/cpufeatures/tests/loongarch64.rs
@@ -53432,14 +53534,14 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Function 'init' sans documentation
-- **line :** 24
+- **line :** 25
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'init_get' sans documentation
-- **line :** 30
+- **line :** 31
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -53458,6 +53560,132 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'init_get' sans documentation
 - **line :** 14
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'sse2_and_popcnt' sans documentation
+- **line :** 20
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'detection' sans documentation
+- **line :** 49
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'vector_registers' sans documentation
+- **line :** 64
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'cpu_info' sans documentation
+- **line :** 78
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'cpuid_bounds' sans documentation
+- **line :** 88
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'extended_cpuid_bounds' sans documentation
+- **line :** 127
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'xsave_cpuid_bounds' sans documentation
+- **line :** 160
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'cmpxchg16b_rejects_intel_ld0' sans documentation
+- **line :** 187
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'bmi_rejects_affected_skylake' sans documentation
+- **line :** 205
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'xgetbv_guard' sans documentation
+- **line :** 227
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'bundle_reads_xcr0_once' sans documentation
+- **line :** 243
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'rtm_respects_forced_abort' sans documentation
+- **line :** 264
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'required_bits_and_state' sans documentation
+- **line :** 274
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'key_locker_and_avx10_cpuid_bounds' sans documentation
+- **line :** 361
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'avx10_requires_the_version_width_and_legacy_features' sans documentation
+- **line :** 389
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'apx_requires_64_bit_mode_and_os_state' sans documentation
+- **line :** 419
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'compiler_optional_features' sans documentation
+- **line :** 435
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'rejects_64_bit_only_features' sans documentation
+- **line :** 477
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -123735,357 +123963,357 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Function 'as_ref' sans documentation
-- **line :** 583
+- **line :** 591
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'as_ref' sans documentation
-- **line :** 593
+- **line :** 601
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'as_ref' sans documentation
-- **line :** 603
+- **line :** 611
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'as_mut' sans documentation
-- **line :** 613
+- **line :** 621
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'as_mut' sans documentation
-- **line :** 623
+- **line :** 631
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'as_mut' sans documentation
-- **line :** 633
+- **line :** 641
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'borrow' sans documentation
-- **line :** 643
+- **line :** 651
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'borrow' sans documentation
-- **line :** 653
+- **line :** 661
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'borrow_mut' sans documentation
-- **line :** 663
+- **line :** 671
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'borrow_mut' sans documentation
-- **line :** 673
+- **line :** 681
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'clone' sans documentation
-- **line :** 684
+- **line :** 692
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'fmt' sans documentation
-- **line :** 702
+- **line :** 710
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'default' sans documentation
-- **line :** 713
+- **line :** 721
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'deref' sans documentation
-- **line :** 725
+- **line :** 733
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'deref_mut' sans documentation
-- **line :** 735
+- **line :** 743
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
-- **line :** 752
+- **line :** 760
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
-- **line :** 762
+- **line :** 770
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
-- **line :** 772
+- **line :** 780
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
-- **line :** 782
+- **line :** 790
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
-- **line :** 792
+- **line :** 800
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
-- **line :** 802
+- **line :** 810
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
-- **line :** 813
+- **line :** 821
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
-- **line :** 825
+- **line :** 833
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
-- **line :** 836
+- **line :** 844
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
-- **line :** 848
+- **line :** 856
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'hash' sans documentation
-- **line :** 859
+- **line :** 867
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'index' sans documentation
-- **line :** 872
+- **line :** 880
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'index_mut' sans documentation
-- **line :** 883
+- **line :** 891
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'eq' sans documentation
-- **line :** 894
+- **line :** 902
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'eq' sans documentation
-- **line :** 905
+- **line :** 913
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'eq' sans documentation
-- **line :** 916
+- **line :** 924
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'partial_cmp' sans documentation
-- **line :** 927
+- **line :** 935
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'cmp' sans documentation
-- **line :** 938
+- **line :** 946
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'try_from' sans documentation
-- **line :** 958
+- **line :** 966
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'try_from' sans documentation
-- **line :** 974
+- **line :** 982
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'try_from' sans documentation
-- **line :** 991
+- **line :** 999
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'try_from' sans documentation
-- **line :** 1004
+- **line :** 1012
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'try_from' sans documentation
-- **line :** 1019
+- **line :** 1027
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'try_from' sans documentation
-- **line :** 1032
+- **line :** 1040
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'try_from' sans documentation
-- **line :** 1047
+- **line :** 1055
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'from_slice' sans documentation
-- **line :** 1064
+- **line :** 1072
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'from_mut_slice' sans documentation
-- **line :** 1075
+- **line :** 1083
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'clone_from_slice' sans documentation
-- **line :** 1086
+- **line :** 1094
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'arbitrary' sans documentation
-- **line :** 1100
+- **line :** 1108
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'ct_assign' sans documentation
-- **line :** 1129
+- **line :** 1137
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'ct_select' sans documentation
-- **line :** 1141
+- **line :** 1149
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'ct_eq' sans documentation
-- **line :** 1153
+- **line :** 1161
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'conditional_select' sans documentation
-- **line :** 1166
+- **line :** 1174
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'conditional_assign' sans documentation
-- **line :** 1172
+- **line :** 1180
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'ct_eq' sans documentation
-- **line :** 1186
+- **line :** 1194
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'zeroize' sans documentation
-- **line :** 1200
+- **line :** 1208
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -124146,6 +124374,13 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'round_trip' sans documentation
 - **line :** 87
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'too_short' sans documentation
+- **line :** 95
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -358619,140 +358854,147 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Function 'fmt' sans documentation
-- **line :** 257
+- **line :** 260
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'clone' sans documentation
-- **line :** 269
+- **line :** 272
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'next' sans documentation
-- **line :** 283
+- **line :** 286
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'size_hint' sans documentation
-- **line :** 293
+- **line :** 296
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'sample' sans documentation
-- **line :** 375
+- **line :** 378
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'test' sans documentation
-- **line :** 384
+- **line :** 387
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_weightedindex_serde' sans documentation
-- **line :** 390
+- **line :** 393
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_accepting_nan' sans documentation
-- **line :** 405
+- **line :** 408
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_weightedindex' sans documentation
-- **line :** 430
+- **line :** 433
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'weighted_index_new_errors' sans documentation
-- **line :** 484
+- **line :** 487
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_update_weights' sans documentation
-- **line :** 509
+- **line :** 512
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'weighted_index_update_errors' sans documentation
-- **line :** 538
+- **line :** 541
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_update_weights_errors' sans documentation
-- **line :** 547
+- **line :** 550
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_weight_at' sans documentation
-- **line :** 583
+- **line :** 586
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_weights' sans documentation
-- **line :** 602
+- **line :** 605
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'value_stability' sans documentation
-- **line :** 631
+- **line :** 634
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_samples' sans documentation
-- **line :** 632
+- **line :** 635
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'weighted_index_distributions_can_be_compared' sans documentation
-- **line :** 668
+- **line :** 671
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'overflow' sans documentation
-- **line :** 673
+- **line :** 676
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'update_weights_overflow' sans documentation
+- **line :** 681
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'overflow_float' sans documentation
-- **line :** 678
+- **line :** 695
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -359832,168 +360074,210 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Function 'sample_efraimidis_spirakis' sans documentation
-- **line :** 352
+- **line :** 353
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'Element' sans documentation
-- **line :** 371
+- **line :** 372
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'partial_cmp' sans documentation
-- **line :** 377
+- **line :** 378
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'cmp' sans documentation
-- **line :** 383
+- **line :** 384
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'eq' sans documentation
-- **line :** 391
+- **line :** 392
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Trait 'UInt' sans documentation
-- **line :** 498
-- **suggestion :** Ajoutez /// avant cette trait
+- **Message :** Struct 'IndexHasher' sans documentation
+- **line :** 503
+- **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Function 'zero' sans documentation
-- **line :** 499
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'one' sans documentation
-- **line :** 501
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'as_usize' sans documentation
-- **line :** 502
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Impl 'UInt for u32 ' sans documentation
-- **line :** 505
+- **Message :** Impl 'core' sans documentation
+- **line :** 506
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Function 'zero' sans documentation
+- **Message :** Function 'finish' sans documentation
 - **line :** 507
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
+- **Message :** Function 'write' sans documentation
+- **line :** 510
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'write_u32' sans documentation
+- **line :** 513
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'write_u64' sans documentation
+- **line :** 516
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Trait 'UInt' sans documentation
+- **line :** 521
+- **suggestion :** Ajoutez /// avant cette trait
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'zero' sans documentation
+- **line :** 522
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
 - **Message :** Function 'one' sans documentation
-- **line :** 512
+- **line :** 524
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'as_usize' sans documentation
-- **line :** 517
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Impl 'UInt for u64 ' sans documentation
-- **line :** 523
-- **suggestion :** Ajoutez /// avant cette impl
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'zero' sans documentation
 - **line :** 525
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Function 'one' sans documentation
+- **Message :** Impl 'UInt for u32 ' sans documentation
+- **line :** 528
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'zero' sans documentation
 - **line :** 530
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Function 'as_usize' sans documentation
+- **Message :** Function 'one' sans documentation
 - **line :** 535
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
+- **Message :** Function 'as_usize' sans documentation
+- **line :** 540
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'UInt for u64 ' sans documentation
+- **line :** 546
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'zero' sans documentation
+- **line :** 548
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'one' sans documentation
+- **line :** 553
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'as_usize' sans documentation
+- **line :** 558
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
 - **Message :** Mod 'test' sans documentation
-- **line :** 574
+- **line :** 598
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_serialization_index_vec' sans documentation
-- **line :** 580
+- **line :** 604
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_sample_boundaries' sans documentation
-- **line :** 588
+- **line :** 612
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_sample_alg' sans documentation
-- **line :** 611
+- **line :** 635
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_sample_weighted' sans documentation
-- **line :** 646
+- **line :** 670
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_sample_weighted_infinities' sans documentation
-- **line :** 671
+- **line :** 698
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'value_stability_sample' sans documentation
-- **line :** 694
+- **line :** 721
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -390004,7 +390288,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Function 'rustc_minor_version' sans documentation
-- **line :** 60
+- **line :** 49
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -390022,42 +390306,42 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Mod 'de' sans documentation
-- **line :** 136
+- **line :** 124
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'ser' sans documentation
-- **line :** 138
+- **line :** 126
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'format' sans documentation
-- **line :** 141
+- **line :** 129
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'private' sans documentation
-- **line :** 154
+- **line :** 142
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod '__private' sans documentation
-- **line :** 158
+- **line :** 146
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'std_error' sans documentation
-- **line :** 169
+- **line :** 157
 - **suggestion :** Ajoutez /// avant cette mod
 
 ---
@@ -391794,28 +392078,28 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Struct 'FromStrVisitor' sans documentation
-- **line :** 3140
+- **line :** 3136
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
-- **line :** 3147
+- **line :** 3143
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'expecting' sans documentation
-- **line :** 3163
+- **line :** 3159
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'visit_str' sans documentation
-- **line :** 3167
+- **line :** 3163
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -393315,14 +393599,14 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Mod 'crate_root' sans documentation
-- **line :** 107
+- **line :** 102
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'macros' sans documentation
-- **line :** 109
+- **line :** 104
 - **suggestion :** Ajoutez /// avant cette mod
 
 ---
@@ -393676,448 +393960,448 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Impl 'Serialize for CStr ' sans documentation
-- **line :** 75
+- **line :** 74
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 77
+- **line :** 76
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Serialize for CString ' sans documentation
-- **line :** 87
+- **line :** 86
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 89
+- **line :** 88
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 104
+- **line :** 103
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 122
+- **line :** 121
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 135
+- **line :** 134
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 151
+- **line :** 150
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 180
+- **line :** 179
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 199
+- **line :** 198
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 251
+- **line :** 250
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 269
+- **line :** 268
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 286
+- **line :** 285
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 304
+- **line :** 303
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 321
+- **line :** 320
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Serialize for ' sans documentation
-- **line :** 339
+- **line :** 338
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 341
+- **line :** 340
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Serialize for ' sans documentation
+- **line :** 350
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'serialize' sans documentation
 - **line :** 351
-- **suggestion :** Ajoutez /// avant cette impl
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'serialize' sans documentation
-- **line :** 352
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 379
+- **line :** 378
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 436
+- **line :** 435
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl '<' sans documentation
-- **line :** 466
+- **line :** 465
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 468
+- **line :** 467
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 540
+- **line :** 539
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 560
+- **line :** 559
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Serialize for num' sans documentation
-- **line :** 573
+- **line :** 572
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 574
+- **line :** 573
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 604
+- **line :** 603
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 616
+- **line :** 615
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 633
+- **line :** 632
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 650
+- **line :** 649
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 670
+- **line :** 669
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Serialize for Duration ' sans documentation
-- **line :** 685
+- **line :** 684
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 686
+- **line :** 685
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Serialize for SystemTime ' sans documentation
-- **line :** 702
+- **line :** 701
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 703
+- **line :** 702
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Serialize for net' sans documentation
-- **line :** 736
+- **line :** 735
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 737
+- **line :** 736
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'format_u8' sans documentation
-- **line :** 769
+- **line :** 768
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_format_u8' sans documentation
-- **line :** 790
+- **line :** 789
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Serialize for net' sans documentation
+- **line :** 805
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'serialize' sans documentation
 - **line :** 806
-- **suggestion :** Ajoutez /// avant cette impl
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'serialize' sans documentation
-- **line :** 807
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Serialize for net' sans documentation
+- **line :** 829
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'serialize' sans documentation
 - **line :** 830
-- **suggestion :** Ajoutez /// avant cette impl
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'serialize' sans documentation
-- **line :** 831
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Serialize for net' sans documentation
+- **line :** 845
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'serialize' sans documentation
 - **line :** 846
-- **suggestion :** Ajoutez /// avant cette impl
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'serialize' sans documentation
-- **line :** 847
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Serialize for net' sans documentation
+- **line :** 869
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'serialize' sans documentation
 - **line :** 870
-- **suggestion :** Ajoutez /// avant cette impl
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'serialize' sans documentation
-- **line :** 871
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Serialize for net' sans documentation
-- **line :** 886
+- **line :** 885
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 887
+- **line :** 886
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Serialize for Path ' sans documentation
-- **line :** 908
+- **line :** 907
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 909
+- **line :** 908
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Serialize for PathBuf ' sans documentation
-- **line :** 922
+- **line :** 921
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 923
+- **line :** 922
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Serialize for OsStr ' sans documentation
-- **line :** 933
+- **line :** 932
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 935
+- **line :** 934
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 944
+- **line :** 943
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Serialize for OsString ' sans documentation
-- **line :** 956
+- **line :** 955
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 957
+- **line :** 956
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 972
+- **line :** 971
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 986
+- **line :** 985
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 999
+- **line :** 998
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Serialize for ' sans documentation
-- **line :** 1015
+- **line :** 1014
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 1016
+- **line :** 1015
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -394381,35 +394665,35 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Mod 'crate_root' sans documentation
-- **line :** 180
+- **line :** 175
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'macros' sans documentation
-- **line :** 185
+- **line :** 180
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'core' sans documentation
-- **line :** 194
+- **line :** 189
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'private' sans documentation
-- **line :** 258
+- **line :** 252
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'integer128' sans documentation
-- **line :** 266
+- **line :** 260
 - **suggestion :** Ajoutez /// avant cette mod
 
 ---
@@ -396289,133 +396573,133 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Function 'deserialize_map' sans documentation
-- **line :** 3249
+- **line :** 3246
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'deserialize_struct' sans documentation
-- **line :** 3260
+- **line :** 3257
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'deserialize_newtype_struct' sans documentation
-- **line :** 3277
+- **line :** 3274
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'deserialize_option' sans documentation
-- **line :** 3284
+- **line :** 3281
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'deserialize_unit' sans documentation
-- **line :** 3294
+- **line :** 3291
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'deserialize_unit_struct' sans documentation
-- **line :** 3301
+- **line :** 3298
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'deserialize_ignored_any' sans documentation
-- **line :** 3312
+- **line :** 3309
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'FlatMapAccess' sans documentation
-- **line :** 3344
+- **line :** 3341
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'next_key_seed' sans documentation
-- **line :** 3358
+- **line :** 3355
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'next_value_seed' sans documentation
-- **line :** 3376
+- **line :** 3373
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'FlatStructAccess' sans documentation
-- **line :** 3388
+- **line :** 3385
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'next_key_seed' sans documentation
-- **line :** 3403
+- **line :** 3400
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'next_value_seed' sans documentation
-- **line :** 3416
+- **line :** 3413
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'flat_map_take_entry' sans documentation
-- **line :** 3430
+- **line :** 3427
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'AdjacentlyTaggedEnumVariantSeed' sans documentation
-- **line :** 3449
+- **line :** 3446
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'AdjacentlyTaggedEnumVariantVisitor' sans documentation
-- **line :** 3455
+- **line :** 3452
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'expecting' sans documentation
-- **line :** 3467
+- **line :** 3464
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'visit_enum' sans documentation
-- **line :** 3471
+- **line :** 3468
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'deserialize' sans documentation
-- **line :** 3488
+- **line :** 3485
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -396426,14 +396710,14 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Mod 'de' sans documentation
-- **line :** 2
+- **line :** 1
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'ser' sans documentation
-- **line :** 4
+- **line :** 2
 - **suggestion :** Ajoutez /// avant cette mod
 
 ---
@@ -397165,343 +397449,343 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Function 'serialize_bool' sans documentation
-- **line :** 1035
+- **line :** 1032
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_i8' sans documentation
-- **line :** 1039
+- **line :** 1036
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_i16' sans documentation
-- **line :** 1043
+- **line :** 1040
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_i32' sans documentation
-- **line :** 1047
+- **line :** 1044
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_i64' sans documentation
-- **line :** 1051
+- **line :** 1048
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_u8' sans documentation
-- **line :** 1055
+- **line :** 1052
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_u16' sans documentation
-- **line :** 1059
+- **line :** 1056
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_u32' sans documentation
-- **line :** 1063
+- **line :** 1060
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_u64' sans documentation
-- **line :** 1067
+- **line :** 1064
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_f32' sans documentation
-- **line :** 1071
+- **line :** 1068
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_f64' sans documentation
-- **line :** 1075
+- **line :** 1072
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_char' sans documentation
-- **line :** 1079
+- **line :** 1076
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_str' sans documentation
-- **line :** 1083
+- **line :** 1080
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_bytes' sans documentation
-- **line :** 1087
+- **line :** 1084
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_none' sans documentation
-- **line :** 1091
+- **line :** 1088
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_some' sans documentation
-- **line :** 1095
+- **line :** 1092
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_unit' sans documentation
-- **line :** 1102
+- **line :** 1099
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_unit_struct' sans documentation
-- **line :** 1106
+- **line :** 1103
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_unit_variant' sans documentation
-- **line :** 1110
+- **line :** 1107
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_newtype_struct' sans documentation
-- **line :** 1119
+- **line :** 1116
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_newtype_variant' sans documentation
-- **line :** 1130
+- **line :** 1127
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_seq' sans documentation
-- **line :** 1143
+- **line :** 1140
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_tuple' sans documentation
-- **line :** 1147
+- **line :** 1144
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_tuple_struct' sans documentation
-- **line :** 1151
+- **line :** 1148
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_tuple_variant' sans documentation
-- **line :** 1159
+- **line :** 1156
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_map' sans documentation
-- **line :** 1170
+- **line :** 1167
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_struct' sans documentation
-- **line :** 1174
+- **line :** 1171
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_struct_variant' sans documentation
-- **line :** 1182
+- **line :** 1179
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'FlatMapSerializeMap' sans documentation
-- **line :** 1198
+- **line :** 1195
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_key' sans documentation
-- **line :** 1209
+- **line :** 1206
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_value' sans documentation
-- **line :** 1216
+- **line :** 1213
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_entry' sans documentation
-- **line :** 1223
+- **line :** 1220
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'end' sans documentation
-- **line :** 1231
+- **line :** 1228
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'FlatMapSerializeStruct' sans documentation
-- **line :** 1237
+- **line :** 1234
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_field' sans documentation
-- **line :** 1248
+- **line :** 1245
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'end' sans documentation
-- **line :** 1255
+- **line :** 1252
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'FlatMapSerializeTupleVariantAsMapValue' sans documentation
-- **line :** 1263
+- **line :** 1260
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
-- **line :** 1273
+- **line :** 1270
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_field' sans documentation
-- **line :** 1290
+- **line :** 1287
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'end' sans documentation
-- **line :** 1299
+- **line :** 1296
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'FlatMapSerializeStructVariantAsMapValue' sans documentation
-- **line :** 1308
+- **line :** 1305
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
-- **line :** 1319
+- **line :** 1316
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_field' sans documentation
-- **line :** 1337
+- **line :** 1334
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'end' sans documentation
-- **line :** 1346
+- **line :** 1343
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'AdjacentlyTaggedEnumVariant' sans documentation
-- **line :** 1354
+- **line :** 1351
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Serialize for AdjacentlyTaggedEnumVariant ' sans documentation
-- **line :** 1361
+- **line :** 1358
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 1362
+- **line :** 1359
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'CannotSerializeVariant' sans documentation
-- **line :** 1372
+- **line :** 1369
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'fmt' sans documentation
-- **line :** 1379
+- **line :** 1376
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -397526,7 +397810,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Function 'rustc_minor_version' sans documentation
-- **line :** 104
+- **line :** 63
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -397544,42 +397828,42 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Mod 'de' sans documentation
-- **line :** 136
+- **line :** 124
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'ser' sans documentation
-- **line :** 138
+- **line :** 126
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'format' sans documentation
-- **line :** 141
+- **line :** 129
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'private' sans documentation
-- **line :** 154
+- **line :** 142
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod '__private' sans documentation
-- **line :** 158
+- **line :** 146
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'std_error' sans documentation
-- **line :** 169
+- **line :** 157
 - **suggestion :** Ajoutez /// avant cette mod
 
 ---
@@ -399316,28 +399600,28 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Struct 'FromStrVisitor' sans documentation
-- **line :** 3140
+- **line :** 3136
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
-- **line :** 3147
+- **line :** 3143
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'expecting' sans documentation
-- **line :** 3163
+- **line :** 3159
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'visit_str' sans documentation
-- **line :** 3167
+- **line :** 3163
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -400837,14 +401121,14 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Mod 'crate_root' sans documentation
-- **line :** 107
+- **line :** 102
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'macros' sans documentation
-- **line :** 109
+- **line :** 104
 - **suggestion :** Ajoutez /// avant cette mod
 
 ---
@@ -401198,448 +401482,448 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Impl 'Serialize for CStr ' sans documentation
-- **line :** 75
+- **line :** 74
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 77
+- **line :** 76
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Serialize for CString ' sans documentation
-- **line :** 87
+- **line :** 86
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 89
+- **line :** 88
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 104
+- **line :** 103
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 122
+- **line :** 121
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 135
+- **line :** 134
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 151
+- **line :** 150
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 180
+- **line :** 179
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 199
+- **line :** 198
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 251
+- **line :** 250
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 269
+- **line :** 268
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 286
+- **line :** 285
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 304
+- **line :** 303
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 321
+- **line :** 320
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Serialize for ' sans documentation
-- **line :** 339
+- **line :** 338
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 341
+- **line :** 340
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Serialize for ' sans documentation
+- **line :** 350
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'serialize' sans documentation
 - **line :** 351
-- **suggestion :** Ajoutez /// avant cette impl
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'serialize' sans documentation
-- **line :** 352
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 379
+- **line :** 378
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 436
+- **line :** 435
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl '<' sans documentation
-- **line :** 466
+- **line :** 465
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 468
+- **line :** 467
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 540
+- **line :** 539
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 560
+- **line :** 559
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Serialize for num' sans documentation
-- **line :** 573
+- **line :** 572
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 574
+- **line :** 573
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 604
+- **line :** 603
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 616
+- **line :** 615
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 633
+- **line :** 632
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 650
+- **line :** 649
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 670
+- **line :** 669
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Serialize for Duration ' sans documentation
-- **line :** 685
+- **line :** 684
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 686
+- **line :** 685
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Serialize for SystemTime ' sans documentation
-- **line :** 702
+- **line :** 701
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 703
+- **line :** 702
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Serialize for net' sans documentation
-- **line :** 736
+- **line :** 735
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 737
+- **line :** 736
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'format_u8' sans documentation
-- **line :** 769
+- **line :** 768
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_format_u8' sans documentation
-- **line :** 790
+- **line :** 789
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Serialize for net' sans documentation
+- **line :** 805
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'serialize' sans documentation
 - **line :** 806
-- **suggestion :** Ajoutez /// avant cette impl
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'serialize' sans documentation
-- **line :** 807
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Serialize for net' sans documentation
+- **line :** 829
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'serialize' sans documentation
 - **line :** 830
-- **suggestion :** Ajoutez /// avant cette impl
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'serialize' sans documentation
-- **line :** 831
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Serialize for net' sans documentation
+- **line :** 845
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'serialize' sans documentation
 - **line :** 846
-- **suggestion :** Ajoutez /// avant cette impl
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'serialize' sans documentation
-- **line :** 847
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Serialize for net' sans documentation
+- **line :** 869
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'serialize' sans documentation
 - **line :** 870
-- **suggestion :** Ajoutez /// avant cette impl
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'serialize' sans documentation
-- **line :** 871
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Serialize for net' sans documentation
-- **line :** 886
+- **line :** 885
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 887
+- **line :** 886
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Serialize for Path ' sans documentation
-- **line :** 908
+- **line :** 907
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 909
+- **line :** 908
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Serialize for PathBuf ' sans documentation
-- **line :** 922
+- **line :** 921
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 923
+- **line :** 922
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Serialize for OsStr ' sans documentation
-- **line :** 933
+- **line :** 932
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 935
+- **line :** 934
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 944
+- **line :** 943
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Serialize for OsString ' sans documentation
-- **line :** 956
+- **line :** 955
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 957
+- **line :** 956
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 972
+- **line :** 971
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 986
+- **line :** 985
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 999
+- **line :** 998
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Serialize for ' sans documentation
-- **line :** 1015
+- **line :** 1014
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 1016
+- **line :** 1015
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -402103,308 +402387,308 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Function 'deserialize' sans documentation
-- **line :** 66
+- **line :** 65
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'precondition' sans documentation
-- **line :** 84
+- **line :** 83
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'precondition_sized' sans documentation
-- **line :** 89
+- **line :** 88
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'precondition_no_de_lifetime' sans documentation
-- **line :** 102
+- **line :** 101
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'Parameters' sans documentation
-- **line :** 116
+- **line :** 115
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Parameters ' sans documentation
-- **line :** 144
+- **line :** 143
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
-- **line :** 145
+- **line :** 144
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'build_generics' sans documentation
-- **line :** 192
+- **line :** 191
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'needs_deserialize_bound' sans documentation
-- **line :** 236
+- **line :** 235
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'requires_default' sans documentation
-- **line :** 249
+- **line :** 248
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'BorrowedLifetimes' sans documentation
-- **line :** 257
+- **line :** 256
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'BorrowedLifetimes ' sans documentation
-- **line :** 262
+- **line :** 261
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'de_lifetime' sans documentation
-- **line :** 263
+- **line :** 262
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'de_lifetime_param' sans documentation
-- **line :** 270
+- **line :** 269
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'borrowed_lifetimes' sans documentation
-- **line :** 292
+- **line :** 291
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'deserialize_body' sans documentation
-- **line :** 306
+- **line :** 305
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'deserialize_in_place_body' sans documentation
-- **line :** 333
+- **line :** 332
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'deserialize_in_place' sans documentation
-- **line :** 366
+- **line :** 365
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'deserialize_in_place_body' sans documentation
-- **line :** 378
+- **line :** 377
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'TupleForm' sans documentation
-- **line :** 443
+- **line :** 442
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'deserialize_seq' sans documentation
-- **line :** 451
+- **line :** 450
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'deserialize_seq_in_place' sans documentation
-- **line :** 555
+- **line :** 554
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'StructForm' sans documentation
-- **line :** 643
+- **line :** 642
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'FieldWithAliases' sans documentation
-- **line :** 653
+- **line :** 652
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'field_i' sans documentation
-- **line :** 658
+- **line :** 657
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct '__DeserializeWith' sans documentation
-- **line :** 684
+- **line :** 683
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'deserialize' sans documentation
-- **line :** 692
+- **line :** 691
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'wrap_deserialize_field_with' sans documentation
-- **line :** 710
+- **line :** 709
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'unwrap_to_variant_closure' sans documentation
-- **line :** 719
+- **line :** 718
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'expr_is_missing' sans documentation
-- **line :** 766
+- **line :** 765
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'expr_is_missing_seq' sans documentation
-- **line :** 808
+- **line :** 807
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'effective_style' sans documentation
-- **line :** 841
+- **line :** 840
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'DeImplGenerics' sans documentation
-- **line :** 856
+- **line :** 855
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'InPlaceImplGenerics' sans documentation
-- **line :** 858
+- **line :** 857
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 861
+- **line :** 860
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 876
+- **line :** 875
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'in_place' sans documentation
-- **line :** 911
+- **line :** 910
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'DeTypeGenerics' sans documentation
-- **line :** 916
+- **line :** 915
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'InPlaceTypeGenerics' sans documentation
-- **line :** 918
+- **line :** 917
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'de_type_generics_to_tokens' sans documentation
-- **line :** 920
+- **line :** 919
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 943
+- **line :** 942
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 950
+- **line :** 949
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'in_place' sans documentation
-- **line :** 963
+- **line :** 962
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'place_lifetime' sans documentation
-- **line :** 969
+- **line :** 968
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -404590,343 +404874,343 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 50
+- **line :** 49
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'precondition' sans documentation
-- **line :** 66
+- **line :** 65
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'Parameters' sans documentation
-- **line :** 78
+- **line :** 77
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Parameters ' sans documentation
-- **line :** 102
+- **line :** 101
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
-- **line :** 103
+- **line :** 102
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'build_generics' sans documentation
-- **line :** 135
+- **line :** 134
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'needs_serialize_bound' sans documentation
-- **line :** 160
+- **line :** 159
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_body' sans documentation
-- **line :** 171
+- **line :** 170
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_transparent' sans documentation
-- **line :** 191
+- **line :** 190
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_into' sans documentation
-- **line :** 214
+- **line :** 213
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_unit_struct' sans documentation
-- **line :** 223
+- **line :** 222
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_newtype_struct' sans documentation
-- **line :** 231
+- **line :** 230
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_tuple_struct' sans documentation
-- **line :** 257
+- **line :** 256
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_struct' sans documentation
-- **line :** 296
+- **line :** 295
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_struct_tag_field' sans documentation
-- **line :** 315
+- **line :** 314
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_struct_as_struct' sans documentation
-- **line :** 328
+- **line :** 327
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_struct_as_map' sans documentation
-- **line :** 369
+- **line :** 368
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_enum' sans documentation
-- **line :** 395
+- **line :** 394
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_variant' sans documentation
-- **line :** 421
+- **line :** 420
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_externally_tagged_variant' sans documentation
-- **line :** 502
+- **line :** 501
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_internally_tagged_variant' sans documentation
-- **line :** 575
+- **line :** 574
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_adjacently_tagged_variant' sans documentation
-- **line :** 641
+- **line :** 640
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct '__AdjacentlyTagged' sans documentation
-- **line :** 734
+- **line :** 733
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 741
+- **line :** 740
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_untagged_variant' sans documentation
-- **line :** 765
+- **line :** 764
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'TupleVariant' sans documentation
-- **line :** 804
+- **line :** 803
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_tuple_variant' sans documentation
-- **line :** 813
+- **line :** 812
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'StructVariant' sans documentation
-- **line :** 872
+- **line :** 871
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_struct_variant' sans documentation
-- **line :** 884
+- **line :** 883
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_struct_variant_with_flatten' sans documentation
-- **line :** 968
+- **line :** 967
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct '__EnumFlatten' sans documentation
-- **line :** 999
+- **line :** 998
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 1006
+- **line :** 1005
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_tuple_struct_visitor' sans documentation
-- **line :** 1056
+- **line :** 1055
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_struct_visitor' sans documentation
-- **line :** 1105
+- **line :** 1104
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'wrap_serialize_field_with' sans documentation
-- **line :** 1173
+- **line :** 1172
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'wrap_serialize_variant_with' sans documentation
-- **line :** 1182
+- **line :** 1181
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'wrap_serialize_with' sans documentation
-- **line :** 1207
+- **line :** 1206
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct '__SerializeWith' sans documentation
-- **line :** 1243
+- **line :** 1242
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize' sans documentation
-- **line :** 1250
+- **line :** 1249
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'mut_if' sans documentation
-- **line :** 1271
+- **line :** 1270
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'get_member' sans documentation
-- **line :** 1279
+- **line :** 1278
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'effective_style' sans documentation
-- **line :** 1308
+- **line :** 1307
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'StructTrait' sans documentation
-- **line :** 1315
+- **line :** 1314
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'StructTrait ' sans documentation
-- **line :** 1321
+- **line :** 1320
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_field' sans documentation
-- **line :** 1322
+- **line :** 1321
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'skip_field' sans documentation
-- **line :** 1336
+- **line :** 1335
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'TupleTrait' sans documentation
-- **line :** 1349
+- **line :** 1348
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'TupleTrait ' sans documentation
-- **line :** 1355
+- **line :** 1354
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'serialize_element' sans documentation
-- **line :** 1356
+- **line :** 1355
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -1098115,7 +1098399,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/adler2/README.md:15 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:145).
+- **Message :** server_rust/vendor/adler2/README.md:15 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:158).
 
 ## ⚠️ Warning
 
@@ -1099067,7 +1099351,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bitflags/CHANGELOG.md:35 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:470).
+- **Message :** server_rust/vendor/bitflags/CHANGELOG.md:35 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:483).
 
 ## ⚠️ Warning
 
@@ -1103449,77 +1103733,72 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:21 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:32 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:33 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:44 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:39 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:56 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:45 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:62 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:51 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:68 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:58 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:74 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:64 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:81 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:70 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:87 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:76 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:93 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:82 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:99 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:88 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:105 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:94 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:111 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:100 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:117 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:108 titre sans ligne vide avant.
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:121 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:123 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
@@ -1103529,12 +1103808,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:141 titre sans ligne vide avant.
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:148 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:144 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
@@ -1103544,7 +1103818,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:165 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:164 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
@@ -1103559,7 +1103833,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:186 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:188 titre sans ligne vide avant.
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:194 titre sans ligne vide avant.
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:200 titre sans ligne vide avant.
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:209 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
@@ -1103569,112 +1103858,102 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:9 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:9 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:12 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:16 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:21 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:32 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:25 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:35 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:33 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:44 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:39 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:48 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:45 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:56 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:51 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:62 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:58 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:68 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:64 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:74 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:70 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:81 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:76 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:87 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:82 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:93 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:88 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:99 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:94 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:105 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:100 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:111 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:108 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:117 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:121 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:123 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:131 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:131 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:134 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:168).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:141 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:148 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:168).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:144 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
 
 ## ⚠️ Warning
 
@@ -1103684,12 +1103963,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:157 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:157 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:168).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:165 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:164 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
 
 ## ⚠️ Warning
 
@@ -1103704,12 +1103983,32 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:180 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:180 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:186 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:188 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:194 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:168).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:200 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:203 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:209 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ---
 
@@ -1103728,12 +1104027,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/README.md:138 titre dupliqué (déjà présent dans server_rust/vendor/chrono/README.md:85).
+- **Message :** server_rust/vendor/cpufeatures/README.md:255 titre dupliqué (déjà présent dans server_rust/vendor/chrono/README.md:85).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/README.md:147 titre dupliqué (déjà présent dans server_rust/vendor/flate2/README.md:136).
+- **Message :** server_rust/vendor/cpufeatures/README.md:264 titre dupliqué (déjà présent dans server_rust/vendor/flate2/README.md:136).
 
 ---
 
@@ -1104751,7 +1105050,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/event-listener/README.md:73 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:145).
+- **Message :** server_rust/vendor/event-listener/README.md:73 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:158).
 
 ## ⚠️ Warning
 
@@ -1105019,7 +1105318,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/flexi_logger/CHANGELOG.md:896 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:387).
+- **Message :** server_rust/vendor/flexi_logger/CHANGELOG.md:896 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:400).
 
 ---
 
@@ -1105841,7 +1106140,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/flume/CHANGELOG.md:98 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/flume/CHANGELOG.md:98 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:17).
 
 ## ⚠️ Warning
 
@@ -1107999,7 +1108298,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/README.md:26 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:145).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/README.md:26 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:158).
 
 ## ⚠️ Warning
 
@@ -1108832,7 +1109131,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/README.md:27 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:145).
+- **Message :** server_rust/vendor/hashbrown/README.md:27 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:158).
 
 ## ⚠️ Warning
 
@@ -1108932,7 +1109231,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hex/README.md:47 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:145).
+- **Message :** server_rust/vendor/hex/README.md:47 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:158).
 
 ## ⚠️ Warning
 
@@ -1109347,22 +1109646,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:15 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:19 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:21 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:25 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:27 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:31 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:33 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:37 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
@@ -1109372,7 +1109671,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:51 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:53 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
@@ -1109382,7 +1109681,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:67 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:71 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
@@ -1109392,7 +1109691,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:85 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:87 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
@@ -1109402,32 +1109701,32 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:101 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:105 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:113 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:111 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:119 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:123 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:125 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:129 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:140 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:135 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:146 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:150 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
@@ -1109437,17 +1109736,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:162 titre sans ligne vide avant.
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:168 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:166 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
 - **Module :** titles
 - **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:172 titre sans ligne vide avant.
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:178 titre sans ligne vide avant.
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:182 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
@@ -1109462,27 +1109766,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:15 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:12 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:21 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:19 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:27 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:25 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:33 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:31 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:36 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:168).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:37 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
@@ -1109492,7 +1109796,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:51 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:46 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:168).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:53 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
@@ -1109502,7 +1109811,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:67 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:71 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
@@ -1109512,12 +1109821,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:85 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:88 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:87 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
@@ -1109527,62 +1109831,62 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:101 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:98 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:104 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:105 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:113 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:111 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:119 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:114 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:125 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:123 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:130 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:168).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:129 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:140 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:135 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:146 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:140 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:168).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:149 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:168).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:150 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:156 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:156 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:162 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:159 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:168).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:168 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:166 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
@@ -1109592,12 +1109896,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:195 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:178 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:200 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:168).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:182 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:205 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:210 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:168).
 
 ---
 
@@ -1109975,7 +1110289,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:18 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:18 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:17).
 
 ## ⚠️ Warning
 
@@ -1112026,7 +1112340,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:161 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/mio/CHANGELOG.md:161 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:17).
 
 ## ⚠️ Warning
 
@@ -1112136,7 +1112450,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:358 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/mio/CHANGELOG.md:358 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:17).
 
 ## ⚠️ Warning
 
@@ -1112335,12 +1112649,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/README.md:108 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:145).
+- **Message :** server_rust/vendor/mio/README.md:108 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:158).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/README.md:124 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:563).
+- **Message :** server_rust/vendor/mio/README.md:124 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:576).
 
 ## ⚠️ Warning
 
@@ -1112417,7 +1112731,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/num-traits/README.md:19 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:145).
+- **Message :** server_rust/vendor/num-traits/README.md:19 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:158).
 
 ## ⚠️ Warning
 
@@ -1114011,7 +1114325,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/parking_lot/README.md:25 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:145).
+- **Message :** server_rust/vendor/parking_lot/README.md:25 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:158).
 
 ## ⚠️ Warning
 
@@ -1114658,22 +1114972,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:362 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:375 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:892 titre sans ligne vide avant.
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:948 titre sans ligne vide avant.
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:954 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:905 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
@@ -1114688,12 +1114992,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:971 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:974 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:983 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:980 titre sans ligne vide avant.
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:984 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
@@ -1114703,22 +1115012,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1001 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1009 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1006 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1014 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1017 titre sans ligne vide avant.
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1022 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1019 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
@@ -1114728,12 +1115032,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1039 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1035 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1047 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1043 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
@@ -1114743,12 +1115047,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1057 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1060 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1062 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1065 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
@@ -1114758,7 +1115062,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1078 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1075 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
@@ -1114768,22 +1115072,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1088 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1091 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1094 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1096 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1099 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1101 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1104 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1107 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
@@ -1114793,27 +1115097,37 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1121 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1117 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1129 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1125 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1148 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1134 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1182 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1142 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1191 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1161 titre sans ligne vide avant.
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1195 titre sans ligne vide avant.
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1204 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
@@ -1114823,132 +1115137,127 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:20 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:26 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:35 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:33 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:38 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:38 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:17).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:49 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:48 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:58 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:51 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:17).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:103 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:119).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:62 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:17).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:106 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:72).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:71 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:17).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:115 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:116 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:119).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:118 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:119 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:85).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:121 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:72).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:128 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:136 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:111).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:131 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:17).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:225 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:19).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:134 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:85).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:231 titre dupliqué (déjà présent dans server_rust/vendor/chrono/README.md:37).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:149 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:124).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:309 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:238 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:19).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:321 titre dupliqué (déjà présent dans server_rust/vendor/chrono/README.md:37).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:244 titre dupliqué (déjà présent dans server_rust/vendor/chrono/README.md:37).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:336 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:72).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:322 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:343 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:19).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:334 titre dupliqué (déjà présent dans server_rust/vendor/chrono/README.md:37).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:350 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:349 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:85).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:355 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:356 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:19).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:360 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:19).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:363 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:364 titre dupliqué (déjà présent dans server_rust/vendor/libc/README.md:55).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:368 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:372 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:317).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:373 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:19).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:405 titre dupliqué (déjà présent dans server_rust/vendor/chrono/README.md:37).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:377 titre dupliqué (déjà présent dans server_rust/vendor/libc/README.md:55).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:449 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:385 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:330).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:454 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:25).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:457 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:72).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:418 titre dupliqué (déjà présent dans server_rust/vendor/chrono/README.md:37).
 
 ## ⚠️ Warning
 
@@ -1114958,167 +1115267,172 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:465 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:72).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:467 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:17).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:473 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:470 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:85).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:478 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:72).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:475 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:484 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:478 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:85).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:512 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:394).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:486 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:521 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:381).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:491 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:85).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:572 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:497 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:578 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:525 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:407).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:584 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:72).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:534 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:394).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:589 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:585 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:610 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:563).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:591 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:616 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:317).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:597 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:85).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:638 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:595).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:602 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:643 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:381).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:623 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:576).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:652 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:19).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:629 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:330).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:722 titre dupliqué (déjà présent dans server_rust/vendor/chrono/README.md:37).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:651 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:608).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:727 titre dupliqué (déjà présent dans server_rust/vendor/libc/README.md:55).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:656 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:394).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:732 titre dupliqué (déjà présent dans server_rust/vendor/libc/README.md:55).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:665 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:19).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:737 titre dupliqué (déjà présent dans server_rust/vendor/libc/README.md:55).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:735 titre dupliqué (déjà présent dans server_rust/vendor/chrono/README.md:37).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:742 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:631).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:740 titre dupliqué (déjà présent dans server_rust/vendor/libc/README.md:55).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:814 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:746).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:745 titre dupliqué (déjà présent dans server_rust/vendor/libc/README.md:55).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:826 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:394).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:750 titre dupliqué (déjà présent dans server_rust/vendor/libc/README.md:55).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:894 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:563).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:755 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:644).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:899 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:827 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:759).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:906 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:839 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:407).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:911 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:907 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:576).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:916 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:912 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:923 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:919 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:928 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:924 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:934 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:929 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:937 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:119).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:936 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:948 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:941 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:954 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:947 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:950 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:119).
 
 ## ⚠️ Warning
 
@@ -1115133,87 +1115447,82 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:971 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:974 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:976 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:980 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:983 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:984 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:987 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:989 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:991 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:996 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:996 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1000 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1001 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1004 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1006 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1009 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1012 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1014 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1017 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1019 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1022 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1025 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1025 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1030 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1030 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1035 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1033 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1038 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1039 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1043 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1042 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1047 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1046 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
 
 ## ⚠️ Warning
 
@@ -1115223,17 +1115532,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1057 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1055 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1062 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1060 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1065 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1065 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
 
 ## ⚠️ Warning
 
@@ -1115243,102 +1115552,117 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1075 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+
+## ⚠️ Warning
+
+- **Module :** titles
 - **Message :** server_rust/vendor/rand/CHANGELOG.md:1078 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1083 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1083 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1088 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1091 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1094 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1096 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1099 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1101 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1104 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1107 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1107 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:168).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1112 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1112 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1117 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1121 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1120 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:168).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1124 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1125 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1129 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1134 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1135 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1137 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1139 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1142 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1143 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:168).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1148 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1148 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1152 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1153 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1156 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:168).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1163 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:168).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1161 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1182 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1166 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1186 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1176 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:168).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1191 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1195 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:25).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1199 titre dupliqué (déjà présent dans server_rust/vendor/flate2/CHANGELOG.md:12).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1204 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ---
 
@@ -1115506,7 +1115830,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand_core/CHANGELOG.md:119 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:134).
+- **Message :** server_rust/vendor/rand_core/CHANGELOG.md:119 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:147).
 
 ## ⚠️ Warning
 
@@ -1115797,7 +1116121,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/serde/README.md:101 saut de niveau H2 → H4.
+- **Message :** server_rust/vendor/serde/README.md:99 saut de niveau H2 → H4.
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/serde/README.md:35 titre sans ligne vide avant.
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/serde/README.md:36 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
@@ -1115807,22 +1116141,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/serde/README.md:38 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/serde/README.md:41 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/serde/README.md:39 titre sans ligne vide avant.
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/serde/README.md:43 titre sans ligne vide avant.
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/serde/README.md:1 titre très long (131 caractères).
+- **Message :** server_rust/vendor/serde/README.md:1 titre très long (91 caractères).
 
 ## ⚠️ Warning
 
@@ -1115832,7 +1116156,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/serde/README.md:25 titre dupliqué (déjà présent dans server_rust/vendor/serde_derive/crates-io.md:16).
+- **Message :** server_rust/vendor/serde/README.md:23 titre dupliqué (déjà présent dans server_rust/vendor/serde_derive/crates-io.md:16).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/serde/README.md:34 titre dupliqué (déjà présent dans server_rust/vendor/serde_derive/README.md:34).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/serde/README.md:35 titre dupliqué (déjà présent dans server_rust/vendor/serde_derive/README.md:35).
 
 ## ⚠️ Warning
 
@@ -1115847,37 +1116181,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/serde/README.md:38 titre dupliqué (déjà présent dans server_rust/vendor/serde_derive/README.md:38).
+- **Message :** server_rust/vendor/serde/README.md:40 titre dupliqué (déjà présent dans server_rust/vendor/serde_derive/README.md:40).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/serde/README.md:39 titre dupliqué (déjà présent dans server_rust/vendor/serde_derive/README.md:39).
+- **Message :** server_rust/vendor/serde/README.md:41 titre dupliqué (déjà présent dans server_rust/vendor/serde_derive/README.md:41).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/serde/README.md:42 titre dupliqué (déjà présent dans server_rust/vendor/serde_derive/README.md:42).
+- **Message :** server_rust/vendor/serde/README.md:51 titre dupliqué (déjà présent dans server_rust/vendor/serde_derive/crates-io.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/serde/README.md:43 titre dupliqué (déjà présent dans server_rust/vendor/serde_derive/README.md:43).
+- **Message :** server_rust/vendor/serde/README.md:74 titre dupliqué (déjà présent dans server_rust/vendor/serde_json/README.md:325).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/serde/README.md:53 titre dupliqué (déjà présent dans server_rust/vendor/serde_derive/crates-io.md:21).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/serde/README.md:76 titre dupliqué (déjà présent dans server_rust/vendor/serde_json/README.md:325).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/serde/README.md:101 titre dupliqué (déjà présent dans server_rust/vendor/chrono/README.md:85).
+- **Message :** server_rust/vendor/serde/README.md:99 titre dupliqué (déjà présent dans server_rust/vendor/chrono/README.md:85).
 
 ---
 
@@ -1115929,7 +1116253,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/serde_derive/README.md:101 saut de niveau H2 → H4.
+- **Message :** server_rust/vendor/serde_derive/README.md:99 saut de niveau H2 → H4.
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/serde_derive/README.md:35 titre sans ligne vide avant.
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/serde_derive/README.md:36 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
@@ -1115939,42 +1116273,32 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/serde_derive/README.md:38 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/serde_derive/README.md:41 titre sans ligne vide avant.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/serde_derive/README.md:39 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/serde_derive/README.md:1 titre très long (91 caractères).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/serde_derive/README.md:43 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/serde_derive/README.md:23 titre dupliqué (déjà présent dans server_rust/vendor/serde_derive/crates-io.md:16).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/serde_derive/README.md:1 titre très long (131 caractères).
+- **Message :** server_rust/vendor/serde_derive/README.md:51 titre dupliqué (déjà présent dans server_rust/vendor/serde_derive/crates-io.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/serde_derive/README.md:25 titre dupliqué (déjà présent dans server_rust/vendor/serde_derive/crates-io.md:16).
+- **Message :** server_rust/vendor/serde_derive/README.md:74 titre dupliqué (déjà présent dans server_rust/vendor/serde_json/README.md:325).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/serde_derive/README.md:53 titre dupliqué (déjà présent dans server_rust/vendor/serde_derive/crates-io.md:21).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/serde_derive/README.md:76 titre dupliqué (déjà présent dans server_rust/vendor/serde_json/README.md:325).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/serde_derive/README.md:101 titre dupliqué (déjà présent dans server_rust/vendor/chrono/README.md:85).
+- **Message :** server_rust/vendor/serde_derive/README.md:99 titre dupliqué (déjà présent dans server_rust/vendor/chrono/README.md:85).
 
 ---
 
@@ -1116568,7 +1116892,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/simd-adler32/CHANGELOG.md:5 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:145).
+- **Message :** server_rust/vendor/simd-adler32/CHANGELOG.md:5 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:158).
 
 ## ⚠️ Warning
 
@@ -1116596,7 +1116920,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/simd-adler32/README.md:16 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:145).
+- **Message :** server_rust/vendor/simd-adler32/README.md:16 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:158).
 
 ## ⚠️ Warning
 
@@ -1116924,7 +1117248,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/spin/README.md:19 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:145).
+- **Message :** server_rust/vendor/spin/README.md:19 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:158).
 
 ## ⚠️ Warning
 
@@ -1117320,7 +1117644,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2082 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2082 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:17).
 
 ## ⚠️ Warning
 
@@ -1117330,7 +1117654,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2300 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2300 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:17).
 
 ## ⚠️ Warning
 
@@ -1119804,7 +1120128,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1063 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1063 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:17).
 
 ## ⚠️ Warning
 
@@ -1119844,7 +1120168,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1177 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1177 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:17).
 
 ## ⚠️ Warning
 
@@ -1119874,7 +1120198,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1242 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1242 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:17).
 
 ## ⚠️ Warning
 
@@ -1120639,7 +1120963,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3307 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3307 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:17).
 
 ## ⚠️ Warning
 
@@ -1120659,7 +1120983,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3347 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3347 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:17).
 
 ## ⚠️ Warning
 
@@ -1120954,7 +1121278,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4049 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4049 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:17).
 
 ## ⚠️ Warning
 
@@ -1120979,7 +1121303,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4161 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4161 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:17).
 
 ## ⚠️ Warning
 
@@ -1121024,7 +1121348,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4302 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4302 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:17).
 
 ## ⚠️ Warning
 
@@ -1121134,7 +1121458,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4605 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4605 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:17).
 
 ## ⚠️ Warning
 
@@ -1123493,7 +1123817,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/wasm-bindgen/README.md:77 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:145).
+- **Message :** server_rust/vendor/wasm-bindgen/README.md:77 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:158).
 
 ## ⚠️ Warning
 
@@ -1123526,7 +1123850,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/whoami/README.md:18 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:145).
+- **Message :** server_rust/vendor/whoami/README.md:18 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:158).
 
 ## ⚠️ Warning
 
