@@ -1,14 +1,14 @@
 # 📚 Documentation Problems
 
-Generated: 2026-12-13 09:58:33
+Generated: 2026-12-16 01:33:30
 
 ## Summary
 
 |Type|Count|
 |---|---:|
 |❌ Errors|468|
-|⚠️ Warnings|158119|
-|**Total**|**158593**|
+|⚠️ Warnings|157837|
+|**Total**|**158311**|
 
 ---
 
@@ -13256,14 +13256,21 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Mod 'support' sans documentation
-- **line :** 5
+- **line :** 7
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
+- **Message :** Function 'check_sysroot' sans documentation
+- **line :** 9
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
 - **Message :** Function 'test_with_sysroot' sans documentation
-- **line :** 10
+- **line :** 40
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -620941,7 +620948,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Function 'poll' sans documentation
-- **line :** 383
+- **line :** 391
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -620952,140 +620959,147 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Mod 'macros' sans documentation
-- **line :** 977
+- **line :** 978
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'dispatcher' sans documentation
-- **line :** 979
-- **suggestion :** Ajoutez /// avant cette mod
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Mod 'field' sans documentation
 - **line :** 980
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Mod 'level_filters' sans documentation
-- **line :** 983
+- **Message :** Mod 'field' sans documentation
+- **line :** 981
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Mod 'span' sans documentation
+- **Message :** Mod 'level_filters' sans documentation
 - **line :** 984
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Mod 'subscriber' sans documentation
+- **Message :** Mod 'span' sans documentation
 - **line :** 985
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Mod '__macro_support' sans documentation
-- **line :** 988
+- **Message :** Mod 'subscriber' sans documentation
+- **line :** 986
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Function '__disabled_span' sans documentation
-- **line :** 1025
+- **Message :** Mod '__macro_support' sans documentation
+- **line :** 989
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function '__level_to_log' sans documentation
+- **line :** 1022
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function '__disabled_span' sans documentation
-- **line :** 1037
+- **line :** 1040
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function '__disabled_span' sans documentation
+- **line :** 1052
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function '__tracing_log' sans documentation
-- **line :** 1048
+- **line :** 1063
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'FieldName<0> ' sans documentation
-- **line :** 1104
+- **line :** 1119
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'fmt' sans documentation
-- **line :** 1123
+- **line :** 1138
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'log' sans documentation
-- **line :** 1146
+- **line :** 1161
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'fmt' sans documentation
-- **line :** 1159
+- **line :** 1174
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'LogVisitor' sans documentation
-- **line :** 1160
+- **line :** 1175
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Visit for LogVisitor<' sans documentation
-- **line :** 1166
+- **line :** 1181
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'record_debug' sans documentation
-- **line :** 1167
+- **line :** 1182
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'record_str' sans documentation
-- **line :** 1183
+- **line :** 1198
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'sealed' sans documentation
-- **line :** 1203
+- **line :** 1218
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Trait 'Sealed' sans documentation
-- **line :** 1204
+- **line :** 1219
 - **suggestion :** Ajoutez /// avant cette trait
 
 ---
@@ -621166,301 +621180,301 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Function 'enter' sans documentation
-- **line :** 786
+- **line :** 800
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'entered' sans documentation
-- **line :** 896
+- **line :** 910
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'do_enter' sans documentation
-- **line :** 1035
+- **line :** 1049
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'do_exit' sans documentation
-- **line :** 1052
+- **line :** 1066
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'has_field' sans documentation
-- **line :** 1114
+- **line :** 1128
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'record_all' sans documentation
-- **line :** 1213
+- **line :** 1227
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'is_disabled' sans documentation
-- **line :** 1244
+- **line :** 1258
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'is_none' sans documentation
-- **line :** 1259
+- **line :** 1273
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'log' sans documentation
-- **line :** 1331
+- **line :** 1345
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'cmp' sans documentation
-- **line :** 1375
+- **line :** 1389
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'eq' sans documentation
-- **line :** 1376
+- **line :** 1390
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Hash for Span ' sans documentation
-- **line :** 1386
+- **line :** 1400
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'hash' sans documentation
-- **line :** 1387
+- **line :** 1401
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'fmt' sans documentation
-- **line :** 1392
+- **line :** 1406
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'fmt' sans documentation
-- **line :** 1393
+- **line :** 1407
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
-- **line :** 1426
+- **line :** 1440
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
-- **line :** 1432
+- **line :** 1446
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'From<Span> for Option<Id> ' sans documentation
-- **line :** 1437
+- **line :** 1451
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
-- **line :** 1438
+- **line :** 1452
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
-- **line :** 1444
+- **line :** 1458
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
-- **line :** 1450
+- **line :** 1464
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Drop for Span ' sans documentation
-- **line :** 1455
+- **line :** 1469
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'drop' sans documentation
-- **line :** 1457
+- **line :** 1471
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Inner ' sans documentation
-- **line :** 1480
+- **line :** 1494
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'record' sans documentation
-- **line :** 1505
+- **line :** 1519
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
-- **line :** 1509
+- **line :** 1523
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'cmp' sans documentation
-- **line :** 1517
+- **line :** 1531
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'eq' sans documentation
-- **line :** 1518
+- **line :** 1532
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Hash for Inner ' sans documentation
-- **line :** 1523
+- **line :** 1537
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'hash' sans documentation
-- **line :** 1524
+- **line :** 1538
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Clone for Inner ' sans documentation
-- **line :** 1529
+- **line :** 1543
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'clone' sans documentation
-- **line :** 1530
+- **line :** 1544
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'EnteredSpan ' sans documentation
-- **line :** 1540
+- **line :** 1554
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'exit' sans documentation
-- **line :** 1548
+- **line :** 1562
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Deref for EnteredSpan ' sans documentation
-- **line :** 1556
+- **line :** 1570
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'deref' sans documentation
-- **line :** 1560
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Impl 'Drop for Entered<' sans documentation
-- **line :** 1565
-- **suggestion :** Ajoutez /// avant cette impl
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'drop' sans documentation
-- **line :** 1567
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Impl 'Drop for EnteredSpan ' sans documentation
-- **line :** 1572
-- **suggestion :** Ajoutez /// avant cette impl
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'drop' sans documentation
 - **line :** 1574
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
+- **Message :** Impl 'Drop for Entered<' sans documentation
+- **line :** 1579
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'drop' sans documentation
+- **line :** 1581
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'Drop for EnteredSpan ' sans documentation
+- **line :** 1586
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'drop' sans documentation
+- **line :** 1588
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
 - **Message :** Struct 'PhantomNotSend' sans documentation
-- **line :** 1594
+- **line :** 1608
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'test' sans documentation
-- **line :** 1607
+- **line :** 1621
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_record_backwards_compat' sans documentation
-- **line :** 1611
+- **line :** 1625
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -621479,2214 +621493,6 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'set_default' sans documentation
 - **line :** 57
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/debug.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'debug' sans documentation
-- **line :** 38
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/debug_n.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'debug' sans documentation
-- **line :** 38
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/debug_np.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'debug' sans documentation
-- **line :** 38
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/debug_nt.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'debug' sans documentation
-- **line :** 38
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/debug_ntp.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'debug' sans documentation
-- **line :** 38
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/debug_p.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'debug' sans documentation
-- **line :** 38
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/debug_t.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'debug' sans documentation
-- **line :** 38
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/debug_tp.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'debug' sans documentation
-- **line :** 38
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/error.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'error' sans documentation
-- **line :** 38
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/error_n.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'error' sans documentation
-- **line :** 38
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/error_np.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'error' sans documentation
-- **line :** 38
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/error_nt.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'error' sans documentation
-- **line :** 38
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/error_ntp.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'error' sans documentation
-- **line :** 38
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/error_p.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'error' sans documentation
-- **line :** 38
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/error_t.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'error' sans documentation
-- **line :** 38
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/error_tp.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'error' sans documentation
-- **line :** 38
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/event.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'event' sans documentation
-- **line :** 38
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/event_n.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'event' sans documentation
-- **line :** 38
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/event_np.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'event' sans documentation
-- **line :** 38
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/event_nt.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'event' sans documentation
-- **line :** 38
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/event_ntp.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'event' sans documentation
-- **line :** 38
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/event_p.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'event' sans documentation
-- **line :** 38
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/event_t.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'event' sans documentation
-- **line :** 38
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/event_tp.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'event' sans documentation
-- **line :** 38
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/info.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'info' sans documentation
-- **line :** 38
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/info_n.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'info' sans documentation
-- **line :** 38
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/info_np.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'info' sans documentation
-- **line :** 38
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/info_nt.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'info' sans documentation
-- **line :** 38
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/info_ntp.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'info' sans documentation
-- **line :** 38
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/info_p.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'info' sans documentation
-- **line :** 38
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/info_t.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'info' sans documentation
-- **line :** 38
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/info_tp.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'info' sans documentation
-- **line :** 38
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/trace.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'trace' sans documentation
-- **line :** 38
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/trace_n.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'trace' sans documentation
-- **line :** 38
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/trace_np.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'trace' sans documentation
-- **line :** 38
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/trace_nt.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'trace' sans documentation
-- **line :** 38
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/trace_ntp.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'trace' sans documentation
-- **line :** 38
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/trace_p.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'trace' sans documentation
-- **line :** 38
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/trace_t.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'trace' sans documentation
-- **line :** 38
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/trace_tp.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'trace' sans documentation
-- **line :** 38
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/warn.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'warn' sans documentation
-- **line :** 38
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/warn_n.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'warn' sans documentation
-- **line :** 38
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/warn_np.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'warn' sans documentation
-- **line :** 38
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/warn_nt.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'warn' sans documentation
-- **line :** 38
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/warn_ntp.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'warn' sans documentation
-- **line :** 38
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/warn_p.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'warn' sans documentation
-- **line :** 38
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/warn_t.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'warn' sans documentation
-- **line :** 38
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/tracing/test-macros/tests/warn_tp.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Disp' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 17
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Deb' sans documentation
-- **line :** 22
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-- **line :** 28
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Sub' sans documentation
-- **line :** 33
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'warn' sans documentation
-- **line :** 38
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -1098102,12 +1095908,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/autocfg/README.md:104 titre dupliqué (déjà présent dans server_rust/vendor/byteorder/README.md:59).
+- **Message :** server_rust/vendor/autocfg/README.md:108 titre dupliqué (déjà présent dans server_rust/vendor/byteorder/README.md:59).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/autocfg/README.md:112 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/autocfg/README.md:116 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
 
 ---
 
@@ -1099855,7 +1097661,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/CHANGELOG.md:19 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/bytes/CHANGELOG.md:19 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1099880,7 +1097686,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/CHANGELOG.md:40 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/bytes/CHANGELOG.md:40 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1099910,7 +1097716,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/CHANGELOG.md:92 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/bytes/CHANGELOG.md:92 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1099925,7 +1097731,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/CHANGELOG.md:111 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/bytes/CHANGELOG.md:111 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1099940,7 +1097746,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/CHANGELOG.md:134 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/bytes/CHANGELOG.md:134 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1099960,7 +1097766,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/CHANGELOG.md:167 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/bytes/CHANGELOG.md:167 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1099990,7 +1097796,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/CHANGELOG.md:219 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/bytes/CHANGELOG.md:219 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1100005,7 +1097811,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/CHANGELOG.md:235 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/bytes/CHANGELOG.md:235 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1100030,7 +1097836,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/CHANGELOG.md:267 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/bytes/CHANGELOG.md:267 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1100045,7 +1097851,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/CHANGELOG.md:287 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/bytes/CHANGELOG.md:287 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1118062,7 +1115868,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio-stream/CHANGELOG.md:48 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tokio-stream/CHANGELOG.md:48 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1118890,7 +1116696,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:98 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:98 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1118945,7 +1116751,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:259 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:259 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1118965,7 +1116771,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:307 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:307 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1119005,7 +1116811,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:416 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:416 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1119100,7 +1116906,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:631 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:631 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1119125,7 +1116931,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:719 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:719 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1119150,7 +1116956,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:800 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:800 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1119190,7 +1116996,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:940 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:940 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1119220,7 +1117026,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:994 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:994 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1119270,7 +1117076,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1129 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1129 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1119315,7 +1117121,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1241 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1241 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1119340,7 +1117146,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1299 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1299 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1119370,7 +1117176,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1352 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1352 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1119390,7 +1117196,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1411 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1411 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1119415,7 +1117221,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1501 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1501 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1119445,7 +1117251,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1608 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1608 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1119465,7 +1117271,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1689 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1689 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1119480,7 +1117286,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1757 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1757 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1119505,7 +1117311,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1821 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1821 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1119545,7 +1117351,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1902 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1902 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1119600,7 +1117406,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2027 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2027 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1119660,7 +1117466,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2177 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2177 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1119680,7 +1117486,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2224 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2224 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1119710,7 +1117516,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2286 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2286 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1119795,7 +1117601,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2491 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2491 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1119830,7 +1117636,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2649 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2649 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1119875,7 +1117681,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2776 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2776 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1119900,7 +1117706,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2841 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2841 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1119940,7 +1117746,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2950 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2950 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1119960,7 +1117766,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3030 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3030 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1120020,7 +1117826,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3181 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3181 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1120045,7 +1117851,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3230 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3230 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1120060,7 +1117866,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3277 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3277 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1120080,7 +1117886,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3321 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3321 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1120105,7 +1117911,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3366 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3366 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1120155,7 +1117961,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3473 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3473 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1120180,7 +1117986,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3528 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3528 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1120205,7 +1118011,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3595 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3595 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1120225,7 +1118031,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3651 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3651 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1120240,7 +1118046,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3690 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3690 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1120255,7 +1118061,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3724 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3724 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1120270,7 +1118076,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3771 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3771 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1120295,7 +1118101,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3808 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3808 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1120997,7 +1118803,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:68 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:68 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1121037,7 +1118843,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:155 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:155 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1121445,7 +1119251,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:33 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:33 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1121475,12 +1119281,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:73 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:73 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:90 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:90 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1121530,7 +1119336,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:219 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:219 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
@@ -1121755,7 +1119561,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:626 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:1067).
+- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:626 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:1091).
 
 ---
 
@@ -1121793,7 +1119599,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ❌ Error
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md: contient 45 titres H1 (1 attendu).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md: contient 46 titres H1 (1 attendu).
 
 ## ⚠️ Warning
 
@@ -1121803,57 +1119609,57 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:16 saut de niveau H1 → H4.
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:27 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:33 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:40 saut de niveau H1 → H4.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:83 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:57 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:135 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:107 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:150 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:159 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:217 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:174 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:274 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:241 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:322 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:298 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:351 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:346 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:367 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:375 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:387 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:391 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
@@ -1121863,82 +1119669,82 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:430 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:435 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:465 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:454 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:505 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:489 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:542 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:529 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:556 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:566 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:600 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:580 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:632 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:624 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:643 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:656 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:658 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:667 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:696 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:682 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:704 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:720 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:736 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:728 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:747 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:760 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:763 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:771 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:803 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:787 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:819 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:827 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
@@ -1121948,12 +1119754,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:855 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:867 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:883 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:879 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
@@ -1121963,67 +1119769,72 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:918 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:931 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:935 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:942 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:950 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:959 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:971 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:974 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:982 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:995 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:994 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1006 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1007 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1018 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1022 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1031 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1028 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1046 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1045 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1052 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1058 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1069 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:605 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1082 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:3 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:629 titre sans ligne vide avant.
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:3 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
@@ -1122033,122 +1119844,127 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:22 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:27 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:33 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:16).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:31 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:40 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:46 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:46 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:57 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:40).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:51 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:64 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:83 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:70 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:88 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:75 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:93 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:83 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:135 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:107 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:150 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:112 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:156 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:117 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:163 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:159 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:173 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:174 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:217 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:180 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:230 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:187 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:236 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:197 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:241 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:241 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:274 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:254 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:284 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:260 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:289 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:265 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:294 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:59).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:298 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:322 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:308 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:327 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:313 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:332 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:318 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:346 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
@@ -1122158,122 +1119974,127 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:355 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:356 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:367 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:375 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:387 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:379 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:392 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:391 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:411 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:411 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:416 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:416 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:430 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:435 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:434 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:440 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:438 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:454 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:465 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:458 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:471 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:462 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:476 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:489 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:505 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:495 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:510 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:500 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:516 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:529 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:542 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:534 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:556 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:540 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:561 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:566 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:600 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:580 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:605 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:585 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:632 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:624 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:643 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:629 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:658 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:656 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:672 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:667 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:682 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
@@ -1122283,17 +1120104,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:704 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:720 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:712 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:716 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:728 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
@@ -1122303,97 +1120119,92 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:741 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:740 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:747 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:760 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:752 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:765 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:763 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:771 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:770 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:776 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:788 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:787 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:803 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:794 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:811 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:812 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:819 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:827 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:826 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:835 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:830 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:843 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:843 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:850 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:847 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:854 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:855 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:867 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:866 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:871 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:871 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:879 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:883 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:890 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:894 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:899 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:895 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
@@ -1122403,122 +1120214,137 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:918 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:918 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:925 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:923 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:935 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:931 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:944 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:942 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:950 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:949 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:955 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:959 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:962 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:968 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:971 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:974 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:975 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:979 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:982 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:986 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:987 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:995 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:994 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:999 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1000 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1006 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1007 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1011 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1011 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1018 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1016 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1024 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1022 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1031 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1028 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1035 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1033 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1040 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1037 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1046 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1045 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1052 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1052 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1057 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1058 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1061 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1062 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1069 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1076 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1082 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1086 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
 
 ---
 
