@@ -1,14 +1,14 @@
 # 📚 Documentation Problems
 
-Generated: 2026-12-16 01:33:30
+Generated: 2026-12-18 01:54:56
 
 ## Summary
 
 |Type|Count|
 |---|---:|
 |❌ Errors|468|
-|⚠️ Warnings|157837|
-|**Total**|**158311**|
+|⚠️ Warnings|157840|
+|**Total**|**158314**|
 
 ---
 
@@ -1080206,8 +1080206,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Function 'is_enabled_simd128' sans documentation
+- **Message :** Function 'is_enabled_altivec' sans documentation
 - **line :** 115
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'is_enabled_power9_vector' sans documentation
+- **line :** 124
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'is_enabled_simd128' sans documentation
+- **line :** 133
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -1080714,932 +1080728,939 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Function 'as_z_stream_mut' sans documentation
-- **line :** 116
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
 - **Message :** Function 'pending' sans documentation
-- **line :** 121
+- **line :** 124
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
-- **line :** 133
+- **line :** 136
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'DeflateStreamPartiallyInit' sans documentation
+- **line :** 149
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'clear_stream_state' sans documentation
+- **line :** 231
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'Method' sans documentation
-- **line :** 155
+- **line :** 262
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'TryFrom<i32> for Method ' sans documentation
-- **line :** 160
+- **line :** 267
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'try_from' sans documentation
-- **line :** 163
+- **line :** 270
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'DeflateConfig' sans documentation
-- **line :** 184
+- **line :** 291
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'quickcheck' sans documentation
-- **line :** 193
+- **line :** 300
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'arbitrary' sans documentation
-- **line :** 194
+- **line :** 301
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'DeflateConfig ' sans documentation
-- **line :** 221
+- **line :** 328
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
-- **line :** 222
+- **line :** 329
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Default for DeflateConfig ' sans documentation
-- **line :** 240
+- **line :** 347
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'default' sans documentation
-- **line :** 241
+- **line :** 348
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'init' sans documentation
-- **line :** 252
+- **line :** 359
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'params' sans documentation
-- **line :** 441
+- **line :** 549
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'set_dictionary' sans documentation
-- **line :** 499
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'prime' sans documentation
-- **line :** 566
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'copy' sans documentation
 - **line :** 607
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
+- **Message :** Function 'prime' sans documentation
+- **line :** 674
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'copy' sans documentation
+- **line :** 715
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
 - **Message :** Function 'reset' sans documentation
-- **line :** 745
+- **line :** 874
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'reset_keep' sans documentation
-- **line :** 755
+- **line :** 884
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'lm_init' sans documentation
-- **line :** 788
+- **line :** 917
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'lm_set_level' sans documentation
-- **line :** 807
+- **line :** 936
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'tune' sans documentation
-- **line :** 817
+- **line :** 946
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'Value' sans documentation
-- **line :** 834
+- **line :** 963
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Value ' sans documentation
-- **line :** 839
+- **line :** 968
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'freq_mut' sans documentation
-- **line :** 844
+- **line :** 973
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'code_mut' sans documentation
-- **line :** 848
+- **line :** 977
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'dad_mut' sans documentation
-- **line :** 852
+- **line :** 981
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'len_mut' sans documentation
-- **line :** 856
+- **line :** 985
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'BitWriter' sans documentation
-- **line :** 907
+- **line :** 1036
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'from_pending' sans documentation
-- **line :** 974
+- **line :** 1103
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'flush_bits' sans documentation
-- **line :** 988
+- **line :** 1117
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'emit_align' sans documentation
-- **line :** 1000
+- **line :** 1129
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'send_bits_trace' sans documentation
-- **line :** 1016
+- **line :** 1145
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'cmpr_bits_add' sans documentation
-- **line :** 1020
+- **line :** 1149
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'cmpr_bits_align' sans documentation
-- **line :** 1027
+- **line :** 1156
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'sent_bits_add' sans documentation
-- **line :** 1034
+- **line :** 1163
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'sent_bits_align' sans documentation
-- **line :** 1041
+- **line :** 1170
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'send_bits' sans documentation
-- **line :** 1049
+- **line :** 1178
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'send_bits_overflow' sans documentation
-- **line :** 1066
+- **line :** 1195
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'send_code' sans documentation
-- **line :** 1079
+- **line :** 1208
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'emit_tree' sans documentation
-- **line :** 1092
+- **line :** 1221
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'emit_end_block_and_align' sans documentation
-- **line :** 1098
+- **line :** 1227
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'emit_end_block' sans documentation
-- **line :** 1106
+- **line :** 1235
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'emit_lit' sans documentation
-- **line :** 1118
+- **line :** 1247
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'emit_dist' sans documentation
-- **line :** 1131
+- **line :** 1260
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'emit_dist_static' sans documentation
-- **line :** 1150
+- **line :** 1279
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'compress_block_help' sans documentation
-- **line :** 1166
+- **line :** 1295
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'send_tree' sans documentation
-- **line :** 1177
+- **line :** 1306
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'State' sans documentation
-- **line :** 1243
+- **line :** 1372
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'Strategy' sans documentation
-- **line :** 1380
+- **line :** 1509
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'TryFrom<i32> for Strategy ' sans documentation
-- **line :** 1389
+- **line :** 1518
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'try_from' sans documentation
-- **line :** 1392
+- **line :** 1521
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'DataType' sans documentation
-- **line :** 1405
+- **line :** 1534
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'w_bits' sans documentation
-- **line :** 1415
+- **line :** 1544
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'w_mask' sans documentation
-- **line :** 1419
+- **line :** 1548
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'max_dist' sans documentation
-- **line :** 1423
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'max_insert_length' sans documentation
-- **line :** 1429
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'update_hash' sans documentation
-- **line :** 1440
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'quick_insert_string' sans documentation
-- **line :** 1448
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'insert_string' sans documentation
-- **line :** 1456
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'tally_lit' sans documentation
-- **line :** 1464
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'tally_lit_help' sans documentation
-- **line :** 1469
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'tally_dist' sans documentation
-- **line :** 1506
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'detect_data_type' sans documentation
-- **line :** 1523
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'compress_block_static_trees' sans documentation
 - **line :** 1552
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
+- **Message :** Function 'max_insert_length' sans documentation
+- **line :** 1558
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'update_hash' sans documentation
+- **line :** 1569
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'quick_insert_string' sans documentation
+- **line :** 1577
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'insert_string' sans documentation
+- **line :** 1585
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'tally_lit' sans documentation
+- **line :** 1593
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'tally_lit_help' sans documentation
+- **line :** 1598
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'tally_dist' sans documentation
+- **line :** 1635
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'detect_data_type' sans documentation
+- **line :** 1652
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'compress_block_static_trees' sans documentation
+- **line :** 1681
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
 - **Message :** Function 'compress_block_dynamic_trees' sans documentation
-- **line :** 1564
+- **line :** 1693
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'header' sans documentation
-- **line :** 1572
+- **line :** 1701
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'level_flags' sans documentation
-- **line :** 1591
+- **line :** 1720
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'zng_tr_init' sans documentation
-- **line :** 1603
+- **line :** 1732
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'Status' sans documentation
-- **line :** 1654
+- **line :** 1783
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'BlockState' sans documentation
-- **line :** 1673
+- **line :** 1802
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'read_buf_window' sans documentation
-- **line :** 1687
+- **line :** 1816
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'BlockType' sans documentation
-- **line :** 1728
+- **line :** 1857
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'zng_tr_stored_block' sans documentation
-- **line :** 1734
+- **line :** 1863
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'fill_window' sans documentation
-- **line :** 1776
+- **line :** 1905
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'StaticTreeDesc' sans documentation
-- **line :** 1863
+- **line :** 1992
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'StaticTreeDesc ' sans documentation
-- **line :** 1876
+- **line :** 2005
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'TreeDesc' sans documentation
-- **line :** 1931
+- **line :** 2060
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'build_tree' sans documentation
-- **line :** 1945
+- **line :** 2074
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'gen_bitlen' sans documentation
-- **line :** 2001
+- **line :** 2130
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'isgraph' sans documentation
-- **line :** 2105
+- **line :** 2234
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'gen_codes' sans documentation
-- **line :** 2109
+- **line :** 2238
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'scan_tree' sans documentation
-- **line :** 2171
+- **line :** 2300
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'send_all_trees' sans documentation
-- **line :** 2225
+- **line :** 2354
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'zng_tr_flush_block' sans documentation
-- **line :** 2316
+- **line :** 2445
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'flush_block_only' sans documentation
-- **line :** 2436
+- **line :** 2565
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'flush_bytes' sans documentation
-- **line :** 2448
+- **line :** 2577
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'deflate' sans documentation
-- **line :** 2489
+- **line :** 2618
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'flush_pending' sans documentation
-- **line :** 2805
+- **line :** 2934
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'compress' sans documentation
-- **line :** 2858
+- **line :** 2987
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'compress_slice_with_flush' sans documentation
-- **line :** 2866
+- **line :** 2995
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'compress_with_flush' sans documentation
-- **line :** 2880
+- **line :** 3009
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'Heap' sans documentation
-- **line :** 2998
+- **line :** 3126
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Heap ' sans documentation
-- **line :** 3010
+- **line :** 3138
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
-- **line :** 3012
+- **line :** 3140
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'pqdownheap' sans documentation
-- **line :** 3046
+- **line :** 3174
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'DeflateAllocOffsets' sans documentation
-- **line :** 3309
+- **line :** 3437
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'DeflateAllocOffsets ' sans documentation
-- **line :** 3319
+- **line :** 3447
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
-- **line :** 3320
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Mod 'test' sans documentation
-- **line :** 3376
-- **suggestion :** Ajoutez /// avant cette mod
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'detect_data_type_basic' sans documentation
-- **line :** 3387
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'from_stream_mut' sans documentation
-- **line :** 3410
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'init_invalid_allocator' sans documentation
 - **line :** 3448
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
+- **Message :** Mod 'test' sans documentation
+- **line :** 3504
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'detect_data_type_basic' sans documentation
+- **line :** 3515
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'from_stream_mut' sans documentation
+- **line :** 3538
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'init_invalid_allocator' sans documentation
+- **line :** 3575
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
 - **Message :** Function 'copy_invalid_allocator' sans documentation
-- **line :** 3466
+- **line :** 3593
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'invalid_deflate_config' sans documentation
-- **line :** 3488
+- **line :** 3616
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'sanity_check' sans documentation
-- **line :** 3492
+- **line :** 3620
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'window_bits_correction' sans documentation
-- **line :** 3507
+- **line :** 3636
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'window_bits_too_low' sans documentation
-- **line :** 3522
+- **line :** 3652
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'window_bits_too_high' sans documentation
-- **line :** 3532
+- **line :** 3662
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'end_data_error' sans documentation
-- **line :** 3544
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'test_reset_keep' sans documentation
-- **line :** 3565
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'hello_world_huffman_only' sans documentation
-- **line :** 3591
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'hello_world_quick' sans documentation
-- **line :** 3619
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'hello_world_quick_random' sans documentation
-- **line :** 3647
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fuzz_based_test' sans documentation
 - **line :** 3674
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
+- **Message :** Function 'test_reset_keep' sans documentation
+- **line :** 3695
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'hello_world_huffman_only' sans documentation
+- **line :** 3724
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'hello_world_quick' sans documentation
+- **line :** 3752
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'hello_world_quick_random' sans documentation
+- **line :** 3780
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'fuzz_based_test' sans documentation
+- **line :** 3807
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
 - **Message :** Function 'simple_rle' sans documentation
-- **line :** 3683
+- **line :** 3816
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'fill_window_out_of_bounds' sans documentation
-- **line :** 3698
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'gzip_no_header' sans documentation
-- **line :** 3788
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'gzip_stored_block_checksum' sans documentation
-- **line :** 3811
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'gzip_header_pending_flush' sans documentation
 - **line :** 3831
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
+- **Message :** Function 'gzip_no_header' sans documentation
+- **line :** 3921
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'gzip_stored_block_checksum' sans documentation
+- **line :** 3944
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'gzip_header_pending_flush' sans documentation
+- **line :** 3964
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
 - **Message :** Function 'gzip_with_header' sans documentation
-- **line :** 3897
+- **line :** 4030
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'insufficient_compress_space' sans documentation
-- **line :** 4032
+- **line :** 4165
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'helper' sans documentation
-- **line :** 4035
+- **line :** 4168
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_flush' sans documentation
-- **line :** 4073
+- **line :** 4206
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'sync_flush' sans documentation
-- **line :** 4099
+- **line :** 4232
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'partial_flush' sans documentation
-- **line :** 4111
+- **line :** 4244
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'full_flush' sans documentation
-- **line :** 4123
+- **line :** 4256
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'block_flush' sans documentation
-- **line :** 4135
+- **line :** 4268
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'split_deflate' sans documentation
-- **line :** 4149
+- **line :** 4282
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'inflate_window_copy_slice' sans documentation
-- **line :** 4224
+- **line :** 4357
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'hash_calc_difference' sans documentation
-- **line :** 4273
+- **line :** 4406
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod '_cache_lines' sans documentation
-- **line :** 4317
+- **line :** 4450
 - **suggestion :** Ajoutez /// avant cette mod
 
 ---
@@ -1081857,126 +1081878,147 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Function 'compare256_rle_slice' sans documentation
-- **line :** 66
+- **line :** 71
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'rust' sans documentation
-- **line :** 81
+- **line :** 86
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'compare256' sans documentation
-- **line :** 83
+- **line :** 88
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'compare256_rle' sans documentation
-- **line :** 89
+- **line :** 94
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_compare256' sans documentation
-- **line :** 114
+- **line :** 119
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_compare256_rle' sans documentation
-- **line :** 130
+- **line :** 135
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'neon' sans documentation
-- **line :** 145
+- **line :** 150
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_compare256' sans documentation
-- **line :** 233
+- **line :** 238
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'avx2' sans documentation
-- **line :** 251
+- **line :** 256
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_compare256' sans documentation
-- **line :** 293
+- **line :** 298
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'avx512' sans documentation
-- **line :** 312
+- **line :** 317
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_compare256' sans documentation
-- **line :** 380
+- **line :** 385
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'lsx' sans documentation
-- **line :** 398
+- **line :** 403
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'compare256' sans documentation
-- **line :** 402
+- **line :** 407
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_compare256' sans documentation
-- **line :** 433
+- **line :** 438
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'power9' sans documentation
+- **line :** 456
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'compare256' sans documentation
+- **line :** 461
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'test_compare256' sans documentation
+- **line :** 494
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'wasm32' sans documentation
-- **line :** 451
+- **line :** 512
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'compare256' sans documentation
-- **line :** 455
+- **line :** 516
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_compare256' sans documentation
-- **line :** 481
+- **line :** 542
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -1082202,98 +1082244,70 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Function 'generic_slide_hash_chain' sans documentation
-- **line :** 39
+- **line :** 28
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'rust' sans documentation
-- **line :** 49
+- **line :** 38
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'slide_hash_chain' sans documentation
-- **line :** 50
+- **line :** 39
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'avx2' sans documentation
-- **line :** 58
-- **suggestion :** Ajoutez /// avant cette mod
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Mod 'neon' sans documentation
-- **line :** 75
-- **suggestion :** Ajoutez /// avant cette mod
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Mod 'lsx' sans documentation
-- **line :** 89
+- **line :** 47
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'wasm' sans documentation
-- **line :** 102
+- **line :** 64
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'tests' sans documentation
-- **line :** 116
+- **line :** 78
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_slide_hash_rust' sans documentation
-- **line :** 134
+- **line :** 96
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_slide_hash_avx2' sans documentation
-- **line :** 144
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'test_slide_hash_neon' sans documentation
-- **line :** 156
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'test_slide_hash_lsx' sans documentation
-- **line :** 169
+- **line :** 106
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_slide_hash_wasm' sans documentation
-- **line :** 181
+- **line :** 118
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'slide_is_rust_slide' sans documentation
-- **line :** 192
+- **line :** 129
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -1082385,7 +1082399,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Function 'filled_mut' sans documentation
-- **line :** 37
+- **line :** 36
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -1082444,302 +1082458,302 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Function 'as_z_stream_mut' sans documentation
-- **line :** 138
-- **suggestion :** Ajoutez /// avant cette function
+- **Message :** Struct 'InflateStreamPartiallyInit' sans documentation
+- **line :** 61
+- **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
-- **line :** 143
+- **line :** 167
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'uncompress2' sans documentation
-- **line :** 195
+- **line :** 306
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'Mode' sans documentation
-- **line :** 288
+- **line :** 400
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'Codes' sans documentation
-- **line :** 324
+- **line :** 436
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'Table' sans documentation
-- **line :** 333
+- **line :** 445
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'Flags' sans documentation
-- **line :** 339
+- **line :** 451
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Default for Flags ' sans documentation
-- **line :** 341
+- **line :** 453
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'default' sans documentation
-- **line :** 342
+- **line :** 454
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Flags ' sans documentation
-- **line :** 347
+- **line :** 459
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'update' sans documentation
-- **line :** 364
+- **line :** 476
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'State' sans documentation
-- **line :** 374
+- **line :** 486
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
-- **line :** 464
+- **line :** 576
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'len_table_ref' sans documentation
-- **line :** 522
+- **line :** 634
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'dist_table_ref' sans documentation
-- **line :** 531
+- **line :** 643
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'len_table_get' sans documentation
-- **line :** 540
+- **line :** 652
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'dist_table_get' sans documentation
-- **line :** 544
+- **line :** 656
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'State<' sans documentation
-- **line :** 557
+- **line :** 669
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'len_and_friends' sans documentation
-- **line :** 567
+- **line :** 679
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'dispatch' sans documentation
-- **line :** 897
+- **line :** 1016
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'bad' sans documentation
-- **line :** 1844
+- **line :** 1966
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'inflate_leave' sans documentation
-- **line :** 1853
+- **line :** 1975
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'prime' sans documentation
-- **line :** 2163
+- **line :** 2287
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'InflateAllocOffsets' sans documentation
-- **line :** 2177
+- **line :** 2301
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'InflateAllocOffsets ' sans documentation
-- **line :** 2183
+- **line :** 2307
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
-- **line :** 2184
+- **line :** 2308
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'InflateConfig' sans documentation
-- **line :** 2223
+- **line :** 2347
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Default for InflateConfig ' sans documentation
-- **line :** 2227
+- **line :** 2351
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'default' sans documentation
-- **line :** 2228
+- **line :** 2352
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'reset_with_config' sans documentation
-- **line :** 2303
+- **line :** 2430
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'reset' sans documentation
-- **line :** 2341
+- **line :** 2468
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'reset_keep' sans documentation
-- **line :** 2350
+- **line :** 2477
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'codes_used' sans documentation
-- **line :** 2384
+- **line :** 2511
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'syncsearch' sans documentation
-- **line :** 2471
+- **line :** 2598
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'sync' sans documentation
-- **line :** 2489
+- **line :** 2616
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'sync_point' sans documentation
-- **line :** 2553
+- **line :** 2680
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'undermine' sans documentation
-- **line :** 2604
+- **line :** 2731
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'mark' sans documentation
-- **line :** 2621
+- **line :** 2748
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'set_dictionary' sans documentation
-- **line :** 2637
+- **line :** 2764
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'end' sans documentation
-- **line :** 2664
+- **line :** 2791
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'tests' sans documentation
-- **line :** 2730
+- **line :** 2884
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'uncompress_buffer_overflow' sans documentation
-- **line :** 2734
+- **line :** 2888
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'check_total_wraps' sans documentation
-- **line :** 2752
+- **line :** 2906
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -1082891,17 +1082905,6 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'read' sans documentation
 - **line :** 196
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/zlib-rs/src/inflate/infback.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'back_end' sans documentation
-- **line :** 959
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -1083214,119 +1083217,119 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Function 'extend_from_window_help' sans documentation
-- **line :** 164
+- **line :** 169
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'extend_from_window_back' sans documentation
-- **line :** 198
+- **line :** 203
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'copy_match' sans documentation
-- **line :** 213
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'copy_match_with_features' sans documentation
 - **line :** 218
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
+- **Message :** Function 'copy_match_with_features' sans documentation
+- **line :** 223
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
 - **Message :** Function 'copy_match_runtime_dispatch' sans documentation
-- **line :** 231
+- **line :** 236
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'copy_match_help' sans documentation
-- **line :** 268
+- **line :** 278
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'copy_match_back' sans documentation
-- **line :** 305
+- **line :** 315
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'copy_chunked_within' sans documentation
-- **line :** 333
+- **line :** 343
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'fmt' sans documentation
-- **line :** 417
+- **line :** 427
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'fmt' sans documentation
-- **line :** 418
+- **line :** 428
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'slice_to_uninit' sans documentation
-- **line :** 427
+- **line :** 437
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'test' sans documentation
-- **line :** 432
+- **line :** 442
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_array' sans documentation
-- **line :** 438
+- **line :** 448
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_copy_match' sans documentation
-- **line :** 442
+- **line :** 452
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'copy_chunk_unchecked' sans documentation
-- **line :** 466
+- **line :** 476
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'copy_match' sans documentation
-- **line :** 517
+- **line :** 532
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'copy_match_insufficient_space_for_simd' sans documentation
-- **line :** 526
+- **line :** 541
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -1083337,175 +1083340,189 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Mod 'adler32' sans documentation
-- **line :** 7
-- **suggestion :** Ajoutez /// avant cette mod
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Mod 'crc32' sans documentation
-- **line :** 8
-- **suggestion :** Ajoutez /// avant cette mod
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Mod 'allocate' sans documentation
-- **line :** 12
-- **suggestion :** Ajoutez /// avant cette mod
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Mod 'c_api' sans documentation
-- **line :** 13
-- **suggestion :** Ajoutez /// avant cette mod
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Mod 'deflate' sans documentation
-- **line :** 14
-- **suggestion :** Ajoutez /// avant cette mod
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Mod 'inflate' sans documentation
 - **line :** 15
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
+- **Message :** Mod 'crc32' sans documentation
+- **line :** 16
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
 - **Message :** Mod 'allocate' sans documentation
-- **line :** 21
+- **line :** 20
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'c_api' sans documentation
-- **line :** 22
+- **line :** 21
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'deflate' sans documentation
-- **line :** 23
+- **line :** 22
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'inflate' sans documentation
-- **line :** 24
+- **line :** 23
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Mod 'cpu_features' sans documentation
+- **Message :** Mod 'allocate' sans documentation
+- **line :** 29
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'c_api' sans documentation
+- **line :** 30
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'deflate' sans documentation
 - **line :** 31
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Mod 'stable' sans documentation
+- **Message :** Mod 'inflate' sans documentation
 - **line :** 32
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
+- **Message :** Mod 'cpu_features' sans documentation
+- **line :** 39
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'stable' sans documentation
+- **line :** 40
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
 - **Message :** Mod 'weak_slice' sans documentation
-- **line :** 33
+- **line :** 41
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'DeflateFlush' sans documentation
-- **line :** 109
+- **line :** 117
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'TryFrom<i32> for DeflateFlush ' sans documentation
-- **line :** 169
+- **line :** 177
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'try_from' sans documentation
-- **line :** 172
+- **line :** 180
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'InflateFlush' sans documentation
-- **line :** 186
+- **line :** 194
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'TryFrom<i32> for InflateFlush ' sans documentation
-- **line :** 195
+- **line :** 203
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'try_from' sans documentation
-- **line :** 198
+- **line :** 206
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'Code' sans documentation
-- **line :** 211
+- **line :** 219
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'ReturnCode' sans documentation
-- **line :** 222
+- **line :** 230
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'From<i32> for ReturnCode ' sans documentation
-- **line :** 234
+- **line :** 242
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
-- **line :** 235
+- **line :** 243
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ReturnCode ' sans documentation
-- **line :** 243
+- **line :** 251
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'error_message_str' sans documentation
-- **line :** 244
+- **line :** 252
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'is_ok' sans documentation
+- **line :** 290
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'is_err' sans documentation
+- **line :** 294
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -1083593,189 +1083610,189 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Enum 'DeflateError' sans documentation
-- **line :** 244
+- **line :** 245
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'From<DeflateError> for ReturnCode ' sans documentation
-- **line :** 254
+- **line :** 255
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
-- **line :** 255
+- **line :** 256
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'DeflateError ' sans documentation
-- **line :** 264
+- **line :** 265
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'as_str' sans documentation
-- **line :** 265
+- **line :** 266
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'From<ReturnCode> for Result<Status, DeflateError> ' sans documentation
-- **line :** 270
+- **line :** 271
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
-- **line :** 271
+- **line :** 272
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Deflate ' sans documentation
-- **line :** 301
+- **line :** 302
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'stream' sans documentation
-- **line :** 302
+- **line :** 303
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Drop for Deflate ' sans documentation
-- **line :** 470
+- **line :** 472
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'drop' sans documentation
-- **line :** 471
+- **line :** 473
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'test' sans documentation
-- **line :** 477
+- **line :** 480
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'send_sync' sans documentation
-- **line :** 481
+- **line :** 484
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'assert_send_sync' sans documentation
-- **line :** 482
+- **line :** 485
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'compress' sans documentation
-- **line :** 490
+- **line :** 493
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'decompress' sans documentation
-- **line :** 504
+- **line :** 507
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'round_trip' sans documentation
-- **line :** 519
+- **line :** 522
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'reuse_after_reset' sans documentation
-- **line :** 524
+- **line :** 527
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'reuse_after_error' sans documentation
-- **line :** 543
+- **line :** 546
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'usable_after_being_moved' sans documentation
-- **line :** 568
+- **line :** 571
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'drop_by_value' sans documentation
-- **line :** 587
+- **line :** 590
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'drop_nested_by_value' sans documentation
-- **line :** 594
+- **line :** 597
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'Wrapper' sans documentation
-- **line :** 595
+- **line :** 598
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'drop_by_value_after_use' sans documentation
-- **line :** 608
+- **line :** 611
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'drop_without_being_passed_by_value' sans documentation
-- **line :** 621
+- **line :** 624
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'set_level_after_sync_flush_changes_deflate_function' sans documentation
-- **line :** 632
+- **line :** 635
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'set_level_without_flush_reports_buf_error' sans documentation
-- **line :** 643
+- **line :** 646
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -1086353,21 +1086370,6 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** titles
 - **Message :** README.md:223 titre sans ligne vide avant.
 
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** README.md:1 titre dupliqué (déjà présent dans README_ESP.md:1).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** README.md:95 titre dupliqué (déjà présent dans README_ESP.md:94).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** README.md:230 titre dupliqué (déjà présent dans README_ESP.md:233).
-
 ---
 
 # 📄 README_ENG.md
@@ -1086410,7 +1086412,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** README_ENG.md:1 titre dupliqué (déjà présent dans README_ESP.md:1).
+- **Message :** README_ENG.md:1 titre dupliqué (déjà présent dans README.md:1).
 
 ## ⚠️ Warning
 
@@ -1086425,7 +1086427,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** README_ENG.md:124 titre dupliqué (déjà présent dans README_ESP.md:94).
+- **Message :** README_ENG.md:124 titre dupliqué (déjà présent dans README.md:95).
 
 ## ⚠️ Warning
 
@@ -1086440,7 +1086442,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** README_ENG.md:265 titre dupliqué (déjà présent dans README_ESP.md:233).
+- **Message :** README_ENG.md:265 titre dupliqué (déjà présent dans README.md:230).
 
 ---
 
@@ -1086471,6 +1086473,21 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** titles
 - **Message :** README_ESP.md:101 titre sans ligne vide avant.
 
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** README_ESP.md:1 titre dupliqué (déjà présent dans README.md:1).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** README_ESP.md:94 titre dupliqué (déjà présent dans README.md:95).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** README_ESP.md:233 titre dupliqué (déjà présent dans README.md:230).
+
 ---
 
 # 📄 README_JP.md
@@ -1086498,17 +1086515,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** README_JP.md:1 titre dupliqué (déjà présent dans README_ESP.md:1).
+- **Message :** README_JP.md:1 titre dupliqué (déjà présent dans README.md:1).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** README_JP.md:90 titre dupliqué (déjà présent dans README_ESP.md:94).
+- **Message :** README_JP.md:90 titre dupliqué (déjà présent dans README.md:95).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** README_JP.md:223 titre dupliqué (déjà présent dans README_ESP.md:233).
+- **Message :** README_JP.md:223 titre dupliqué (déjà présent dans README.md:230).
 
 ---
 
@@ -1086648,7 +1086665,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** docs/FAQ.md:1 titre dupliqué (déjà présent dans docs_ESP/FAQ_ESP.md:1).
+- **Message :** docs/FAQ.md:1 titre dupliqué (déjà présent dans docs_JP/FAQ_JP.md:1).
 
 ## ⚠️ Warning
 
@@ -1087825,7 +1087842,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** docs/gdd/02_UNIVERS.md:28 titre dupliqué (déjà présent dans docs/gdd/05_FACTIONS.md:31).
+- **Message :** docs/gdd/02_UNIVERS.md:114 titre dupliqué (déjà présent dans docs/gdd/06_REGIONS.md:114).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** docs/gdd/02_UNIVERS.md:124 titre dupliqué (déjà présent dans docs/gdd/06_REGIONS.md:125).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** docs/gdd/02_UNIVERS.md:134 titre dupliqué (déjà présent dans docs/gdd/06_REGIONS.md:137).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** docs/gdd/02_UNIVERS.md:144 titre dupliqué (déjà présent dans docs/gdd/06_REGIONS.md:147).
 
 ## ⚠️ Warning
 
@@ -1088232,6 +1088264,11 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
+- **Message :** docs/gdd/05_FACTIONS.md:31 titre dupliqué (déjà présent dans docs/gdd/02_UNIVERS.md:28).
+
+## ⚠️ Warning
+
+- **Module :** titles
 - **Message :** docs/gdd/05_FACTIONS.md:521 titre dupliqué (déjà présent dans docs/CODING_RULES.md:409).
 
 ## ⚠️ Warning
@@ -1088261,107 +1088298,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** docs/gdd/06_REGIONS.md:32 titre dupliqué (déjà présent dans docs/gdd/07_VILLES.md:31).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** docs/gdd/06_REGIONS.md:114 titre dupliqué (déjà présent dans docs/gdd/02_UNIVERS.md:114).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** docs/gdd/06_REGIONS.md:125 titre dupliqué (déjà présent dans docs/gdd/02_UNIVERS.md:124).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** docs/gdd/06_REGIONS.md:137 titre dupliqué (déjà présent dans docs/gdd/02_UNIVERS.md:134).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** docs/gdd/06_REGIONS.md:147 titre dupliqué (déjà présent dans docs/gdd/02_UNIVERS.md:144).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** docs/gdd/06_REGIONS.md:222 titre dupliqué (déjà présent dans docs/gdd/07_VILLES.md:219).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** docs/gdd/06_REGIONS.md:248 titre dupliqué (déjà présent dans docs/gdd/07_VILLES.md:243).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** docs/gdd/06_REGIONS.md:378 titre dupliqué (déjà présent dans docs/gdd/07_VILLES.md:367).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** docs/gdd/06_REGIONS.md:386 titre dupliqué (déjà présent dans docs/gdd/07_VILLES.md:371).
-
-## ⚠️ Warning
-
-- **Module :** titles
 - **Message :** docs/gdd/06_REGIONS.md:390 titre dupliqué (déjà présent dans docs_ENG/QRB_flake8_error_ENG.md:1963).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** docs/gdd/06_REGIONS.md:394 titre dupliqué (déjà présent dans docs/gdd/07_VILLES.md:391).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** docs/gdd/06_REGIONS.md:398 titre dupliqué (déjà présent dans docs/gdd/08_DONJONS.md:360).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** docs/gdd/06_REGIONS.md:402 titre dupliqué (déjà présent dans docs/gdd/07_VILLES.md:395).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** docs/gdd/06_REGIONS.md:415 titre dupliqué (déjà présent dans docs/gdd/07_VILLES.md:399).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** docs/gdd/06_REGIONS.md:419 titre dupliqué (déjà présent dans docs/gdd/07_VILLES.md:403).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** docs/gdd/06_REGIONS.md:423 titre dupliqué (déjà présent dans docs/gdd/07_VILLES.md:407).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** docs/gdd/06_REGIONS.md:450 titre dupliqué (déjà présent dans docs/gdd/09_PERSONNAGES.md:398).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** docs/gdd/06_REGIONS.md:452 titre dupliqué (déjà présent dans docs/gdd/09_PERSONNAGES.md:400).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** docs/gdd/06_REGIONS.md:470 titre dupliqué (déjà présent dans docs/gdd/09_PERSONNAGES.md:430).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** docs/gdd/06_REGIONS.md:476 titre dupliqué (déjà présent dans docs/gdd/07_VILLES.md:436).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** docs/gdd/06_REGIONS.md:485 titre dupliqué (déjà présent dans docs/gdd/09_PERSONNAGES.md:440).
 
 ## ⚠️ Warning
 
@@ -1088395,22 +1088332,77 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
+- **Message :** docs/gdd/07_VILLES.md:31 titre dupliqué (déjà présent dans docs/gdd/06_REGIONS.md:32).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** docs/gdd/07_VILLES.md:219 titre dupliqué (déjà présent dans docs/gdd/06_REGIONS.md:222).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** docs/gdd/07_VILLES.md:243 titre dupliqué (déjà présent dans docs/gdd/06_REGIONS.md:248).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** docs/gdd/07_VILLES.md:367 titre dupliqué (déjà présent dans docs/gdd/06_REGIONS.md:378).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** docs/gdd/07_VILLES.md:371 titre dupliqué (déjà présent dans docs/gdd/06_REGIONS.md:386).
+
+## ⚠️ Warning
+
+- **Module :** titles
 - **Message :** docs/gdd/07_VILLES.md:387 titre dupliqué (déjà présent dans docs_ENG/QRB_flake8_error_ENG.md:1963).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** docs/gdd/07_VILLES.md:415 titre dupliqué (déjà présent dans docs/gdd/09_PERSONNAGES.md:400).
+- **Message :** docs/gdd/07_VILLES.md:391 titre dupliqué (déjà présent dans docs/gdd/06_REGIONS.md:394).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** docs/gdd/07_VILLES.md:430 titre dupliqué (déjà présent dans docs/gdd/09_PERSONNAGES.md:430).
+- **Message :** docs/gdd/07_VILLES.md:395 titre dupliqué (déjà présent dans docs/gdd/06_REGIONS.md:402).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** docs/gdd/07_VILLES.md:443 titre dupliqué (déjà présent dans docs/gdd/09_PERSONNAGES.md:440).
+- **Message :** docs/gdd/07_VILLES.md:399 titre dupliqué (déjà présent dans docs/gdd/06_REGIONS.md:415).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** docs/gdd/07_VILLES.md:403 titre dupliqué (déjà présent dans docs/gdd/06_REGIONS.md:419).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** docs/gdd/07_VILLES.md:407 titre dupliqué (déjà présent dans docs/gdd/06_REGIONS.md:423).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** docs/gdd/07_VILLES.md:415 titre dupliqué (déjà présent dans docs/gdd/06_REGIONS.md:452).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** docs/gdd/07_VILLES.md:430 titre dupliqué (déjà présent dans docs/gdd/06_REGIONS.md:470).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** docs/gdd/07_VILLES.md:436 titre dupliqué (déjà présent dans docs/gdd/06_REGIONS.md:476).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** docs/gdd/07_VILLES.md:443 titre dupliqué (déjà présent dans docs/gdd/06_REGIONS.md:485).
 
 ## ⚠️ Warning
 
@@ -1088469,17 +1088461,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** docs/gdd/08_DONJONS.md:344 titre dupliqué (déjà présent dans docs/gdd/07_VILLES.md:367).
+- **Message :** docs/gdd/08_DONJONS.md:344 titre dupliqué (déjà présent dans docs/gdd/06_REGIONS.md:378).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** docs/gdd/08_DONJONS.md:348 titre dupliqué (déjà présent dans docs/gdd/07_VILLES.md:371).
+- **Message :** docs/gdd/08_DONJONS.md:348 titre dupliqué (déjà présent dans docs/gdd/06_REGIONS.md:386).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** docs/gdd/08_DONJONS.md:364 titre dupliqué (déjà présent dans docs/gdd/07_VILLES.md:391).
+- **Message :** docs/gdd/08_DONJONS.md:360 titre dupliqué (déjà présent dans docs/gdd/06_REGIONS.md:398).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** docs/gdd/08_DONJONS.md:364 titre dupliqué (déjà présent dans docs/gdd/06_REGIONS.md:394).
 
 ## ⚠️ Warning
 
@@ -1088489,42 +1088486,42 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** docs/gdd/08_DONJONS.md:384 titre dupliqué (déjà présent dans docs/gdd/07_VILLES.md:399).
+- **Message :** docs/gdd/08_DONJONS.md:384 titre dupliqué (déjà présent dans docs/gdd/06_REGIONS.md:415).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** docs/gdd/08_DONJONS.md:388 titre dupliqué (déjà présent dans docs/gdd/07_VILLES.md:403).
+- **Message :** docs/gdd/08_DONJONS.md:388 titre dupliqué (déjà présent dans docs/gdd/06_REGIONS.md:419).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** docs/gdd/08_DONJONS.md:392 titre dupliqué (déjà présent dans docs/gdd/07_VILLES.md:407).
+- **Message :** docs/gdd/08_DONJONS.md:392 titre dupliqué (déjà présent dans docs/gdd/06_REGIONS.md:423).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** docs/gdd/08_DONJONS.md:398 titre dupliqué (déjà présent dans docs/gdd/09_PERSONNAGES.md:398).
+- **Message :** docs/gdd/08_DONJONS.md:398 titre dupliqué (déjà présent dans docs/gdd/06_REGIONS.md:450).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** docs/gdd/08_DONJONS.md:400 titre dupliqué (déjà présent dans docs/gdd/09_PERSONNAGES.md:400).
+- **Message :** docs/gdd/08_DONJONS.md:400 titre dupliqué (déjà présent dans docs/gdd/06_REGIONS.md:452).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** docs/gdd/08_DONJONS.md:415 titre dupliqué (déjà présent dans docs/gdd/09_PERSONNAGES.md:430).
+- **Message :** docs/gdd/08_DONJONS.md:415 titre dupliqué (déjà présent dans docs/gdd/06_REGIONS.md:470).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** docs/gdd/08_DONJONS.md:421 titre dupliqué (déjà présent dans docs/gdd/07_VILLES.md:436).
+- **Message :** docs/gdd/08_DONJONS.md:421 titre dupliqué (déjà présent dans docs/gdd/06_REGIONS.md:476).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** docs/gdd/08_DONJONS.md:428 titre dupliqué (déjà présent dans docs/gdd/09_PERSONNAGES.md:440).
+- **Message :** docs/gdd/08_DONJONS.md:428 titre dupliqué (déjà présent dans docs/gdd/06_REGIONS.md:485).
 
 ## ⚠️ Warning
 
@@ -1088564,6 +1088561,26 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** titles
 - **Message :** docs/gdd/09_PERSONNAGES.md:2 titre sans ligne vide avant.
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** docs/gdd/09_PERSONNAGES.md:398 titre dupliqué (déjà présent dans docs/gdd/06_REGIONS.md:450).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** docs/gdd/09_PERSONNAGES.md:400 titre dupliqué (déjà présent dans docs/gdd/06_REGIONS.md:452).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** docs/gdd/09_PERSONNAGES.md:430 titre dupliqué (déjà présent dans docs/gdd/06_REGIONS.md:470).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** docs/gdd/09_PERSONNAGES.md:440 titre dupliqué (déjà présent dans docs/gdd/06_REGIONS.md:485).
 
 ## ⚠️ Warning
 
@@ -1088617,22 +1088634,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** docs/gdd/10_CREATION_PERSONNAGE.md:41 titre dupliqué (déjà présent dans docs/gdd/11_PROGRESSION.md:45).
+- **Message :** docs/gdd/10_CREATION_PERSONNAGE.md:41 titre dupliqué (déjà présent dans docs/gdd/12_STATISTIQUES.md:45).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** docs/gdd/10_CREATION_PERSONNAGE.md:293 titre dupliqué (déjà présent dans docs/gdd/09_PERSONNAGES.md:400).
+- **Message :** docs/gdd/10_CREATION_PERSONNAGE.md:293 titre dupliqué (déjà présent dans docs/gdd/06_REGIONS.md:452).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** docs/gdd/10_CREATION_PERSONNAGE.md:311 titre dupliqué (déjà présent dans docs/gdd/09_PERSONNAGES.md:430).
+- **Message :** docs/gdd/10_CREATION_PERSONNAGE.md:311 titre dupliqué (déjà présent dans docs/gdd/06_REGIONS.md:470).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** docs/gdd/10_CREATION_PERSONNAGE.md:319 titre dupliqué (déjà présent dans docs/gdd/09_PERSONNAGES.md:440).
+- **Message :** docs/gdd/10_CREATION_PERSONNAGE.md:319 titre dupliqué (déjà présent dans docs/gdd/06_REGIONS.md:485).
 
 ## ⚠️ Warning
 
@@ -1088686,17 +1088703,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** docs/gdd/11_PROGRESSION.md:348 titre dupliqué (déjà présent dans docs/gdd/09_PERSONNAGES.md:400).
+- **Message :** docs/gdd/11_PROGRESSION.md:45 titre dupliqué (déjà présent dans docs/gdd/12_STATISTIQUES.md:45).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** docs/gdd/11_PROGRESSION.md:370 titre dupliqué (déjà présent dans docs/gdd/09_PERSONNAGES.md:430).
+- **Message :** docs/gdd/11_PROGRESSION.md:346 titre dupliqué (déjà présent dans docs/gdd/12_STATISTIQUES.md:343).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** docs/gdd/11_PROGRESSION.md:378 titre dupliqué (déjà présent dans docs/gdd/09_PERSONNAGES.md:440).
+- **Message :** docs/gdd/11_PROGRESSION.md:348 titre dupliqué (déjà présent dans docs/gdd/06_REGIONS.md:452).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** docs/gdd/11_PROGRESSION.md:370 titre dupliqué (déjà présent dans docs/gdd/06_REGIONS.md:470).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** docs/gdd/11_PROGRESSION.md:378 titre dupliqué (déjà présent dans docs/gdd/06_REGIONS.md:485).
 
 ## ⚠️ Warning
 
@@ -1088755,27 +1088782,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** docs/gdd/12_STATISTIQUES.md:45 titre dupliqué (déjà présent dans docs/gdd/11_PROGRESSION.md:45).
+- **Message :** docs/gdd/12_STATISTIQUES.md:345 titre dupliqué (déjà présent dans docs/gdd/06_REGIONS.md:452).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** docs/gdd/12_STATISTIQUES.md:343 titre dupliqué (déjà présent dans docs/gdd/11_PROGRESSION.md:346).
+- **Message :** docs/gdd/12_STATISTIQUES.md:367 titre dupliqué (déjà présent dans docs/gdd/06_REGIONS.md:470).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** docs/gdd/12_STATISTIQUES.md:345 titre dupliqué (déjà présent dans docs/gdd/09_PERSONNAGES.md:400).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** docs/gdd/12_STATISTIQUES.md:367 titre dupliqué (déjà présent dans docs/gdd/09_PERSONNAGES.md:430).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** docs/gdd/12_STATISTIQUES.md:375 titre dupliqué (déjà présent dans docs/gdd/09_PERSONNAGES.md:440).
+- **Message :** docs/gdd/12_STATISTIQUES.md:375 titre dupliqué (déjà présent dans docs/gdd/06_REGIONS.md:485).
 
 ## ⚠️ Warning
 
@@ -1089730,7 +1089747,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** docs_ENG/FAQ_ENG.md:1 titre dupliqué (déjà présent dans docs_ESP/FAQ_ESP.md:1).
+- **Message :** docs_ENG/FAQ_ENG.md:1 titre dupliqué (déjà présent dans docs_JP/FAQ_JP.md:1).
 
 ## ⚠️ Warning
 
@@ -1090252,7 +1090269,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** docs_ENG/gdd/02_UNIVERS_ENG.md:28 titre dupliqué (déjà présent dans docs_ENG/gdd/06_REGIONS_ENG.md:34).
+- **Message :** docs_ENG/gdd/02_UNIVERS_ENG.md:28 titre dupliqué (déjà présent dans docs_ENG/gdd/08_DONJONS_ENG.md:34).
 
 ## ⚠️ Warning
 
@@ -1090714,7 +1090731,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** docs_ENG/gdd/05_FACTIONS_ENG.md:31 titre dupliqué (déjà présent dans docs_ENG/gdd/06_REGIONS_ENG.md:34).
+- **Message :** docs_ENG/gdd/05_FACTIONS_ENG.md:31 titre dupliqué (déjà présent dans docs_ENG/gdd/08_DONJONS_ENG.md:34).
 
 ## ⚠️ Warning
 
@@ -1090818,12 +1090835,47 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** docs_ENG/gdd/06_REGIONS_ENG.md:347 titre dupliqué (déjà présent dans docs/gdd/07_VILLES.md:367).
+- **Message :** docs_ENG/gdd/06_REGIONS_ENG.md:34 titre dupliqué (déjà présent dans docs_ENG/gdd/08_DONJONS_ENG.md:34).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** docs_ENG/gdd/06_REGIONS_ENG.md:347 titre dupliqué (déjà présent dans docs/gdd/06_REGIONS.md:378).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** docs_ENG/gdd/06_REGIONS_ENG.md:353 titre dupliqué (déjà présent dans docs_ENG/gdd/08_DONJONS_ENG.md:335).
 
 ## ⚠️ Warning
 
 - **Module :** titles
 - **Message :** docs_ENG/gdd/06_REGIONS_ENG.md:368 titre dupliqué (déjà présent dans docs/gdd/06_REGIONS.md:407).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** docs_ENG/gdd/06_REGIONS_ENG.md:377 titre dupliqué (déjà présent dans docs_ENG/gdd/08_DONJONS_ENG.md:365).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** docs_ENG/gdd/06_REGIONS_ENG.md:405 titre dupliqué (déjà présent dans docs_ENG/gdd/07_VILLES_ENG.md:379).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** docs_ENG/gdd/06_REGIONS_ENG.md:420 titre dupliqué (déjà présent dans docs_ENG/gdd/08_DONJONS_ENG.md:393).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** docs_ENG/gdd/06_REGIONS_ENG.md:426 titre dupliqué (déjà présent dans docs_ENG/gdd/08_DONJONS_ENG.md:399).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** docs_ENG/gdd/06_REGIONS_ENG.md:433 titre dupliqué (déjà présent dans docs_ENG/gdd/08_DONJONS_ENG.md:406).
 
 ## ⚠️ Warning
 
@@ -1090952,7 +1091004,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** docs_ENG/gdd/07_VILLES_ENG.md:33 titre dupliqué (déjà présent dans docs_ENG/gdd/06_REGIONS_ENG.md:34).
+- **Message :** docs_ENG/gdd/07_VILLES_ENG.md:33 titre dupliqué (déjà présent dans docs_ENG/gdd/08_DONJONS_ENG.md:34).
 
 ## ⚠️ Warning
 
@@ -1090962,27 +1091014,32 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** docs_ENG/gdd/07_VILLES_ENG.md:342 titre dupliqué (déjà présent dans docs/gdd/07_VILLES.md:367).
+- **Message :** docs_ENG/gdd/07_VILLES_ENG.md:280 titre dupliqué (déjà présent dans docs_ENG/gdd/08_DONJONS_ENG.md:268).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** docs_ENG/gdd/07_VILLES_ENG.md:379 titre dupliqué (déjà présent dans docs_ENG/gdd/06_REGIONS_ENG.md:405).
+- **Message :** docs_ENG/gdd/07_VILLES_ENG.md:342 titre dupliqué (déjà présent dans docs/gdd/06_REGIONS.md:378).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** docs_ENG/gdd/07_VILLES_ENG.md:394 titre dupliqué (déjà présent dans docs_ENG/gdd/06_REGIONS_ENG.md:420).
+- **Message :** docs_ENG/gdd/07_VILLES_ENG.md:357 titre dupliqué (déjà présent dans docs_ENG/gdd/08_DONJONS_ENG.md:350).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** docs_ENG/gdd/07_VILLES_ENG.md:400 titre dupliqué (déjà présent dans docs_ENG/gdd/06_REGIONS_ENG.md:426).
+- **Message :** docs_ENG/gdd/07_VILLES_ENG.md:394 titre dupliqué (déjà présent dans docs_ENG/gdd/08_DONJONS_ENG.md:393).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** docs_ENG/gdd/07_VILLES_ENG.md:407 titre dupliqué (déjà présent dans docs_ENG/gdd/06_REGIONS_ENG.md:433).
+- **Message :** docs_ENG/gdd/07_VILLES_ENG.md:400 titre dupliqué (déjà présent dans docs_ENG/gdd/08_DONJONS_ENG.md:399).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** docs_ENG/gdd/07_VILLES_ENG.md:407 titre dupliqué (déjà présent dans docs_ENG/gdd/08_DONJONS_ENG.md:406).
 
 ## ⚠️ Warning
 
@@ -1091101,52 +1091158,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** docs_ENG/gdd/08_DONJONS_ENG.md:34 titre dupliqué (déjà présent dans docs_ENG/gdd/06_REGIONS_ENG.md:34).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** docs_ENG/gdd/08_DONJONS_ENG.md:268 titre dupliqué (déjà présent dans docs_ENG/gdd/07_VILLES_ENG.md:280).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** docs_ENG/gdd/08_DONJONS_ENG.md:332 titre dupliqué (déjà présent dans docs/gdd/07_VILLES.md:367).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** docs_ENG/gdd/08_DONJONS_ENG.md:335 titre dupliqué (déjà présent dans docs_ENG/gdd/06_REGIONS_ENG.md:353).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** docs_ENG/gdd/08_DONJONS_ENG.md:350 titre dupliqué (déjà présent dans docs_ENG/gdd/07_VILLES_ENG.md:357).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** docs_ENG/gdd/08_DONJONS_ENG.md:365 titre dupliqué (déjà présent dans docs_ENG/gdd/06_REGIONS_ENG.md:377).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** docs_ENG/gdd/08_DONJONS_ENG.md:376 titre dupliqué (déjà présent dans docs_ENG/gdd/10_CREATION_PERSONNAGE_ENG.md:250).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** docs_ENG/gdd/08_DONJONS_ENG.md:393 titre dupliqué (déjà présent dans docs_ENG/gdd/06_REGIONS_ENG.md:420).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** docs_ENG/gdd/08_DONJONS_ENG.md:399 titre dupliqué (déjà présent dans docs_ENG/gdd/06_REGIONS_ENG.md:426).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** docs_ENG/gdd/08_DONJONS_ENG.md:406 titre dupliqué (déjà présent dans docs_ENG/gdd/06_REGIONS_ENG.md:433).
+- **Message :** docs_ENG/gdd/08_DONJONS_ENG.md:332 titre dupliqué (déjà présent dans docs/gdd/06_REGIONS.md:378).
 
 ## ⚠️ Warning
 
@@ -1091315,7 +1091327,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** docs_ENG/gdd/09_PERSONNAGES_ENG.md:34 titre dupliqué (déjà présent dans docs_ENG/gdd/06_REGIONS_ENG.md:34).
+- **Message :** docs_ENG/gdd/09_PERSONNAGES_ENG.md:34 titre dupliqué (déjà présent dans docs_ENG/gdd/08_DONJONS_ENG.md:34).
 
 ## ⚠️ Warning
 
@@ -1091325,22 +1091337,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** docs_ENG/gdd/09_PERSONNAGES_ENG.md:362 titre dupliqué (déjà présent dans docs_ENG/gdd/10_CREATION_PERSONNAGE_ENG.md:250).
+- **Message :** docs_ENG/gdd/09_PERSONNAGES_ENG.md:362 titre dupliqué (déjà présent dans docs_ENG/gdd/08_DONJONS_ENG.md:376).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** docs_ENG/gdd/09_PERSONNAGES_ENG.md:393 titre dupliqué (déjà présent dans docs_ENG/gdd/06_REGIONS_ENG.md:420).
+- **Message :** docs_ENG/gdd/09_PERSONNAGES_ENG.md:393 titre dupliqué (déjà présent dans docs_ENG/gdd/08_DONJONS_ENG.md:393).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** docs_ENG/gdd/09_PERSONNAGES_ENG.md:399 titre dupliqué (déjà présent dans docs_ENG/gdd/06_REGIONS_ENG.md:426).
+- **Message :** docs_ENG/gdd/09_PERSONNAGES_ENG.md:399 titre dupliqué (déjà présent dans docs_ENG/gdd/08_DONJONS_ENG.md:399).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** docs_ENG/gdd/09_PERSONNAGES_ENG.md:406 titre dupliqué (déjà présent dans docs_ENG/gdd/06_REGIONS_ENG.md:433).
+- **Message :** docs_ENG/gdd/09_PERSONNAGES_ENG.md:406 titre dupliqué (déjà présent dans docs_ENG/gdd/08_DONJONS_ENG.md:406).
 
 ## ⚠️ Warning
 
@@ -1091529,17 +1091541,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** docs_ENG/gdd/10_CREATION_PERSONNAGE_ENG.md:32 titre dupliqué (déjà présent dans docs_ENG/gdd/06_REGIONS_ENG.md:34).
+- **Message :** docs_ENG/gdd/10_CREATION_PERSONNAGE_ENG.md:32 titre dupliqué (déjà présent dans docs_ENG/gdd/08_DONJONS_ENG.md:34).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** docs_ENG/gdd/10_CREATION_PERSONNAGE_ENG.md:270 titre dupliqué (déjà présent dans docs_ENG/gdd/06_REGIONS_ENG.md:420).
+- **Message :** docs_ENG/gdd/10_CREATION_PERSONNAGE_ENG.md:250 titre dupliqué (déjà présent dans docs_ENG/gdd/08_DONJONS_ENG.md:376).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** docs_ENG/gdd/10_CREATION_PERSONNAGE_ENG.md:278 titre dupliqué (déjà présent dans docs_ENG/gdd/06_REGIONS_ENG.md:433).
+- **Message :** docs_ENG/gdd/10_CREATION_PERSONNAGE_ENG.md:270 titre dupliqué (déjà présent dans docs_ENG/gdd/08_DONJONS_ENG.md:393).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** docs_ENG/gdd/10_CREATION_PERSONNAGE_ENG.md:278 titre dupliqué (déjà présent dans docs_ENG/gdd/08_DONJONS_ENG.md:406).
 
 ## ⚠️ Warning
 
@@ -1092792,7 +1092809,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** docs_ENG/gdd/42_EVENEMENTS_ENG.md:3 titre dupliqué (déjà présent dans docs_ENG/gdd/06_REGIONS_ENG.md:377).
+- **Message :** docs_ENG/gdd/42_EVENEMENTS_ENG.md:3 titre dupliqué (déjà présent dans docs_ENG/gdd/08_DONJONS_ENG.md:365).
 
 ## ⚠️ Warning
 
@@ -1093433,6 +1093450,11 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ---
 
 # 📄 docs_ESP/FAQ_ESP.md
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** docs_ESP/FAQ_ESP.md:1 titre dupliqué (déjà présent dans docs_JP/FAQ_JP.md:1).
 
 ## ⚠️ Warning
 
@@ -1094376,15 +1094398,6 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** titles
 - **Message :** docs_JP/DATABASE_JP.md: contient 0 titres H1 (1 attendu).
-
----
-
-# 📄 docs_JP/FAQ_JP.md
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** docs_JP/FAQ_JP.md:1 titre dupliqué (déjà présent dans docs_ESP/FAQ_ESP.md:1).
 
 ---
 
@@ -1095382,12 +1095395,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/adler2/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/adler2/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/adler2/CHANGELOG.md:8 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/adler2/CHANGELOG.md:8 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
@@ -1095397,17 +1095410,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/adler2/CHANGELOG.md:36 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/adler2/CHANGELOG.md:42 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/adler2/CHANGELOG.md:42 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/adler2/CHANGELOG.md:52 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:106).
+- **Message :** server_rust/vendor/adler2/CHANGELOG.md:52 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:197).
 
 ---
 
@@ -1095416,22 +1095424,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/adler2/README.md:15 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:158).
+- **Message :** server_rust/vendor/adler2/README.md:15 titre dupliqué (déjà présent dans server_rust/vendor/wasm-bindgen/README.md:77).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/adler2/README.md:23 titre dupliqué (déjà présent dans server_rust/vendor/log/README.md:25).
+- **Message :** server_rust/vendor/adler2/README.md:23 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:46).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/adler2/README.md:35 titre dupliqué (déjà présent dans server_rust/vendor/bitflags/README.md:85).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/adler2/README.md:43 titre dupliqué (déjà présent dans server_rust/vendor/indexmap/README.md:55).
+- **Message :** server_rust/vendor/adler2/README.md:43 titre dupliqué (déjà présent dans server_rust/vendor/serde_json/README.md:315).
 
 ---
 
@@ -1095454,12 +1095457,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/aho-corasick/README.md:17 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:244).
+- **Message :** server_rust/vendor/aho-corasick/README.md:17 titre dupliqué (déjà présent dans server_rust/vendor/utf_types/README.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/aho-corasick/README.md:22 titre dupliqué (déjà présent dans server_rust/vendor/log/README.md:25).
+- **Message :** server_rust/vendor/aho-corasick/README.md:22 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:46).
 
 ## ⚠️ Warning
 
@@ -1095492,12 +1095495,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/allocator-api2/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/allocator-api2/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/allocator-api2/CHANGELOG.md:7 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:8).
+- **Message :** server_rust/vendor/allocator-api2/CHANGELOG.md:7 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:8).
 
 ---
 
@@ -1095511,17 +1095514,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/allocator-api2/README.md:22 titre dupliqué (déjà présent dans server_rust/vendor/log/README.md:25).
+- **Message :** server_rust/vendor/allocator-api2/README.md:22 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:46).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/allocator-api2/README.md:47 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/allocator-api2/README.md:56 titre dupliqué (déjà présent dans server_rust/vendor/android_system_properties/CONTRIBUTING.md:6).
+- **Message :** server_rust/vendor/allocator-api2/README.md:47 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ---
 
@@ -1095530,7 +1095528,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/android_system_properties/CONTRIBUTING.md:1 titre dupliqué (déjà présent dans server_rust/vendor/memchr/CONTRIBUTING.md:1).
+- **Message :** server_rust/vendor/android_system_properties/CONTRIBUTING.md:1 titre dupliqué (déjà présent dans server_rust/vendor/libc/README.md:79).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/android_system_properties/CONTRIBUTING.md:6 titre dupliqué (déjà présent dans server_rust/vendor/allocator-api2/README.md:56).
 
 ## ⚠️ Warning
 
@@ -1095540,7 +1095543,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/android_system_properties/CONTRIBUTING.md:42 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/android_system_properties/CONTRIBUTING.md:42 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ---
 
@@ -1095549,12 +1095552,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/android_system_properties/README.md:11 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/README.md:49).
+- **Message :** server_rust/vendor/android_system_properties/README.md:11 titre dupliqué (déjà présent dans server_rust/vendor/wasm-bindgen/README.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/android_system_properties/README.md:29 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/android_system_properties/README.md:29 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ---
 
@@ -1095673,7 +1095676,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/argon2/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/argon2/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
 
 ## ⚠️ Warning
 
@@ -1095683,32 +1095686,32 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/argon2/CHANGELOG.md:15 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/argon2/CHANGELOG.md:15 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/argon2/CHANGELOG.md:23 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/argon2/CHANGELOG.md:23 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/argon2/CHANGELOG.md:26 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/argon2/CHANGELOG.md:26 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/argon2/CHANGELOG.md:43 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/argon2/CHANGELOG.md:43 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/argon2/CHANGELOG.md:52 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/argon2/CHANGELOG.md:52 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/argon2/CHANGELOG.md:55 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/argon2/CHANGELOG.md:55 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1095723,17 +1095726,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/argon2/CHANGELOG.md:84 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/argon2/CHANGELOG.md:84 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/argon2/CHANGELOG.md:91 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/argon2/CHANGELOG.md:91 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/argon2/CHANGELOG.md:95 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/argon2/CHANGELOG.md:95 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
@@ -1095743,27 +1095746,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/argon2/CHANGELOG.md:115 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/argon2/CHANGELOG.md:115 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/argon2/CHANGELOG.md:123 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/argon2/CHANGELOG.md:123 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/argon2/CHANGELOG.md:129 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/argon2/CHANGELOG.md:129 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/argon2/CHANGELOG.md:135 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/argon2/CHANGELOG.md:135 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/argon2/CHANGELOG.md:141 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/argon2/CHANGELOG.md:141 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1095773,12 +1095776,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/argon2/CHANGELOG.md:151 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/argon2/CHANGELOG.md:151 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/argon2/CHANGELOG.md:162 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/argon2/CHANGELOG.md:162 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
@@ -1095788,32 +1095791,32 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/argon2/CHANGELOG.md:186 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/argon2/CHANGELOG.md:186 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/argon2/CHANGELOG.md:192 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/argon2/CHANGELOG.md:192 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/argon2/CHANGELOG.md:198 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/argon2/CHANGELOG.md:198 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/argon2/CHANGELOG.md:201 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/argon2/CHANGELOG.md:201 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/argon2/CHANGELOG.md:207 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/argon2/CHANGELOG.md:207 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/argon2/CHANGELOG.md:211 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/argon2/CHANGELOG.md:211 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
@@ -1095828,12 +1095831,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/argon2/CHANGELOG.md:231 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/argon2/CHANGELOG.md:231 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/argon2/CHANGELOG.md:237 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/argon2/CHANGELOG.md:237 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1095852,17 +1095855,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/argon2/README.md:12 titre dupliqué (déjà présent dans server_rust/vendor/cmov/README.md:17).
+- **Message :** server_rust/vendor/argon2/README.md:26 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/argon2/README.md:26 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/argon2/README.md:35 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/argon2/README.md:35 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1095889,7 +1095887,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/atoi/README.md:13 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/README.md:49).
+- **Message :** server_rust/vendor/atoi/README.md:13 titre dupliqué (déjà présent dans server_rust/vendor/wasm-bindgen/README.md:48).
 
 ---
 
@@ -1095903,7 +1095901,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/autocfg/README.md:14 titre dupliqué (déjà présent dans server_rust/vendor/log/README.md:25).
+- **Message :** server_rust/vendor/autocfg/README.md:14 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:46).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/autocfg/README.md:44 titre dupliqué (déjà présent dans server_rust/vendor/utf_types/README.md:31).
 
 ## ⚠️ Warning
 
@@ -1095913,7 +1095916,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/autocfg/README.md:116 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/autocfg/README.md:116 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ---
 
@@ -1095937,12 +1095940,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/base64/README.md:68 titre dupliqué (déjà présent dans server_rust/vendor/memchr/CONTRIBUTING.md:1).
+- **Message :** server_rust/vendor/base64/README.md:68 titre dupliqué (déjà présent dans server_rust/vendor/libc/README.md:79).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/base64/README.md:151 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/base64/README.md:151 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ---
 
@@ -1095956,17 +1095959,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/base64/RELEASE-NOTES.md:44 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:106).
+- **Message :** server_rust/vendor/base64/RELEASE-NOTES.md:44 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:197).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/base64/RELEASE-NOTES.md:92 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:106).
+- **Message :** server_rust/vendor/base64/RELEASE-NOTES.md:92 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:197).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/base64/RELEASE-NOTES.md:99 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:106).
+- **Message :** server_rust/vendor/base64/RELEASE-NOTES.md:99 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:197).
 
 ## ⚠️ Warning
 
@@ -1095976,12 +1095979,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/base64/RELEASE-NOTES.md:122 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:106).
+- **Message :** server_rust/vendor/base64/RELEASE-NOTES.md:122 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:197).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/base64/RELEASE-NOTES.md:131 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:106).
+- **Message :** server_rust/vendor/base64/RELEASE-NOTES.md:131 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:197).
 
 ## ⚠️ Warning
 
@@ -1095996,12 +1095999,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/base64/RELEASE-NOTES.md:227 titre dupliqué (déjà présent dans server_rust/vendor/bitflags/CHANGELOG.md:683).
+- **Message :** server_rust/vendor/base64/RELEASE-NOTES.md:227 titre dupliqué (déjà présent dans server_rust/vendor/mio/CHANGELOG.md:350).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/base64/RELEASE-NOTES.md:231 titre dupliqué (déjà présent dans server_rust/vendor/bitflags/CHANGELOG.md:694).
+- **Message :** server_rust/vendor/base64/RELEASE-NOTES.md:231 titre dupliqué (déjà présent dans server_rust/vendor/mio/CHANGELOG.md:586).
 
 ## ⚠️ Warning
 
@@ -1096165,7 +1096168,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
 
 ## ⚠️ Warning
 
@@ -1096175,7 +1096178,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:14 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:14 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1096185,27 +1096188,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:23 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:23 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:30 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:30 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:36 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:36 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:42 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:42 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:48 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:48 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1096215,12 +1096218,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:57 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:57 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:68 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:68 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1096230,27 +1096233,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:79 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:79 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:86 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:86 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:92 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:92 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:98 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:98 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:106 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:106 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1096260,12 +1096263,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:127 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:127 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:133 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:133 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1096280,47 +1096283,47 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:155 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:155 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:158 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:158 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:165 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:165 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:171 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:171 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:177 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:177 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:181 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:181 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:184 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:184 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:188 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:188 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:192 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:192 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1096330,7 +1096333,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:201 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/base64ct/CHANGELOG.md:201 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ---
 
@@ -1096339,22 +1096342,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/base64ct/README.md:20 titre dupliqué (déjà présent dans server_rust/vendor/cmov/README.md:17).
+- **Message :** server_rust/vendor/base64ct/README.md:20 titre dupliqué (déjà présent dans server_rust/vendor/argon2/README.md:12).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/base64ct/README.md:45 titre dupliqué (déjà présent dans server_rust/vendor/const-oid/README.md:58).
+- **Message :** server_rust/vendor/base64ct/README.md:52 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/base64ct/README.md:52 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/base64ct/README.md:61 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/base64ct/README.md:61 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1096713,27 +1096711,67 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bitflags/CHANGELOG.md:562 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:914).
+- **Message :** server_rust/vendor/bitflags/CHANGELOG.md:556 titre dupliqué (déjà présent dans server_rust/vendor/mio/CHANGELOG.md:51).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bitflags/CHANGELOG.md:571 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:923).
+- **Message :** server_rust/vendor/bitflags/CHANGELOG.md:562 titre dupliqué (déjà présent dans server_rust/vendor/tinyvec/changelog.md:106).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bitflags/CHANGELOG.md:603 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:933).
+- **Message :** server_rust/vendor/bitflags/CHANGELOG.md:571 titre dupliqué (déjà présent dans server_rust/vendor/tinyvec/changelog.md:122).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bitflags/CHANGELOG.md:615 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:937).
+- **Message :** server_rust/vendor/bitflags/CHANGELOG.md:587 titre dupliqué (déjà présent dans server_rust/vendor/mio/CHANGELOG.md:98).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bitflags/CHANGELOG.md:622 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:941).
+- **Message :** server_rust/vendor/bitflags/CHANGELOG.md:597 titre dupliqué (déjà présent dans server_rust/vendor/mio/CHANGELOG.md:109).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/bitflags/CHANGELOG.md:603 titre dupliqué (déjà présent dans server_rust/vendor/tinyvec/changelog.md:133).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/bitflags/CHANGELOG.md:615 titre dupliqué (déjà présent dans server_rust/vendor/tinyvec/changelog.md:137).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/bitflags/CHANGELOG.md:622 titre dupliqué (déjà présent dans server_rust/vendor/utf_types/README.md:33).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/bitflags/CHANGELOG.md:677 titre dupliqué (déjà présent dans server_rust/vendor/mio/CHANGELOG.md:326).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/bitflags/CHANGELOG.md:680 titre dupliqué (déjà présent dans server_rust/vendor/mio/CHANGELOG.md:332).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/bitflags/CHANGELOG.md:683 titre dupliqué (déjà présent dans server_rust/vendor/mio/CHANGELOG.md:350).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/bitflags/CHANGELOG.md:691 titre dupliqué (déjà présent dans server_rust/vendor/mio/CHANGELOG.md:543).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/bitflags/CHANGELOG.md:694 titre dupliqué (déjà présent dans server_rust/vendor/mio/CHANGELOG.md:586).
 
 ---
 
@@ -1096753,6 +1096791,11 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** titles
 - **Message :** server_rust/vendor/bitflags/CODE_OF_CONDUCT.md:12 titre dupliqué (déjà présent dans CODE_OF_CONDUCT.md:15).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/bitflags/CODE_OF_CONDUCT.md:34 titre dupliqué (déjà présent dans server_rust/vendor/wasi/CODE_OF_CONDUCT.md:27).
 
 ## ⚠️ Warning
 
@@ -1096781,17 +1096824,41 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bitflags/README.md:25 titre dupliqué (déjà présent dans server_rust/vendor/log/README.md:25).
+- **Message :** server_rust/vendor/bitflags/README.md:25 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:46).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bitflags/README.md:40 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/README.md:49).
+- **Message :** server_rust/vendor/bitflags/README.md:40 titre dupliqué (déjà présent dans server_rust/vendor/wasm-bindgen/README.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bitflags/README.md:74 titre dupliqué (déjà présent dans server_rust/vendor/idna/README.md:24).
+- **Message :** server_rust/vendor/bitflags/README.md:74 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:54).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/bitflags/README.md:85 titre dupliqué (déjà présent dans server_rust/vendor/adler2/README.md:35).
+
+---
+
+# 📄 server_rust/vendor/bitflags/SECURITY.md
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/bitflags/SECURITY.md:1 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/SECURITY.md:1).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/bitflags/SECURITY.md:3 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/SECURITY.md:3).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/bitflags/SECURITY.md:7 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/SECURITY.md:7).
 
 ---
 
@@ -1096864,7 +1096931,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/blake2/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/blake2/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
 
 ## ⚠️ Warning
 
@@ -1096874,17 +1096941,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/blake2/CHANGELOG.md:15 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/blake2/CHANGELOG.md:15 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/blake2/CHANGELOG.md:21 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/blake2/CHANGELOG.md:21 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/blake2/CHANGELOG.md:26 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/blake2/CHANGELOG.md:26 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1096894,47 +1096961,42 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/blake2/CHANGELOG.md:43 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/blake2/CHANGELOG.md:43 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/blake2/CHANGELOG.md:50 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/blake2/CHANGELOG.md:50 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/blake2/CHANGELOG.md:56 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/blake2/CHANGELOG.md:56 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/blake2/CHANGELOG.md:62 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/blake2/CHANGELOG.md:62 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/blake2/CHANGELOG.md:68 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/blake2/CHANGELOG.md:68 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/blake2/CHANGELOG.md:76 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/blake2/CHANGELOG.md:76 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/blake2/CHANGELOG.md:81 titre dupliqué (déjà présent dans server_rust/vendor/digest/CHANGELOG.md:147).
+- **Message :** server_rust/vendor/blake2/CHANGELOG.md:82 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/blake2/CHANGELOG.md:82 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/blake2/CHANGELOG.md:90 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/blake2/CHANGELOG.md:90 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
@@ -1096944,12 +1097006,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/blake2/CHANGELOG.md:100 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/blake2/CHANGELOG.md:100 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/blake2/CHANGELOG.md:106 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/blake2/CHANGELOG.md:106 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1096959,37 +1097021,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/blake2/CHANGELOG.md:117 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/blake2/CHANGELOG.md:117 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
 - **Message :** server_rust/vendor/blake2/CHANGELOG.md:139 titre dupliqué (déjà présent dans server_rust/vendor/md-5/CHANGELOG.md:97).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/blake2/CHANGELOG.md:143 titre dupliqué (déjà présent dans server_rust/vendor/digest/CHANGELOG.md:208).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/blake2/CHANGELOG.md:147 titre dupliqué (déjà présent dans server_rust/vendor/digest/CHANGELOG.md:212).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/blake2/CHANGELOG.md:149 titre dupliqué (déjà présent dans server_rust/vendor/digest/CHANGELOG.md:214).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/blake2/CHANGELOG.md:153 titre dupliqué (déjà présent dans server_rust/vendor/digest/CHANGELOG.md:220).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/blake2/CHANGELOG.md:155 titre dupliqué (déjà présent dans server_rust/vendor/digest/CHANGELOG.md:224).
 
 ---
 
@@ -1096998,17 +1097035,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/blake2/README.md:12 titre dupliqué (déjà présent dans server_rust/vendor/quote/README.md:120).
+- **Message :** server_rust/vendor/blake2/README.md:12 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/README.md:22).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/blake2/README.md:58 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/blake2/README.md:58 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/blake2/README.md:67 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/blake2/README.md:67 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1097062,17 +1097099,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:8 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:8 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:14 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:14 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1097082,7 +1097119,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:23 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:23 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1097092,12 +1097129,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:35 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:35 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:42 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:42 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
@@ -1097107,27 +1097144,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:60 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:60 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:66 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:66 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:72 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:72 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:77 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:77 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:83 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:83 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1097137,7 +1097174,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:90 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:90 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ---
 
@@ -1097146,12 +1097183,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/block-buffer/README.md:12 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/block-buffer/README.md:12 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/block-buffer/README.md:21 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/block-buffer/README.md:21 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1097165,7 +1097202,32 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
+- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/flume/CHANGELOG.md:8).
+
+## ⚠️ Warning
+
+- **Module :** titles
 - **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:5 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:9 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:13 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:17 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:21 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1097175,17 +1097237,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:47 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:47 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:61 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:61 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:72 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:72 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1097195,17 +1097257,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:87 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:87 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:100 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:100 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:104 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:104 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1097215,7 +1097277,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:126 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:126 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
@@ -1097225,12 +1097287,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:145 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:145 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:151 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:151 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1097240,12 +1097302,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:175 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:175 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:179 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:179 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1097270,17 +1097332,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:239 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:239 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:250 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:250 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:259 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:259 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1097295,17 +1097357,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:290 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:290 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:300 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:300 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:311 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:311 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1097315,7 +1097377,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:327 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:327 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1097330,7 +1097392,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:360 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:360 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1097340,22 +1097402,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:381 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:381 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:386 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:386 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:399 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:399 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:409 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:409 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1097365,7 +1097427,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:444 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:444 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1097375,7 +1097437,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:461 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:461 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1097415,12 +1097477,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:652 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:652 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:663 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:663 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1097435,17 +1097497,42 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:716 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:716 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:772 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:772 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:787 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:787 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:914 titre dupliqué (déjà présent dans server_rust/vendor/tinyvec/changelog.md:106).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:923 titre dupliqué (déjà présent dans server_rust/vendor/tinyvec/changelog.md:122).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:933 titre dupliqué (déjà présent dans server_rust/vendor/tinyvec/changelog.md:133).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:937 titre dupliqué (déjà présent dans server_rust/vendor/tinyvec/changelog.md:137).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/bumpalo/CHANGELOG.md:941 titre dupliqué (déjà présent dans server_rust/vendor/utf_types/README.md:33).
 
 ---
 
@@ -1097486,6 +1097573,16 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** titles
 - **Message :** server_rust/vendor/bumpalo/README.md:226 titre sans ligne vide avant.
 
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/bumpalo/README.md:49 titre dupliqué (déjà présent dans server_rust/vendor/wasm-bindgen/README.md:48).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/bumpalo/README.md:255 titre dupliqué (déjà présent dans server_rust/vendor/socket2/README.md:66).
+
 ---
 
 # 📄 server_rust/vendor/byteorder/CHANGELOG.md
@@ -1097507,7 +1097604,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/byteorder/README.md:12 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:244).
+- **Message :** server_rust/vendor/byteorder/README.md:12 titre dupliqué (déjà présent dans server_rust/vendor/utf_types/README.md:15).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/byteorder/README.md:17 titre dupliqué (déjà présent dans server_rust/vendor/nu-ansi-term/README.md:9).
 
 ---
 
@@ -1097651,22 +1097753,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/CHANGELOG.md:3 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/bytes/CHANGELOG.md:3 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/CHANGELOG.md:8 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/bytes/CHANGELOG.md:8 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/CHANGELOG.md:19 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/bytes/CHANGELOG.md:19 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/CHANGELOG.md:24 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/bytes/CHANGELOG.md:24 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1097676,27 +1097778,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/CHANGELOG.md:33 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/bytes/CHANGELOG.md:33 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/CHANGELOG.md:36 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/bytes/CHANGELOG.md:36 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/CHANGELOG.md:40 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/bytes/CHANGELOG.md:40 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/CHANGELOG.md:51 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/bytes/CHANGELOG.md:51 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/CHANGELOG.md:68 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/bytes/CHANGELOG.md:68 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1097706,7 +1097808,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/CHANGELOG.md:81 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/bytes/CHANGELOG.md:81 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1097716,7 +1097818,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/CHANGELOG.md:92 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/bytes/CHANGELOG.md:92 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
@@ -1097726,12 +1097828,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/CHANGELOG.md:107 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/bytes/CHANGELOG.md:107 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/CHANGELOG.md:111 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/bytes/CHANGELOG.md:111 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
@@ -1097746,12 +1097848,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/CHANGELOG.md:134 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/bytes/CHANGELOG.md:134 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/CHANGELOG.md:139 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/bytes/CHANGELOG.md:139 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1097766,7 +1097868,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/CHANGELOG.md:167 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/bytes/CHANGELOG.md:167 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
@@ -1097781,7 +1097883,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/CHANGELOG.md:205 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/bytes/CHANGELOG.md:205 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1097791,12 +1097893,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/CHANGELOG.md:215 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/bytes/CHANGELOG.md:215 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/CHANGELOG.md:219 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/bytes/CHANGELOG.md:219 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
@@ -1097806,17 +1097908,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/CHANGELOG.md:231 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/bytes/CHANGELOG.md:231 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/CHANGELOG.md:235 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/bytes/CHANGELOG.md:235 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/CHANGELOG.md:241 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/bytes/CHANGELOG.md:241 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1097826,17 +1097928,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/CHANGELOG.md:256 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/bytes/CHANGELOG.md:256 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/CHANGELOG.md:260 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/bytes/CHANGELOG.md:260 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/CHANGELOG.md:267 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/bytes/CHANGELOG.md:267 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
@@ -1097846,42 +1097948,42 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/CHANGELOG.md:279 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/bytes/CHANGELOG.md:279 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/CHANGELOG.md:287 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/bytes/CHANGELOG.md:287 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/CHANGELOG.md:295 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/bytes/CHANGELOG.md:295 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/CHANGELOG.md:298 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/bytes/CHANGELOG.md:298 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/CHANGELOG.md:304 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/bytes/CHANGELOG.md:304 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/CHANGELOG.md:307 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/bytes/CHANGELOG.md:307 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/CHANGELOG.md:314 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/bytes/CHANGELOG.md:314 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/CHANGELOG.md:322 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/bytes/CHANGELOG.md:322 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
@@ -1097926,7 +1098028,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/CHANGELOG.md:378 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/bytes/CHANGELOG.md:378 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1097936,7 +1098038,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/CHANGELOG.md:398 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/bytes/CHANGELOG.md:398 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
@@ -1097950,17 +1098052,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/README.md:15 titre dupliqué (déjà présent dans server_rust/vendor/log/README.md:25).
+- **Message :** server_rust/vendor/bytes/README.md:15 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:46).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/README.md:65 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/bytes/README.md:65 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/README.md:69 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/bytes/README.md:69 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1097969,7 +1098071,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/bytes/SECURITY.md:1 titre dupliqué (déjà présent dans server_rust/vendor/bitflags/SECURITY.md:1).
+- **Message :** server_rust/vendor/bytes/SECURITY.md:1 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/SECURITY.md:1).
 
 ---
 
@@ -1098658,12 +1098760,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:8 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:8).
+
+## ⚠️ Warning
+
+- **Module :** titles
 - **Message :** server_rust/vendor/cc/CHANGELOG.md:12 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:17 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:17 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:25 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
@@ -1098673,17 +1098790,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:39 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:39 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:43 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:43 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:56 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:56 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
@@ -1098693,32 +1098810,32 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:68 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:68 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:74 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:74 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:80 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:80 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:87 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:87 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:91 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:91 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:97 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:97 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1098728,7 +1098845,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:107 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:107 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1098738,12 +1098855,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:118 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:118 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:123 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:123 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
@@ -1098753,12 +1098870,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:137 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:137 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:147 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:147 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
@@ -1098768,12 +1098885,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:161 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:161 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:169 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:169 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
@@ -1098783,12 +1098900,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:184 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:184 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:189 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:189 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
@@ -1098798,22 +1098915,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:205 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:205 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:210 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:210 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:217 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:217 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:221 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:221 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
@@ -1098823,77 +1098940,77 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:231 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:231 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:238 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:238 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:244 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:244 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:250 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:250 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:255 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:255 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:264 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:264 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:269 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:269 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:282 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:282 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:286 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:286 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:290 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:290 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:296 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:296 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:303 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:303 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:310 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:310 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:317 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:317 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:322 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:322 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
@@ -1098908,362 +1099025,362 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:345 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:345 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:354 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:354 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:362 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:362 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:368 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:368 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:376 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:376 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:382 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:382 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:391 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:391 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:397 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:397 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:403 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:403 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:407 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:407 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:414 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:414 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:420 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:420 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:427 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:427 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:434 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:434 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:442 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:442 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:449 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:449 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:455 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:455 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:464 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:464 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:471 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:471 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:478 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:478 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:487 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:487 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:493 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:493 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:499 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:499 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:505 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:505 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:512 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:512 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:520 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:520 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:526 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:526 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:536 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:536 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:546 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:546 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:555 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:555 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:566 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:566 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:572 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:572 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:580 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:580 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:591 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:591 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:596 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:596 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:605 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:605 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:609 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:609 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:616 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:616 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:625 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:625 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:629 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:629 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:638 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:638 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:647 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:647 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:653 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:653 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:659 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:659 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:666 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:666 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:674 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:674 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:682 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:682 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:688 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:688 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:694 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:694 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:700 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:700 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:706 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:706 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:712 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:712 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:719 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:719 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:725 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:725 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:734 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:734 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:745 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:745 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:749 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:749 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:760 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:760 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:768 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:768 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:776 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:776 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:782 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:782 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:789 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:789 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:799 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:799 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:807 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:807 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:815 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:815 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:826 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:826 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:836 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:836 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:842 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:842 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:848 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:848 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:855 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:855 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:863 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:863 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:877 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:877 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
@@ -1099273,192 +1099390,192 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:887 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:887 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:894 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:894 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:901 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:901 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:907 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:907 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:915 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:915 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:921 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:921 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:927 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:927 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:934 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:934 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:940 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:940 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:946 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:946 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:952 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:952 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:958 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:958 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:965 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:965 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:971 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:971 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:977 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:977 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:985 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:985 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:991 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:991 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:997 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:997 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1003 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1003 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1009 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1009 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1015 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1015 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1020 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1020 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1025 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1025 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1030 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1030 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1035 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1035 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1040 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1040 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1045 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1045 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1050 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1050 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1056 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1056 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1061 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1061 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1066 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1066 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1071 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1071 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1076 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1076 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1081 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1081 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1086 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1086 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1091 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1091 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1099 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1099 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1104 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1104 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
@@ -1099468,37 +1099585,37 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1114 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1114 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1123 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1123 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1132 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1132 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1137 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1137 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1142 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1142 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1148 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1148 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1153 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1153 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ---
 
@@ -1099507,7 +1099624,26 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
+- **Message :** server_rust/vendor/cc/DEVELOPMENT.md:1 titre dupliqué (déjà présent dans server_rust/vendor/wasi/README.md:67).
+
+## ⚠️ Warning
+
+- **Module :** titles
 - **Message :** server_rust/vendor/cc/DEVELOPMENT.md:16 titre dupliqué (déjà présent dans CONTRIBUTING.md:491).
+
+---
+
+# 📄 server_rust/vendor/cc/README.md
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/cc/README.md:14 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/cc/README.md:25 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1099541,12 +1099677,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cfg-if/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/cfg-if/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cfg-if/CHANGELOG.md:8 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:8).
+- **Message :** server_rust/vendor/cfg-if/CHANGELOG.md:8 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:8).
 
 ---
 
@@ -1099580,17 +1099716,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cfg-if/README.md:19 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/README.md:49).
+- **Message :** server_rust/vendor/cfg-if/README.md:19 titre dupliqué (déjà présent dans server_rust/vendor/wasm-bindgen/README.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cfg-if/README.md:46 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/cfg-if/README.md:46 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cfg-if/README.md:57 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/cfg-if/README.md:57 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1099729,12 +1099865,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:9 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:9 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1099749,12 +1099885,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:28 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:28 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:39 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:39 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
@@ -1099769,22 +1099905,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:70 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:70 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:73 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:73 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:76 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:76 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:84 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:84 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1099799,22 +1099935,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:99 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:99 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:104 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:104 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:113 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:113 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:121 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:121 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1099829,32 +1099965,32 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:137 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:137 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:141 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:141 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:145 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:145 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:158 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:158 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:165 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:165 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:172 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:172 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1099864,27 +1100000,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:188 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:188 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:194 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:194 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:201 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:201 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:207 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:207 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:210 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:210 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1099899,7 +1100035,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:227 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:227 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1099909,12 +1100045,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:245 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:245 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:250 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:250 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
@@ -1099939,12 +1100075,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:284 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:284 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:290 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/chacha20/CHANGELOG.md:290 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ---
 
@@ -1099968,17 +1100104,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/chacha20/README.md:45 titre dupliqué (déjà présent dans server_rust/vendor/quote/README.md:120).
+- **Message :** server_rust/vendor/chacha20/README.md:45 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/README.md:22).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/chacha20/README.md:106 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/chacha20/README.md:106 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/chacha20/README.md:115 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/chacha20/README.md:115 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1099992,17 +1100128,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/chrono/README.md:44 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:244).
+- **Message :** server_rust/vendor/chrono/README.md:44 titre dupliqué (déjà présent dans server_rust/vendor/utf_types/README.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/chrono/README.md:56 titre dupliqué (déjà présent dans server_rust/vendor/rand/README.md:62).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/chrono/README.md:92 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/chrono/README.md:92 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ---
 
@@ -1100091,7 +1100222,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cmov/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/cmov/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
 
 ## ⚠️ Warning
 
@@ -1100106,12 +1100237,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cmov/CHANGELOG.md:18 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/cmov/CHANGELOG.md:18 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cmov/CHANGELOG.md:25 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cmov/CHANGELOG.md:25 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1100126,12 +1100257,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cmov/CHANGELOG.md:48 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/cmov/CHANGELOG.md:48 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cmov/CHANGELOG.md:51 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/cmov/CHANGELOG.md:51 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
@@ -1100141,12 +1100272,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cmov/CHANGELOG.md:66 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cmov/CHANGELOG.md:66 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cmov/CHANGELOG.md:75 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/cmov/CHANGELOG.md:75 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1100156,7 +1100287,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cmov/CHANGELOG.md:88 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cmov/CHANGELOG.md:88 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1100166,12 +1100297,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cmov/CHANGELOG.md:102 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/cmov/CHANGELOG.md:102 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cmov/CHANGELOG.md:108 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/cmov/CHANGELOG.md:108 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1100181,7 +1100312,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cmov/CHANGELOG.md:117 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/cmov/CHANGELOG.md:117 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1100191,12 +1100322,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cmov/CHANGELOG.md:130 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/cmov/CHANGELOG.md:130 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cmov/CHANGELOG.md:133 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cmov/CHANGELOG.md:133 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1100206,7 +1100337,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cmov/CHANGELOG.md:145 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/cmov/CHANGELOG.md:145 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1100220,17 +1100351,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cmov/README.md:78 titre dupliqué (déjà présent dans server_rust/vendor/const-oid/README.md:58).
+- **Message :** server_rust/vendor/cmov/README.md:17 titre dupliqué (déjà présent dans server_rust/vendor/argon2/README.md:12).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cmov/README.md:86 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/cmov/README.md:68 titre dupliqué (déjà présent dans server_rust/vendor/ctutils/README.md:78).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cmov/README.md:95 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/cmov/README.md:78 titre dupliqué (déjà présent dans server_rust/vendor/base64ct/README.md:45).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/cmov/README.md:86 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/cmov/README.md:95 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1100404,7 +1100545,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
 
 ## ⚠️ Warning
 
@@ -1100414,7 +1100555,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:11 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:11 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1100424,7 +1100565,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:23 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:23 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1100434,7 +1100575,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:34 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:34 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1100444,17 +1100585,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:57 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:57 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:62 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:62 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:68 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:68 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
@@ -1100494,42 +1100635,42 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:140 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:140 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:154 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:154 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:160 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:160 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:166 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:166 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:171 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:171 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:180 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:180 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:186 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:186 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:192 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:192 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1100544,7 +1100685,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:203 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:203 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1100554,12 +1100695,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:210 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:210 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:217 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:217 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
@@ -1100574,7 +1100715,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:230 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:230 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1100584,12 +1100725,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:239 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:239 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:243 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:243 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1100599,7 +1100740,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:250 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:250 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1100609,17 +1100750,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:260 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:260 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:264 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:264 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:268 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:268 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1100634,7 +1100775,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:280 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/const-oid/CHANGELOG.md:280 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ---
 
@@ -1100643,12 +1100784,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/const-oid/README.md:65 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/const-oid/README.md:58 titre dupliqué (déjà présent dans server_rust/vendor/base64ct/README.md:45).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/const-oid/README.md:74 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/const-oid/README.md:65 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/const-oid/README.md:74 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1100782,7 +1100928,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
 
 ## ⚠️ Warning
 
@@ -1100792,17 +1100938,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:16 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:16 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:32 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:32 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:35 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:35 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1100812,22 +1100958,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:48 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:48 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:56 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:56 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:62 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:62 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:68 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:68 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1100837,7 +1100983,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:81 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:81 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1100862,7 +1101008,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:111 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:111 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1100877,12 +1101023,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:131 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:131 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:144 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:144 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1100892,17 +1101038,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:157 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:157 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:164 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:164 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:171 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:171 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
@@ -1100912,7 +1101058,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:180 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:180 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1100922,7 +1101068,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:194 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:194 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
@@ -1100932,7 +1101078,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:203 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/cpufeatures/CHANGELOG.md:203 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1100951,7 +1101097,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/README.md:20 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/README.md:49).
+- **Message :** server_rust/vendor/cpufeatures/README.md:20 titre dupliqué (déjà présent dans server_rust/vendor/wasm-bindgen/README.md:48).
 
 ## ⚠️ Warning
 
@@ -1100961,12 +1101107,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/README.md:255 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/cpufeatures/README.md:255 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/cpufeatures/README.md:264 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/cpufeatures/README.md:264 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1100975,12 +1101121,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/crc-catalog/README.md:13 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/crc-catalog/README.md:13 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/crc-catalog/README.md:22 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/crc-catalog/README.md:22 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1100994,27 +1101140,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/crc/README.md:10 titre dupliqué (déjà présent dans server_rust/vendor/log/README.md:25).
+- **Message :** server_rust/vendor/crc/README.md:10 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:46).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/crc/README.md:18 titre dupliqué (déjà présent dans server_rust/vendor/quote/README.md:120).
+- **Message :** server_rust/vendor/crc/README.md:18 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/README.md:22).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/crc/README.md:44 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/README.md:255).
+- **Message :** server_rust/vendor/crc/README.md:44 titre dupliqué (déjà présent dans server_rust/vendor/socket2/README.md:66).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/crc/README.md:76 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/crc/README.md:76 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/crc/README.md:85 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/crc/README.md:85 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1101028,22 +1101174,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/crc32fast/README.md:12 titre dupliqué (déjà présent dans server_rust/vendor/log/README.md:25).
+- **Message :** server_rust/vendor/crc32fast/README.md:12 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:46).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/crc32fast/README.md:36 titre dupliqué (déjà présent dans server_rust/vendor/indexmap/README.md:55).
+- **Message :** server_rust/vendor/crc32fast/README.md:36 titre dupliqué (déjà présent dans server_rust/vendor/serde_json/README.md:315).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/crc32fast/README.md:81 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/crc32fast/README.md:81 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/crc32fast/README.md:92 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/crc32fast/README.md:92 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1101101,22 +1101247,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/crossbeam-queue/README.md:26 titre dupliqué (déjà présent dans server_rust/vendor/log/README.md:25).
+- **Message :** server_rust/vendor/crossbeam-queue/README.md:26 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:46).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/crossbeam-queue/README.md:35 titre dupliqué (déjà présent dans server_rust/vendor/log/CHANGELOG.md:395).
+- **Message :** server_rust/vendor/crossbeam-queue/README.md:35 titre dupliqué (déjà présent dans server_rust/vendor/num-traits/README.md:41).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/crossbeam-queue/README.md:41 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/crossbeam-queue/README.md:41 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/crossbeam-queue/README.md:50 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/crossbeam-queue/README.md:50 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1101144,22 +1101290,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/crossbeam-utils/README.md:45 titre dupliqué (déjà présent dans server_rust/vendor/log/README.md:25).
+- **Message :** server_rust/vendor/crossbeam-utils/README.md:45 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:46).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/crossbeam-utils/README.md:54 titre dupliqué (déjà présent dans server_rust/vendor/log/CHANGELOG.md:395).
+- **Message :** server_rust/vendor/crossbeam-utils/README.md:54 titre dupliqué (déjà présent dans server_rust/vendor/num-traits/README.md:41).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/crossbeam-utils/README.md:60 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/crossbeam-utils/README.md:60 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/crossbeam-utils/README.md:69 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/crossbeam-utils/README.md:69 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1101213,22 +1101359,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/crypto-common/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
-
-## ⚠️ Warning
-
-- **Module :** titles
 - **Message :** server_rust/vendor/crypto-common/CHANGELOG.md:9 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/crypto-common/CHANGELOG.md:15 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/crypto-common/CHANGELOG.md:18 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
 
 ## ⚠️ Warning
 
@@ -1101238,17 +1101369,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/crypto-common/CHANGELOG.md:38 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/crypto-common/CHANGELOG.md:38 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/crypto-common/CHANGELOG.md:47 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/crypto-common/CHANGELOG.md:47 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/crypto-common/CHANGELOG.md:69 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/crypto-common/CHANGELOG.md:69 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1101258,17 +1101389,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/crypto-common/CHANGELOG.md:81 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
-
-## ⚠️ Warning
-
-- **Module :** titles
 - **Message :** server_rust/vendor/crypto-common/CHANGELOG.md:87 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/crypto-common/CHANGELOG.md:93 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/crypto-common/CHANGELOG.md:93 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1101279,20 +1101405,6 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** titles
 - **Message :** server_rust/vendor/crypto-common/CHANGELOG.md:107 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
-
----
-
-# 📄 server_rust/vendor/crypto-common/README.md
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/crypto-common/README.md:18 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/crypto-common/README.md:27 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
 
 ---
 
@@ -1101406,17 +1101518,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/ctutils/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/ctutils/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/ctutils/CHANGELOG.md:8 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/ctutils/CHANGELOG.md:8 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/ctutils/CHANGELOG.md:11 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/ctutils/CHANGELOG.md:11 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1101441,7 +1101553,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/ctutils/CHANGELOG.md:40 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/ctutils/CHANGELOG.md:40 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1101451,12 +1101563,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/ctutils/CHANGELOG.md:56 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/ctutils/CHANGELOG.md:56 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/ctutils/CHANGELOG.md:64 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/ctutils/CHANGELOG.md:64 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1101471,12 +1101583,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/ctutils/CHANGELOG.md:86 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/ctutils/CHANGELOG.md:86 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/ctutils/CHANGELOG.md:90 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/ctutils/CHANGELOG.md:90 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
@@ -1101486,7 +1101598,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/ctutils/CHANGELOG.md:110 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/ctutils/CHANGELOG.md:110 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1101496,7 +1101608,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/ctutils/CHANGELOG.md:127 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/ctutils/CHANGELOG.md:127 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
@@ -1101506,7 +1101618,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/ctutils/CHANGELOG.md:139 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/ctutils/CHANGELOG.md:139 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1101531,7 +1101643,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/ctutils/CHANGELOG.md:167 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/ctutils/CHANGELOG.md:167 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1101541,7 +1101653,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/ctutils/CHANGELOG.md:181 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/ctutils/CHANGELOG.md:181 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1101560,27 +1101672,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/ctutils/README.md:15 titre dupliqué (déjà présent dans server_rust/vendor/cmov/README.md:17).
+- **Message :** server_rust/vendor/ctutils/README.md:15 titre dupliqué (déjà présent dans server_rust/vendor/argon2/README.md:12).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/ctutils/README.md:78 titre dupliqué (déjà présent dans server_rust/vendor/cmov/README.md:68).
+- **Message :** server_rust/vendor/ctutils/README.md:88 titre dupliqué (déjà présent dans server_rust/vendor/base64ct/README.md:45).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/ctutils/README.md:88 titre dupliqué (déjà présent dans server_rust/vendor/const-oid/README.md:58).
+- **Message :** server_rust/vendor/ctutils/README.md:94 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/ctutils/README.md:94 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/ctutils/README.md:103 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/ctutils/README.md:103 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1101644,7 +1101751,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/digest/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/digest/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
 
 ## ⚠️ Warning
 
@@ -1101654,7 +1101761,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/digest/CHANGELOG.md:17 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/digest/CHANGELOG.md:17 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1101664,7 +1101771,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/digest/CHANGELOG.md:31 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/digest/CHANGELOG.md:31 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1101674,17 +1101781,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/digest/CHANGELOG.md:51 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/digest/CHANGELOG.md:51 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/digest/CHANGELOG.md:66 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/digest/CHANGELOG.md:66 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/digest/CHANGELOG.md:98 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/digest/CHANGELOG.md:98 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1101694,12 +1101801,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/digest/CHANGELOG.md:109 titre dupliqué (déjà présent dans server_rust/vendor/sha1/CHANGELOG.md:36).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/digest/CHANGELOG.md:110 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/digest/CHANGELOG.md:110 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1101709,12 +1101811,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/digest/CHANGELOG.md:123 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/digest/CHANGELOG.md:123 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/digest/CHANGELOG.md:129 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/digest/CHANGELOG.md:129 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1101724,12 +1101826,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/digest/CHANGELOG.md:139 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/digest/CHANGELOG.md:139 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/digest/CHANGELOG.md:148 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/digest/CHANGELOG.md:147 titre dupliqué (déjà présent dans server_rust/vendor/blake2/CHANGELOG.md:81).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/digest/CHANGELOG.md:148 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/digest/CHANGELOG.md:156 titre dupliqué (déjà présent dans server_rust/vendor/md-5/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1101739,7 +1101851,32 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/digest/CHANGELOG.md:165 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/digest/CHANGELOG.md:165 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/digest/CHANGELOG.md:208 titre dupliqué (déjà présent dans server_rust/vendor/blake2/CHANGELOG.md:143).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/digest/CHANGELOG.md:212 titre dupliqué (déjà présent dans server_rust/vendor/blake2/CHANGELOG.md:147).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/digest/CHANGELOG.md:214 titre dupliqué (déjà présent dans server_rust/vendor/blake2/CHANGELOG.md:149).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/digest/CHANGELOG.md:220 titre dupliqué (déjà présent dans server_rust/vendor/blake2/CHANGELOG.md:153).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/digest/CHANGELOG.md:224 titre dupliqué (déjà présent dans server_rust/vendor/blake2/CHANGELOG.md:155).
 
 ---
 
@@ -1101748,17 +1101885,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/digest/README.md:15 titre dupliqué (déjà présent dans server_rust/vendor/log/README.md:25).
+- **Message :** server_rust/vendor/digest/README.md:15 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:46).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/digest/README.md:99 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/digest/README.md:99 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/digest/README.md:108 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/digest/README.md:108 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1101792,7 +1101929,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/displaydoc/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/displaydoc/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
 
 ## ⚠️ Warning
 
@@ -1101802,7 +1101939,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/displaydoc/CHANGELOG.md:13 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/displaydoc/CHANGELOG.md:13 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1101812,7 +1101949,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/displaydoc/CHANGELOG.md:20 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/displaydoc/CHANGELOG.md:20 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1101822,12 +1101959,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/displaydoc/CHANGELOG.md:28 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/displaydoc/CHANGELOG.md:28 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/displaydoc/CHANGELOG.md:36 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/displaydoc/CHANGELOG.md:36 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1101837,7 +1101974,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/displaydoc/CHANGELOG.md:49 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/displaydoc/CHANGELOG.md:49 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1101857,7 +1101994,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/displaydoc/CHANGELOG.md:66 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/displaydoc/CHANGELOG.md:66 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ---
 
@@ -1101886,12 +1102023,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/displaydoc/README.md:21 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/README.md:49).
+- **Message :** server_rust/vendor/displaydoc/README.md:21 titre dupliqué (déjà présent dans server_rust/vendor/wasm-bindgen/README.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/displaydoc/README.md:102 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/displaydoc/README.md:55 titre dupliqué (déjà présent dans server_rust/vendor/tinystr/README.md:37).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/displaydoc/README.md:102 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ---
 
@@ -1101900,12 +1102042,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/dotenvy/README.md:21 titre dupliqué (déjà présent dans server_rust/vendor/log/README.md:25).
+- **Message :** server_rust/vendor/dotenvy/README.md:21 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:46).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/dotenvy/README.md:48 titre dupliqué (déjà présent dans server_rust/vendor/log/CHANGELOG.md:313).
+- **Message :** server_rust/vendor/dotenvy/README.md:48 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/README.md:321).
 
 ---
 
@@ -1101914,7 +1102056,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/either/README.md:29 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/either/README.md:29 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ---
 
@@ -1101932,7 +1102074,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/equivalent/README.md:20 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/equivalent/README.md:20 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ---
 
@@ -1101964,22 +1102106,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/event-listener/README.md:23 titre dupliqué (déjà présent dans server_rust/vendor/quote/README.md:120).
+- **Message :** server_rust/vendor/event-listener/README.md:23 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/README.md:22).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/event-listener/README.md:73 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:158).
+- **Message :** server_rust/vendor/event-listener/README.md:73 titre dupliqué (déjà présent dans server_rust/vendor/wasm-bindgen/README.md:77).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/event-listener/README.md:93 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/event-listener/README.md:93 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/event-listener/README.md:102 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/event-listener/README.md:102 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1102087,102 +1102229,102 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:8 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:8).
+- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:8 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:8).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:12 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:12 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:19 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:19 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:25 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:25 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:31 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:31 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:37 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:37 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:43 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:43 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:49 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:49 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:55 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:55 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:61 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:61 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:68 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:68 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:74 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:74 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:80 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:80 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:87 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:87 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:93 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:93 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:99 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:99 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:106 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:106 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:112 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:112 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:118 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/find-msvc-tools/CHANGELOG.md:118 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ---
 
@@ -1102191,12 +1102333,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/find-msvc-tools/README.md:14 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/find-msvc-tools/README.md:14 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/find-msvc-tools/README.md:25 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/find-msvc-tools/README.md:25 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1102210,22 +1102352,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/flate2/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/flate2/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/flate2/CHANGELOG.md:8 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:8).
+- **Message :** server_rust/vendor/flate2/CHANGELOG.md:8 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:8).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/flate2/CHANGELOG.md:12 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/flate2/CHANGELOG.md:12 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/flate2/CHANGELOG.md:19 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/flate2/CHANGELOG.md:19 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ---
 
@@ -1102258,12 +1102400,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/flate2/README.md:125 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/flate2/README.md:125 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/flate2/README.md:136 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/flate2/README.md:136 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1102281,12 +1102423,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/flexi_logger/README.md:13 titre dupliqué (déjà présent dans server_rust/vendor/log/README.md:25).
+- **Message :** server_rust/vendor/flexi_logger/README.md:13 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:46).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/flexi_logger/README.md:72 titre dupliqué (déjà présent dans server_rust/vendor/rand/README.md:62).
+- **Message :** server_rust/vendor/flexi_logger/README.md:72 titre dupliqué (déjà présent dans server_rust/vendor/chrono/README.md:56).
 
 ## ⚠️ Warning
 
@@ -1102670,6 +1102812,11 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
+- **Message :** server_rust/vendor/flexi_logger/src/code_examples.md:84 titre dupliqué (déjà présent dans server_rust/vendor/sqlx-postgres/src/options/doc.md:204).
+
+## ⚠️ Warning
+
+- **Module :** titles
 - **Message :** server_rust/vendor/flexi_logger/src/code_examples.md:85 titre dupliqué (déjà présent dans server_rust/vendor/sqlx/src/macros/test.md:71).
 
 ## ⚠️ Warning
@@ -1102680,7 +1102827,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/flexi_logger/src/code_examples.md:188 titre dupliqué (déjà présent dans server_rust/vendor/flexi_logger/src/code_examples.md:84).
+- **Message :** server_rust/vendor/flexi_logger/src/code_examples.md:188 titre dupliqué (déjà présent dans server_rust/vendor/sqlx-postgres/src/options/doc.md:204).
 
 ## ⚠️ Warning
 
@@ -1102700,7 +1102847,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/flexi_logger/src/code_examples.md:268 titre dupliqué (déjà présent dans server_rust/vendor/flexi_logger/src/code_examples.md:84).
+- **Message :** server_rust/vendor/flexi_logger/src/code_examples.md:268 titre dupliqué (déjà présent dans server_rust/vendor/sqlx-postgres/src/options/doc.md:204).
 
 ## ⚠️ Warning
 
@@ -1102845,7 +1102992,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/flexi_logger/src/code_examples.md:473 titre dupliqué (déjà présent dans server_rust/vendor/flexi_logger/src/code_examples.md:84).
+- **Message :** server_rust/vendor/flexi_logger/src/code_examples.md:473 titre dupliqué (déjà présent dans server_rust/vendor/sqlx-postgres/src/options/doc.md:204).
 
 ## ⚠️ Warning
 
@@ -1102870,7 +1103017,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/flexi_logger/src/code_examples.md:501 titre dupliqué (déjà présent dans server_rust/vendor/flexi_logger/src/code_examples.md:84).
+- **Message :** server_rust/vendor/flexi_logger/src/code_examples.md:501 titre dupliqué (déjà présent dans server_rust/vendor/sqlx-postgres/src/options/doc.md:204).
 
 ## ⚠️ Warning
 
@@ -1102984,12 +1103131,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/flume/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/flume/CHANGELOG.md:8 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/flume/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
 
 ## ⚠️ Warning
 
@@ -1102999,17 +1103141,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/flume/CHANGELOG.md:12 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/flume/CHANGELOG.md:12 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/flume/CHANGELOG.md:14 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/flume/CHANGELOG.md:14 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/flume/CHANGELOG.md:16 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/flume/CHANGELOG.md:16 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1103019,12 +1103161,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/flume/CHANGELOG.md:24 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/flume/CHANGELOG.md:24 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/flume/CHANGELOG.md:28 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/flume/CHANGELOG.md:28 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1103034,17 +1103176,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/flume/CHANGELOG.md:40 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/flume/CHANGELOG.md:40 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/flume/CHANGELOG.md:42 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/flume/CHANGELOG.md:42 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/flume/CHANGELOG.md:48 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/flume/CHANGELOG.md:48 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1103054,17 +1103196,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/flume/CHANGELOG.md:58 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/flume/CHANGELOG.md:58 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/flume/CHANGELOG.md:63 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/flume/CHANGELOG.md:63 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/flume/CHANGELOG.md:69 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/flume/CHANGELOG.md:69 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1103074,12 +1103216,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/flume/CHANGELOG.md:81 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/flume/CHANGELOG.md:81 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/flume/CHANGELOG.md:87 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/flume/CHANGELOG.md:87 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1103089,22 +1103231,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/flume/CHANGELOG.md:98 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/flume/CHANGELOG.md:105 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/flume/CHANGELOG.md:105 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/flume/CHANGELOG.md:111 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/flume/CHANGELOG.md:111 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/flume/CHANGELOG.md:117 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/flume/CHANGELOG.md:117 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1103119,32 +1103256,32 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/flume/CHANGELOG.md:135 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/flume/CHANGELOG.md:135 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/flume/CHANGELOG.md:141 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/flume/CHANGELOG.md:141 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/flume/CHANGELOG.md:147 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/flume/CHANGELOG.md:147 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/flume/CHANGELOG.md:153 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/flume/CHANGELOG.md:153 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/flume/CHANGELOG.md:159 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/flume/CHANGELOG.md:159 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/flume/CHANGELOG.md:164 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/flume/CHANGELOG.md:164 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ---
 
@@ -1103163,17 +1103300,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/flume/README.md:46 titre dupliqué (déjà présent dans server_rust/vendor/log/README.md:25).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/flume/README.md:54 titre dupliqué (déjà présent dans server_rust/vendor/idna/README.md:24).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/flume/README.md:90 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/flume/README.md:90 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ---
 
@@ -1103182,7 +1103309,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/foldhash/README.md:30 titre dupliqué (déjà présent dans server_rust/vendor/indexmap/README.md:55).
+- **Message :** server_rust/vendor/foldhash/README.md:30 titre dupliqué (déjà présent dans server_rust/vendor/serde_json/README.md:315).
 
 ## ⚠️ Warning
 
@@ -1103196,12 +1103323,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/foreign-types/README.md:9 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/foreign-types/README.md:9 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/foreign-types/README.md:18 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/foreign-types/README.md:18 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1103210,12 +1103337,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/futures-channel/README.md:5 titre dupliqué (déjà présent dans server_rust/vendor/log/README.md:25).
+- **Message :** server_rust/vendor/futures-channel/README.md:5 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:46).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/futures-channel/README.md:16 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/futures-channel/README.md:16 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ---
 
@@ -1103224,12 +1103351,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/futures-core/README.md:5 titre dupliqué (déjà présent dans server_rust/vendor/log/README.md:25).
+- **Message :** server_rust/vendor/futures-core/README.md:5 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:46).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/futures-core/README.md:16 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/futures-core/README.md:16 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ---
 
@@ -1103238,12 +1103365,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/futures-executor/README.md:5 titre dupliqué (déjà présent dans server_rust/vendor/log/README.md:25).
+- **Message :** server_rust/vendor/futures-executor/README.md:5 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:46).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/futures-executor/README.md:16 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/futures-executor/README.md:16 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ---
 
@@ -1103252,7 +1103379,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/futures-intrusive/examples/readme.md:1 titre dupliqué (déjà présent dans server_rust/vendor/quote/README.md:120).
+- **Message :** server_rust/vendor/futures-intrusive/examples/readme.md:1 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/README.md:22).
 
 ---
 
@@ -1103266,12 +1103393,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/futures-intrusive/readme.md:21 titre dupliqué (déjà présent dans server_rust/vendor/log/README.md:25).
+- **Message :** server_rust/vendor/futures-intrusive/readme.md:21 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:46).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/futures-intrusive/readme.md:47 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/futures-intrusive/readme.md:47 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ---
 
@@ -1103280,12 +1103407,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/futures-io/README.md:5 titre dupliqué (déjà présent dans server_rust/vendor/log/README.md:25).
+- **Message :** server_rust/vendor/futures-io/README.md:5 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:46).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/futures-io/README.md:16 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/futures-io/README.md:16 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ---
 
@@ -1103294,12 +1103421,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/futures-sink/README.md:5 titre dupliqué (déjà présent dans server_rust/vendor/log/README.md:25).
+- **Message :** server_rust/vendor/futures-sink/README.md:5 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:46).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/futures-sink/README.md:16 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/futures-sink/README.md:16 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ---
 
@@ -1103308,12 +1103435,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/futures-task/README.md:5 titre dupliqué (déjà présent dans server_rust/vendor/log/README.md:25).
+- **Message :** server_rust/vendor/futures-task/README.md:5 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:46).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/futures-task/README.md:16 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/futures-task/README.md:16 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ---
 
@@ -1103322,12 +1103449,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/futures-util/README.md:5 titre dupliqué (déjà présent dans server_rust/vendor/log/README.md:25).
+- **Message :** server_rust/vendor/futures-util/README.md:5 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:46).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/futures-util/README.md:16 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/futures-util/README.md:16 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ---
 
@@ -1103350,7 +1103477,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/generic-array/README.md:11 titre dupliqué (déjà présent dans server_rust/vendor/log/README.md:25).
+- **Message :** server_rust/vendor/generic-array/README.md:11 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:46).
 
 ---
 
@@ -1103514,12 +1103641,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:8 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:7 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:270).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:8 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:16 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:280).
 
 ## ⚠️ Warning
 
@@ -1103529,17 +1103666,32 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:23 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:287).
+
+## ⚠️ Warning
+
+- **Module :** titles
 - **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:24 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:27 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:27 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:39 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:38 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:303).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:39 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:44 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:310).
 
 ## ⚠️ Warning
 
@@ -1103549,17 +1103701,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:50 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:50 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:59 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:58 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:325).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:62 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:59 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:62 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1103569,12 +1103726,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:74 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:342).
+
+## ⚠️ Warning
+
+- **Module :** titles
 - **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:75 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:78 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:78 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:86 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:355).
 
 ## ⚠️ Warning
 
@@ -1103584,7 +1103751,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:90 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:90 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:96 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:366).
 
 ## ⚠️ Warning
 
@@ -1103594,17 +1103766,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:109 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:106 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:197).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:112 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:109 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:147 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:112 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:146 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:417).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:147 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1103614,27 +1103796,37 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:154 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:154 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:157 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:244).
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:157 titre dupliqué (déjà présent dans server_rust/vendor/utf_types/README.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:172 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:171 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:443).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:175 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:172 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:178 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:244).
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:175 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:178 titre dupliqué (déjà présent dans server_rust/vendor/utf_types/README.md:15).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:186 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:459).
 
 ## ⚠️ Warning
 
@@ -1103644,7 +1103836,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:190 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:190 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:196 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:470).
 
 ## ⚠️ Warning
 
@@ -1103654,12 +1103851,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:200 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:200 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:209 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:208 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:483).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:209 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1103669,52 +1103871,97 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:225 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:224 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:500).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:235 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:225 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:243 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:234 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:511).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:247 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:235 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:250 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:242 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:520).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:271 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:106).
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:243 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:291 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:247 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:295 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:250 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:303 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:262 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:541).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:311 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:263 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:542).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:271 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:197).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:290 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:570).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:291 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:295 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:302 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:583).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:303 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:310 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:592).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:311 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:320 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:603).
 
 ## ⚠️ Warning
 
@@ -1103724,37 +1103971,57 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:324 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:324 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:330 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:330 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:341 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:340 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:624).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:347 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:341 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:354 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:346 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:631).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:358 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:347 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:365 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:353 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:639).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:354 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:358 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:364 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:651).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:365 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1103764,7 +1104031,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:382 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:381 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:669).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:382 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:387 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:676).
 
 ## ⚠️ Warning
 
@@ -1103774,32 +1104051,47 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:393 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:393 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:398 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:398 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:401 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:401 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:412 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:411 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:701).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:418 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:412 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:422 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:417 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:708).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:418 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:422 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:429 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:721).
 
 ## ⚠️ Warning
 
@@ -1103809,12 +1104101,37 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:434 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:434 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:438 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:438 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:457 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:750).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:461 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:756).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:464 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:761).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:467 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:766).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:470 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:771).
 
 ---
 
@@ -1103823,27 +1104140,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/README.md:29 titre dupliqué (déjà présent dans server_rust/vendor/log/README.md:25).
+- **Message :** server_rust/vendor/getrandom-0.2.17/README.md:29 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:46).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/README.md:53 titre dupliqué (déjà présent dans server_rust/vendor/log/CHANGELOG.md:313).
+- **Message :** server_rust/vendor/getrandom-0.2.17/README.md:53 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/README.md:321).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/README.md:57 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:377).
+- **Message :** server_rust/vendor/getrandom-0.2.17/README.md:57 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/README.md:234).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/README.md:65 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/getrandom-0.2.17/README.md:65 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/README.md:74 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/getrandom-0.2.17/README.md:74 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1103852,17 +1104169,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/SECURITY.md:1 titre dupliqué (déjà présent dans server_rust/vendor/bitflags/SECURITY.md:1).
+- **Message :** server_rust/vendor/getrandom-0.2.17/SECURITY.md:1 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/SECURITY.md:1).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/SECURITY.md:3 titre dupliqué (déjà présent dans server_rust/vendor/bitflags/SECURITY.md:3).
+- **Message :** server_rust/vendor/getrandom-0.2.17/SECURITY.md:3 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/SECURITY.md:3).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom-0.2.17/SECURITY.md:7 titre dupliqué (déjà présent dans server_rust/vendor/bitflags/SECURITY.md:7).
+- **Message :** server_rust/vendor/getrandom-0.2.17/SECURITY.md:7 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/SECURITY.md:7).
 
 ---
 
@@ -1104036,7 +1104353,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
 
 ## ⚠️ Warning
 
@@ -1104046,17 +1104363,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:12 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:12 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:19 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:19 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:25 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:25 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
@@ -1104066,22 +1104383,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:44 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:44 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:53 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:53 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:56 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:56 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:67 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:67 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1104091,7 +1104408,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:82 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:82 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1104101,22 +1104418,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:117 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:117 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:124 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:124 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:141 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:141 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:145 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:145 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1104126,37 +1104443,37 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:166 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:166 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:176 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:176 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:198 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:198 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:206 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:106).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:206 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:197).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:208 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:208 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:212 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:212 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:221 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:221 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1104166,22 +1104483,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:243 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:243 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:270 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:7).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:271 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:280 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:16).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:271 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1104191,32 +1104498,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:287 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:23).
-
-## ⚠️ Warning
-
-- **Module :** titles
 - **Message :** server_rust/vendor/getrandom/CHANGELOG.md:288 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:291 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:291 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:303 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:38).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:304 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:310 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:44).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:304 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1104226,22 +1104518,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:316 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:316 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:325 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:58).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:326 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:326 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:329 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:329 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1104251,22 +1104538,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:342 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:74).
-
-## ⚠️ Warning
-
-- **Module :** titles
 - **Message :** server_rust/vendor/getrandom/CHANGELOG.md:343 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:346 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:355 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:86).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:346 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1104276,12 +1104553,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:359 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:366 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:96).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:359 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1104291,27 +1104563,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:376 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:106).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:376 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:197).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:379 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:379 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:382 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:382 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:417 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:146).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:418 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:418 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1104321,37 +1104588,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:425 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:425 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:428 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:244).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:428 titre dupliqué (déjà présent dans server_rust/vendor/utf_types/README.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:443 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:171).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:444 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:444 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:447 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:447 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:450 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:244).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:459 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:186).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:450 titre dupliqué (déjà présent dans server_rust/vendor/utf_types/README.md:15).
 
 ## ⚠️ Warning
 
@@ -1104361,12 +1104618,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:463 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:470 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:196).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:463 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1104376,17 +1104628,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:474 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:474 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:483 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:208).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:484 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:484 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1104396,97 +1104643,52 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:500 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:224).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:501 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:501 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:512 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:511 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:234).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:521 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:512 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:525 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:520 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:242).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:528 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:521 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:550 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:197).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:525 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:571 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:528 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:575 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:541 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:262).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:584 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:542 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:263).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:550 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:106).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:570 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:290).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:571 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:575 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:583 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:302).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:584 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:592 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:310).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:593 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:603 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:320).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:593 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1104496,57 +1104698,37 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:607 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:607 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:613 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:613 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:624 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:340).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:625 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:625 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:632 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:631 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:346).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:640 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:632 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:644 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:639 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:353).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:640 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:644 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:651 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:364).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:652 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:652 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1104556,17 +1104738,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:669 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:381).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:670 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:676 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:387).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:670 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1104576,47 +1104748,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:682 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:682 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:687 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:687 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:690 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:702 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:701 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:411).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:709 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:702 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:708 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:417).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:709 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:713 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:721 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:429).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:713 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1104626,37 +1104778,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:726 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:726 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:730 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:750 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:457).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:756 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:461).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:761 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:464).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:766 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:467).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:771 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:470).
+- **Message :** server_rust/vendor/getrandom/CHANGELOG.md:730 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ---
 
@@ -1104695,56 +1104822,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/README.md:22 titre dupliqué (déjà présent dans server_rust/vendor/quote/README.md:120).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/getrandom/README.md:69 titre dupliqué (déjà présent dans server_rust/vendor/rand/README.md:94).
-
-## ⚠️ Warning
-
-- **Module :** titles
 - **Message :** server_rust/vendor/getrandom/README.md:183 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/README.md:153).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/README.md:234 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:377).
+- **Message :** server_rust/vendor/getrandom/README.md:332 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/getrandom/README.md:321 titre dupliqué (déjà présent dans server_rust/vendor/log/CHANGELOG.md:313).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/getrandom/README.md:332 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/getrandom/README.md:341 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
-
----
-
-# 📄 server_rust/vendor/getrandom/SECURITY.md
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/getrandom/SECURITY.md:1 titre dupliqué (déjà présent dans server_rust/vendor/bitflags/SECURITY.md:1).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/getrandom/SECURITY.md:3 titre dupliqué (déjà présent dans server_rust/vendor/bitflags/SECURITY.md:3).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/getrandom/SECURITY.md:7 titre dupliqué (déjà présent dans server_rust/vendor/bitflags/SECURITY.md:7).
+- **Message :** server_rust/vendor/getrandom/README.md:341 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1104778,17 +1104866,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:8 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:8).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:10 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:63).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
 
 ## ⚠️ Warning
 
@@ -1104798,22 +1104876,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:17 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:17 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:27 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:80).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:29 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:35 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:88).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:29 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1104823,22 +1104891,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:41 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:41 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:45 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:98).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:47 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:51 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:104).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:47 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1104848,12 +1104906,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:57 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:66 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:119).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:57 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1104863,52 +1104916,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:73 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:126).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:79 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:132).
-
-## ⚠️ Warning
-
-- **Module :** titles
 - **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:88 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:98 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:98 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:111 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:111 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:115 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:115 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:123 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:176).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:125 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:129 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:182).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:133 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:186).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:125 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1104918,12 +1104946,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:139 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:143 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:196).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:139 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1104933,12 +1104956,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:149 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:154 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:207).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:149 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1104948,17 +1104966,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:160 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:160 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:167 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:171 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:224).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:167 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1104968,27 +1104981,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:183 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:183 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:202 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:202 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:208 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:261).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:210 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:215 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:268).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:210 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1104998,27 +1105001,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:224 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:224 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:236 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:236 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:241 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:294).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:243 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:247 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:300).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:243 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1105028,22 +1105021,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:256 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:256 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:260 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:313).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:262 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:267 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:320).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:262 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1105053,37 +1105036,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:278 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:278 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:290 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:290 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:297 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:350).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:299 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:299 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:303 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:356).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:305 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:309 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:362).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:305 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1105093,32 +1105061,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:320 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:320 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:324 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:324 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:328 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:328 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:331 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:384).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:335 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:341 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:394).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:335 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1105128,17 +1105086,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:351 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:351 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:355 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:408).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:357 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:357 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1105148,22 +1105101,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:366 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:366 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:373 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:426).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:375 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:379 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:432).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:375 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1105173,27 +1105116,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:389 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:389 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:393 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:446).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:395 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:395 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:398 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:408 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:461).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:398 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1105203,17 +1105136,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:413 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:413 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:416 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:421 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:474).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:416 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1105223,12 +1105151,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:426 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:429 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:482).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:426 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1105238,12 +1105161,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:434 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:440 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:493).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:434 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1105253,17 +1105171,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:446 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:499).
-
-## ⚠️ Warning
-
-- **Module :** titles
 - **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:448 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:452 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:505).
 
 ## ⚠️ Warning
 
@@ -1105273,27 +1105181,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:457 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:457 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:460 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:513).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:462 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:462 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:465 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:468 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:521).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:465 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1105303,97 +1105201,62 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:476 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:476 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:480 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:480 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:485 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:538).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:487 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:487 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:490 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:490 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:495 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:493 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:546).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:500 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:495 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:505 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:498 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:551).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:508 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:500 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:513 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:503 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:556).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:519 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:505 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:523 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:508 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:511 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:564).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:513 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:517 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:570).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:519 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:523 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:526 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:579).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:528 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:528 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1105403,12 +1105266,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:536 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:541 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:594).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:536 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1105418,52 +1105276,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:549 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:549 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:552 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:605).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:554 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:554 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:560 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:558 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:611).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:565 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:560 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:563 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:616).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:565 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:568 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:621).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:570 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:573 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:626).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:570 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1105473,32 +1105306,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:578 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:578 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:581 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:634).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:583 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:583 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:586 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:639).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:588 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:593 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/CHANGELOG.md:646).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:588 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ---
 
@@ -1105512,32 +1105330,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/README.md:24 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/README.md:25).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/README.md:26 titre dupliqué (déjà présent dans server_rust/vendor/wasm-bindgen/README.md:77).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/README.md:26 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:158).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/README.md:37 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:46).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/README.md:37 titre dupliqué (déjà présent dans server_rust/vendor/log/README.md:25).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/README.md:68 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/README.md:55 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown/README.md:59).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/README.md:68 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hashbrown-0.16.1/README.md:77 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/hashbrown-0.16.1/README.md:77 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1105586,27 +1105394,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:8 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:8).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:8 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:8).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:12 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:12 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:16 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:16 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:22 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:22 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
@@ -1105621,12 +1105429,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:52 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:52 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:57 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:57 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:63 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:10).
 
 ## ⚠️ Warning
 
@@ -1105636,12 +1105449,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:70 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:70 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:82 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:80 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:27).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:82 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:88 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:35).
 
 ## ⚠️ Warning
 
@@ -1105651,12 +1105474,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:94 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:94 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:100 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:98 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:45).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:100 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:104 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:51).
 
 ## ⚠️ Warning
 
@@ -1105666,7 +1105499,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:110 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:110 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:119 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:66).
 
 ## ⚠️ Warning
 
@@ -1105676,27 +1105514,52 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:126 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:73).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:132 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:79).
+
+## ⚠️ Warning
+
+- **Module :** titles
 - **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:141 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:151 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:151 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:164 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:164 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:168 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:168 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:178 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:176 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:123).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:178 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:182 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:129).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:186 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:133).
 
 ## ⚠️ Warning
 
@@ -1105706,7 +1105569,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:192 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:192 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:196 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:143).
 
 ## ⚠️ Warning
 
@@ -1105716,7 +1105584,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:202 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:202 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:207 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:154).
 
 ## ⚠️ Warning
 
@@ -1105726,12 +1105599,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:213 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:213 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:220 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:220 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:224 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:171).
 
 ## ⚠️ Warning
 
@@ -1105741,17 +1105619,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:236 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:236 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:255 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:255 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:263 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:261 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:208).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:263 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:268 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:215).
 
 ## ⚠️ Warning
 
@@ -1105761,17 +1105649,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:277 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:277 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:289 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:289 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:296 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:294 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:241).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:296 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:300 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:247).
 
 ## ⚠️ Warning
 
@@ -1105781,12 +1105679,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:309 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:309 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:315 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:313 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:260).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:315 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:320 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:267).
 
 ## ⚠️ Warning
 
@@ -1105796,22 +1105704,37 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:331 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:331 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:343 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:343 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:352 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:350 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:297).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:358 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:352 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:356 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:303).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:358 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:362 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:309).
 
 ## ⚠️ Warning
 
@@ -1105821,22 +1105744,32 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:373 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:373 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:377 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:377 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:381 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:381 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:388 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:384 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:331).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:388 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:394 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:341).
 
 ## ⚠️ Warning
 
@@ -1105846,12 +1105779,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:404 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:404 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:410 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:408 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:355).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:410 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1105861,12 +1105799,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:419 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:419 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:428 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:426 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:373).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:428 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:432 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:379).
 
 ## ⚠️ Warning
 
@@ -1105876,17 +1105824,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:442 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:442 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:448 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:446 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:393).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:451 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:448 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:451 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:461 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:408).
 
 ## ⚠️ Warning
 
@@ -1105896,12 +1105854,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:466 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:466 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:469 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:469 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:474 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:421).
 
 ## ⚠️ Warning
 
@@ -1105911,7 +1105874,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:479 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:479 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:482 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:429).
 
 ## ⚠️ Warning
 
@@ -1105921,7 +1105889,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:487 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:487 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:493 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:440).
 
 ## ⚠️ Warning
 
@@ -1105931,7 +1105904,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:499 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:446).
+
+## ⚠️ Warning
+
+- **Module :** titles
 - **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:501 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:505 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:452).
 
 ## ⚠️ Warning
 
@@ -1105941,17 +1105924,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:510 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:510 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:515 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:513 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:460).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:518 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:515 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:518 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:521 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:468).
 
 ## ⚠️ Warning
 
@@ -1105961,62 +1105954,97 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:529 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:529 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:533 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:533 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:540 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:538 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:485).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:543 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:540 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:548 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:543 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:553 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:546 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:493).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:558 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:548 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:561 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:551 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:498).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:566 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:553 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:572 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:556 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:503).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:576 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:558 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:581 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:561 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:564 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:511).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:566 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:570 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:517).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:572 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:576 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:579 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:526).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:581 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1106026,7 +1106054,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:589 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:589 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:594 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:541).
 
 ## ⚠️ Warning
 
@@ -1106036,27 +1106069,52 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:602 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:602 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:607 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:605 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:552).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:613 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:607 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:618 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:611 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:558).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:623 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:613 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:616 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:563).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:618 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:621 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:568).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:623 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:626 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:573).
 
 ## ⚠️ Warning
 
@@ -1106066,17 +1106124,32 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:631 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:631 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:636 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:634 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:581).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:641 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:636 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:639 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:586).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:641 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/CHANGELOG.md:646 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:593).
 
 ---
 
@@ -1106085,22 +1106158,32 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/README.md:27 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:158).
+- **Message :** server_rust/vendor/hashbrown/README.md:25 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/README.md:24).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/README.md:41 titre dupliqué (déjà présent dans server_rust/vendor/log/README.md:25).
+- **Message :** server_rust/vendor/hashbrown/README.md:27 titre dupliqué (déjà présent dans server_rust/vendor/wasm-bindgen/README.md:77).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/README.md:76 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/hashbrown/README.md:41 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:46).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashbrown/README.md:87 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/hashbrown/README.md:59 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/README.md:55).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/README.md:76 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hashbrown/README.md:87 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1106123,7 +1106206,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hashlink/README.md:57 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/hashlink/README.md:57 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ---
 
@@ -1106137,7 +1106220,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/heck/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/heck/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/flume/CHANGELOG.md:8).
 
 ---
 
@@ -1106146,12 +1106229,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/heck/README.md:41 titre dupliqué (déjà présent dans server_rust/vendor/whoami/README.md:51).
+- **Message :** server_rust/vendor/heck/README.md:41 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:397).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/heck/README.md:48 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/heck/README.md:48 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ---
 
@@ -1106160,27 +1106243,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hex/README.md:9 titre dupliqué (déjà présent dans server_rust/vendor/quote/README.md:120).
+- **Message :** server_rust/vendor/hex/README.md:9 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/README.md:22).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hex/README.md:29 titre dupliqué (déjà présent dans server_rust/vendor/byteorder/README.md:17).
+- **Message :** server_rust/vendor/hex/README.md:29 titre dupliqué (déjà présent dans server_rust/vendor/nu-ansi-term/README.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hex/README.md:47 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:158).
+- **Message :** server_rust/vendor/hex/README.md:47 titre dupliqué (déjà présent dans server_rust/vendor/wasm-bindgen/README.md:77).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hex/README.md:55 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/hex/README.md:55 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hex/README.md:64 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/hex/README.md:64 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1106269,7 +1106352,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hkdf/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/hkdf/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
 
 ## ⚠️ Warning
 
@@ -1106279,22 +1106362,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hkdf/CHANGELOG.md:12 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hkdf/CHANGELOG.md:12 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hkdf/CHANGELOG.md:20 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/hkdf/CHANGELOG.md:20 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hkdf/CHANGELOG.md:31 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hkdf/CHANGELOG.md:31 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hkdf/CHANGELOG.md:37 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hkdf/CHANGELOG.md:37 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1106304,17 +1106387,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hkdf/CHANGELOG.md:48 titre dupliqué (déjà présent dans server_rust/vendor/hmac/CHANGELOG.md:34).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hkdf/CHANGELOG.md:49 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/hkdf/CHANGELOG.md:54 titre dupliqué (déjà présent dans server_rust/vendor/hmac/CHANGELOG.md:45).
+- **Message :** server_rust/vendor/hkdf/CHANGELOG.md:49 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1106324,17 +1106397,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hkdf/CHANGELOG.md:58 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hkdf/CHANGELOG.md:58 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hkdf/CHANGELOG.md:61 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hkdf/CHANGELOG.md:61 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hkdf/CHANGELOG.md:69 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hkdf/CHANGELOG.md:69 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1106344,7 +1106417,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hkdf/CHANGELOG.md:78 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hkdf/CHANGELOG.md:78 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1106354,32 +1106427,32 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hkdf/CHANGELOG.md:91 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hkdf/CHANGELOG.md:91 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hkdf/CHANGELOG.md:95 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/hkdf/CHANGELOG.md:95 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hkdf/CHANGELOG.md:99 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hkdf/CHANGELOG.md:99 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hkdf/CHANGELOG.md:102 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/hkdf/CHANGELOG.md:102 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hkdf/CHANGELOG.md:106 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hkdf/CHANGELOG.md:106 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hkdf/CHANGELOG.md:109 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/hkdf/CHANGELOG.md:109 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
@@ -1106389,27 +1106462,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hkdf/CHANGELOG.md:117 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hkdf/CHANGELOG.md:117 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hkdf/CHANGELOG.md:122 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/hkdf/CHANGELOG.md:122 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hkdf/CHANGELOG.md:126 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hkdf/CHANGELOG.md:126 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hkdf/CHANGELOG.md:130 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hkdf/CHANGELOG.md:130 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hkdf/CHANGELOG.md:134 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hkdf/CHANGELOG.md:134 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ---
 
@@ -1106423,17 +1106496,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hkdf/README.md:12 titre dupliqué (déjà présent dans server_rust/vendor/log/README.md:25).
+- **Message :** server_rust/vendor/hkdf/README.md:12 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:46).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hkdf/README.md:88 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/hkdf/README.md:88 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hkdf/README.md:97 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/hkdf/README.md:97 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1106487,7 +1106560,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hmac/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/hmac/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
 
 ## ⚠️ Warning
 
@@ -1106497,22 +1106570,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hmac/CHANGELOG.md:12 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hmac/CHANGELOG.md:12 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hmac/CHANGELOG.md:19 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/hmac/CHANGELOG.md:19 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hmac/CHANGELOG.md:29 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hmac/CHANGELOG.md:29 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hmac/CHANGELOG.md:35 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hmac/CHANGELOG.md:34 titre dupliqué (déjà présent dans server_rust/vendor/hkdf/CHANGELOG.md:48).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hmac/CHANGELOG.md:35 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1106522,7 +1106600,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hmac/CHANGELOG.md:46 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hmac/CHANGELOG.md:45 titre dupliqué (déjà présent dans server_rust/vendor/hkdf/CHANGELOG.md:54).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/hmac/CHANGELOG.md:46 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1106532,12 +1106615,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hmac/CHANGELOG.md:58 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hmac/CHANGELOG.md:58 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hmac/CHANGELOG.md:64 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hmac/CHANGELOG.md:64 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1106547,12 +1106630,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hmac/CHANGELOG.md:74 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hmac/CHANGELOG.md:74 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hmac/CHANGELOG.md:80 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hmac/CHANGELOG.md:80 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ---
 
@@ -1106561,17 +1106644,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hmac/README.md:33 titre dupliqué (déjà présent dans server_rust/vendor/quote/README.md:120).
+- **Message :** server_rust/vendor/hmac/README.md:33 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/README.md:22).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hmac/README.md:97 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/hmac/README.md:97 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hmac/README.md:106 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/hmac/README.md:106 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1106695,7 +1106778,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
 
 ## ⚠️ Warning
 
@@ -1106705,7 +1106788,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:12 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:12 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1106735,7 +1106818,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:46 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:46 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
@@ -1106770,7 +1106853,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:98 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:98 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1106785,7 +1106868,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:114 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:114 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1106795,7 +1106878,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:129 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:129 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1106805,7 +1106888,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:140 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:140 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
@@ -1106815,12 +1106898,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:156 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:156 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:159 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:159 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
@@ -1106835,7 +1106918,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:178 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:178 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1106845,12 +1106928,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:205 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:205 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:210 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/hybrid-array/CHANGELOG.md:210 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ---
 
@@ -1106859,22 +1106942,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/README.md:15 titre dupliqué (déjà présent dans server_rust/vendor/cmov/README.md:17).
+- **Message :** server_rust/vendor/hybrid-array/README.md:15 titre dupliqué (déjà présent dans server_rust/vendor/argon2/README.md:12).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/README.md:26 titre dupliqué (déjà présent dans server_rust/vendor/const-oid/README.md:58).
+- **Message :** server_rust/vendor/hybrid-array/README.md:26 titre dupliqué (déjà présent dans server_rust/vendor/base64ct/README.md:45).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/README.md:34 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/hybrid-array/README.md:34 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/hybrid-array/README.md:43 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/hybrid-array/README.md:43 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1107213,27 +1107296,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:8 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:8 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:14 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:14 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:18 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:18 titre dupliqué (déjà présent dans server_rust/vendor/flume/CHANGELOG.md:98).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:23 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:23 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1107243,17 +1107326,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:33 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:33 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:39 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:39 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:43 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:43 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1107268,37 +1107351,37 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:57 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:57 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:61 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:61 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:65 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:65 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:70 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:70 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:74 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:74 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:77 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:77 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:86 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:86 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1107308,27 +1107391,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:94 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:94 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:98 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:98 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:102 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:102 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:106 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:106 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:111 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:111 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1107338,22 +1107421,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:119 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:119 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:124 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:124 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:128 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:128 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:132 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:132 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1107373,7 +1107456,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:146 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:146 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1107383,12 +1107466,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:152 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:152 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:156 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:156 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1107403,162 +1107486,162 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:168 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:168 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:172 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:172 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:176 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:176 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:180 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:180 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:184 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:184 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:188 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:188 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:192 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:192 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:196 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:196 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:200 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:200 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:204 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:204 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:208 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:208 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:212 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:212 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:216 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:216 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:220 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:220 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:224 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:224 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:229 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:229 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:233 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:233 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:237 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:237 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:241 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:241 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:245 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:245 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:249 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:249 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:253 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:253 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:257 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:257 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:261 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:261 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:265 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:265 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:269 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:269 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:273 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:273 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:277 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:277 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:281 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:281 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:285 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:285 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:289 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:289 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:293 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/iana-time-zone/CHANGELOG.md:293 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1107572,7 +1107655,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/iana-time-zone/README.md:38 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/iana-time-zone/README.md:38 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ---
 
@@ -1107582,11 +1107665,6 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** titles
 - **Message :** server_rust/vendor/icu_collections/README.md:1 titre très long (121 caractères).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/icu_collections/README.md:25 titre dupliqué (déjà présent dans server_rust/vendor/tinystr/README.md:55).
 
 ---
 
@@ -1107600,12 +1107678,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/icu_locale_core/README.md:24 titre dupliqué (déjà présent dans server_rust/vendor/quote/README.md:120).
+- **Message :** server_rust/vendor/icu_locale_core/README.md:24 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/README.md:22).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/icu_locale_core/README.md:53 titre dupliqué (déjà présent dans server_rust/vendor/tinystr/README.md:55).
+- **Message :** server_rust/vendor/icu_locale_core/README.md:53 titre dupliqué (déjà présent dans server_rust/vendor/icu_collections/README.md:25).
 
 ---
 
@@ -1107619,12 +1107697,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/icu_normalizer/README.md:34 titre dupliqué (déjà présent dans server_rust/vendor/quote/README.md:120).
+- **Message :** server_rust/vendor/icu_normalizer/README.md:34 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/README.md:22).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/icu_normalizer/README.md:48 titre dupliqué (déjà présent dans server_rust/vendor/tinystr/README.md:55).
+- **Message :** server_rust/vendor/icu_normalizer/README.md:48 titre dupliqué (déjà présent dans server_rust/vendor/icu_collections/README.md:25).
 
 ---
 
@@ -1107662,7 +1107740,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/icu_normalizer_data/README.md:12 titre dupliqué (déjà présent dans server_rust/vendor/tinystr/README.md:55).
+- **Message :** server_rust/vendor/icu_normalizer_data/README.md:12 titre dupliqué (déjà présent dans server_rust/vendor/icu_collections/README.md:25).
 
 ---
 
@@ -1107676,12 +1107754,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/icu_properties/README.md:16 titre dupliqué (déjà présent dans server_rust/vendor/quote/README.md:120).
+- **Message :** server_rust/vendor/icu_properties/README.md:16 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/README.md:22).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/icu_properties/README.md:60 titre dupliqué (déjà présent dans server_rust/vendor/tinystr/README.md:55).
+- **Message :** server_rust/vendor/icu_properties/README.md:60 titre dupliqué (déjà présent dans server_rust/vendor/icu_collections/README.md:25).
 
 ---
 
@@ -1107695,7 +1107773,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/icu_properties_data/README.md:12 titre dupliqué (déjà présent dans server_rust/vendor/tinystr/README.md:55).
+- **Message :** server_rust/vendor/icu_properties_data/README.md:12 titre dupliqué (déjà présent dans server_rust/vendor/icu_collections/README.md:25).
 
 ---
 
@@ -1107714,7 +1107792,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/icu_provider/README.md:82 titre dupliqué (déjà présent dans server_rust/vendor/tinystr/README.md:55).
+- **Message :** server_rust/vendor/icu_provider/README.md:82 titre dupliqué (déjà présent dans server_rust/vendor/icu_collections/README.md:25).
 
 ---
 
@@ -1107723,12 +1107801,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/idna/README.md:18 titre dupliqué (déjà présent dans server_rust/vendor/log/README.md:25).
+- **Message :** server_rust/vendor/idna/README.md:18 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:46).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/idna/README.md:44 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/idna/README.md:24 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:54).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/idna/README.md:44 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ---
 
@@ -1107737,7 +1107820,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/idna_adapter/README.md:39 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/idna_adapter/README.md:39 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ---
 
@@ -1107751,7 +1107834,26 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/indexmap/README.md:20 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/README.md:49).
+- **Message :** server_rust/vendor/indexmap/README.md:20 titre dupliqué (déjà présent dans server_rust/vendor/wasm-bindgen/README.md:48).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/indexmap/README.md:55 titre dupliqué (déjà présent dans server_rust/vendor/serde_json/README.md:315).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/indexmap/README.md:76 titre dupliqué (déjà présent dans server_rust/vendor/scopeguard/README.md:47).
+
+---
+
+# 📄 server_rust/vendor/indexmap/RELEASES.md
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/indexmap/RELEASES.md:1 titre dupliqué (déjà présent dans server_rust/vendor/num-traits/README.md:37).
 
 ---
 
@@ -1107770,17 +1107872,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/itoa/README.md:26 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/README.md:49).
+- **Message :** server_rust/vendor/itoa/README.md:26 titre dupliqué (déjà présent dans server_rust/vendor/wasm-bindgen/README.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/itoa/README.md:38 titre dupliqué (déjà présent dans server_rust/vendor/indexmap/README.md:55).
+- **Message :** server_rust/vendor/itoa/README.md:38 titre dupliqué (déjà présent dans server_rust/vendor/serde_json/README.md:315).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/itoa/README.md:52 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/itoa/README.md:52 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ---
 
@@ -1107969,12 +1108071,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:5 titre dupliqué (déjà présent dans server_rust/vendor/simd-adler32/README.md:46).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
 
 ## ⚠️ Warning
 
@@ -1107984,17 +1108081,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:21 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:21 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:25 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:25 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:59 titre dupliqué (déjà présent dans server_rust/vendor/simd-adler32/README.md:46).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:59 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:5).
 
 ## ⚠️ Warning
 
@@ -1108004,22 +1108101,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:119 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:119 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:130 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:130 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:155 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:155 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:168 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:168 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
@@ -1108029,22 +1108126,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:199 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:199 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:203 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:203 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:212 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:212 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:250 titre dupliqué (déjà présent dans server_rust/vendor/simd-adler32/README.md:46).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:250 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:5).
 
 ## ⚠️ Warning
 
@@ -1108054,27 +1108151,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:311 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:311 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:315 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:315 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:335 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:335 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:345 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:345 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:352 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:352 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
@@ -1108084,7 +1108181,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:376 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:376 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1108094,12 +1108191,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:389 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:397 titre dupliqué (déjà présent dans server_rust/vendor/whoami/README.md:51).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:389 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1108109,17 +1108201,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:418 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:418 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:423 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:423 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:430 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:430 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1108129,7 +1108221,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:449 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:449 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1108144,12 +1108236,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:480 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:480 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:493 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:493 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1108159,7 +1108251,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:505 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:505 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1108169,17 +1108261,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:544 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:544 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:559 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:559 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:566 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:566 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
@@ -1108189,22 +1108281,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:594 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:594 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:598 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:598 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:635 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:635 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:645 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:645 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
@@ -1108214,12 +1108306,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:668 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:668 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:674 titre dupliqué (déjà présent dans server_rust/vendor/simd-adler32/README.md:46).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:674 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:5).
 
 ## ⚠️ Warning
 
@@ -1108229,22 +1108321,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:698 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:698 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:705 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:705 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:716 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:716 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:721 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:721 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
@@ -1108254,22 +1108346,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:749 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:749 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:753 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:753 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:775 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:775 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:779 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:779 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
@@ -1108279,12 +1108371,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:792 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:792 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:797 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:797 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
@@ -1108294,12 +1108386,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:827 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:827 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:832 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:832 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1108309,22 +1108401,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:877 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:877 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:881 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:881 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:890 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:890 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:895 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:895 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
@@ -1108334,27 +1108426,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:927 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:927 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:933 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:933 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:937 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:937 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:946 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:946 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:957 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:957 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
@@ -1108364,22 +1108456,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:975 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:975 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:979 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:979 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:983 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:983 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:990 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:990 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
@@ -1108389,7 +1108481,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:1005 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:1005 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1108399,17 +1108491,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:1027 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:1027 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:1031 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:1031 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:1035 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:1035 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
@@ -1108419,7 +1108511,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:1049 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:1049 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1108429,17 +1108521,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:1059 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:1059 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:1066 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:1066 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:1072 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:1072 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1108449,12 +1108541,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:1113 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:1113 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:1124 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:1124 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
 
 ## ⚠️ Warning
 
@@ -1108464,17 +1108556,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:1160 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:1160 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:1193 titre dupliqué (déjà présent dans server_rust/vendor/whoami/README.md:51).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:1193 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:397).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:1197 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:1197 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
@@ -1108484,12 +1108576,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:1214 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:1214 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:1221 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:1221 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
@@ -1108499,17 +1108591,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:1249 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:1249 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:1257 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:1257 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:1268 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:1268 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1108519,17 +1108611,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:1304 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:1304 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:1308 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:1308 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:1313 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:1313 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
@@ -1108539,17 +1108631,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:1337 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:1337 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:1341 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:1341 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:1351 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:1351 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
@@ -1108559,12 +1108651,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:1369 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:1369 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:1372 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:1372 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1108574,22 +1108666,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:1388 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:1388 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:1392 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:1392 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:1396 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:1396 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/CHANGELOG.md:1399 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/libc/CHANGELOG.md:1399 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ---
 
@@ -1108598,27 +1108690,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/README.md:35 titre dupliqué (déjà présent dans server_rust/vendor/log/README.md:25).
+- **Message :** server_rust/vendor/libc/README.md:35 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:46).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/README.md:44 titre dupliqué (déjà présent dans server_rust/vendor/bitflags/README.md:85).
+- **Message :** server_rust/vendor/libc/README.md:44 titre dupliqué (déjà présent dans server_rust/vendor/adler2/README.md:35).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/README.md:55 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:377).
+- **Message :** server_rust/vendor/libc/README.md:55 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/README.md:234).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libc/README.md:67 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/libc/README.md:79 titre dupliqué (déjà présent dans server_rust/vendor/memchr/CONTRIBUTING.md:1).
+- **Message :** server_rust/vendor/libc/README.md:67 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ---
 
@@ -1108687,7 +1108774,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libsqlite3-sys/README.md:15 titre dupliqué (déjà présent dans server_rust/vendor/log/README.md:25).
+- **Message :** server_rust/vendor/libsqlite3-sys/README.md:15 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:46).
 
 ## ⚠️ Warning
 
@@ -1108702,7 +1108789,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libsqlite3-sys/README.md:217 titre dupliqué (déjà présent dans server_rust/vendor/memchr/CONTRIBUTING.md:1).
+- **Message :** server_rust/vendor/libsqlite3-sys/README.md:217 titre dupliqué (déjà présent dans server_rust/vendor/libc/README.md:79).
 
 ## ⚠️ Warning
 
@@ -1108712,12 +1108799,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libsqlite3-sys/README.md:246 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/libsqlite3-sys/README.md:246 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/libsqlite3-sys/README.md:260 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/README.md:255).
+- **Message :** server_rust/vendor/libsqlite3-sys/README.md:260 titre dupliqué (déjà présent dans server_rust/vendor/socket2/README.md:66).
 
 ---
 
@@ -1108731,7 +1108818,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/litemap/README.md:49 titre dupliqué (déjà présent dans server_rust/vendor/tinystr/README.md:55).
+- **Message :** server_rust/vendor/litemap/README.md:49 titre dupliqué (déjà présent dans server_rust/vendor/icu_collections/README.md:25).
 
 ---
 
@@ -1108745,17 +1108832,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/log/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/log/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/log/CHANGELOG.md:8 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:8).
+- **Message :** server_rust/vendor/log/CHANGELOG.md:8 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:8).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/log/CHANGELOG.md:14 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/log/CHANGELOG.md:14 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
@@ -1108870,7 +1108957,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/log/CHANGELOG.md:286 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/log/CHANGELOG.md:286 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1108880,12 +1108967,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/log/CHANGELOG.md:297 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/log/CHANGELOG.md:297 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/log/CHANGELOG.md:307 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/log/CHANGELOG.md:307 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/log/CHANGELOG.md:313 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/README.md:321).
 
 ## ⚠️ Warning
 
@@ -1108935,12 +1109027,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/log/CHANGELOG.md:379 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/log/CHANGELOG.md:379 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/log/CHANGELOG.md:385 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/log/CHANGELOG.md:385 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/log/CHANGELOG.md:395 titre dupliqué (déjà présent dans server_rust/vendor/num-traits/README.md:41).
 
 ## ⚠️ Warning
 
@@ -1108950,12 +1109047,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/log/CHANGELOG.md:425 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/log/CHANGELOG.md:425 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/log/CHANGELOG.md:432 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/log/CHANGELOG.md:432 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ---
 
@@ -1108965,6 +1109062,11 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** titles
 - **Message :** server_rust/vendor/log/README.md: contient 0 titres H1 (1 attendu).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/log/README.md:25 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:46).
 
 ---
 
@@ -1109023,7 +1109125,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/md-5/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/md-5/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
 
 ## ⚠️ Warning
 
@@ -1109033,12 +1109135,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/md-5/CHANGELOG.md:14 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/md-5/CHANGELOG.md:14 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/md-5/CHANGELOG.md:21 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/md-5/CHANGELOG.md:21 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
@@ -1109053,62 +1109155,37 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/md-5/CHANGELOG.md:43 titre dupliqué (déjà présent dans server_rust/vendor/sha1/CHANGELOG.md:42).
+- **Message :** server_rust/vendor/md-5/CHANGELOG.md:44 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/md-5/CHANGELOG.md:44 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/md-5/CHANGELOG.md:50 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/md-5/CHANGELOG.md:49 titre dupliqué (déjà présent dans server_rust/vendor/sha1/CHANGELOG.md:48).
+- **Message :** server_rust/vendor/md-5/CHANGELOG.md:56 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/md-5/CHANGELOG.md:50 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/md-5/CHANGELOG.md:62 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/md-5/CHANGELOG.md:55 titre dupliqué (déjà présent dans server_rust/vendor/sha1/CHANGELOG.md:54).
+- **Message :** server_rust/vendor/md-5/CHANGELOG.md:68 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/md-5/CHANGELOG.md:56 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/md-5/CHANGELOG.md:74 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/md-5/CHANGELOG.md:61 titre dupliqué (déjà présent dans server_rust/vendor/sha1/CHANGELOG.md:60).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/md-5/CHANGELOG.md:62 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/md-5/CHANGELOG.md:68 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/md-5/CHANGELOG.md:74 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/md-5/CHANGELOG.md:81 titre dupliqué (déjà présent dans server_rust/vendor/digest/CHANGELOG.md:156).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/md-5/CHANGELOG.md:82 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/md-5/CHANGELOG.md:82 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ---
 
@@ -1109117,22 +1109194,31 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/md-5/README.md:12 titre dupliqué (déjà présent dans server_rust/vendor/cmov/README.md:68).
+- **Message :** server_rust/vendor/md-5/README.md:12 titre dupliqué (déjà présent dans server_rust/vendor/ctutils/README.md:78).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/md-5/README.md:25 titre dupliqué (déjà présent dans server_rust/vendor/quote/README.md:120).
+- **Message :** server_rust/vendor/md-5/README.md:25 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/README.md:22).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/md-5/README.md:40 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/md-5/README.md:40 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/md-5/README.md:49 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/md-5/README.md:49 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
+
+---
+
+# 📄 server_rust/vendor/memchr/CONTRIBUTING.md
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/memchr/CONTRIBUTING.md:1 titre dupliqué (déjà présent dans server_rust/vendor/libc/README.md:79).
 
 ---
 
@@ -1109146,12 +1109232,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/memchr/README.md:11 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:244).
+- **Message :** server_rust/vendor/memchr/README.md:11 titre dupliqué (déjà présent dans server_rust/vendor/utf_types/README.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/memchr/README.md:16 titre dupliqué (déjà présent dans server_rust/vendor/tracing/README.md:31).
+- **Message :** server_rust/vendor/memchr/README.md:16 titre dupliqué (déjà présent dans server_rust/vendor/tracing-core/README.md:31).
 
 ## ⚠️ Warning
 
@@ -1109192,7 +1109278,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/miniz_oxide/Readme.md:30 titre dupliqué (déjà présent dans server_rust/vendor/log/README.md:25).
+- **Message :** server_rust/vendor/miniz_oxide/Readme.md:30 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:46).
 
 ---
 
@@ -1109241,12 +1109327,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:51 titre dupliqué (déjà présent dans server_rust/vendor/bitflags/CHANGELOG.md:556).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:62 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:914).
+- **Message :** server_rust/vendor/mio/CHANGELOG.md:62 titre dupliqué (déjà présent dans server_rust/vendor/tinyvec/changelog.md:106).
 
 ## ⚠️ Warning
 
@@ -1109256,27 +1109337,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:78 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:923).
+- **Message :** server_rust/vendor/mio/CHANGELOG.md:78 titre dupliqué (déjà présent dans server_rust/vendor/tinyvec/changelog.md:122).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:98 titre dupliqué (déjà présent dans server_rust/vendor/bitflags/CHANGELOG.md:587).
+- **Message :** server_rust/vendor/mio/CHANGELOG.md:119 titre dupliqué (déjà présent dans server_rust/vendor/tinyvec/changelog.md:133).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:109 titre dupliqué (déjà présent dans server_rust/vendor/bitflags/CHANGELOG.md:597).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:119 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:933).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:127 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:937).
+- **Message :** server_rust/vendor/mio/CHANGELOG.md:127 titre dupliqué (déjà présent dans server_rust/vendor/tinyvec/changelog.md:137).
 
 ## ⚠️ Warning
 
@@ -1109286,12 +1109357,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:164 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/mio/CHANGELOG.md:164 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:170 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/mio/CHANGELOG.md:170 titre dupliqué (déjà présent dans server_rust/vendor/flume/CHANGELOG.md:98).
 
 ## ⚠️ Warning
 
@@ -1109306,12 +1109377,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:220 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/mio/CHANGELOG.md:220 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:229 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/mio/CHANGELOG.md:229 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1109321,12 +1109392,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:241 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/mio/CHANGELOG.md:241 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:252 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/mio/CHANGELOG.md:252 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1109336,22 +1109407,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:264 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/mio/CHANGELOG.md:264 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:271 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/mio/CHANGELOG.md:271 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:280 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/mio/CHANGELOG.md:280 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:292 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/mio/CHANGELOG.md:292 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1109361,17 +1109432,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:310 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/mio/CHANGELOG.md:310 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:317 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:326 titre dupliqué (déjà présent dans server_rust/vendor/bitflags/CHANGELOG.md:677).
+- **Message :** server_rust/vendor/mio/CHANGELOG.md:317 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1109381,27 +1109447,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:332 titre dupliqué (déjà présent dans server_rust/vendor/bitflags/CHANGELOG.md:680).
-
-## ⚠️ Warning
-
-- **Module :** titles
 - **Message :** server_rust/vendor/mio/CHANGELOG.md:334 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:350 titre dupliqué (déjà présent dans server_rust/vendor/bitflags/CHANGELOG.md:683).
+- **Message :** server_rust/vendor/mio/CHANGELOG.md:352 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:352 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:367 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/mio/CHANGELOG.md:367 titre dupliqué (déjà présent dans server_rust/vendor/flume/CHANGELOG.md:98).
 
 ## ⚠️ Warning
 
@@ -1109411,7 +1109467,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:379 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/mio/CHANGELOG.md:379 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
@@ -1109421,32 +1109477,32 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:389 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/mio/CHANGELOG.md:389 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:396 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/mio/CHANGELOG.md:396 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:404 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/mio/CHANGELOG.md:404 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:411 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/mio/CHANGELOG.md:411 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:418 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/mio/CHANGELOG.md:418 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:430 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/mio/CHANGELOG.md:430 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
@@ -1109456,7 +1109512,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:452 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/mio/CHANGELOG.md:452 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
@@ -1109466,12 +1109522,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:483 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/mio/CHANGELOG.md:483 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:492 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/mio/CHANGELOG.md:492 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
@@ -1109481,7 +1109537,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:519 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/mio/CHANGELOG.md:519 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
@@ -1109501,32 +1109557,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:543 titre dupliqué (déjà présent dans server_rust/vendor/bitflags/CHANGELOG.md:691).
-
-## ⚠️ Warning
-
-- **Module :** titles
 - **Message :** server_rust/vendor/mio/CHANGELOG.md:552 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:562 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/mio/CHANGELOG.md:562 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:574 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/mio/CHANGELOG.md:574 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:581 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:586 titre dupliqué (déjà présent dans server_rust/vendor/bitflags/CHANGELOG.md:694).
+- **Message :** server_rust/vendor/mio/CHANGELOG.md:581 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
@@ -1109536,22 +1109582,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:604 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/mio/CHANGELOG.md:604 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:622 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/mio/CHANGELOG.md:622 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:652 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/mio/CHANGELOG.md:652 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:657 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/mio/CHANGELOG.md:657 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1109561,27 +1109607,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:671 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/mio/CHANGELOG.md:671 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:676 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/mio/CHANGELOG.md:676 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:682 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/mio/CHANGELOG.md:682 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:687 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/mio/CHANGELOG.md:687 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/CHANGELOG.md:692 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/mio/CHANGELOG.md:692 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1109595,17 +1109641,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/README.md:26 titre dupliqué (déjà présent dans server_rust/vendor/log/README.md:25).
+- **Message :** server_rust/vendor/mio/README.md:26 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:46).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/README.md:108 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:158).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/mio/README.md:124 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:576).
+- **Message :** server_rust/vendor/mio/README.md:108 titre dupliqué (déjà présent dans server_rust/vendor/wasm-bindgen/README.md:77).
 
 ## ⚠️ Warning
 
@@ -1109615,7 +1109656,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/README.md:200 titre dupliqué (déjà présent dans server_rust/vendor/memchr/CONTRIBUTING.md:1).
+- **Message :** server_rust/vendor/mio/README.md:200 titre dupliqué (déjà présent dans server_rust/vendor/libc/README.md:79).
 
 ---
 
@@ -1109624,12 +1109665,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/nu-ansi-term/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/nu-ansi-term/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/nu-ansi-term/CHANGELOG.md:5 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:106).
+- **Message :** server_rust/vendor/nu-ansi-term/CHANGELOG.md:5 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:197).
 
 ---
 
@@ -1109639,11 +1109680,6 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** titles
 - **Message :** server_rust/vendor/nu-ansi-term/README.md: contient 2 titres H1 (1 attendu).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/nu-ansi-term/README.md:9 titre dupliqué (déjà présent dans server_rust/vendor/byteorder/README.md:17).
 
 ---
 
@@ -1109667,32 +1109703,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/num-traits/README.md:10 titre dupliqué (déjà présent dans server_rust/vendor/log/README.md:25).
+- **Message :** server_rust/vendor/num-traits/README.md:10 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:46).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/num-traits/README.md:19 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:158).
+- **Message :** server_rust/vendor/num-traits/README.md:19 titre dupliqué (déjà présent dans server_rust/vendor/wasm-bindgen/README.md:77).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/num-traits/README.md:37 titre dupliqué (déjà présent dans server_rust/vendor/indexmap/RELEASES.md:1).
+- **Message :** server_rust/vendor/num-traits/README.md:45 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/num-traits/README.md:41 titre dupliqué (déjà présent dans server_rust/vendor/log/CHANGELOG.md:395).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/num-traits/README.md:45 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/num-traits/README.md:54 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/num-traits/README.md:54 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1109710,7 +1109736,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:3 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:8).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:3 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:8).
 
 ## ⚠️ Warning
 
@@ -1109720,12 +1109746,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:15 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:15 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:19 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:19 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1109735,12 +1109761,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:31 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:31 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:37 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:37 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1109750,7 +1109776,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:48 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:48 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1109760,7 +1109786,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:59 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:59 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1109770,7 +1109796,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:70 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:70 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1109780,12 +1109806,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:87 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:87 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:91 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:91 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
@@ -1109800,22 +1109826,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:111 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:111 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:116 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:116 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:123 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:123 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:130 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:130 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1109845,7 +1109871,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:170 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:170 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1109860,7 +1109886,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:192 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:192 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1109875,7 +1109901,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:212 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:212 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1109885,12 +1109911,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:223 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:223 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:230 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:230 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1109900,7 +1109926,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:240 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:240 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1109910,7 +1109936,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:252 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:252 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1109920,7 +1109946,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:263 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:263 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1109930,7 +1109956,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:277 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:277 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1109950,12 +1109976,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:306 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:306 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:312 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:312 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1109975,7 +1110001,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:350 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:350 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1109995,7 +1110021,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:375 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:375 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1110010,7 +1110036,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:393 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:393 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1110020,12 +1110046,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:409 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:409 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:415 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:415 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1110055,7 +1110081,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:466 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:466 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1110075,7 +1110101,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:498 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:498 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1110085,7 +1110111,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:511 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:511 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1110095,12 +1110121,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:532 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:532 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:538 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:538 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1110125,7 +1110151,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:572 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:572 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1110170,7 +1110196,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:658 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:658 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1110180,7 +1110206,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:668 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:668 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1110235,7 +1110261,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:757 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:757 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1110245,7 +1110271,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:769 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:769 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1110259,7 +1110285,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/README.md:17 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/openssl-sys/README.md:17 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1110273,12 +1110299,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:3 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:8).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:3 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:8).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:7 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:7 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1110288,12 +1110314,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:26 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:26 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:32 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:32 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1110303,17 +1110329,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:43 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:43 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:49 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:49 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:55 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:55 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1110323,7 +1110349,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:71 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:71 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1110333,7 +1110359,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:85 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:85 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1110348,7 +1110374,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:118 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:118 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1110358,12 +1110384,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:133 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:133 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:137 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:137 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
 
 ## ⚠️ Warning
 
@@ -1110373,32 +1110399,32 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:154 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:154 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:159 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:159 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:163 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:163 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:170 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:170 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:174 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:174 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:180 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:180 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1110413,7 +1110439,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:196 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:196 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1110423,7 +1110449,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:206 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:206 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1110433,7 +1110459,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:218 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:218 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1110443,27 +1110469,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:229 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:229 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:234 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:234 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:241 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:241 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:247 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:247 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:251 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:251 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1110478,7 +1110504,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:273 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:273 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1110488,12 +1110514,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:285 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:285 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:291 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:291 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1110503,12 +1110529,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:301 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:301 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:305 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:305 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1110518,7 +1110544,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:317 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:317 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1110528,7 +1110554,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:328 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:328 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1110538,7 +1110564,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:344 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:344 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1110548,7 +1110574,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:357 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:357 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1110558,7 +1110584,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:373 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:373 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1110568,7 +1110594,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:388 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:388 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1110588,7 +1110614,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:418 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:418 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
 
 ## ⚠️ Warning
 
@@ -1110598,7 +1110624,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:431 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:431 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1110608,7 +1110634,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:442 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:442 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1110618,12 +1110644,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:459 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:459 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:465 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:465 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
 
 ## ⚠️ Warning
 
@@ -1110633,7 +1110659,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:486 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:486 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1110658,12 +1110684,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:530 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:530 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:536 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:536 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1110673,12 +1110699,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:550 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:550 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:556 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:556 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
 
 ## ⚠️ Warning
 
@@ -1110693,7 +1110719,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:581 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:581 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1110708,7 +1110734,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:602 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:602 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1110723,7 +1110749,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:622 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:622 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1110733,7 +1110759,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:640 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:640 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1110743,7 +1110769,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:655 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:655 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
 
 ## ⚠️ Warning
 
@@ -1110753,12 +1110779,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:678 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:678 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:682 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:682 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1110768,12 +1110794,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:696 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:696 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:702 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:702 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1110783,7 +1110809,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:719 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:719 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1110793,7 +1110819,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:735 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:735 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1110803,7 +1110829,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:751 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:751 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1110813,7 +1110839,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:762 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:762 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1110823,7 +1110849,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:780 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:780 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1110838,7 +1110864,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:796 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:796 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1110858,7 +1110884,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:828 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:828 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1110878,7 +1110904,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:860 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:860 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1110888,12 +1110914,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:868 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:868 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:874 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:874 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1110903,7 +1110929,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:887 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:887 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1110918,7 +1110944,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:908 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:908 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
 
 ## ⚠️ Warning
 
@@ -1110928,7 +1110954,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:922 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:922 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1110938,12 +1110964,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:938 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:938 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:944 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:944 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1110963,17 +1110989,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:998 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:998 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1006 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1006 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1013 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1013 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1110983,12 +1111009,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1028 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1028 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1032 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1032 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
 
 ## ⚠️ Warning
 
@@ -1110998,7 +1111024,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1051 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1051 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1111008,7 +1111034,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1064 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1064 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1111023,7 +1111049,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1084 titre dupliqué (déjà présent dans server_rust/vendor/log/CHANGELOG.md:395).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1084 titre dupliqué (déjà présent dans server_rust/vendor/num-traits/README.md:41).
 
 ## ⚠️ Warning
 
@@ -1111033,12 +1111059,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1097 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1097 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1133 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1133 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
@@ -1111062,7 +1111088,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/README.md:17 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/openssl/README.md:17 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1111115,17 +1111141,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/parking/README.md:29 titre dupliqué (déjà présent dans server_rust/vendor/quote/README.md:120).
+- **Message :** server_rust/vendor/parking/README.md:29 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/README.md:22).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/parking/README.md:54 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/parking/README.md:54 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/parking/README.md:63 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/parking/README.md:63 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1111164,12 +1111190,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/parking_lot/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/parking_lot/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/parking_lot/CHANGELOG.md:8 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:8).
+- **Message :** server_rust/vendor/parking_lot/CHANGELOG.md:8 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:8).
 
 ---
 
@@ -1111183,12 +1111209,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/parking_lot/README.md:25 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:158).
+- **Message :** server_rust/vendor/parking_lot/README.md:25 titre dupliqué (déjà présent dans server_rust/vendor/wasm-bindgen/README.md:77).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/parking_lot/README.md:100 titre dupliqué (déjà présent dans server_rust/vendor/log/README.md:25).
+- **Message :** server_rust/vendor/parking_lot/README.md:100 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:46).
 
 ## ⚠️ Warning
 
@@ -1111198,12 +1111224,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/parking_lot/README.md:137 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/parking_lot/README.md:137 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/parking_lot/README.md:146 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/parking_lot/README.md:146 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1111292,12 +1111318,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/password-hash/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/password-hash/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/password-hash/CHANGELOG.md:9 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/password-hash/CHANGELOG.md:9 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1111307,12 +1111333,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/password-hash/CHANGELOG.md:25 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/password-hash/CHANGELOG.md:25 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/password-hash/CHANGELOG.md:30 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/password-hash/CHANGELOG.md:30 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
@@ -1111327,17 +1111353,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/password-hash/CHANGELOG.md:63 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/password-hash/CHANGELOG.md:63 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/password-hash/CHANGELOG.md:71 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/password-hash/CHANGELOG.md:71 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/password-hash/CHANGELOG.md:82 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/password-hash/CHANGELOG.md:82 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1111347,22 +1111373,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/password-hash/CHANGELOG.md:94 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/password-hash/CHANGELOG.md:94 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/password-hash/CHANGELOG.md:99 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/password-hash/CHANGELOG.md:99 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/password-hash/CHANGELOG.md:102 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/password-hash/CHANGELOG.md:102 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/password-hash/CHANGELOG.md:113 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/password-hash/CHANGELOG.md:113 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1111372,7 +1111398,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/password-hash/CHANGELOG.md:122 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/password-hash/CHANGELOG.md:122 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1111387,12 +1111413,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/password-hash/CHANGELOG.md:137 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/password-hash/CHANGELOG.md:137 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/password-hash/CHANGELOG.md:149 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/password-hash/CHANGELOG.md:149 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1111402,7 +1111428,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/password-hash/CHANGELOG.md:155 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/password-hash/CHANGELOG.md:155 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1111412,7 +1111438,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/password-hash/CHANGELOG.md:165 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/password-hash/CHANGELOG.md:165 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1111422,7 +1111448,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/password-hash/CHANGELOG.md:171 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/password-hash/CHANGELOG.md:171 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1111432,22 +1111458,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/password-hash/CHANGELOG.md:182 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/password-hash/CHANGELOG.md:182 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/password-hash/CHANGELOG.md:188 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/password-hash/CHANGELOG.md:188 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/password-hash/CHANGELOG.md:191 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/password-hash/CHANGELOG.md:191 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/password-hash/CHANGELOG.md:198 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/password-hash/CHANGELOG.md:198 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1111457,7 +1111483,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/password-hash/CHANGELOG.md:208 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/password-hash/CHANGELOG.md:208 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ---
 
@@ -1111466,17 +1111492,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/password-hash/README.md:12 titre dupliqué (déjà présent dans server_rust/vendor/cmov/README.md:17).
+- **Message :** server_rust/vendor/password-hash/README.md:12 titre dupliqué (déjà présent dans server_rust/vendor/argon2/README.md:12).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/password-hash/README.md:35 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/password-hash/README.md:35 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/password-hash/README.md:44 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/password-hash/README.md:44 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1111490,7 +1111516,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/phc/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/phc/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
 
 ## ⚠️ Warning
 
@@ -1111509,17 +1111535,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/phc/README.md:19 titre dupliqué (déjà présent dans server_rust/vendor/const-oid/README.md:58).
+- **Message :** server_rust/vendor/phc/README.md:19 titre dupliqué (déjà présent dans server_rust/vendor/base64ct/README.md:45).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/phc/README.md:26 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/phc/README.md:26 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/phc/README.md:35 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/phc/README.md:35 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1111528,12 +1111554,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/pin-project-lite/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/pin-project-lite/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/pin-project-lite/CHANGELOG.md:13 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:8).
+- **Message :** server_rust/vendor/pin-project-lite/CHANGELOG.md:13 titre dupliqué (déjà présent dans server_rust/vendor/hashbrown-0.16.1/CHANGELOG.md:8).
 
 ---
 
@@ -1111542,17 +1111568,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/pin-project-lite/README.md:13 titre dupliqué (déjà présent dans server_rust/vendor/log/README.md:25).
+- **Message :** server_rust/vendor/pin-project-lite/README.md:13 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:46).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/pin-project-lite/README.md:22 titre dupliqué (déjà présent dans server_rust/vendor/quote/README.md:120).
+- **Message :** server_rust/vendor/pin-project-lite/README.md:22 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/README.md:22).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/pin-project-lite/README.md:122 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/pin-project-lite/README.md:122 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ---
 
@@ -1111561,12 +1111587,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:10 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:10 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1111576,37 +1111602,37 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:26 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:26 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:33 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:33 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:42 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:42 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:48 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:48 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:56 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:56 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:64 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:64 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:68 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:68 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1111616,7 +1111642,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:78 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:78 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1111631,42 +1111657,42 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:101 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:101 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:107 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:107 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:113 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:113 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:119 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:119 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:124 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:124 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:131 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:131 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:135 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:135 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:142 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:142 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1111676,32 +1111702,32 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:154 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:154 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:163 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:163 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:169 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:169 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:178 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:178 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:184 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:184 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:187 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:187 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1111711,12 +1111737,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:198 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:198 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:201 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:201 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1111726,12 +1111752,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:211 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:211 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:216 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:216 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1111741,7 +1111767,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:227 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:227 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1111751,7 +1111777,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:240 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/pkg-config/CHANGELOG.md:240 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ---
 
@@ -1111760,17 +1111786,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/pkg-config/README.md:18 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/README.md:49).
+- **Message :** server_rust/vendor/pkg-config/README.md:18 titre dupliqué (déjà présent dans server_rust/vendor/wasm-bindgen/README.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/pkg-config/README.md:65 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/pkg-config/README.md:65 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/pkg-config/README.md:76 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/pkg-config/README.md:76 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1111784,7 +1111810,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/potential_utf/README.md:9 titre dupliqué (déjà présent dans server_rust/vendor/tinystr/README.md:55).
+- **Message :** server_rust/vendor/potential_utf/README.md:9 titre dupliqué (déjà présent dans server_rust/vendor/icu_collections/README.md:25).
 
 ---
 
@@ -1111798,12 +1111824,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/proc-macro2/README.md:28 titre dupliqué (déjà présent dans server_rust/vendor/log/README.md:25).
+- **Message :** server_rust/vendor/proc-macro2/README.md:28 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:46).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/proc-macro2/README.md:81 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/proc-macro2/README.md:81 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ---
 
@@ -1111822,7 +1111848,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/quote/README.md:257 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/quote/README.md:120 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/README.md:22).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/quote/README.md:257 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ---
 
@@ -1112005,47 +1112036,57 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:26 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:13 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:33 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:17 titre dupliqué (déjà présent dans server_rust/vendor/flume/CHANGELOG.md:98).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:38 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:26 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:48 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:33 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:51 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:38 titre dupliqué (déjà présent dans server_rust/vendor/flume/CHANGELOG.md:98).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:62 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:48 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:71 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:51 titre dupliqué (déjà présent dans server_rust/vendor/flume/CHANGELOG.md:98).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:116 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:62 titre dupliqué (déjà présent dans server_rust/vendor/flume/CHANGELOG.md:98).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:71 titre dupliqué (déjà présent dans server_rust/vendor/flume/CHANGELOG.md:98).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:116 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
 
 ## ⚠️ Warning
 
@@ -1112055,12 +1112096,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:128 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:128 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:131 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:131 titre dupliqué (déjà présent dans server_rust/vendor/flume/CHANGELOG.md:98).
 
 ## ⚠️ Warning
 
@@ -1112070,22 +1112111,37 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:147 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:119).
+
+## ⚠️ Warning
+
+- **Module :** titles
 - **Message :** server_rust/vendor/rand/CHANGELOG.md:149 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:124).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:238 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:158 titre dupliqué (déjà présent dans server_rust/vendor/wasm-bindgen/README.md:77).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:322 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:238 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:334 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:244).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:244 titre dupliqué (déjà présent dans server_rust/vendor/utf_types/README.md:15).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:322 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:334 titre dupliqué (déjà présent dans server_rust/vendor/utf_types/README.md:15).
 
 ## ⚠️ Warning
 
@@ -1112095,22 +1112151,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:356 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:356 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:363 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:363 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:368 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:368 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:373 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:373 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:377 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/README.md:234).
 
 ## ⚠️ Warning
 
@@ -1112120,17 +1112181,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:418 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:244).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:418 titre dupliqué (déjà présent dans server_rust/vendor/utf_types/README.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:462 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:462 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:467 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:467 titre dupliqué (déjà présent dans server_rust/vendor/flume/CHANGELOG.md:98).
 
 ## ⚠️ Warning
 
@@ -1112140,7 +1112201,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:475 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:475 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
@@ -1112150,7 +1112211,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:486 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:486 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
@@ -1112160,7 +1112221,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:497 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:497 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
@@ -1112175,12 +1112236,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:585 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:576 titre dupliqué (déjà présent dans server_rust/vendor/mio/README.md:124).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:591 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:585 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:591 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
@@ -1112190,12 +1112256,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:602 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:602 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:623 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:576).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:623 titre dupliqué (déjà présent dans server_rust/vendor/mio/README.md:124).
 
 ## ⚠️ Warning
 
@@ -1112215,27 +1112281,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:665 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:665 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:735 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:244).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:735 titre dupliqué (déjà présent dans server_rust/vendor/utf_types/README.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:740 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:377).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:740 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/README.md:234).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:745 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:377).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:745 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/README.md:234).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:750 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:377).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:750 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/README.md:234).
 
 ## ⚠️ Warning
 
@@ -1112255,12 +1112321,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:907 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:576).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:907 titre dupliqué (déjà présent dans server_rust/vendor/mio/README.md:124).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:912 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:912 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1112270,12 +1112336,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:924 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:924 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:929 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:929 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1112290,32 +1112356,32 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:947 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:947 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:950 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:950 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:961 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:961 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:967 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:967 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:974 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:974 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:980 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:980 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1112325,7 +1112391,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:989 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:989 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1112335,32 +1112401,32 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1000 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1000 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1004 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1004 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1009 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1009 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1014 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1014 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1019 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1019 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1025 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1025 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1112375,42 +1112441,42 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1038 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1038 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1043 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1043 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1046 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1046 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1052 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1052 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1055 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1055 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1060 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1060 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1065 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1065 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1070 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1070 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1112420,47 +1112486,47 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1078 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1078 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1083 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1083 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1091 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1091 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1096 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1096 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1101 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1101 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1107 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1107 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1112 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1112 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1117 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1117 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1120 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1120 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
@@ -1112475,7 +1112541,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1137 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1137 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1112485,17 +1112551,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1148 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1148 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1152 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1152 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1156 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1156 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
@@ -1112505,22 +1112571,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1166 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1166 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1176 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1176 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1195 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1195 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/CHANGELOG.md:1199 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/rand/CHANGELOG.md:1199 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1112539,7 +1112605,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand/README.md:102 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/rand/README.md:62 titre dupliqué (déjà présent dans server_rust/vendor/chrono/README.md:56).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/rand/README.md:94 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/README.md:69).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/rand/README.md:102 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ---
 
@@ -1112638,17 +1112714,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand_core/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/rand_core/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand_core/CHANGELOG.md:9 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/rand_core/CHANGELOG.md:9 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand_core/CHANGELOG.md:24 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/rand_core/CHANGELOG.md:24 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1112658,7 +1112734,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand_core/CHANGELOG.md:35 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/rand_core/CHANGELOG.md:35 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
@@ -1112668,17 +1112744,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand_core/CHANGELOG.md:53 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/rand_core/CHANGELOG.md:53 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand_core/CHANGELOG.md:59 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/rand_core/CHANGELOG.md:93 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/rand_core/CHANGELOG.md:59 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
@@ -1112688,57 +1112759,47 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand_core/CHANGELOG.md:119 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:147).
-
-## ⚠️ Warning
-
-- **Module :** titles
 - **Message :** server_rust/vendor/rand_core/CHANGELOG.md:127 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:102).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand_core/CHANGELOG.md:166 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/rand_core/CHANGELOG.md:166 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand_core/CHANGELOG.md:176 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/rand_core/CHANGELOG.md:176 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand_core/CHANGELOG.md:185 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/rand_core/CHANGELOG.md:185 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand_core/CHANGELOG.md:188 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/rand_core/CHANGELOG.md:188 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand_core/CHANGELOG.md:197 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:106).
+- **Message :** server_rust/vendor/rand_core/CHANGELOG.md:202 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand_core/CHANGELOG.md:202 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:25).
+- **Message :** server_rust/vendor/rand_core/CHANGELOG.md:226 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand_core/CHANGELOG.md:226 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/rand_core/CHANGELOG.md:238 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand_core/CHANGELOG.md:238 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/rand_core/CHANGELOG.md:253 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/rand_core/CHANGELOG.md:253 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1112753,7 +1112814,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand_core/CHANGELOG.md:277 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/rand_core/CHANGELOG.md:277 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1112768,7 +1112829,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand_core/CHANGELOG.md:302 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/rand_core/CHANGELOG.md:302 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ---
 
@@ -1112777,7 +1112838,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rand_core/README.md:23 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/rand_core/README.md:23 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ---
 
@@ -1112791,12 +1112852,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/regex-automata/README.md:13 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:244).
+- **Message :** server_rust/vendor/regex-automata/README.md:13 titre dupliqué (déjà présent dans server_rust/vendor/utf_types/README.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/regex-automata/README.md:18 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/README.md:49).
+- **Message :** server_rust/vendor/regex-automata/README.md:18 titre dupliqué (déjà présent dans server_rust/vendor/wasm-bindgen/README.md:48).
 
 ## ⚠️ Warning
 
@@ -1112820,22 +1112881,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/regex-syntax/README.md:9 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:244).
+- **Message :** server_rust/vendor/regex-syntax/README.md:9 titre dupliqué (déjà présent dans server_rust/vendor/utf_types/README.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/regex-syntax/README.md:14 titre dupliqué (déjà présent dans server_rust/vendor/tracing/README.md:31).
+- **Message :** server_rust/vendor/regex-syntax/README.md:14 titre dupliqué (déjà présent dans server_rust/vendor/tracing-core/README.md:31).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/regex-syntax/README.md:27 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/README.md:49).
+- **Message :** server_rust/vendor/regex-syntax/README.md:27 titre dupliqué (déjà présent dans server_rust/vendor/wasm-bindgen/README.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/regex-syntax/README.md:59 titre dupliqué (déjà présent dans server_rust/vendor/rand/README.md:62).
+- **Message :** server_rust/vendor/regex-syntax/README.md:59 titre dupliqué (déjà présent dans server_rust/vendor/chrono/README.md:56).
 
 ## ⚠️ Warning
 
@@ -1112883,22 +1112944,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/regex/README.md:16 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:244).
+- **Message :** server_rust/vendor/regex/README.md:16 titre dupliqué (déjà présent dans server_rust/vendor/utf_types/README.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/regex/README.md:26 titre dupliqué (déjà présent dans server_rust/vendor/log/README.md:25).
+- **Message :** server_rust/vendor/regex/README.md:26 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:46).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/regex/README.md:200 titre dupliqué (déjà présent dans server_rust/vendor/rand/README.md:62).
+- **Message :** server_rust/vendor/regex/README.md:200 titre dupliqué (déjà présent dans server_rust/vendor/chrono/README.md:56).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/regex/README.md:229 titre dupliqué (déjà présent dans server_rust/vendor/indexmap/README.md:55).
+- **Message :** server_rust/vendor/regex/README.md:229 titre dupliqué (déjà présent dans server_rust/vendor/serde_json/README.md:315).
 
 ## ⚠️ Warning
 
@@ -1112908,7 +1112969,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/regex/README.md:326 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/regex/README.md:326 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ---
 
@@ -1112956,7 +1113017,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/rustversion/README.md:154 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/rustversion/README.md:154 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ---
 
@@ -1112966,11 +1113027,6 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** titles
 - **Message :** server_rust/vendor/scopeguard/README.md:21 titre sans ligne vide avant.
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/scopeguard/README.md:47 titre dupliqué (déjà présent dans server_rust/vendor/indexmap/README.md:76).
 
 ---
 
@@ -1113014,7 +1113070,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/serde/README.md:99 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/serde/README.md:74 titre dupliqué (déjà présent dans server_rust/vendor/serde_json/README.md:325).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/serde/README.md:99 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ---
 
@@ -1113038,7 +1113099,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/serde/crates-io.md:44 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:74).
+- **Message :** server_rust/vendor/serde/crates-io.md:44 titre dupliqué (déjà présent dans server_rust/vendor/serde_json/README.md:325).
 
 ---
 
@@ -1113141,12 +1113202,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/serde_derive/README.md:74 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:74).
+- **Message :** server_rust/vendor/serde_derive/README.md:74 titre dupliqué (déjà présent dans server_rust/vendor/serde_json/README.md:325).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/serde_derive/README.md:99 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/serde_derive/README.md:99 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ---
 
@@ -1113170,7 +1113231,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/serde_derive/crates-io.md:44 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:74).
+- **Message :** server_rust/vendor/serde_derive/crates-io.md:44 titre dupliqué (déjà présent dans server_rust/vendor/serde_json/README.md:325).
 
 ---
 
@@ -1113203,17 +1113264,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/serde_json/README.md:315 titre dupliqué (déjà présent dans server_rust/vendor/indexmap/README.md:55).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/serde_json/README.md:325 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:74).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/serde_json/README.md:375 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/serde_json/README.md:375 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ---
 
@@ -1113262,7 +1113313,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sha1/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/sha1/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
 
 ## ⚠️ Warning
 
@@ -1113272,12 +1113323,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sha1/CHANGELOG.md:13 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/sha1/CHANGELOG.md:13 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sha1/CHANGELOG.md:20 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/sha1/CHANGELOG.md:20 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
@@ -1113287,32 +1113338,57 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
+- **Message :** server_rust/vendor/sha1/CHANGELOG.md:36 titre dupliqué (déjà présent dans server_rust/vendor/digest/CHANGELOG.md:109).
+
+## ⚠️ Warning
+
+- **Module :** titles
 - **Message :** server_rust/vendor/sha1/CHANGELOG.md:37 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sha1/CHANGELOG.md:43 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/sha1/CHANGELOG.md:42 titre dupliqué (déjà présent dans server_rust/vendor/md-5/CHANGELOG.md:43).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sha1/CHANGELOG.md:49 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/sha1/CHANGELOG.md:43 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sha1/CHANGELOG.md:55 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/sha1/CHANGELOG.md:48 titre dupliqué (déjà présent dans server_rust/vendor/md-5/CHANGELOG.md:49).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sha1/CHANGELOG.md:61 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/sha1/CHANGELOG.md:49 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sha1/CHANGELOG.md:67 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/sha1/CHANGELOG.md:54 titre dupliqué (déjà présent dans server_rust/vendor/md-5/CHANGELOG.md:55).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/sha1/CHANGELOG.md:55 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/sha1/CHANGELOG.md:60 titre dupliqué (déjà présent dans server_rust/vendor/md-5/CHANGELOG.md:61).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/sha1/CHANGELOG.md:61 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/sha1/CHANGELOG.md:67 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ---
 
@@ -1113321,17 +1113397,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sha1/README.md:23 titre dupliqué (déjà présent dans server_rust/vendor/quote/README.md:120).
+- **Message :** server_rust/vendor/sha1/README.md:23 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/README.md:22).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sha1/README.md:50 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/sha1/README.md:25 titre dupliqué (déjà présent dans server_rust/vendor/sha2/README.md:23).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sha1/README.md:59 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/sha1/README.md:35 titre dupliqué (déjà présent dans server_rust/vendor/sha2/README.md:33).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/sha1/README.md:50 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/sha1/README.md:59 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1113465,37 +1113551,37 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sha2/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/sha2/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sha2/CHANGELOG.md:9 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/sha2/CHANGELOG.md:9 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sha2/CHANGELOG.md:19 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/sha2/CHANGELOG.md:19 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sha2/CHANGELOG.md:23 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/sha2/CHANGELOG.md:23 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sha2/CHANGELOG.md:37 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/sha2/CHANGELOG.md:37 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sha2/CHANGELOG.md:42 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/sha2/CHANGELOG.md:42 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sha2/CHANGELOG.md:50 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/sha2/CHANGELOG.md:50 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1113505,7 +1113591,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sha2/CHANGELOG.md:63 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/sha2/CHANGELOG.md:63 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
@@ -1113530,52 +1113616,52 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sha2/CHANGELOG.md:103 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/sha2/CHANGELOG.md:103 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sha2/CHANGELOG.md:108 titre dupliqué (déjà présent dans server_rust/vendor/sha1/CHANGELOG.md:42).
+- **Message :** server_rust/vendor/sha2/CHANGELOG.md:108 titre dupliqué (déjà présent dans server_rust/vendor/md-5/CHANGELOG.md:43).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sha2/CHANGELOG.md:109 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/sha2/CHANGELOG.md:109 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sha2/CHANGELOG.md:115 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/sha2/CHANGELOG.md:115 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sha2/CHANGELOG.md:121 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/sha2/CHANGELOG.md:121 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sha2/CHANGELOG.md:127 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/sha2/CHANGELOG.md:127 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sha2/CHANGELOG.md:130 titre dupliqué (déjà présent dans server_rust/vendor/digest/CHANGELOG.md:147).
+- **Message :** server_rust/vendor/sha2/CHANGELOG.md:130 titre dupliqué (déjà présent dans server_rust/vendor/blake2/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sha2/CHANGELOG.md:131 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/sha2/CHANGELOG.md:131 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sha2/CHANGELOG.md:138 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/sha2/CHANGELOG.md:138 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sha2/CHANGELOG.md:145 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/sha2/CHANGELOG.md:145 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1113585,12 +1113671,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sha2/CHANGELOG.md:157 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/sha2/CHANGELOG.md:157 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sha2/CHANGELOG.md:163 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/sha2/CHANGELOG.md:163 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1113600,12 +1113686,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sha2/CHANGELOG.md:172 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/sha2/CHANGELOG.md:172 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sha2/CHANGELOG.md:180 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/sha2/CHANGELOG.md:180 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1113615,7 +1113701,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sha2/CHANGELOG.md:189 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/sha2/CHANGELOG.md:189 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1113625,12 +1113711,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sha2/CHANGELOG.md:201 titre dupliqué (déjà présent dans server_rust/vendor/digest/CHANGELOG.md:156).
+- **Message :** server_rust/vendor/sha2/CHANGELOG.md:201 titre dupliqué (déjà présent dans server_rust/vendor/md-5/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sha2/CHANGELOG.md:202 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/sha2/CHANGELOG.md:202 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1113640,7 +1113726,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sha2/CHANGELOG.md:219 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/sha2/CHANGELOG.md:219 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1113650,12 +1113736,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sha2/CHANGELOG.md:233 titre dupliqué (déjà présent dans server_rust/vendor/digest/CHANGELOG.md:208).
+- **Message :** server_rust/vendor/sha2/CHANGELOG.md:233 titre dupliqué (déjà présent dans server_rust/vendor/blake2/CHANGELOG.md:143).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sha2/CHANGELOG.md:241 titre dupliqué (déjà présent dans server_rust/vendor/digest/CHANGELOG.md:214).
+- **Message :** server_rust/vendor/sha2/CHANGELOG.md:241 titre dupliqué (déjà présent dans server_rust/vendor/blake2/CHANGELOG.md:149).
 
 ## ⚠️ Warning
 
@@ -1113665,7 +1113751,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sha2/CHANGELOG.md:249 titre dupliqué (déjà présent dans server_rust/vendor/digest/CHANGELOG.md:220).
+- **Message :** server_rust/vendor/sha2/CHANGELOG.md:249 titre dupliqué (déjà présent dans server_rust/vendor/blake2/CHANGELOG.md:153).
 
 ---
 
@@ -1113674,17 +1113760,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sha2/README.md:21 titre dupliqué (déjà présent dans server_rust/vendor/quote/README.md:120).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/sha2/README.md:23 titre dupliqué (déjà présent dans server_rust/vendor/sha1/README.md:25).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/sha2/README.md:33 titre dupliqué (déjà présent dans server_rust/vendor/sha1/README.md:35).
+- **Message :** server_rust/vendor/sha2/README.md:21 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/README.md:22).
 
 ## ⚠️ Warning
 
@@ -1113694,12 +1113770,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sha2/README.md:115 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/sha2/README.md:115 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sha2/README.md:124 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/sha2/README.md:124 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1113728,22 +1113804,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/shlex/CHANGELOG.md:18 titre dupliqué (déjà présent dans server_rust/vendor/bitflags/CHANGELOG.md:556).
+- **Message :** server_rust/vendor/shlex/CHANGELOG.md:18 titre dupliqué (déjà présent dans server_rust/vendor/mio/CHANGELOG.md:51).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/shlex/CHANGELOG.md:23 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:914).
+- **Message :** server_rust/vendor/shlex/CHANGELOG.md:23 titre dupliqué (déjà présent dans server_rust/vendor/tinyvec/changelog.md:106).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/shlex/CHANGELOG.md:27 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:923).
+- **Message :** server_rust/vendor/shlex/CHANGELOG.md:27 titre dupliqué (déjà présent dans server_rust/vendor/tinyvec/changelog.md:122).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/shlex/CHANGELOG.md:32 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:941).
+- **Message :** server_rust/vendor/shlex/CHANGELOG.md:32 titre dupliqué (déjà présent dans server_rust/vendor/utf_types/README.md:33).
 
 ---
 
@@ -1113752,7 +1113828,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/shlex/README.md:27 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/shlex/README.md:27 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ---
 
@@ -1113770,12 +1113846,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/simd-adler32/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/simd-adler32/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/simd-adler32/CHANGELOG.md:5 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:158).
+- **Message :** server_rust/vendor/simd-adler32/CHANGELOG.md:5 titre dupliqué (déjà présent dans server_rust/vendor/wasm-bindgen/README.md:77).
 
 ## ⚠️ Warning
 
@@ -1113803,12 +1113879,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/simd-adler32/README.md:16 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:158).
+- **Message :** server_rust/vendor/simd-adler32/README.md:16 titre dupliqué (déjà présent dans server_rust/vendor/wasm-bindgen/README.md:77).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/simd-adler32/README.md:72 titre dupliqué (déjà présent dans server_rust/vendor/indexmap/README.md:55).
+- **Message :** server_rust/vendor/simd-adler32/README.md:46 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:5).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/simd-adler32/README.md:72 titre dupliqué (déjà présent dans server_rust/vendor/serde_json/README.md:315).
 
 ## ⚠️ Warning
 
@@ -1113818,7 +1113899,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/simd-adler32/README.md:141 titre dupliqué (déjà présent dans server_rust/vendor/memchr/CONTRIBUTING.md:1).
+- **Message :** server_rust/vendor/simd-adler32/README.md:141 titre dupliqué (déjà présent dans server_rust/vendor/libc/README.md:79).
 
 ---
 
@@ -1113836,17 +1113917,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/slab/README.md:15 titre dupliqué (déjà présent dans server_rust/vendor/log/README.md:25).
+- **Message :** server_rust/vendor/slab/README.md:15 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:46).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/slab/README.md:43 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/slab/README.md:43 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/slab/README.md:47 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/slab/README.md:47 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1113855,7 +1113936,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/slab/SECURITY.md:1 titre dupliqué (déjà présent dans server_rust/vendor/bitflags/SECURITY.md:1).
+- **Message :** server_rust/vendor/slab/SECURITY.md:1 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/SECURITY.md:1).
 
 ## ⚠️ Warning
 
@@ -1113869,7 +1113950,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/smallvec/README.md:10 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/README.md:49).
+- **Message :** server_rust/vendor/smallvec/README.md:10 titre dupliqué (déjà présent dans server_rust/vendor/wasm-bindgen/README.md:48).
 
 ---
 
@@ -1113893,17 +1113974,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/socket2/README.md:66 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/README.md:255).
+- **Message :** server_rust/vendor/socket2/README.md:70 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/socket2/README.md:70 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/socket2/README.md:81 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/socket2/README.md:81 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1113992,12 +1114068,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/spin/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/spin/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/spin/CHANGELOG.md:8 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/spin/CHANGELOG.md:8 titre dupliqué (déjà présent dans server_rust/vendor/flume/CHANGELOG.md:8).
 
 ## ⚠️ Warning
 
@@ -1114007,32 +1114083,32 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/spin/CHANGELOG.md:12 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/spin/CHANGELOG.md:12 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/spin/CHANGELOG.md:14 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/spin/CHANGELOG.md:14 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/spin/CHANGELOG.md:18 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/spin/CHANGELOG.md:18 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/spin/CHANGELOG.md:25 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/spin/CHANGELOG.md:25 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/spin/CHANGELOG.md:31 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/spin/CHANGELOG.md:31 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/spin/CHANGELOG.md:37 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/spin/CHANGELOG.md:37 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1114042,17 +1114118,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/spin/CHANGELOG.md:48 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/spin/CHANGELOG.md:48 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/spin/CHANGELOG.md:52 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/spin/CHANGELOG.md:52 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/spin/CHANGELOG.md:60 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/spin/CHANGELOG.md:60 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1114062,17 +1114138,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/spin/CHANGELOG.md:72 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/spin/CHANGELOG.md:72 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/spin/CHANGELOG.md:78 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/spin/CHANGELOG.md:78 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/spin/CHANGELOG.md:82 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/spin/CHANGELOG.md:82 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1114082,12 +1114158,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/spin/CHANGELOG.md:94 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/spin/CHANGELOG.md:94 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/spin/CHANGELOG.md:98 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/spin/CHANGELOG.md:98 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1114097,12 +1114173,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/spin/CHANGELOG.md:109 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/spin/CHANGELOG.md:109 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/spin/CHANGELOG.md:115 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/spin/CHANGELOG.md:115 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1114112,7 +1114188,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/spin/CHANGELOG.md:134 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/spin/CHANGELOG.md:134 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1114122,7 +1114198,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/spin/CHANGELOG.md:151 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/spin/CHANGELOG.md:151 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ---
 
@@ -1114131,22 +1114207,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/spin/README.md:19 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:158).
+- **Message :** server_rust/vendor/spin/README.md:19 titre dupliqué (déjà présent dans server_rust/vendor/wasm-bindgen/README.md:77).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/spin/README.md:30 titre dupliqué (déjà présent dans server_rust/vendor/log/README.md:25).
+- **Message :** server_rust/vendor/spin/README.md:30 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:46).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/spin/README.md:38 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/README.md:49).
+- **Message :** server_rust/vendor/spin/README.md:38 titre dupliqué (déjà présent dans server_rust/vendor/wasm-bindgen/README.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/spin/README.md:141 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/spin/README.md:141 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ---
 
@@ -1114175,12 +1114251,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx-postgres/src/options/doc.md:176 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/README.md:49).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/sqlx-postgres/src/options/doc.md:204 titre dupliqué (déjà présent dans server_rust/vendor/flexi_logger/src/code_examples.md:84).
+- **Message :** server_rust/vendor/sqlx-postgres/src/options/doc.md:176 titre dupliqué (déjà présent dans server_rust/vendor/wasm-bindgen/README.md:48).
 
 ## ⚠️ Warning
 
@@ -1114227,7 +1114298,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
 
 ## ⚠️ Warning
 
@@ -1114237,12 +1114308,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:35 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:35 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:55 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:55 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1114252,12 +1114323,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:322 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:322 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:353 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:353 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1114267,12 +1114338,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:544 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:544 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:550 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:550 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1114282,7 +1114353,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:579 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:579 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1114292,12 +1114363,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:614 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:614 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:625 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:625 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1114307,12 +1114378,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:739 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:739 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:752 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:752 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1114322,12 +1114393,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:817 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:817 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:820 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:820 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1114337,12 +1114408,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:859 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:859 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:877 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:877 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1114357,12 +1114428,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:968 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:968 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:978 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:978 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1114372,12 +1114443,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:1120 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:1120 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:1137 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:1137 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1114387,12 +1114458,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:1210 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:1210 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:1226 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:1226 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1114402,12 +1114473,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:1300 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:1300 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:1312 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:1312 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1114417,12 +1114488,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:1360 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:1360 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:1366 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:1366 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1114437,12 +1114508,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:1485 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:1485 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:1503 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:1503 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1114452,12 +1114523,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:1649 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:1649 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:1654 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:1654 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1114467,12 +1114538,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:1728 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:1728 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:1735 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:1735 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1114487,12 +1114558,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:1844 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:1844 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:1854 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:1854 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1114502,12 +1114573,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:1942 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:1942 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:1949 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:1949 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1114517,12 +1114588,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2004 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2004 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2009 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2009 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1114532,17 +1114603,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2082 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2082 titre dupliqué (déjà présent dans server_rust/vendor/flume/CHANGELOG.md:98).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2095 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2095 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2300 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2300 titre dupliqué (déjà présent dans server_rust/vendor/flume/CHANGELOG.md:98).
 
 ## ⚠️ Warning
 
@@ -1114552,7 +1114623,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2333 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2333 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
@@ -1114582,7 +1114653,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2490 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2490 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1114612,7 +1114683,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2587 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2587 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1114622,12 +1114693,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2597 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2597 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2621 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2621 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1114637,7 +1114708,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2660 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2660 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1114647,27 +1114718,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2686 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2686 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2690 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2690 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2702 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2702 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2710 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2710 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2724 titre dupliqué (déjà présent dans server_rust/vendor/getrandom-0.2.17/CHANGELOG.md:106).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2724 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:197).
 
 ## ⚠️ Warning
 
@@ -1114677,17 +1114748,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2853 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2853 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2877 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2877 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2888 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2888 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1114697,12 +1114768,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2918 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2918 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2934 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2934 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1114712,12 +1114783,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2967 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2967 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2973 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2973 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1114727,17 +1114798,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2985 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2985 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2995 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:2995 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:3008 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:3008 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1114747,7 +1114818,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:3024 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:3024 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1114757,7 +1114828,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:3038 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/sqlx/CHANGELOG.md:3038 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1114964,7 +1115035,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/README.md:250 titre dupliqué (déjà présent dans server_rust/vendor/log/README.md:25).
+- **Message :** server_rust/vendor/sqlx/README.md:250 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:46).
 
 ## ⚠️ Warning
 
@@ -1114974,12 +1115045,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/README.md:468 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/sqlx/README.md:468 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/README.md:479 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/sqlx/README.md:479 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1114988,7 +1115059,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/sqlx/examples/README.md:1 titre dupliqué (déjà présent dans server_rust/vendor/quote/README.md:120).
+- **Message :** server_rust/vendor/sqlx/examples/README.md:1 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/README.md:22).
 
 ---
 
@@ -1115317,12 +1115388,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/stringprep/README.md:9 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/stringprep/README.md:9 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/stringprep/README.md:18 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/stringprep/README.md:18 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1115406,7 +1115477,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/syn-2.0.119/README.md:269 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/syn-2.0.119/README.md:269 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ---
 
@@ -1115455,7 +1115526,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/syn/README.md:284 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/syn/README.md:284 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ---
 
@@ -1115548,17 +1115619,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/thiserror/README.md:21 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/README.md:49).
+- **Message :** server_rust/vendor/thiserror/README.md:21 titre dupliqué (déjà présent dans server_rust/vendor/wasm-bindgen/README.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/thiserror/README.md:44 titre dupliqué (déjà présent dans server_rust/vendor/displaydoc/README.md:55).
+- **Message :** server_rust/vendor/thiserror/README.md:44 titre dupliqué (déjà présent dans server_rust/vendor/tinystr/README.md:37).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/thiserror/README.md:223 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/thiserror/README.md:223 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ---
 
@@ -1115572,12 +1115643,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tinystr/README.md:13 titre dupliqué (déjà présent dans server_rust/vendor/quote/README.md:120).
+- **Message :** server_rust/vendor/tinystr/README.md:13 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/README.md:22).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tinystr/README.md:37 titre dupliqué (déjà présent dans server_rust/vendor/displaydoc/README.md:55).
+- **Message :** server_rust/vendor/tinystr/README.md:55 titre dupliqué (déjà présent dans server_rust/vendor/icu_collections/README.md:25).
 
 ---
 
@@ -1115613,32 +1115684,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tinyvec/changelog.md:1 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/tinyvec/changelog.md:1 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tinyvec/changelog.md:106 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:914).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/tinyvec/changelog.md:122 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:923).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/tinyvec/changelog.md:133 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:933).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/tinyvec/changelog.md:137 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:937).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/tinyvec/changelog.md:141 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:941).
+- **Message :** server_rust/vendor/tinyvec/changelog.md:141 titre dupliqué (déjà présent dans server_rust/vendor/utf_types/README.md:33).
 
 ---
 
@@ -1115740,37 +1115791,37 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio-macros/CHANGELOG.md:64 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio-macros/CHANGELOG.md:64 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio-macros/CHANGELOG.md:151 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio-macros/CHANGELOG.md:151 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio-macros/CHANGELOG.md:156 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio-macros/CHANGELOG.md:156 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio-macros/CHANGELOG.md:190 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio-macros/CHANGELOG.md:190 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio-macros/CHANGELOG.md:198 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio-macros/CHANGELOG.md:198 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio-macros/CHANGELOG.md:204 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio-macros/CHANGELOG.md:204 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio-macros/CHANGELOG.md:209 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio-macros/CHANGELOG.md:209 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1115780,7 +1115831,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio-macros/CHANGELOG.md:217 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio-macros/CHANGELOG.md:217 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1115790,7 +1115841,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio-macros/CHANGELOG.md:227 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/tokio-macros/CHANGELOG.md:227 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ---
 
@@ -1115799,12 +1115850,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio-macros/README.md:5 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/tokio-macros/README.md:5 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio-macros/README.md:9 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/tokio-macros/README.md:9 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1115848,12 +1115899,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio-stream/CHANGELOG.md:10 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio-stream/CHANGELOG.md:10 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio-stream/CHANGELOG.md:16 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio-stream/CHANGELOG.md:16 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1115863,17 +1115914,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio-stream/CHANGELOG.md:44 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio-stream/CHANGELOG.md:44 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio-stream/CHANGELOG.md:48 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/tokio-stream/CHANGELOG.md:172 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio-stream/CHANGELOG.md:172 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1115883,12 +1115929,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio-stream/CHANGELOG.md:186 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio-stream/CHANGELOG.md:186 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio-stream/CHANGELOG.md:195 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio-stream/CHANGELOG.md:195 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ---
 
@@ -1115897,12 +1115943,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio-stream/README.md:5 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/tokio-stream/README.md:5 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio-stream/README.md:9 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/tokio-stream/README.md:9 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1116671,12 +1116717,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:18 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:18 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1116686,22 +1116732,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:42 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:42 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:65 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:65 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:98 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:98 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:184 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:184 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1116716,12 +1116762,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:203 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:203 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:207 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:207 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1116731,7 +1116777,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:223 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:223 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1116741,7 +1116787,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:251 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:251 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1116751,7 +1116797,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:259 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:259 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
@@ -1116761,22 +1116807,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:277 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:277 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:291 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:291 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:307 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:307 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:357 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:357 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1116786,12 +1116832,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:369 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:369 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:383 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:383 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1116801,22 +1116847,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:407 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:407 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:412 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:412 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:416 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:416 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:437 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:437 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1116831,17 +1116877,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:464 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:464 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:468 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:468 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:487 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:487 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1116851,17 +1116897,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:526 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:526 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:534 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:534 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:551 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:551 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1116876,12 +1116922,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:576 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:576 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:580 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:580 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1116891,12 +1116937,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:605 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:605 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:614 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:614 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1116906,7 +1116952,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:631 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:631 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
@@ -1116916,12 +1116962,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:701 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:701 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:705 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:705 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1116931,7 +1116977,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:719 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:719 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
@@ -1116941,12 +1116987,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:776 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:776 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:787 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:787 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1116956,32 +1117002,32 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:800 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:800 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:869 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:869 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:883 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:883 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:891 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:891 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:897 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:897 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:911 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:911 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1116991,12 +1117037,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:934 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:934 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:940 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:940 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
@@ -1117006,7 +1117052,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:972 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:972 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1117016,7 +1117062,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:984 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:984 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1117026,12 +1117072,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:994 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:994 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1032 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1032 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1117041,7 +1117087,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1048 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1048 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1117051,12 +1117097,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1075 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1075 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1083 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1083 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1117066,37 +1117112,37 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1109 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1109 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1116 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1116 titre dupliqué (déjà présent dans server_rust/vendor/flume/CHANGELOG.md:98).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1129 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1129 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1172 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1172 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1180 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1180 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1192 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1192 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1206 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1206 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1117106,12 +1117152,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1224 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1224 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1230 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1230 titre dupliqué (déjà présent dans server_rust/vendor/flume/CHANGELOG.md:98).
 
 ## ⚠️ Warning
 
@@ -1117121,12 +1117167,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1241 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1241 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1276 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1276 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1117136,22 +1117182,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1290 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1290 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1295 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1295 titre dupliqué (déjà présent dans server_rust/vendor/flume/CHANGELOG.md:98).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1299 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1299 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1313 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1313 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1117166,17 +1117212,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1339 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1339 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1348 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1348 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1352 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1352 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
@@ -1117191,12 +1117237,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1400 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1400 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1411 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1411 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
@@ -1117206,12 +1117252,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1478 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1478 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1488 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1488 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1117221,17 +1117267,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1501 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1501 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1547 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1547 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1558 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1558 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1117241,17 +1117287,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1585 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1585 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1602 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1602 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1608 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1608 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
@@ -1117261,17 +1117307,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1679 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1679 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1683 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1683 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1689 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1689 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
@@ -1117281,17 +1117327,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1749 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1749 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1757 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1757 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1792 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1792 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1117301,27 +1117347,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1804 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1804 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1811 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1811 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1821 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1821 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1846 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1846 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1853 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1853 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1117331,12 +1117377,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1876 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1876 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1883 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1883 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1117346,12 +1117392,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1898 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1898 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1902 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1902 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
@@ -1117361,12 +1117407,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1959 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1959 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1967 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1967 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1117381,7 +1117427,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1987 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1987 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1117391,7 +1117437,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2006 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2006 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1117401,12 +1117447,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2022 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2022 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2027 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2027 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
@@ -1117416,7 +1117462,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2062 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2062 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1117426,12 +1117472,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2079 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2079 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2088 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2088 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1117446,7 +1117492,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2139 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2139 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1117456,17 +1117502,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2164 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2164 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2172 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2172 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2177 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2177 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
@@ -1117476,22 +1117522,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2211 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2211 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2218 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2218 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2224 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2224 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2252 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2252 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1117501,7 +1117547,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2265 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2265 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1117516,27 +1117562,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2286 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2286 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2335 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2335 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2344 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2344 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2354 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2354 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2364 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2364 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1117546,17 +1117592,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2372 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2372 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2384 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2384 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2400 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2400 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1117566,17 +1117612,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2409 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2409 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2429 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2429 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2438 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2438 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1117591,17 +1117637,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2473 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2473 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2486 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2486 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2491 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2491 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
@@ -1117611,7 +1117657,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2599 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2599 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1117621,12 +1117667,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2628 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2628 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2636 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2636 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1117636,7 +1117682,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2649 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2649 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
@@ -1117646,27 +1117692,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2708 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2708 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2718 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2718 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2728 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2728 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2738 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2738 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2754 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2754 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1117676,12 +1117722,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2768 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2768 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2776 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2776 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
@@ -1117696,17 +1117742,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2833 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2833 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2837 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2837 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2841 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2841 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
@@ -1117716,22 +1117762,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2876 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2876 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2884 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2884 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2892 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2892 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2926 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2926 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1117741,12 +1117787,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2944 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2944 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2950 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2950 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
@@ -1117756,17 +1117802,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3010 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3010 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3018 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3018 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3030 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3030 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
@@ -1117776,7 +1117822,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3094 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3094 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1117791,12 +1117837,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3134 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3134 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3139 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3139 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1117811,7 +1117857,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3164 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3164 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1117821,22 +1117867,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3177 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3177 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3181 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3181 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3198 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3198 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3207 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3207 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1117846,17 +1117892,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3222 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3222 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3230 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3230 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3263 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3263 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1117866,12 +1117912,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3277 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3277 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3305 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3305 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1117881,17 +1117927,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3316 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3316 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3321 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3321 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3338 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3338 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1117901,17 +1117947,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3352 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3352 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3360 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3360 titre dupliqué (déjà présent dans server_rust/vendor/flume/CHANGELOG.md:98).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3366 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3366 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
@@ -1117921,27 +1117967,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3395 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3395 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3400 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3400 titre dupliqué (déjà présent dans server_rust/vendor/flume/CHANGELOG.md:98).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3424 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3424 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3436 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3436 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3446 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3446 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1117956,22 +1118002,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3469 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3469 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3473 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3473 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3496 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3496 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3504 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3504 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1117981,22 +1118027,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3522 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3522 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3528 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3528 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3550 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3550 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3558 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3558 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
@@ -1118006,17 +1118052,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3586 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3586 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3595 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3595 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3622 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3622 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1118026,12 +1118072,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3643 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3643 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3651 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3651 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
@@ -1118041,12 +1118087,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3684 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3684 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3690 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3690 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
@@ -1118056,12 +1118102,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3719 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3719 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3724 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3724 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
@@ -1118071,17 +1118117,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3767 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3767 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3771 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3771 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3783 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3783 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1118091,37 +1118137,37 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3797 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3797 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3803 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3803 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3808 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3808 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3840 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3840 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3847 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3847 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3864 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3864 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3868 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3868 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1118131,17 +1118177,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3880 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3880 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3884 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3884 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3894 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3894 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
@@ -1118151,7 +1118197,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3941 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3941 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1118161,7 +1118207,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3964 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3964 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1118171,12 +1118217,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3981 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3981 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3986 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3986 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1118186,7 +1118232,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4019 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4019 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1118196,7 +1118242,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4041 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4041 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1118206,7 +1118252,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4065 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4065 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1118221,7 +1118267,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4102 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4102 titre dupliqué (déjà présent dans server_rust/vendor/flume/CHANGELOG.md:98).
 
 ## ⚠️ Warning
 
@@ -1118231,22 +1118277,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4143 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4143 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4152 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4152 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4198 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4198 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4214 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4214 titre dupliqué (déjà présent dans server_rust/vendor/flume/CHANGELOG.md:98).
 
 ## ⚠️ Warning
 
@@ -1118256,7 +1118302,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4269 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4269 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
@@ -1118266,12 +1118312,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4298 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4298 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4308 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4308 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
@@ -1118281,22 +1118327,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4341 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4341 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4351 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4351 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4355 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4355 titre dupliqué (déjà présent dans server_rust/vendor/flume/CHANGELOG.md:98).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4364 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4364 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
@@ -1118306,7 +1118352,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4382 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4382 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
@@ -1118316,7 +1118362,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4395 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4395 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
@@ -1118326,17 +1118372,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4408 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4408 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4425 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4425 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4433 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4433 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
@@ -1118346,7 +1118392,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4480 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4480 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
@@ -1118356,7 +1118402,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4523 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4523 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
@@ -1118366,17 +1118412,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4563 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4563 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4577 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4577 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4583 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4583 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
@@ -1118386,7 +1118432,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4631 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4631 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
@@ -1118396,17 +1118442,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4651 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4651 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4658 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4658 titre dupliqué (déjà présent dans server_rust/vendor/flume/CHANGELOG.md:98).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4683 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4683 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
@@ -1118416,12 +1118462,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4703 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4703 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4728 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4728 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
@@ -1118431,7 +1118477,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4758 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4758 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
@@ -1118446,17 +1118492,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4778 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4778 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4790 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4790 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4798 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4798 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1118481,7 +1118527,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4839 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4839 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1118500,42 +1118546,42 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/README.md:34 titre dupliqué (déjà présent dans server_rust/vendor/tracing/README.md:31).
+- **Message :** server_rust/vendor/tokio/README.md:34 titre dupliqué (déjà présent dans server_rust/vendor/tracing-core/README.md:31).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/README.md:51 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/README.md:49).
+- **Message :** server_rust/vendor/tokio/README.md:51 titre dupliqué (déjà présent dans server_rust/vendor/wasm-bindgen/README.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/README.md:109 titre dupliqué (déjà présent dans server_rust/vendor/serde/README.md:74).
+- **Message :** server_rust/vendor/tokio/README.md:109 titre dupliqué (déjà présent dans server_rust/vendor/serde_json/README.md:325).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/README.md:122 titre dupliqué (déjà présent dans server_rust/vendor/memchr/CONTRIBUTING.md:1).
+- **Message :** server_rust/vendor/tokio/README.md:122 titre dupliqué (déjà présent dans server_rust/vendor/libc/README.md:79).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/README.md:166 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/tokio/README.md:166 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/README.md:176 titre dupliqué (déjà présent dans server_rust/vendor/tracing/README.md:331).
+- **Message :** server_rust/vendor/tokio/README.md:176 titre dupliqué (déjà présent dans server_rust/vendor/tracing-core/README.md:99).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/README.md:251 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/tokio/README.md:251 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/README.md:257 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/tokio/README.md:257 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1118559,7 +1118605,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/docs/reactor-refactor.md:14 titre dupliqué (déjà présent dans server_rust/vendor/tracing/README.md:31).
+- **Message :** server_rust/vendor/tokio/docs/reactor-refactor.md:14 titre dupliqué (déjà présent dans server_rust/vendor/tracing-core/README.md:31).
 
 ## ⚠️ Warning
 
@@ -1118763,12 +1118809,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:7 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:7 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:13 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:13 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1118778,52 +1118824,52 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:33 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:33 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:41 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:41 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:45 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:45 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:56 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:56 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:60 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:60 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:68 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:68 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:82 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:82 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:87 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:87 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:100 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:100 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:112 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:112 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1118833,27 +1118879,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:146 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:146 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:150 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:150 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:155 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:155 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:180 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:180 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:206 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:206 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1118863,17 +1118909,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:229 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:229 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:247 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:247 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:252 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:252 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1118883,12 +1118929,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:272 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:272 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:289 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:289 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1118903,32 +1118949,32 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:339 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:339 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:350 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:350 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:361 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:361 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:370 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:370 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:378 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:378 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:395 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:395 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1118943,7 +1118989,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:418 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:418 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1118973,27 +1119019,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:469 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:469 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:476 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:476 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:482 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:482 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:488 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:488 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:493 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing-attributes/CHANGELOG.md:493 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ---
 
@@ -1119002,12 +1119048,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-attributes/README.md:31 titre dupliqué (déjà présent dans server_rust/vendor/tracing/README.md:31).
+- **Message :** server_rust/vendor/tracing-attributes/README.md:31 titre dupliqué (déjà présent dans server_rust/vendor/tracing-core/README.md:31).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-attributes/README.md:44 titre dupliqué (déjà présent dans server_rust/vendor/log/README.md:25).
+- **Message :** server_rust/vendor/tracing-attributes/README.md:44 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:46).
 
 ## ⚠️ Warning
 
@@ -1119017,17 +1119063,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-attributes/README.md:69 titre dupliqué (déjà présent dans server_rust/vendor/tracing/README.md:331).
+- **Message :** server_rust/vendor/tracing-attributes/README.md:69 titre dupliqué (déjà présent dans server_rust/vendor/tracing-core/README.md:99).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-attributes/README.md:83 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/tracing-attributes/README.md:83 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-attributes/README.md:87 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/tracing-attributes/README.md:87 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1119231,12 +1119277,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:3 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:3 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:8 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:8 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1119246,22 +1119292,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:29 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:29 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:33 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:33 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:44 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:44 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:48 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:48 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1119271,37 +1119317,37 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:62 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:62 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:67 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:67 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:73 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:73 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:90 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:90 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:95 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:95 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:111 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:111 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:117 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:117 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1119316,7 +1119362,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:163 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:163 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1119331,12 +1119377,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:215 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:215 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:219 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:219 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
@@ -1119346,7 +1119392,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:243 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:243 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1119356,22 +1119402,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:266 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:266 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:283 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:283 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:289 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:289 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:299 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:299 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1119381,7 +1119427,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:325 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:325 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1119391,7 +1119437,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:354 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:354 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1119411,7 +1119457,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:426 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:426 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1119421,12 +1119467,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:443 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:443 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:451 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:451 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1119436,12 +1119482,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:464 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:464 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:471 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:471 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1119451,12 +1119497,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:487 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:487 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:496 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:496 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1119466,7 +1119512,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:507 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:507 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1119476,7 +1119522,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:525 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:525 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1119486,7 +1119532,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:537 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:537 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1119496,7 +1119542,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:549 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:549 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1119506,7 +1119552,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:562 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:562 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1119516,7 +1119562,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:573 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:573 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1119531,7 +1119577,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:590 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:590 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1119541,7 +1119587,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:603 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:603 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
 
 ## ⚠️ Warning
 
@@ -1119556,12 +1119602,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:622 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:626 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:1091).
+- **Message :** server_rust/vendor/tracing-core/CHANGELOG.md:622 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ---
 
@@ -1119570,27 +1119611,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/README.md:31 titre dupliqué (déjà présent dans server_rust/vendor/tracing/README.md:31).
+- **Message :** server_rust/vendor/tracing-core/README.md:60 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:46).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/README.md:60 titre dupliqué (déjà présent dans server_rust/vendor/log/README.md:25).
+- **Message :** server_rust/vendor/tracing-core/README.md:113 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/README.md:99 titre dupliqué (déjà présent dans server_rust/vendor/tracing/README.md:331).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/README.md:113 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/tracing-core/README.md:117 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/tracing-core/README.md:117 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1119839,22 +1119870,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:7 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:7 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:27 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:14 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:31 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:27 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:46 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:31 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:46 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1119869,17 +1119905,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:70 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:70 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:75 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:75 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:83 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:83 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
@@ -1119889,17 +1119925,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:112 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:112 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:117 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:117 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:159 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:159 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1119909,17 +1119945,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:180 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:180 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:187 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:187 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:197 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:197 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
@@ -1119929,22 +1119965,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:254 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:254 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:260 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:260 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:265 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:265 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:298 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:298 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1119954,17 +1119990,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:313 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:313 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:318 titre dupliqué (déjà présent dans server_rust/vendor/tracing/CHANGELOG.md:14).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:318 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:346 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:346 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1119974,7 +1120010,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:356 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:356 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1119984,12 +1120020,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:379 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:379 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:391 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:391 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1119999,17 +1120035,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:416 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:416 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:435 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:435 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:440 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:440 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1120019,12 +1120055,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:458 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:458 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:462 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:462 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1120034,17 +1120070,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:495 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:495 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:500 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:500 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:529 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:529 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1120054,17 +1120090,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:540 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:540 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:566 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:566 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:580 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:580 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1120074,7 +1120110,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:624 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:624 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1120089,32 +1120125,32 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:667 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:667 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:682 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:682 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:696 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:696 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:720 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:720 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:728 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:728 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:736 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:736 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1120124,7 +1120160,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:760 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:760 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1120134,7 +1120170,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:771 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:771 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1120144,12 +1120180,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:787 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:787 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:794 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:794 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1120159,12 +1120195,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:827 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:827 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:835 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:835 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1120174,17 +1120210,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:850 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:850 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:854 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:854 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:867 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:867 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1120199,12 +1120235,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:890 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:890 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:895 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:895 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1120214,12 +1120250,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:918 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:918 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:923 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:923 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1120234,7 +1120270,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:949 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:949 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1120244,17 +1120280,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:968 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:968 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:974 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:974 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:979 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:979 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1120264,22 +1120300,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:995 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:995 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:999 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:999 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1006 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1006 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1011 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1011 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1120289,7 +1120325,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1024 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1024 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1120299,12 +1120335,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1035 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1035 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1040 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1040 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1120319,12 +1120355,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1057 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1057 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1061 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1061 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1120334,17 +1120370,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1076 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1076 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1082 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1082 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1086 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1086 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/tracing/CHANGELOG.md:1091 titre dupliqué (déjà présent dans server_rust/vendor/tracing-core/CHANGELOG.md:626).
 
 ---
 
@@ -1120368,7 +1120409,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/README.md:54 titre dupliqué (déjà présent dans server_rust/vendor/log/README.md:25).
+- **Message :** server_rust/vendor/tracing/README.md:31 titre dupliqué (déjà présent dans server_rust/vendor/tracing-core/README.md:31).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/tracing/README.md:54 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:46).
 
 ## ⚠️ Warning
 
@@ -1120383,17 +1120429,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/README.md:447 titre dupliqué (déjà présent dans server_rust/vendor/tracing/README.md:331).
+- **Message :** server_rust/vendor/tracing/README.md:331 titre dupliqué (déjà présent dans server_rust/vendor/tracing-core/README.md:99).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/README.md:461 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/tracing/README.md:447 titre dupliqué (déjà présent dans server_rust/vendor/tracing-core/README.md:99).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tracing/README.md:465 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/tracing/README.md:461 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/tracing/README.md:465 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1120407,12 +1120458,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/typenum/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/typenum/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/typenum/CHANGELOG.md:8 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/typenum/CHANGELOG.md:8 titre dupliqué (déjà présent dans server_rust/vendor/flume/CHANGELOG.md:8).
 
 ---
 
@@ -1120426,17 +1120477,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/typenum/README.md:23 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/README.md:49).
+- **Message :** server_rust/vendor/typenum/README.md:23 titre dupliqué (déjà présent dans server_rust/vendor/wasm-bindgen/README.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/typenum/README.md:52 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/typenum/README.md:52 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/typenum/README.md:63 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/typenum/README.md:63 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1120455,7 +1120506,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/unicode-ident/README.md:262 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/unicode-ident/README.md:262 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ---
 
@@ -1120483,42 +1120534,42 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/utf8_iter/README.md:30 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:244).
+- **Message :** server_rust/vendor/utf8_iter/README.md:30 titre dupliqué (déjà présent dans server_rust/vendor/utf_types/README.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/utf8_iter/README.md:35 titre dupliqué (déjà présent dans server_rust/vendor/autocfg/README.md:44).
+- **Message :** server_rust/vendor/utf8_iter/README.md:35 titre dupliqué (déjà présent dans server_rust/vendor/utf_types/README.md:31).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/utf8_iter/README.md:37 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:923).
+- **Message :** server_rust/vendor/utf8_iter/README.md:37 titre dupliqué (déjà présent dans server_rust/vendor/tinyvec/changelog.md:122).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/utf8_iter/README.md:47 titre dupliqué (déjà présent dans server_rust/vendor/bitflags/CHANGELOG.md:587).
+- **Message :** server_rust/vendor/utf8_iter/README.md:47 titre dupliqué (déjà présent dans server_rust/vendor/mio/CHANGELOG.md:98).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/utf8_iter/README.md:51 titre dupliqué (déjà présent dans server_rust/vendor/bitflags/CHANGELOG.md:597).
+- **Message :** server_rust/vendor/utf8_iter/README.md:51 titre dupliqué (déjà présent dans server_rust/vendor/mio/CHANGELOG.md:109).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/utf8_iter/README.md:55 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:933).
+- **Message :** server_rust/vendor/utf8_iter/README.md:55 titre dupliqué (déjà présent dans server_rust/vendor/tinyvec/changelog.md:133).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/utf8_iter/README.md:59 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:937).
+- **Message :** server_rust/vendor/utf8_iter/README.md:59 titre dupliqué (déjà présent dans server_rust/vendor/tinyvec/changelog.md:137).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/utf8_iter/README.md:64 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:941).
+- **Message :** server_rust/vendor/utf8_iter/README.md:64 titre dupliqué (déjà présent dans server_rust/vendor/utf_types/README.md:33).
 
 ---
 
@@ -1120533,25 +1120584,6 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** titles
 - **Message :** server_rust/vendor/utf_types/CONTRIBUTING.md:3 titre dupliqué (déjà présent dans server_rust/vendor/utf_types/README.md:8).
-
----
-
-# 📄 server_rust/vendor/utf_types/README.md
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/utf_types/README.md:15 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:244).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/utf_types/README.md:31 titre dupliqué (déjà présent dans server_rust/vendor/autocfg/README.md:44).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/utf_types/README.md:33 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:941).
 
 ---
 
@@ -1120575,12 +1120607,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/uuid/README.md:76 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/uuid/README.md:76 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/uuid/README.md:85 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/uuid/README.md:85 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1120589,22 +1120621,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/vcpkg/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/vcpkg/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/vcpkg/CHANGELOG.md:10 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/vcpkg/CHANGELOG.md:10 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/vcpkg/CHANGELOG.md:15 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/vcpkg/CHANGELOG.md:15 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/vcpkg/CHANGELOG.md:21 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/vcpkg/CHANGELOG.md:21 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1120644,17 +1120676,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/vcpkg/CHANGELOG.md:74 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/vcpkg/CHANGELOG.md:74 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/vcpkg/CHANGELOG.md:81 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/vcpkg/CHANGELOG.md:81 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/vcpkg/CHANGELOG.md:87 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/vcpkg/CHANGELOG.md:87 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1120664,12 +1120696,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/vcpkg/CHANGELOG.md:97 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:13).
+- **Message :** server_rust/vendor/vcpkg/CHANGELOG.md:97 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/vcpkg/CHANGELOG.md:103 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/vcpkg/CHANGELOG.md:103 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1120688,12 +1120720,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/vcpkg/README.md:7 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/README.md:49).
+- **Message :** server_rust/vendor/vcpkg/README.md:7 titre dupliqué (déjà présent dans server_rust/vendor/wasm-bindgen/README.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/vcpkg/README.md:20 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/vcpkg/README.md:20 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ---
 
@@ -1120711,12 +1120743,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/version_check/README.md:13 titre dupliqué (déjà présent dans server_rust/vendor/log/README.md:25).
+- **Message :** server_rust/vendor/version_check/README.md:13 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:46).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/version_check/README.md:24 titre dupliqué (déjà présent dans server_rust/vendor/quote/README.md:120).
+- **Message :** server_rust/vendor/version_check/README.md:24 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/README.md:22).
 
 ## ⚠️ Warning
 
@@ -1120726,7 +1120758,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/version_check/README.md:75 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/version_check/README.md:75 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ---
 
@@ -1120746,11 +1120778,6 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** titles
 - **Message :** server_rust/vendor/wasi/CODE_OF_CONDUCT.md:9 titre dupliqué (déjà présent dans CODE_OF_CONDUCT.md:15).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/wasi/CODE_OF_CONDUCT.md:27 titre dupliqué (déjà présent dans server_rust/vendor/bitflags/CODE_OF_CONDUCT.md:34).
 
 ## ⚠️ Warning
 
@@ -1120793,22 +1120820,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/wasi/README.md:27 titre dupliqué (déjà présent dans server_rust/vendor/log/README.md:25).
+- **Message :** server_rust/vendor/wasi/README.md:27 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:46).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/wasi/README.md:67 titre dupliqué (déjà présent dans server_rust/vendor/cc/DEVELOPMENT.md:1).
+- **Message :** server_rust/vendor/wasi/README.md:85 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/wasi/README.md:85 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/wasi/README.md:90 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/wasi/README.md:90 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1120817,7 +1120839,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/wasi/SECURITY.md:1 titre dupliqué (déjà présent dans server_rust/vendor/bitflags/SECURITY.md:1).
+- **Message :** server_rust/vendor/wasi/SECURITY.md:1 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/SECURITY.md:1).
 
 ## ⚠️ Warning
 
@@ -1120855,27 +1120877,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/wasm-bindgen/README.md:48 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/README.md:49).
-
-## ⚠️ Warning
-
-- **Module :** titles
 - **Message :** server_rust/vendor/wasm-bindgen/README.md:63 titre dupliqué (déjà présent dans server_rust/vendor/wasm-bindgen/README.md:56).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/wasm-bindgen/README.md:77 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:158).
+- **Message :** server_rust/vendor/wasm-bindgen/README.md:126 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/wasm-bindgen/README.md:126 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/wasm-bindgen/README.md:137 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/wasm-bindgen/README.md:137 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1120884,7 +1120896,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/web-sys/README.md:9 titre dupliqué (déjà présent dans server_rust/vendor/rand/README.md:62).
+- **Message :** server_rust/vendor/web-sys/README.md:9 titre dupliqué (déjà présent dans server_rust/vendor/chrono/README.md:56).
 
 ---
 
@@ -1120898,7 +1120910,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/whoami/README.md:18 titre dupliqué (déjà présent dans server_rust/vendor/rand/CHANGELOG.md:158).
+- **Message :** server_rust/vendor/whoami/README.md:18 titre dupliqué (déjà présent dans server_rust/vendor/wasm-bindgen/README.md:77).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/whoami/README.md:51 titre dupliqué (déjà présent dans server_rust/vendor/libc/CHANGELOG.md:397).
 
 ## ⚠️ Warning
 
@@ -1120908,12 +1120925,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/whoami/README.md:82 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/whoami/README.md:82 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/whoami/README.md:95 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/whoami/README.md:95 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1120990,12 +1121007,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/writeable/README.md:26 titre dupliqué (déjà présent dans server_rust/vendor/quote/README.md:120).
+- **Message :** server_rust/vendor/writeable/README.md:26 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/README.md:22).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/writeable/README.md:65 titre dupliqué (déjà présent dans server_rust/vendor/tinystr/README.md:55).
+- **Message :** server_rust/vendor/writeable/README.md:65 titre dupliqué (déjà présent dans server_rust/vendor/icu_collections/README.md:25).
 
 ---
 
@@ -1121009,7 +1121026,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/yoke-derive/README.md:9 titre dupliqué (déjà présent dans server_rust/vendor/tinystr/README.md:55).
+- **Message :** server_rust/vendor/yoke-derive/README.md:9 titre dupliqué (déjà présent dans server_rust/vendor/icu_collections/README.md:25).
 
 ---
 
@@ -1121023,7 +1121040,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/yoke/README.md:29 titre dupliqué (déjà présent dans server_rust/vendor/tinystr/README.md:55).
+- **Message :** server_rust/vendor/yoke/README.md:29 titre dupliqué (déjà présent dans server_rust/vendor/icu_collections/README.md:25).
 
 ---
 
@@ -1121037,7 +1121054,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zerofrom-derive/README.md:9 titre dupliqué (déjà présent dans server_rust/vendor/tinystr/README.md:55).
+- **Message :** server_rust/vendor/zerofrom-derive/README.md:9 titre dupliqué (déjà présent dans server_rust/vendor/icu_collections/README.md:25).
 
 ---
 
@@ -1121051,7 +1121068,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zerofrom/README.md:11 titre dupliqué (déjà présent dans server_rust/vendor/tinystr/README.md:55).
+- **Message :** server_rust/vendor/zerofrom/README.md:11 titre dupliqué (déjà présent dans server_rust/vendor/icu_collections/README.md:25).
 
 ---
 
@@ -1121160,7 +1121177,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zeroize/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/zeroize/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
 
 ## ⚠️ Warning
 
@@ -1121170,22 +1121187,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zeroize/CHANGELOG.md:11 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/zeroize/CHANGELOG.md:11 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zeroize/CHANGELOG.md:23 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/zeroize/CHANGELOG.md:23 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zeroize/CHANGELOG.md:26 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/zeroize/CHANGELOG.md:26 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zeroize/CHANGELOG.md:29 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/zeroize/CHANGELOG.md:29 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1121195,17 +1121212,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zeroize/CHANGELOG.md:47 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/zeroize/CHANGELOG.md:47 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zeroize/CHANGELOG.md:63 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/zeroize/CHANGELOG.md:63 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zeroize/CHANGELOG.md:69 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/zeroize/CHANGELOG.md:69 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1121215,17 +1121232,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zeroize/CHANGELOG.md:82 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/zeroize/CHANGELOG.md:82 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zeroize/CHANGELOG.md:86 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/zeroize/CHANGELOG.md:86 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zeroize/CHANGELOG.md:96 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/zeroize/CHANGELOG.md:96 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1121235,7 +1121252,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zeroize/CHANGELOG.md:106 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/zeroize/CHANGELOG.md:106 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
@@ -1121245,7 +1121262,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zeroize/CHANGELOG.md:117 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/zeroize/CHANGELOG.md:117 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1121260,7 +1121277,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zeroize/CHANGELOG.md:135 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/zeroize/CHANGELOG.md:135 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1121275,17 +1121292,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zeroize/CHANGELOG.md:157 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/zeroize/CHANGELOG.md:157 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zeroize/CHANGELOG.md:163 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/zeroize/CHANGELOG.md:163 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zeroize/CHANGELOG.md:169 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/zeroize/CHANGELOG.md:169 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1121300,7 +1121317,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zeroize/CHANGELOG.md:190 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/zeroize/CHANGELOG.md:190 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1121325,7 +1121342,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zeroize/CHANGELOG.md:214 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/zeroize/CHANGELOG.md:214 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
@@ -1121335,7 +1121352,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zeroize/CHANGELOG.md:222 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/zeroize/CHANGELOG.md:222 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/zeroize/CHANGELOG.md:236 titre dupliqué (déjà présent dans server_rust/vendor/zeroize_derive/CHANGELOG.md:96).
 
 ---
 
@@ -1121344,27 +1121366,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zeroize/README.md:19 titre dupliqué (déjà présent dans server_rust/vendor/cmov/README.md:17).
+- **Message :** server_rust/vendor/zeroize/README.md:19 titre dupliqué (déjà présent dans server_rust/vendor/argon2/README.md:12).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zeroize/README.md:39 titre dupliqué (déjà présent dans server_rust/vendor/log/CHANGELOG.md:313).
+- **Message :** server_rust/vendor/zeroize/README.md:39 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/README.md:321).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zeroize/README.md:46 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/README.md:49).
+- **Message :** server_rust/vendor/zeroize/README.md:46 titre dupliqué (déjà présent dans server_rust/vendor/wasm-bindgen/README.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zeroize/README.md:60 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/zeroize/README.md:60 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zeroize/README.md:69 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/zeroize/README.md:69 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1121443,52 +1121465,52 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zeroize_derive/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/cc/CHANGELOG.md:1).
+- **Message :** server_rust/vendor/zeroize_derive/CHANGELOG.md:1 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:1).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zeroize_derive/CHANGELOG.md:8 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/zeroize_derive/CHANGELOG.md:8 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zeroize_derive/CHANGELOG.md:11 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/zeroize_derive/CHANGELOG.md:11 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zeroize_derive/CHANGELOG.md:20 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/zeroize_derive/CHANGELOG.md:20 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zeroize_derive/CHANGELOG.md:26 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/zeroize_derive/CHANGELOG.md:26 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zeroize_derive/CHANGELOG.md:32 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/zeroize_derive/CHANGELOG.md:32 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zeroize_derive/CHANGELOG.md:36 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/zeroize_derive/CHANGELOG.md:36 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zeroize_derive/CHANGELOG.md:43 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/zeroize_derive/CHANGELOG.md:43 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zeroize_derive/CHANGELOG.md:49 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:21).
+- **Message :** server_rust/vendor/zeroize_derive/CHANGELOG.md:49 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zeroize_derive/CHANGELOG.md:55 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:17).
+- **Message :** server_rust/vendor/zeroize_derive/CHANGELOG.md:55 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
@@ -1121503,32 +1121525,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zeroize_derive/CHANGELOG.md:76 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/zeroize_derive/CHANGELOG.md:76 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zeroize_derive/CHANGELOG.md:80 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/zeroize_derive/CHANGELOG.md:80 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zeroize_derive/CHANGELOG.md:85 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/zeroize_derive/CHANGELOG.md:85 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zeroize_derive/CHANGELOG.md:89 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/CHANGELOG.md:9).
+- **Message :** server_rust/vendor/zeroize_derive/CHANGELOG.md:89 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
 - **Message :** server_rust/vendor/zeroize_derive/CHANGELOG.md:93 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/zeroize_derive/CHANGELOG.md:96 titre dupliqué (déjà présent dans server_rust/vendor/zeroize/CHANGELOG.md:236).
 
 ---
 
@@ -1121537,12 +1121554,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zeroize_derive/README.md:14 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/zeroize_derive/README.md:14 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zeroize_derive/README.md:23 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:25).
+- **Message :** server_rust/vendor/zeroize_derive/README.md:23 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 ---
 
@@ -1121556,12 +1121573,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zerotrie/README.md:23 titre dupliqué (déjà présent dans server_rust/vendor/quote/README.md:120).
+- **Message :** server_rust/vendor/zerotrie/README.md:23 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/README.md:22).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zerotrie/README.md:49 titre dupliqué (déjà présent dans server_rust/vendor/tinystr/README.md:55).
+- **Message :** server_rust/vendor/zerotrie/README.md:49 titre dupliqué (déjà présent dans server_rust/vendor/icu_collections/README.md:25).
 
 ---
 
@@ -1121575,7 +1121592,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zerovec-derive/README.md:9 titre dupliqué (déjà présent dans server_rust/vendor/tinystr/README.md:55).
+- **Message :** server_rust/vendor/zerovec-derive/README.md:9 titre dupliqué (déjà présent dans server_rust/vendor/icu_collections/README.md:25).
 
 ---
 
@@ -1121629,12 +1121646,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zerovec/README.md:35 titre dupliqué (déjà présent dans server_rust/vendor/idna/README.md:24).
+- **Message :** server_rust/vendor/zerovec/README.md:35 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:54).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zerovec/README.md:52 titre dupliqué (déjà présent dans server_rust/vendor/quote/README.md:120).
+- **Message :** server_rust/vendor/zerovec/README.md:52 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/README.md:22).
 
 ## ⚠️ Warning
 
@@ -1121644,12 +1121661,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zerovec/README.md:162 titre dupliqué (déjà présent dans server_rust/vendor/indexmap/README.md:55).
+- **Message :** server_rust/vendor/zerovec/README.md:162 titre dupliqué (déjà présent dans server_rust/vendor/serde_json/README.md:315).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zerovec/README.md:195 titre dupliqué (déjà présent dans server_rust/vendor/tinystr/README.md:55).
+- **Message :** server_rust/vendor/zerovec/README.md:195 titre dupliqué (déjà présent dans server_rust/vendor/icu_collections/README.md:25).
 
 ---
 
@@ -1121663,7 +1121680,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zlib-rs/README.md:7 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/README.md:49).
+- **Message :** server_rust/vendor/zlib-rs/README.md:7 titre dupliqué (déjà présent dans server_rust/vendor/wasm-bindgen/README.md:48).
 
 ---
 
@@ -1121677,17 +1121694,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zmij/README.md:16 titre dupliqué (déjà présent dans server_rust/vendor/bumpalo/README.md:49).
+- **Message :** server_rust/vendor/zmij/README.md:16 titre dupliqué (déjà présent dans server_rust/vendor/wasm-bindgen/README.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zmij/README.md:26 titre dupliqué (déjà présent dans server_rust/vendor/indexmap/README.md:55).
+- **Message :** server_rust/vendor/zmij/README.md:26 titre dupliqué (déjà présent dans server_rust/vendor/serde_json/README.md:315).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/zmij/README.md:40 titre dupliqué (déjà présent dans server_rust/vendor/cc/README.md:14).
+- **Message :** server_rust/vendor/zmij/README.md:40 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ---
 
