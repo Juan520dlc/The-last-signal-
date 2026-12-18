@@ -1,6 +1,6 @@
 Documentation Quality Report
 
-**Date :** 2026-12-18 02:31:58
+**Date :** 2026-12-18 20:01:35
 
 # 64/100
 
@@ -43187,7 +43187,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'OutputKind' sans documentation
 
-- **line :** 40
+- **line :** 41
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -43197,7 +43197,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'CargoOutput ' sans documentation
 
-- **line :** 49
+- **line :** 50
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -43207,7 +43207,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
 
-- **line :** 50
+- **line :** 51
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -43217,7 +43217,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'print_metadata' sans documentation
 
-- **line :** 84
+- **line :** 86
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -43227,7 +43227,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'print_warning' sans documentation
 
-- **line :** 90
+- **line :** 92
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -43237,7 +43237,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'print_debug' sans documentation
 
-- **line :** 146
+- **line :** 148
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -43247,7 +43247,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'stdio_for_warnings' sans documentation
 
-- **line :** 160
+- **line :** 162
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -43257,7 +43257,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'stdio_for_output' sans documentation
 
-- **line :** 168
+- **line :** 170
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -43267,7 +43267,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'StderrForwarder' sans documentation
 
-- **line :** 177
+- **line :** 179
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -43277,7 +43277,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'StderrForwarder ' sans documentation
 
-- **line :** 190
+- **line :** 193
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -43287,7 +43287,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
 
-- **line :** 191
+- **line :** 194
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -43297,7 +43297,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'stderr' sans documentation
 
-- **line :** 207
+- **line :** 222
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -43307,7 +43307,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'set_non_blocking' sans documentation
 
-- **line :** 308
+- **line :** 332
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -43317,7 +43317,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'forward_all' sans documentation
 
-- **line :** 321
+- **line :** 345
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -43327,7 +43327,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'forward_all' sans documentation
 
-- **line :** 326
+- **line :** 350
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'missing_target_header' sans documentation
+
+- **line :** 358
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -43337,7 +43347,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'write_warning' sans documentation
 
-- **line :** 332
+- **line :** 393
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -43347,7 +43357,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'wait_on_child' sans documentation
 
-- **line :** 340
+- **line :** 401
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -43357,7 +43367,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'ProbeKind' sans documentation
 
-- **line :** 459
+- **line :** 522
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -43367,7 +43377,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'ProbeKind ' sans documentation
 
-- **line :** 470
+- **line :** 533
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -43377,7 +43387,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'run' sans documentation
 
-- **line :** 532
+- **line :** 595
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -43387,7 +43397,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'spawn_and_wait_for_output' sans documentation
 
-- **line :** 568
+- **line :** 631
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -43397,7 +43407,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'run_output' sans documentation
 
-- **line :** 588
+- **line :** 651
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -43407,7 +43417,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'spawn' sans documentation
 
-- **line :** 629
+- **line :** 692
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -43417,7 +43427,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'ResetStderr' sans documentation
 
-- **line :** 630
+- **line :** 693
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -43427,7 +43437,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Drop for ResetStderr<' sans documentation
 
-- **line :** 632
+- **line :** 695
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -43437,7 +43447,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'drop' sans documentation
 
-- **line :** 633
+- **line :** 696
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -43447,7 +43457,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'CmdAddOutputFileArgs' sans documentation
 
-- **line :** 668
+- **line :** 731
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -43457,7 +43467,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'command_add_output_file' sans documentation
 
-- **line :** 678
+- **line :** 741
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -43467,7 +43477,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'fmt' sans documentation
 
-- **line :** 695
+- **line :** 758
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -43477,7 +43487,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'fmt' sans documentation
 
-- **line :** 696
+- **line :** 759
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -43487,7 +43497,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'CommandExt for Command ' sans documentation
 
-- **line :** 721
+- **line :** 784
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -43497,7 +43507,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'set_family_detection_env' sans documentation
 
-- **line :** 722
+- **line :** 785
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -43507,7 +43517,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'set_flag_supported_env' sans documentation
 
-- **line :** 728
+- **line :** 791
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -43517,7 +43527,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'set_ar_detection_env' sans documentation
 
-- **line :** 733
+- **line :** 796
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -43527,7 +43537,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'set_cpp_stdlib_detection_env' sans documentation
 
-- **line :** 739
+- **line :** 802
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -43537,7 +43547,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'tests' sans documentation
 
-- **line :** 746
+- **line :** 809
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -43547,7 +43557,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'stderr_warnings_skips_ignored_line' sans documentation
 
-- **line :** 750
+- **line :** 813
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -43557,7 +43567,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'stderr_warnings_keeps_every_line_without_ignored_line' sans documentation
 
-- **line :** 761
+- **line :** 824
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -43567,7 +43577,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'source_root_regression_tests' sans documentation
 
-- **line :** 769
+- **line :** 832
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -43577,7 +43587,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'object_name' sans documentation
 
-- **line :** 772
+- **line :** 835
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -43587,7 +43597,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'external_roots_produce_stable_distinct_names_for_duplicate_basenames' sans documentation
 
-- **line :** 789
+- **line :** 852
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -43597,7 +43607,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'source_root_does_not_match_a_sibling_with_the_same_string_prefix' sans documentation
 
-- **line :** 815
+- **line :** 878
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -43607,7 +43617,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'source_root_names_do_not_collide_with_out_dir_names' sans documentation
 
-- **line :** 829
+- **line :** 892
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -43617,7 +43627,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'manifest_dir_takes_precedence_over_source_root' sans documentation
 
-- **line :** 842
+- **line :** 905
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -43627,7 +43637,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'out_dir_and_manifest_dir_do_not_match_a_sibling_with_the_same_string_prefix' sans documentation
 
-- **line :** 856
+- **line :** 919
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -43637,7 +43647,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'out_dir_and_manifest_dir_names_do_not_collide' sans documentation
 
-- **line :** 877
+- **line :** 940
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -43647,7 +43657,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'same_basename_with_different_extensions_do_not_collide' sans documentation
 
-- **line :** 891
+- **line :** 954
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44103,7 +44113,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'parallel' sans documentation
 
-- **line :** 402
+- **line :** 408
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -44113,7 +44123,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'target' sans documentation
 
-- **line :** 404
+- **line :** 410
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -44123,7 +44133,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'VsVers' sans documentation
 
-- **line :** 445
+- **line :** 451
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -44133,7 +44143,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'command_helpers' sans documentation
 
-- **line :** 487
+- **line :** 493
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -44143,7 +44153,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'logger' sans documentation
 
-- **line :** 490
+- **line :** 496
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -44153,7 +44163,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'compile_commands' sans documentation
 
-- **line :** 495
+- **line :** 501
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -44163,7 +44173,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'build_env' sans documentation
 
-- **line :** 497
+- **line :** 503
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -44173,7 +44183,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'tool' sans documentation
 
-- **line :** 500
+- **line :** 506
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -44183,7 +44193,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'tempfile' sans documentation
 
-- **line :** 504
+- **line :** 510
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -44193,7 +44203,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'utilities' sans documentation
 
-- **line :** 506
+- **line :** 512
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -44203,7 +44213,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'flags' sans documentation
 
-- **line :** 509
+- **line :** 515
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -44213,7 +44223,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'CompilerFlag' sans documentation
 
-- **line :** 515
+- **line :** 521
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -44223,7 +44233,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'PrefixMapFlag' sans documentation
 
-- **line :** 538
+- **line :** 544
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -44233,7 +44243,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'BuildCache' sans documentation
 
-- **line :** 544
+- **line :** 550
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -44243,7 +44253,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'Build' sans documentation
 
-- **line :** 585
+- **line :** 591
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -44253,7 +44263,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'ErrorKind' sans documentation
 
-- **line :** 641
+- **line :** 647
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -44263,7 +44273,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'Error' sans documentation
 
-- **line :** 669
+- **line :** 675
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -44273,7 +44283,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Error ' sans documentation
 
-- **line :** 676
+- **line :** 682
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -44283,7 +44293,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
 
-- **line :** 677
+- **line :** 683
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44293,7 +44303,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'From<io' sans documentation
 
-- **line :** 685
+- **line :** 691
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -44303,7 +44313,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
 
-- **line :** 686
+- **line :** 692
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44313,7 +44323,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Display for Error ' sans documentation
 
-- **line :** 691
+- **line :** 697
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -44323,7 +44333,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'fmt' sans documentation
 
-- **line :** 692
+- **line :** 698
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44333,7 +44343,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'std' sans documentation
 
-- **line :** 697
+- **line :** 703
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -44343,7 +44353,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'BuildFlag' sans documentation
 
-- **line :** 702
+- **line :** 708
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -44353,7 +44363,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'AsRef<OsStr> for BuildFlag ' sans documentation
 
-- **line :** 707
+- **line :** 713
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -44363,7 +44373,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'as_ref' sans documentation
 
-- **line :** 708
+- **line :** 714
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44373,7 +44383,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'Object' sans documentation
 
-- **line :** 719
+- **line :** 725
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -44383,7 +44393,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Object ' sans documentation
 
-- **line :** 724
+- **line :** 730
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -44393,7 +44403,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'shared_flag' sans documentation
 
-- **line :** 1065
+- **line :** 1074
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44403,7 +44413,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'static_flag' sans documentation
 
-- **line :** 1085
+- **line :** 1094
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44413,7 +44423,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'set_envs_snapshot' sans documentation
 
-- **line :** 2045
+- **line :** 2054
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44423,7 +44433,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__set_env' sans documentation
 
-- **line :** 2062
+- **line :** 2071
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44433,7 +44443,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'flag_check_src_name' sans documentation
 
-- **line :** 2119
+- **line :** 2128
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44443,7 +44453,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'write_flag_check_src' sans documentation
 
-- **line :** 2130
+- **line :** 2139
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44453,7 +44463,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'ensure_check_file' sans documentation
 
-- **line :** 2135
+- **line :** 2144
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44463,7 +44473,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'check_enabled' sans documentation
 
-- **line :** 2718
+- **line :** 2727
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44473,7 +44483,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'compile_objects' sans documentation
 
-- **line :** 2728
+- **line :** 2737
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44483,7 +44493,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'add_default_flags' sans documentation
 
-- **line :** 3209
+- **line :** 3224
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44493,7 +44503,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'add_inherited_rustflags' sans documentation
 
-- **line :** 3749
+- **line :** 3764
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44503,7 +44513,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'assemble' sans documentation
 
-- **line :** 4113
+- **line :** 4128
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44513,7 +44523,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'archive_object_arg' sans documentation
 
-- **line :** 4274
+- **line :** 4289
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44523,7 +44533,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'assemble_progressive' sans documentation
 
-- **line :** 4295
+- **line :** 4310
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44533,7 +44543,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'apple_flags' sans documentation
 
-- **line :** 4442
+- **line :** 4457
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44543,7 +44553,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'cmd' sans documentation
 
-- **line :** 4518
+- **line :** 4533
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44553,7 +44563,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_base_compiler' sans documentation
 
-- **line :** 4543
+- **line :** 4558
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44563,7 +44573,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_base_ranlib' sans documentation
 
-- **line :** 5138
+- **line :** 5153
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44573,7 +44583,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_base_archiver_variant' sans documentation
 
-- **line :** 5146
+- **line :** 5161
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44583,7 +44593,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'prefix_for_target' sans documentation
 
-- **line :** 5472
+- **line :** 5487
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44593,7 +44603,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_target' sans documentation
 
-- **line :** 5534
+- **line :** 5549
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44603,7 +44613,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_raw_target' sans documentation
 
-- **line :** 5558
+- **line :** 5573
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44613,7 +44623,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_host' sans documentation
 
-- **line :** 5569
+- **line :** 5584
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44623,7 +44633,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_is_cross_compile' sans documentation
 
-- **line :** 5576
+- **line :** 5591
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44633,7 +44643,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_opt_level' sans documentation
 
-- **line :** 5581
+- **line :** 5596
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44643,7 +44653,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_debug_str' sans documentation
 
-- **line :** 5602
+- **line :** 5617
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44653,7 +44663,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_shell_escaped_flags' sans documentation
 
-- **line :** 5609
+- **line :** 5624
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44663,7 +44673,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_dwarf_version' sans documentation
 
-- **line :** 5614
+- **line :** 5629
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44673,7 +44683,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_force_frame_pointer' sans documentation
 
-- **line :** 5636
+- **line :** 5651
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44683,7 +44693,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_out_dir' sans documentation
 
-- **line :** 5640
+- **line :** 5655
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44693,7 +44703,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'fix_env_for_apple_os' sans documentation
 
-- **line :** 5900
+- **line :** 5915
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44703,7 +44713,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'apple_sdk_root_inner' sans documentation
 
-- **line :** 5911
+- **line :** 5926
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44713,7 +44723,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'apple_sdk_root' sans documentation
 
-- **line :** 5961
+- **line :** 5976
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44723,7 +44733,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'apple_deployment_target' sans documentation
 
-- **line :** 5981
+- **line :** 5996
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44733,7 +44743,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'wasm_musl_sysroot' sans documentation
 
-- **line :** 6102
+- **line :** 6117
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44743,7 +44753,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'wasi_sysroot' sans documentation
 
-- **line :** 6113
+- **line :** 6128
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44753,7 +44763,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'cuda_file_count' sans documentation
 
-- **line :** 6124
+- **line :** 6139
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44763,7 +44773,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'which' sans documentation
 
-- **line :** 6144
+- **line :** 6159
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44773,7 +44783,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'find_msvc_tools_find' sans documentation
 
-- **line :** 6199
+- **line :** 6214
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44783,7 +44793,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'find_msvc_tools_find_tool' sans documentation
 
-- **line :** 6204
+- **line :** 6219
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44793,7 +44803,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'BuildEnvGetter' sans documentation
 
-- **line :** 6205
+- **line :** 6220
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -44803,7 +44813,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_env' sans documentation
 
-- **line :** 6208
+- **line :** 6223
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44813,7 +44823,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'pauthtest_sysroot' sans documentation
 
-- **line :** 6248
+- **line :** 6263
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44823,7 +44833,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'pauthtest_resource_dir' sans documentation
 
-- **line :** 6263
+- **line :** 6278
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44833,7 +44843,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Default for Build ' sans documentation
 
-- **line :** 6279
+- **line :** 6294
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -44843,7 +44853,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'default' sans documentation
 
-- **line :** 6280
+- **line :** 6295
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44853,7 +44863,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'fail' sans documentation
 
-- **line :** 6391
+- **line :** 6406
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44863,7 +44873,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'android_clang_compiler_uses_target_arg_internally' sans documentation
 
-- **line :** 6414
+- **line :** 6429
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44873,7 +44883,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'is_llvm_mingw_wrapper' sans documentation
 
-- **line :** 6425
+- **line :** 6440
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44883,7 +44893,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'use_msvc_response_file' sans documentation
 
-- **line :** 6498
+- **line :** 6513
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44893,7 +44903,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'write_msvc_response_file' sans documentation
 
-- **line :** 6513
+- **line :** 6528
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44903,7 +44913,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'autodetect_android_compiler' sans documentation
 
-- **line :** 6546
+- **line :** 6561
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44913,7 +44923,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'map_darwin_target_from_rust_to_compiler_architecture' sans documentation
 
-- **line :** 6606
+- **line :** 6621
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44923,7 +44933,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'is_arm' sans documentation
 
-- **line :** 6623
+- **line :** 6638
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44933,7 +44943,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'AsmFileExt' sans documentation
 
-- **line :** 6628
+- **line :** 6643
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -44943,7 +44953,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'AsmFileExt ' sans documentation
 
-- **line :** 6636
+- **line :** 6651
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -44953,7 +44963,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from_path' sans documentation
 
-- **line :** 6637
+- **line :** 6652
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44963,7 +44973,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'check_exe' sans documentation
 
-- **line :** 6652
+- **line :** 6667
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44973,7 +44983,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'tests' sans documentation
 
-- **line :** 6672
+- **line :** 6687
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -44983,7 +44993,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'gnu_prefixes_are_sorted' sans documentation
 
-- **line :** 6676
+- **line :** 6691
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -44993,7 +45003,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_android_clang_compiler_uses_target_arg_internally' sans documentation
 
-- **line :** 6682
+- **line :** 6697
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -45209,7 +45219,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'run_commands_in_parallel' sans documentation
 
-- **line :** 60
+- **line :** 61
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -45637,7 +45647,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'Reactor' sans documentation
 
-- **line :** 36
+- **line :** 37
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -45647,7 +45657,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'Registration' sans documentation
 
-- **line :** 55
+- **line :** 66
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -45657,7 +45667,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Reactor ' sans documentation
 
-- **line :** 68
+- **line :** 79
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -45667,7 +45677,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'register_stderr' sans documentation
 
-- **line :** 69
+- **line :** 80
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -45677,7 +45687,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'register_fd' sans documentation
 
-- **line :** 73
+- **line :** 84
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -45687,7 +45697,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'add_fd' sans documentation
 
-- **line :** 78
+- **line :** 89
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -45697,7 +45707,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'register_pidfd' sans documentation
 
-- **line :** 123
+- **line :** 137
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -45707,7 +45717,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'register_proc_kevent' sans documentation
 
-- **line :** 161
+- **line :** 173
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -45717,17 +45727,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'drain_kqueue' sans documentation
 
-- **line :** 211
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'wait_with_timeout' sans documentation
-
-- **line :** 246
+- **line :** 226
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -45737,7 +45737,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Drop for Registration<' sans documentation
 
-- **line :** 277
+- **line :** 299
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -45747,7 +45747,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'drop' sans documentation
 
-- **line :** 278
+- **line :** 300
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -45757,7 +45757,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Drop for ChildRegistration<' sans documentation
 
-- **line :** 284
+- **line :** 306
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -45767,7 +45767,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'drop' sans documentation
 
-- **line :** 285
+- **line :** 307
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -1540261,169 +1540261,163 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:31 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:25 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:62 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:46 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:78 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:77 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:85 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:93 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:95 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:100 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:101 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:110 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:112 titre très long (88 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:116 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:127 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:127 titre très long (88 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:155 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:142 titre très long (86 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:176 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:170 titre très long (86 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:196 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:191 titre très long (86 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:215 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:211 titre très long (86 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:225 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:230 titre très long (86 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:248 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:240 titre très long (86 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:262 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:263 titre très long (86 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:280 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:277 titre très long (86 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:294 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:295 titre très long (86 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:301 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:309 titre très long (86 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:308 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:316 titre très long (86 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:315 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:323 titre très long (86 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:331 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:330 titre très long (86 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:337 titre très long (87 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:346 titre très long (86 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:343 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:352 titre très long (87 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:352 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:358 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:360 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:367 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:366 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:375 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:374 titre très long (89 caractères).
-
-- **module :** titles
-
-## ⚠️ Warning
-- **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:380 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:381 titre très long (89 caractères).
 
 - **module :** titles
 
@@ -1540441,31 +1540435,31 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:401 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:404 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:412 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:410 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:418 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:416 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:425 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:427 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:432 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:433 titre très long (89 caractères).
 
 - **module :** titles
 
@@ -1540483,7 +1540477,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:453 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:455 titre très long (89 caractères).
 
 - **module :** titles
 
@@ -1540495,19 +1540489,19 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:469 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:468 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:476 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:477 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:485 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:484 titre très long (89 caractères).
 
 - **module :** titles
 
@@ -1540519,19 +1540513,19 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:497 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:500 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:503 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:506 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:510 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:512 titre très long (89 caractères).
 
 - **module :** titles
 
@@ -1540543,79 +1540537,79 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:524 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:525 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:534 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:533 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:544 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:539 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:553 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:549 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:564 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:559 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:570 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:568 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:578 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:579 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:589 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:585 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:603 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:593 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:614 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:604 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:623 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:618 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:636 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:629 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:645 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:638 titre très long (89 caractères).
 
 - **module :** titles
 
@@ -1540627,13 +1540621,13 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:657 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:660 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:664 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:666 titre très long (89 caractères).
 
 - **module :** titles
 
@@ -1540645,49 +1540639,49 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:680 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:679 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:686 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:687 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:692 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:695 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:698 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:701 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:704 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:707 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:710 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:713 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:717 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:719 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:723 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:725 titre très long (89 caractères).
 
 - **module :** titles
 
@@ -1540699,7 +1540693,13 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:743 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:738 titre très long (89 caractères).
+
+- **module :** titles
+
+## ⚠️ Warning
+- **Module :** titles
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:747 titre très long (89 caractères).
 
 - **module :** titles
 
@@ -1540711,73 +1540711,67 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:766 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:773 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:774 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:781 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:780 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:789 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:787 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:795 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:797 titre très long (88 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:802 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:805 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:812 titre très long (88 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:813 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:820 titre très long (86 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:824 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:828 titre très long (86 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:834 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:839 titre très long (86 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:840 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:849 titre très long (86 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:846 titre très long (86 caractères).
-
-- **module :** titles
-
-## ⚠️ Warning
-- **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:853 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:855 titre très long (86 caractères).
 
 - **module :** titles
 
@@ -1540789,145 +1540783,139 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:875 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:868 titre très long (86 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:881 titre très long (87 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:876 titre très long (86 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:892 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:890 titre très long (86 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:899 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:896 titre très long (87 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:905 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:907 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:913 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:914 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:919 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:920 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:925 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:928 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:932 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:934 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:938 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:940 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:944 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:947 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:950 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:953 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:956 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:959 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:963 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:965 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:969 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:971 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:975 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:978 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:983 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:984 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:989 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:990 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:995 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:998 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1001 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1004 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1007 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1010 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1013 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1016 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1018 titre très long (89 caractères).
-
-- **module :** titles
-
-## ⚠️ Warning
-- **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1023 titre très long (89 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1022 titre très long (89 caractères).
 
 - **module :** titles
 
@@ -1540963,25 +1540951,25 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1054 titre très long (88 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1053 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1059 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1058 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1064 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1063 titre très long (89 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1069 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1069 titre très long (88 caractères).
 
 - **module :** titles
 
@@ -1541011,61 +1540999,79 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1097 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1094 titre très long (86 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1102 titre très long (86 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1099 titre très long (86 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1107 titre très long (88 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1104 titre très long (86 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1112 titre très long (92 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1112 titre très long (86 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1121 titre très long (92 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1117 titre très long (86 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1130 titre très long (92 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1122 titre très long (88 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1135 titre très long (92 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1127 titre très long (92 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1140 titre très long (92 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1136 titre très long (92 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1146 titre très long (92 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1145 titre très long (92 caractères).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1151 titre très long (91 caractères).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1150 titre très long (92 caractères).
+
+- **module :** titles
+
+## ⚠️ Warning
+- **Module :** titles
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1155 titre très long (92 caractères).
+
+- **module :** titles
+
+## ⚠️ Warning
+- **Module :** titles
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1161 titre très long (92 caractères).
+
+- **module :** titles
+
+## ⚠️ Warning
+- **Module :** titles
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1166 titre très long (91 caractères).
 
 - **module :** titles
 
@@ -1541089,109 +1541095,109 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:17 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:16 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:25 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:21 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:33 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:27 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:39 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:32 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:43 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:40 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:56 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:48 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:64 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:54 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:68 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:58 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:74 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:71 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:80 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:79 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:87 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:83 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:91 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:89 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:97 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:95 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:103 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:102 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:107 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:106 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:114 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:112 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:118 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:118 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:123 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:122 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
@@ -1541203,223 +1541209,229 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:137 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:133 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:147 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:138 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:157 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:144 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:161 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:152 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:169 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:162 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:178 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:172 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:184 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:176 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:189 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:184 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:198 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:193 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:205 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:199 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:210 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:204 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:217 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:213 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:221 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:220 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:227 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:225 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:231 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:232 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:238 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:236 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:244 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:242 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:250 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:246 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:255 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:253 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:264 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:259 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:269 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:265 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:282 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:270 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:286 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:279 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:290 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:284 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:296 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:297 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:303 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:301 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:310 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:305 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:317 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:311 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:322 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:318 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:333 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:325 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:339 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:332 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:345 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:337 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:354 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:348 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:362 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:354 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:368 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:360 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:376 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:369 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:382 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:377 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+
+- **module :** titles
+
+## ⚠️ Warning
+- **Module :** titles
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:383 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
@@ -1541431,43 +1541443,43 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:397 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:397 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:403 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:406 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:407 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:412 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:414 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:418 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:420 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:422 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:427 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:429 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:434 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:435 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
@@ -1541485,7 +1541497,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:455 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:457 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
@@ -1541497,19 +1541509,19 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:471 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:470 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:478 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:479 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:487 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:486 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
@@ -1541521,19 +1541533,19 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:499 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:502 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:505 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:508 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:512 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:514 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
@@ -1541545,97 +1541557,97 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:526 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:527 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:536 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:535 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:546 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:541 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:555 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:551 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:566 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:561 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:572 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:570 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:580 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:581 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:591 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:587 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:596 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:595 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:605 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:606 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:609 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:611 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:616 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:620 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:625 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:624 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:629 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:631 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:638 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:640 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:647 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:644 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
@@ -1541647,13 +1541659,13 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:659 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:662 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:666 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:668 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
@@ -1541665,49 +1541677,49 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:682 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:681 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:688 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:689 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:694 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:697 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:700 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:703 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:706 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:709 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:712 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:715 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:719 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:721 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:725 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:727 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
@@ -1541719,7 +1541731,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:745 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:740 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
@@ -1541731,79 +1541743,79 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:760 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:760 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:768 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:764 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:776 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:775 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:782 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:783 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:789 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:791 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:799 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:797 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:807 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:804 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:815 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:814 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:826 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:822 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:836 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:830 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:842 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:841 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:848 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:851 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:855 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:857 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
@@ -1541815,151 +1541827,145 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:877 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:870 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:883 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:878 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:887 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:892 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:894 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:898 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:901 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:902 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:907 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:909 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:915 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:916 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:921 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:922 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:927 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:930 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:934 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:936 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:940 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:942 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:946 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:949 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:952 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:955 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:958 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:961 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:965 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:967 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:971 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:973 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:977 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:980 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:985 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:986 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:991 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:992 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:997 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1000 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1003 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1006 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1009 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1012 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1015 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1018 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1020 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
-
-- **module :** titles
-
-## ⚠️ Warning
-- **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1025 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1024 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
@@ -1541971,7 +1541977,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1035 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1035 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
@@ -1541995,19 +1542001,19 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1056 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1055 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1061 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1060 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1066 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1065 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
@@ -1542043,19 +1542049,19 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1099 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1096 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1104 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1101 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1109 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1106 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
@@ -1542067,37 +1542073,55 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1123 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1119 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1132 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1124 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1137 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1129 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1142 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1138 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1148 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1147 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/cc/CHANGELOG.md:1153 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1152 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+
+- **module :** titles
+
+## ⚠️ Warning
+- **Module :** titles
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1157 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+
+- **module :** titles
+
+## ⚠️ Warning
+- **Module :** titles
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1163 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+
+- **module :** titles
+
+## ⚠️ Warning
+- **Module :** titles
+- **Message :** server_rust/vendor/cc/CHANGELOG.md:1168 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 - **module :** titles
 
