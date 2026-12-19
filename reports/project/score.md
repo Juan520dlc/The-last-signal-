@@ -1,6 +1,6 @@
 Documentation Quality Report
 
-**Date :** 2026-12-18 20:01:35
+**Date :** 2026-12-19 01:33:07
 
 # 64/100
 
@@ -28629,19 +28629,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'set_pos' sans documentation
-
-- **line :** 24
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
 - **Message :** Impl 'Sealed for super' sans documentation
 
-- **line :** 34
+- **line :** 75
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -28651,7 +28641,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'set_pos' sans documentation
 
-- **line :** 50
+- **line :** 91
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -28661,7 +28651,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'invariant' sans documentation
 
-- **line :** 61
+- **line :** 102
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -28671,7 +28661,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'split_blocks' sans documentation
 
-- **line :** 66
+- **line :** 107
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -28681,7 +28671,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Sealed for super' sans documentation
 
-- **line :** 71
+- **line :** 112
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -28691,7 +28681,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'set_pos' sans documentation
 
-- **line :** 81
+- **line :** 122
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -28701,7 +28691,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'invariant' sans documentation
 
-- **line :** 87
+- **line :** 128
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -28711,7 +28701,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'split_blocks' sans documentation
 
-- **line :** 92
+- **line :** 133
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -1539067,13 +1539057,13 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:29 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:26 titre sans ligne vide avant.
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:54 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:35 titre sans ligne vide avant.
 
 - **module :** titles
 
@@ -1539097,7 +1539087,13 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:83 titre sans ligne vide avant.
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:78 titre sans ligne vide avant.
+
+- **module :** titles
+
+## ⚠️ Warning
+- **Module :** titles
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:89 titre sans ligne vide avant.
 
 - **module :** titles
 
@@ -1539115,49 +1539111,49 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:14 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:14 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:20 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:20 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:23 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:26 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:29 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:29 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:35 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:35 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:42 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:41 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:54 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:48 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:60 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:60 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
@@ -1539169,31 +1539165,37 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:72 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:72 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:77 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:78 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:83 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:83 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:87 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:89 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:90 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:93 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+
+- **module :** titles
+
+## ⚠️ Warning
+- **Module :** titles
+- **Message :** server_rust/vendor/block-buffer/CHANGELOG.md:96 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 - **module :** titles
 
