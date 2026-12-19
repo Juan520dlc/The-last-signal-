@@ -1,6 +1,6 @@
 Documentation Quality Report
 
-**Date :** 2026-12-19 01:33:07
+**Date :** 2026-12-19 07:45:54
 
 # 64/100
 
@@ -437189,7 +437189,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'OBJ_length' sans documentation
 
-- **line :** 24
+- **line :** 23
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -437199,7 +437199,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'OBJ_get0_data' sans documentation
 
-- **line :** 26
+- **line :** 24
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -437209,7 +437209,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'OBJ_cmp' sans documentation
 
-- **line :** 27
+- **line :** 25
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -438785,9 +438785,29 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
+- **Message :** Function 'EVP_PKEY_CTX_set_rsa_oaep_md' sans documentation
+
+- **line :** 16
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'EVP_PKEY_CTX_set0_rsa_oaep_label' sans documentation
+
+- **line :** 17
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
 - **Message :** Function 'RSA_new' sans documentation
 
-- **line :** 21
+- **line :** 28
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -438797,7 +438817,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'RSA_size' sans documentation
 
-- **line :** 22
+- **line :** 29
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -438807,7 +438827,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'RSA_set0_key' sans documentation
 
-- **line :** 24
+- **line :** 31
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -438817,7 +438837,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'RSA_set0_factors' sans documentation
 
-- **line :** 25
+- **line :** 32
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -438827,7 +438847,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'RSA_set0_crt_params' sans documentation
 
-- **line :** 26
+- **line :** 33
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -438837,7 +438857,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'RSA_get0_key' sans documentation
 
-- **line :** 32
+- **line :** 39
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -438847,7 +438867,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'RSA_get0_factors' sans documentation
 
-- **line :** 38
+- **line :** 45
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -438857,7 +438877,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'RSA_get0_crt_params' sans documentation
 
-- **line :** 39
+- **line :** 46
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -438867,7 +438887,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'RSA_generate_key' sans documentation
 
-- **line :** 47
+- **line :** 54
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -438877,7 +438897,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'RSA_generate_key_ex' sans documentation
 
-- **line :** 54
+- **line :** 61
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -438887,7 +438907,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'RSA_public_encrypt' sans documentation
 
-- **line :** 61
+- **line :** 68
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -438897,7 +438917,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'RSA_private_encrypt' sans documentation
 
-- **line :** 68
+- **line :** 75
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -438907,7 +438927,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'RSA_public_decrypt' sans documentation
 
-- **line :** 75
+- **line :** 82
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -438917,7 +438937,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'RSA_private_decrypt' sans documentation
 
-- **line :** 82
+- **line :** 89
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -438927,7 +438947,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'RSA_check_key' sans documentation
 
-- **line :** 89
+- **line :** 96
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -438937,7 +438957,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'RSA_free' sans documentation
 
-- **line :** 90
+- **line :** 97
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -438947,7 +438967,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'RSA_up_ref' sans documentation
 
-- **line :** 91
+- **line :** 98
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -438957,7 +438977,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'i2d_RSAPublicKey' sans documentation
 
-- **line :** 93
+- **line :** 100
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -438967,7 +438987,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'd2i_RSAPublicKey' sans documentation
 
-- **line :** 94
+- **line :** 101
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -438977,7 +438997,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'i2d_RSAPrivateKey' sans documentation
 
-- **line :** 95
+- **line :** 102
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -438987,7 +439007,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'd2i_RSAPrivateKey' sans documentation
 
-- **line :** 96
+- **line :** 103
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -438997,7 +439017,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'RSA_sign' sans documentation
 
-- **line :** 98
+- **line :** 105
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -439007,7 +439027,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'RSA_verify' sans documentation
 
-- **line :** 106
+- **line :** 113
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -439017,7 +439037,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'RSA_padding_check_PKCS1_type_2' sans documentation
 
-- **line :** 115
+- **line :** 122
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -447113,7 +447133,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'as_slice' sans documentation
 
-- **line :** 779
+- **line :** 776
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -447123,7 +447143,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Asn1ObjectRef ' sans documentation
 
-- **line :** 787
+- **line :** 784
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -447133,7 +447153,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'fmt' sans documentation
 
-- **line :** 794
+- **line :** 791
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -447143,7 +447163,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'fmt' sans documentation
 
-- **line :** 795
+- **line :** 792
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -447153,7 +447173,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'fmt' sans documentation
 
-- **line :** 827
+- **line :** 824
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -447163,7 +447183,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'fmt' sans documentation
 
-- **line :** 828
+- **line :** 825
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -447173,7 +447193,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'drop' sans documentation
 
-- **line :** 837
+- **line :** 834
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -447183,7 +447203,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Asn1EnumeratedRef ' sans documentation
 
-- **line :** 845
+- **line :** 842
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -447193,7 +447213,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_i64' sans documentation
 
-- **line :** 849
+- **line :** 846
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -447203,7 +447223,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'tests' sans documentation
 
-- **line :** 862
+- **line :** 859
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -447213,7 +447233,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'bn_cvt' sans documentation
 
-- **line :** 870
+- **line :** 867
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -447223,7 +447243,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'roundtrip' sans documentation
 
-- **line :** 871
+- **line :** 868
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -447233,7 +447253,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'string_with_interior_nul' sans documentation
 
-- **line :** 884
+- **line :** 881
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -447243,7 +447263,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'make_string' sans documentation
 
-- **line :** 885
+- **line :** 882
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -447253,7 +447273,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'time_from_str' sans documentation
 
-- **line :** 913
+- **line :** 910
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -447263,7 +447283,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'generalized_time_from_str' sans documentation
 
-- **line :** 920
+- **line :** 917
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -447273,7 +447293,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'time_from_unix' sans documentation
 
-- **line :** 926
+- **line :** 923
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -447283,7 +447303,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'time_eq' sans documentation
 
-- **line :** 932
+- **line :** 929
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -447293,7 +447313,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'time_ord' sans documentation
 
-- **line :** 950
+- **line :** 947
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -447303,7 +447323,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'integer_to_owned' sans documentation
 
-- **line :** 979
+- **line :** 976
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -447313,7 +447333,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'integer_cmp' sans documentation
 
-- **line :** 990
+- **line :** 987
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -447323,7 +447343,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'object_from_str' sans documentation
 
-- **line :** 1001
+- **line :** 998
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -447333,7 +447353,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'object_from_str_with_invalid_input' sans documentation
 
-- **line :** 1007
+- **line :** 1004
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -447343,7 +447363,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'very_long_object' sans documentation
 
-- **line :** 1014
+- **line :** 1011
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -447353,7 +447373,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'object_to_slice' sans documentation
 
-- **line :** 1022
+- **line :** 1018
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -447363,7 +447383,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'asn1_octet_string' sans documentation
 
-- **line :** 1031
+- **line :** 1027
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -457905,7 +457925,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'test_encrypted_pkcs8_callback' sans documentation
+- **Message :** Function 'test_password_callback_buffer_zeroed' sans documentation
 
 - **line :** 1145
 
@@ -457915,9 +457935,19 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
+- **Message :** Function 'test_encrypted_pkcs8_callback' sans documentation
+
+- **line :** 1174
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
 - **Message :** Function 'test_private_key_from_pem' sans documentation
 
-- **line :** 1158
+- **line :** 1187
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -457927,7 +457957,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_public_key_from_pem' sans documentation
 
-- **line :** 1164
+- **line :** 1193
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -457937,7 +457967,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_public_key_from_der' sans documentation
 
-- **line :** 1170
+- **line :** 1199
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -457947,7 +457977,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_private_key_from_der' sans documentation
 
-- **line :** 1176
+- **line :** 1205
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -457957,7 +457987,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_pem' sans documentation
 
-- **line :** 1182
+- **line :** 1211
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -457967,7 +457997,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_rsa_accessor' sans documentation
 
-- **line :** 1196
+- **line :** 1225
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -457977,7 +458007,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_dsa_accessor' sans documentation
 
-- **line :** 1205
+- **line :** 1234
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -457987,7 +458017,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_dh_accessor' sans documentation
 
-- **line :** 1215
+- **line :** 1244
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -457997,7 +458027,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_ec_key_accessor' sans documentation
 
-- **line :** 1225
+- **line :** 1254
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -458007,7 +458037,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_rsa_conversion' sans documentation
 
-- **line :** 1234
+- **line :** 1263
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -458017,7 +458047,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_dsa_conversion' sans documentation
 
-- **line :** 1244
+- **line :** 1273
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -458027,7 +458057,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_ec_key_conversion' sans documentation
 
-- **line :** 1253
+- **line :** 1282
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -458037,7 +458067,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_security_bits' sans documentation
 
-- **line :** 1264
+- **line :** 1293
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -458047,7 +458077,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_dh_conversion' sans documentation
 
-- **line :** 1274
+- **line :** 1303
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -458057,7 +458087,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_raw_public_key' sans documentation
 
-- **line :** 1294
+- **line :** 1323
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -458067,7 +458097,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_raw_private_key' sans documentation
 
-- **line :** 1310
+- **line :** 1339
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -458077,7 +458107,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_raw_public_key_bytes' sans documentation
 
-- **line :** 1327
+- **line :** 1356
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -458087,7 +458117,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_raw_private_key_bytes' sans documentation
 
-- **line :** 1338
+- **line :** 1367
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -458097,7 +458127,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_raw_hmac' sans documentation
 
-- **line :** 1349
+- **line :** 1378
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -458107,7 +458137,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_raw_key_fail' sans documentation
 
-- **line :** 1362
+- **line :** 1391
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -458117,7 +458147,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_is_a' sans documentation
 
-- **line :** 1373
+- **line :** 1402
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -458127,7 +458157,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_raw_public_key_from_bytes_ex' sans documentation
 
-- **line :** 1387
+- **line :** 1416
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -458137,7 +458167,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_raw_private_key_from_bytes_ex' sans documentation
 
-- **line :** 1404
+- **line :** 1433
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -458147,7 +458177,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_ec_gen' sans documentation
 
-- **line :** 1417
+- **line :** 1446
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -458157,7 +458187,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_private_key_from_seed_mldsa' sans documentation
 
-- **line :** 1424
+- **line :** 1453
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -458167,7 +458197,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_private_key_from_seed_mlkem' sans documentation
 
-- **line :** 1441
+- **line :** 1470
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -458177,7 +458207,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_private_key_from_seed_invalid_algorithm' sans documentation
 
-- **line :** 1462
+- **line :** 1491
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -458187,7 +458217,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_seed_into_mldsa_roundtrip' sans documentation
 
-- **line :** 1472
+- **line :** 1501
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -458197,7 +458227,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_seed_into_mlkem_roundtrip' sans documentation
 
-- **line :** 1498
+- **line :** 1527
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -458207,7 +458237,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_seed_into_rejects_non_pq_algorithms' sans documentation
 
-- **line :** 1515
+- **line :** 1544
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -458217,7 +458247,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_public_eq' sans documentation
 
-- **line :** 1525
+- **line :** 1554
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -460655,7 +460685,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'CustomExtAddState' sans documentation
 
-- **line :** 511
+- **line :** 512
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -465121,9 +465151,19 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
+- **Message :** Function 'psk_callback_buffers_zeroed' sans documentation
+
+- **line :** 1487
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
 - **Message :** Function 'psk_client_cb_oversize_psk_len_rejected' sans documentation
 
-- **line :** 1489
+- **line :** 1532
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -465133,7 +465173,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'psk_server_cb_oversize_psk_len_rejected' sans documentation
 
-- **line :** 1526
+- **line :** 1569
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -465143,7 +465183,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'stateless_cookie_cb_oversize_length_rejected' sans documentation
 
-- **line :** 1559
+- **line :** 1602
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -465153,7 +465193,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'dtls_cookie_generate_cb_oversize_length_rejected' sans documentation
 
-- **line :** 1586
+- **line :** 1629
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -465163,7 +465203,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'sni_callback_swapped_ctx' sans documentation
 
-- **line :** 1627
+- **line :** 1670
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -465173,7 +465213,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'verify_callback_after_swapped_ctx' sans documentation
 
-- **line :** 1654
+- **line :** 1697
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -465183,7 +465223,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'client_hello' sans documentation
 
-- **line :** 1682
+- **line :** 1725
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -465193,7 +465233,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'openssl_cipher_name' sans documentation
 
-- **line :** 1709
+- **line :** 1752
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -465203,7 +465243,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'session_cache_size' sans documentation
 
-- **line :** 1719
+- **line :** 1762
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -465213,7 +465253,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'add_chain_cert' sans documentation
 
-- **line :** 1728
+- **line :** 1771
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -465223,7 +465263,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'set_ssl_certificate_key_related_api' sans documentation
 
-- **line :** 1736
+- **line :** 1779
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -465233,7 +465273,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_ssl_set_cert_chain_file' sans documentation
 
-- **line :** 1784
+- **line :** 1827
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -465243,7 +465283,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'set_num_tickets' sans documentation
 
-- **line :** 1792
+- **line :** 1835
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -465253,7 +465293,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'set_security_level' sans documentation
 
-- **line :** 1806
+- **line :** 1849
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -465263,7 +465303,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'ssl_ctx_ex_data_leak' sans documentation
 
-- **line :** 1819
+- **line :** 1862
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -465273,7 +465313,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'DropTest' sans documentation
 
-- **line :** 1822
+- **line :** 1865
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -465283,7 +465323,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Drop for DropTest ' sans documentation
 
-- **line :** 1824
+- **line :** 1867
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -465293,7 +465333,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'drop' sans documentation
 
-- **line :** 1825
+- **line :** 1868
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -465303,7 +465343,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'ssl_ex_data_leak' sans documentation
 
-- **line :** 1842
+- **line :** 1885
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -465313,7 +465353,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'DropTest' sans documentation
 
-- **line :** 1845
+- **line :** 1888
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -465323,7 +465363,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Drop for DropTest ' sans documentation
 
-- **line :** 1847
+- **line :** 1890
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -465333,7 +465373,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'drop' sans documentation
 
-- **line :** 1848
+- **line :** 1891
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -465343,7 +465383,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'cipher_id' sans documentation
 
-- **line :** 1867
+- **line :** 1910
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -467553,7 +467593,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
 
-- **line :** 22
+- **line :** 23
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -467563,7 +467603,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'drop' sans documentation
 
-- **line :** 31
+- **line :** 32
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -467573,7 +467613,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Trait 'ForeignTypeExt' sans documentation
 
-- **line :** 71
+- **line :** 72
 
 - **suggestion :** Ajoutez /// avant cette trait
 
@@ -467583,9 +467623,19 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Trait 'ForeignTypeRefExt' sans documentation
 
-- **line :** 82
+- **line :** 83
 
 - **suggestion :** Ajoutez /// avant cette trait
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'check_up_ref' sans documentation
+
+- **line :** 142
+
+- **suggestion :** Ajoutez /// avant cette function
 
 - **module :** rust
 
@@ -1537021,25 +1537071,25 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** markdown
-- **Message :** Ligne 44 > 120 caractères.
+- **Message :** Ligne 39 > 120 caractères.
 
 - **module :** markdown
 
 ## ⚠️ Warning
 - **Module :** markdown
-- **Message :** Ligne 73 > 120 caractères.
+- **Message :** Ligne 63 > 120 caractères.
 
 - **module :** markdown
 
 ## ⚠️ Warning
 - **Module :** markdown
-- **Message :** Ligne 79 > 120 caractères.
+- **Message :** Ligne 67 > 120 caractères.
 
 - **module :** markdown
 
 ## ⚠️ Warning
 - **Module :** markdown
-- **Message :** Ligne 83 > 120 caractères.
+- **Message :** Ligne 69 > 120 caractères.
 
 - **module :** markdown
 
@@ -1553961,7 +1554011,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:15 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:12 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 - **module :** titles
 
@@ -1553979,13 +1554029,13 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:31 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:33 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:37 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:37 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
@@ -1553997,169 +1554047,169 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:48 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:49 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:54 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:55 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:59 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:61 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:66 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:66 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:70 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:72 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:76 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:77 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:87 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:84 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:91 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:88 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:99 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:94 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:106 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:105 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:111 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:109 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:116 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:117 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:123 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:124 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:130 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:129 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:137 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:134 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:143 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:141 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:149 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:148 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:156 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:155 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:162 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:161 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:170 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:167 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:178 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:174 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:186 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:180 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:192 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:188 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:198 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:196 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:207 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:204 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:212 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:210 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:218 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:216 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:223 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:225 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
@@ -1554171,127 +1554221,127 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:234 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:236 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:240 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:241 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:244 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:248 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:252 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:252 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:256 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:258 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:263 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:262 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:267 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:270 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:277 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:274 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:281 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:281 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:287 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:285 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:295 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:295 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:306 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:299 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:312 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:305 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:316 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:313 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:327 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:324 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:339 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:330 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:350 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:334 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:354 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:345 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:361 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:357 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:367 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:368 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:375 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:372 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
@@ -1554303,7 +1554353,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:386 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:385 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
@@ -1554321,169 +1554371,175 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:409 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:404 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:415 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:411 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:419 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:415 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:428 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:427 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:435 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:433 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:449 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:437 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:456 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:446 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:466 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:453 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:472 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:467 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:479 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:474 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:487 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:484 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:498 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:490 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:503 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:497 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:511 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:505 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:515 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:516 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:532 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:521 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:538 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:529 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:542 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:533 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:549 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:550 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:558 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:556 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:564 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:560 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:572 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:567 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:578 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:576 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:593 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:582 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:599 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:590 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:607 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:596 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:622 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:611 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:629 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:617 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+
+- **module :** titles
+
+## ⚠️ Warning
+- **Module :** titles
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:625 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
@@ -1554495,91 +1554551,85 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:652 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:647 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:658 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:658 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:662 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:670 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:668 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:676 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:672 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:680 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:684 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:686 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:695 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:690 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:706 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:702 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:712 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:713 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:718 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:724 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:728 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:730 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:734 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:736 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:745 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:746 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:751 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
-
-- **module :** titles
-
-## ⚠️ Warning
-- **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:757 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:752 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
@@ -1554591,13 +1554641,31 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:769 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:769 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:775 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:775 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+
+- **module :** titles
+
+## ⚠️ Warning
+- **Module :** titles
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:781 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+
+- **module :** titles
+
+## ⚠️ Warning
+- **Module :** titles
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:787 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+
+- **module :** titles
+
+## ⚠️ Warning
+- **Module :** titles
+- **Message :** server_rust/vendor/openssl-sys/CHANGELOG.md:793 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
@@ -1554631,55 +1554699,61 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:16 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:13 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:26 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:19 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:32 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:26 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:36 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:35 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:43 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:45 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:49 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:51 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:55 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:55 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:61 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:62 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:71 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:68 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+
+- **module :** titles
+
+## ⚠️ Warning
+- **Module :** titles
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:74 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 - **module :** titles
 
@@ -1554691,355 +1554765,349 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:85 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:90 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:100 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:99 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:106 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:104 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:118 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:119 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:127 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:125 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:133 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:137 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:137 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:146 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:143 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:152 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:154 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:156 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:159 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:162 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:163 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:173 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:170 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:178 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:174 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:182 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:180 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:189 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:184 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:193 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:190 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:199 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:196 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:203 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:200 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:209 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:206 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:215 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:210 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:219 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:218 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:225 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:224 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:229 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:229 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:237 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:234 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:243 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:241 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:248 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:247 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:253 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:251 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:260 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:257 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:266 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:265 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:270 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:273 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:276 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:280 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:284 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:285 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:292 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:291 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:299 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:295 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:304 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:301 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:310 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:305 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:314 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:309 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:320 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:317 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:324 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:324 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:328 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:328 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:336 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:334 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:343 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:344 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:347 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:352 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:353 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:357 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:363 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:362 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:371 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:373 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:376 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:379 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:381 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:388 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:392 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:394 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:398 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:402 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:407 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:411 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:413 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:418 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:421 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:425 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:430 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:431 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:437 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:435 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:444 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:442 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:450 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:452 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:454 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:459 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
-
-- **module :** titles
-
-## ⚠️ Warning
-- **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:465 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:461 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
@@ -1555051,25 +1555119,31 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:486 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:478 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:491 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:484 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:500 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:490 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:508 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:505 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+
+- **module :** titles
+
+## ⚠️ Warning
+- **Module :** titles
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:510 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
@@ -1555081,469 +1555155,481 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:530 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:527 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:536 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:538 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:540 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:549 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:550 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:555 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:556 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:559 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:560 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:569 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:575 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:575 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:581 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:579 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:585 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:594 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:593 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:600 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:602 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:604 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:606 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:612 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:613 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:621 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:622 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:625 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:626 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:632 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:640 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:641 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:644 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:645 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:655 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:659 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:662 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:663 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:678 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:674 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:682 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:681 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:686 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:697 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:696 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:701 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:702 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:705 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:706 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:715 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:719 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:721 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:726 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:725 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:735 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:738 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:739 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:745 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:751 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:754 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:755 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:758 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:762 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:770 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:766 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:774 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:780 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:781 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:784 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:785 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:790 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:799 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:796 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:803 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:800 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:809 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:807 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:815 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:816 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:819 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:828 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:826 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:834 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:835 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:846 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:847 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:854 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:853 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:860 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:865 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:864 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:873 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:868 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:879 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:874 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:883 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:878 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:887 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:887 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:893 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:891 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:897 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:899 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:906 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:908 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:910 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:915 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:918 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:922 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:927 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:927 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:934 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:938 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:941 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:944 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:946 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:954 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:957 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:966 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:963 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:979 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:973 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:998 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:985 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1006 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:998 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1013 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1017 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1017 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1025 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1028 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1032 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1032 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1036 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1038 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1047 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1051 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1051 titre dupliqué (déjà présent dans server_rust/vendor/getrandom/CHANGELOG.md:690).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1058 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1057 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1064 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1070 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1070 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1077 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1078 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1083 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1084 titre dupliqué (déjà présent dans server_rust/vendor/num-traits/README.md:41).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1089 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1088 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1097 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1097 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1103 titre dupliqué (déjà présent dans server_rust/vendor/num-traits/README.md:41).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1133 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1107 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1141 titre dupliqué (déjà présent dans server_rust/vendor/log/CHANGELOG.md:454).
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1116 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+
+- **module :** titles
+
+## ⚠️ Warning
+- **Module :** titles
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1152 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
+
+- **module :** titles
+
+## ⚠️ Warning
+- **Module :** titles
+- **Message :** server_rust/vendor/openssl/CHANGELOG.md:1160 titre dupliqué (déjà présent dans server_rust/vendor/log/CHANGELOG.md:454).
 
 - **module :** titles
 
