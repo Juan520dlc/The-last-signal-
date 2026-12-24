@@ -1,14 +1,14 @@
 # 📚 Documentation Problems
 
-Generated: 2026-12-22 19:43:09
+Generated: 2026-12-24 10:46:19
 
 ## Summary
 
 |Type|Count|
 |---|---:|
 |❌ Errors|468|
-|⚠️ Warnings|158363|
-|**Total**|**158837**|
+|⚠️ Warnings|158355|
+|**Total**|**158829**|
 
 ---
 
@@ -552329,49 +552329,49 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Function 'follows_path_sep' sans documentation
-- **line :** 315
+- **line :** 316
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'follows_hyphen' sans documentation
-- **line :** 325
+- **line :** 326
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for Display<' sans documentation
-- **line :** 333
+- **line :** 334
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 334
+- **line :** 335
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function '_fmt' sans documentation
-- **line :** 339
+- **line :** 340
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for Trait ' sans documentation
-- **line :** 373
+- **line :** 374
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 374
+- **line :** 375
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -552551,63 +552551,63 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Struct 'FmtArguments' sans documentation
-- **line :** 166
+- **line :** 176
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'explicit_named_args' sans documentation
-- **line :** 172
+- **line :** 182
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'try_explicit_named_args' sans documentation
-- **line :** 192
+- **line :** 202
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'fallback_explicit_named_args' sans documentation
-- **line :** 231
+- **line :** 241
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'is_syn_full' sans documentation
-- **line :** 255
+- **line :** 265
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Trait 'Trait' sans documentation
-- **line :** 264
+- **line :** 274
 - **suggestion :** Ajoutez /// avant cette trait
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'take_int' sans documentation
-- **line :** 273
+- **line :** 283
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'take_ident' sans documentation
-- **line :** 286
+- **line :** 296
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'between' sans documentation
-- **line :** 299
+- **line :** 309
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -554147,28 +554147,21 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Function 'test_field' sans documentation
+- **Message :** Function 'test_whitespace_in_spec' sans documentation
 - **line :** 230
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Struct 'Inner' sans documentation
+- **Message :** Enum 'Error' sans documentation
 - **line :** 232
-- **suggestion :** Ajoutez /// avant cette struct
+- **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Struct 'Error' sans documentation
-- **line :** 238
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'test_nested_tuple_field' sans documentation
+- **Message :** Function 'test_field' sans documentation
 - **line :** 244
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -554183,196 +554176,217 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Struct 'Error' sans documentation
-- **line :** 250
+- **line :** 252
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'test_nested_tuple_field' sans documentation
+- **line :** 258
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Inner' sans documentation
+- **line :** 260
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Error' sans documentation
+- **line :** 264
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_pointer' sans documentation
-- **line :** 256
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'Struct' sans documentation
-- **line :** 259
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'test_macro_rules_variant_from_call_site' sans documentation
 - **line :** 270
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
+- **Message :** Struct 'Struct' sans documentation
+- **line :** 273
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'test_macro_rules_variant_from_call_site' sans documentation
+- **line :** 284
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
 - **Message :** Enum 'Error0' sans documentation
-- **line :** 276
+- **line :** 290
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'Error1' sans documentation
-- **line :** 283
+- **line :** 297
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_macro_rules_message_from_call_site' sans documentation
-- **line :** 296
+- **line :** 310
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'Error' sans documentation
-- **line :** 302
+- **line :** 316
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_raw' sans documentation
-- **line :** 320
+- **line :** 334
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'Error' sans documentation
-- **line :** 323
+- **line :** 337
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_raw_enum' sans documentation
-- **line :** 331
+- **line :** 345
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'Error' sans documentation
-- **line :** 333
+- **line :** 347
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_keyword' sans documentation
-- **line :** 342
+- **line :** 356
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'Error' sans documentation
-- **line :** 345
+- **line :** 359
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_self' sans documentation
-- **line :** 351
+- **line :** 365
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'Error' sans documentation
-- **line :** 354
+- **line :** 368
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_str_special_chars' sans documentation
-- **line :** 360
+- **line :** 374
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'Error' sans documentation
-- **line :** 362
+- **line :** 376
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_raw_str' sans documentation
-- **line :** 395
+- **line :** 409
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'Error' sans documentation
-- **line :** 397
+- **line :** 411
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'util' sans documentation
-- **line :** 414
+- **line :** 428
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'octal' sans documentation
-- **line :** 417
+- **line :** 431
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_fmt_path' sans documentation
-- **line :** 423
+- **line :** 437
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'unit' sans documentation
-- **line :** 424
+- **line :** 438
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'pair' sans documentation
-- **line :** 428
+- **line :** 442
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'Error' sans documentation
-- **line :** 433
+- **line :** 447
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_fmt_path_inherited' sans documentation
-- **line :** 460
+- **line :** 474
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'Error' sans documentation
-- **line :** 463
+- **line :** 477
 - **suggestion :** Ajoutez /// avant cette enum
 
 ---
@@ -554507,6 +554521,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'Error' sans documentation
 - **line :** 130
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'test_shorthand_in_struct_literal' sans documentation
+- **line :** 136
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Pair' sans documentation
+- **line :** 139
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Error' sans documentation
+- **line :** 146
 - **suggestion :** Ajoutez /// avant cette struct
 
 ---
@@ -554742,98 +554777,98 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Function 'test_allow_attributes' sans documentation
-- **line :** 8
+- **line :** 11
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'MyError' sans documentation
-- **line :** 13
+- **line :** 16
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_unused_qualifications' sans documentation
-- **line :** 19
+- **line :** 22
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'MyError' sans documentation
-- **line :** 28
+- **line :** 31
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_needless_lifetimes' sans documentation
-- **line :** 34
+- **line :** 37
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'MyError' sans documentation
-- **line :** 40
+- **line :** 43
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_forbid_needless_lifetimes' sans documentation
-- **line :** 49
+- **line :** 52
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'MyError' sans documentation
-- **line :** 54
+- **line :** 57
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_deprecated' sans documentation
-- **line :** 60
+- **line :** 63
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'DeprecatedStruct' sans documentation
-- **line :** 66
+- **line :** 69
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'DeprecatedStructField' sans documentation
-- **line :** 70
+- **line :** 73
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'DeprecatedEnum' sans documentation
-- **line :** 77
+- **line :** 80
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'DeprecatedVariant' sans documentation
-- **line :** 83
+- **line :** 86
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'DeprecatedFrom' sans documentation
-- **line :** 90
+- **line :** 93
 - **suggestion :** Ajoutez /// avant cette enum
 
 ---
@@ -555349,6 +555384,31 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Message :** Function 'fmt' sans documentation
 - **line :** 9
 - **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'main' sans documentation
+- **line :** 14
+- **suggestion :** Ajoutez /// avant cette function
+
+---
+
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/ui/field-access-fmt.rs
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Span' sans documentation
+- **line :** 4
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'ParseError' sans documentation
+- **line :** 10
+- **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
@@ -659645,567 +659705,567 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Mod 'macros' sans documentation
-- **line :** 220
+- **line :** 219
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'builder' sans documentation
-- **line :** 222
+- **line :** 221
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'error' sans documentation
-- **line :** 223
+- **line :** 222
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'non_nil' sans documentation
-- **line :** 224
+- **line :** 223
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'parser' sans documentation
-- **line :** 225
+- **line :** 224
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'fmt' sans documentation
-- **line :** 227
+- **line :** 226
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'timestamp' sans documentation
-- **line :** 228
+- **line :** 227
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'v1' sans documentation
-- **line :** 247
+- **line :** 246
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'v3' sans documentation
-- **line :** 249
+- **line :** 248
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'v4' sans documentation
-- **line :** 251
+- **line :** 250
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'v5' sans documentation
-- **line :** 253
+- **line :** 252
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'v6' sans documentation
-- **line :** 255
+- **line :** 254
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'v7' sans documentation
-- **line :** 257
+- **line :** 256
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'v8' sans documentation
-- **line :** 259
+- **line :** 258
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'md5' sans documentation
-- **line :** 262
+- **line :** 261
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'rng' sans documentation
-- **line :** 264
+- **line :** 263
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'sha1' sans documentation
-- **line :** 266
+- **line :** 265
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'external' sans documentation
-- **line :** 268
+- **line :** 267
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod '__macro_support' sans documentation
-- **line :** 271
+- **line :** 270
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'Version' sans documentation
-- **line :** 292
+- **line :** 291
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'Variant' sans documentation
-- **line :** 327
+- **line :** 326
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'Uuid' sans documentation
-- **line :** 460
+- **line :** 459
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Uuid ' sans documentation
-- **line :** 462
+- **line :** 461
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Hash for Uuid ' sans documentation
-- **line :** 945
+- **line :** 944
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'hash' sans documentation
-- **line :** 946
+- **line :** 945
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Default for Uuid ' sans documentation
-- **line :** 951
+- **line :** 950
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'default' sans documentation
-- **line :** 953
+- **line :** 952
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'AsRef<Uuid> for Uuid ' sans documentation
-- **line :** 958
+- **line :** 957
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'as_ref' sans documentation
-- **line :** 960
+- **line :** 959
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'AsRef<' sans documentation
-- **line :** 965
+- **line :** 964
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'as_ref' sans documentation
-- **line :** 967
+- **line :** 966
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'From<Uuid> for std' sans documentation
-- **line :** 973
+- **line :** 972
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
-- **line :** 974
+- **line :** 973
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'TryFrom<std' sans documentation
-- **line :** 980
+- **line :** 979
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'try_from' sans documentation
-- **line :** 983
+- **line :** 982
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'serde' sans documentation
-- **line :** 989
+- **line :** 988
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'tests' sans documentation
-- **line :** 1000
+- **line :** 999
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'some_uuid_nil' sans documentation
-- **line :** 1019
+- **line :** 1018
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'some_uuid_v1' sans documentation
-- **line :** 1023
+- **line :** 1022
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'some_uuid_v3' sans documentation
-- **line :** 1027
+- **line :** 1026
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'some_uuid_v4' sans documentation
-- **line :** 1031
+- **line :** 1030
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'some_uuid_v4_2' sans documentation
-- **line :** 1035
+- **line :** 1034
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'some_uuid_v5' sans documentation
-- **line :** 1039
+- **line :** 1038
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'some_uuid_v6' sans documentation
-- **line :** 1043
+- **line :** 1042
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'some_uuid_v7' sans documentation
-- **line :** 1047
+- **line :** 1046
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'some_uuid_v8' sans documentation
-- **line :** 1051
+- **line :** 1050
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'some_uuid_max' sans documentation
-- **line :** 1055
+- **line :** 1054
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'some_uuid_iter' sans documentation
-- **line :** 1059
+- **line :** 1058
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'some_uuid_v_iter' sans documentation
-- **line :** 1074
+- **line :** 1073
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_compare' sans documentation
-- **line :** 1093
+- **line :** 1092
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_default' sans documentation
-- **line :** 1122
+- **line :** 1121
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_display' sans documentation
-- **line :** 1134
+- **line :** 1133
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_to_simple_string' sans documentation
-- **line :** 1154
+- **line :** 1153
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_hyphenated_string' sans documentation
-- **line :** 1170
+- **line :** 1169
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_upper_lower_hex' sans documentation
-- **line :** 1186
+- **line :** 1185
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_to_urn_string' sans documentation
-- **line :** 1243
+- **line :** 1242
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_nil' sans documentation
-- **line :** 1261
+- **line :** 1260
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_max' sans documentation
-- **line :** 1286
+- **line :** 1285
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_predefined_namespaces' sans documentation
-- **line :** 1311
+- **line :** 1310
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_get_timestamp_unsupported_version' sans documentation
-- **line :** 1335
+- **line :** 1334
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_get_node_id_unsupported_version' sans documentation
-- **line :** 1357
+- **line :** 1356
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_get_version' sans documentation
-- **line :** 1377
+- **line :** 1376
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'assert_version' sans documentation
-- **line :** 1378
+- **line :** 1377
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_get_version_non_conforming' sans documentation
-- **line :** 1408
+- **line :** 1407
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_get_variant' sans documentation
-- **line :** 1423
+- **line :** 1422
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'assert_variant' sans documentation
-- **line :** 1424
+- **line :** 1423
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_from_fields' sans documentation
-- **line :** 1451
+- **line :** 1450
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_from_fields_le' sans documentation
-- **line :** 1469
+- **line :** 1468
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_fields_roundtrip' sans documentation
-- **line :** 1487
+- **line :** 1486
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_fields_le_roundtrip' sans documentation
-- **line :** 1507
+- **line :** 1506
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_fields_le_are_actually_le' sans documentation
-- **line :** 1527
+- **line :** 1526
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_u128_roundtrip' sans documentation
-- **line :** 1547
+- **line :** 1546
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_u128_le_roundtrip' sans documentation
-- **line :** 1561
+- **line :** 1560
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_u128_le_is_actually_le' sans documentation
-- **line :** 1575
+- **line :** 1574
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_u64_pair_roundtrip' sans documentation
-- **line :** 1589
+- **line :** 1588
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_from_slice' sans documentation
-- **line :** 1605
+- **line :** 1604
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_from_bytes' sans documentation
-- **line :** 1622
+- **line :** 1621
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_as_bytes' sans documentation
-- **line :** 1639
+- **line :** 1638
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_convert_vec' sans documentation
-- **line :** 1657
+- **line :** 1656
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_bytes_roundtrip' sans documentation
-- **line :** 1676
+- **line :** 1675
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_bytes_le_roundtrip' sans documentation
-- **line :** 1694
+- **line :** 1693
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -660620,140 +660680,98 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Mod 'imp' sans documentation
-- **line :** 22
+- **line :** 21
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'RngImp' sans documentation
-- **line :** 31
+- **line :** 47
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Rng for RngImp ' sans documentation
-- **line :** 34
+- **line :** 57
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'u128' sans documentation
-- **line :** 35
+- **line :** 58
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'u64' sans documentation
-- **line :** 39
+- **line :** 69
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'u16' sans documentation
-- **line :** 43
+- **line :** 80
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'RngImp' sans documentation
-- **line :** 50
+- **line :** 94
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Rng for RngImp ' sans documentation
-- **line :** 53
+- **line :** 97
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'u128' sans documentation
-- **line :** 54
+- **line :** 98
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'u64' sans documentation
-- **line :** 65
+- **line :** 102
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'u16' sans documentation
-- **line :** 76
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Mod 'imp' sans documentation
-- **line :** 90
-- **suggestion :** Ajoutez /// avant cette mod
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'RngImp' sans documentation
-- **line :** 108
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Impl 'Rng for RngImp ' sans documentation
-- **line :** 111
-- **suggestion :** Ajoutez /// avant cette impl
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'u128' sans documentation
-- **line :** 112
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'u64' sans documentation
-- **line :** 116
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'u16' sans documentation
-- **line :** 120
+- **line :** 106
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'RngImp' sans documentation
-- **line :** 127
+- **line :** 128
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Rng for RngImp ' sans documentation
-- **line :** 130
+- **line :** 137
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'u128' sans documentation
-- **line :** 131
+- **line :** 138
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
@@ -660767,77 +660785,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Function 'u16' sans documentation
-- **line :** 153
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Struct 'RngImp' sans documentation
-- **line :** 171
-- **suggestion :** Ajoutez /// avant cette struct
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Impl 'Rng for RngImp ' sans documentation
-- **line :** 178
-- **suggestion :** Ajoutez /// avant cette impl
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'u128' sans documentation
-- **line :** 179
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'u64' sans documentation
-- **line :** 189
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'u16' sans documentation
-- **line :** 199
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Mod 'webcrypto' sans documentation
-- **line :** 211
-- **suggestion :** Ajoutez /// avant cette mod
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fill' sans documentation
-- **line :** 255
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'fill' sans documentation
-- **line :** 266
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'get_random_values' sans documentation
-- **line :** 302
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'get_random_values' sans documentation
-- **line :** 305
+- **line :** 146
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -660929,672 +660877,672 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Function 'generate_sequence' sans documentation
-- **line :** 506
+- **line :** 513
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'generate_timestamp_sequence' sans documentation
-- **line :** 510
+- **line :** 517
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'usable_bits' sans documentation
-- **line :** 518
+- **line :** 525
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'v1_support' sans documentation
-- **line :** 531
+- **line :** 538
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'shared_context_v1' sans documentation
-- **line :** 541
+- **line :** 548
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'ContextV1' sans documentation
-- **line :** 561
+- **line :** 568
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ContextV1 ' sans documentation
-- **line :** 565
+- **line :** 572
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'new_random' sans documentation
-- **line :** 579
+- **line :** 586
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ClockSequence for ContextV1 ' sans documentation
-- **line :** 586
+- **line :** 593
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'generate_sequence' sans documentation
-- **line :** 589
+- **line :** 596
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'usable_bits' sans documentation
-- **line :** 598
+- **line :** 605
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'fetch_increment' sans documentation
-- **line :** 608
+- **line :** 615
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'tests' sans documentation
-- **line :** 624
+- **line :** 631
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'context' sans documentation
-- **line :** 630
+- **line :** 637
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'context_overflow' sans documentation
-- **line :** 652
+- **line :** 659
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'std_support' sans documentation
-- **line :** 668
+- **line :** 675
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'fmt' sans documentation
-- **line :** 678
+- **line :** 685
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'generate_sequence' sans documentation
-- **line :** 693
+- **line :** 700
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'generate_timestamp_sequence' sans documentation
-- **line :** 698
+- **line :** 705
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'usable_bits' sans documentation
-- **line :** 707
+- **line :** 714
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'generate_sequence' sans documentation
-- **line :** 715
+- **line :** 722
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'generate_timestamp_sequence' sans documentation
-- **line :** 719
+- **line :** 726
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'usable_bits' sans documentation
-- **line :** 727
+- **line :** 734
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'generate_sequence' sans documentation
-- **line :** 738
+- **line :** 745
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'generate_timestamp_sequence' sans documentation
-- **line :** 744
+- **line :** 751
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'usable_bits' sans documentation
-- **line :** 754
+- **line :** 761
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'v7_support' sans documentation
-- **line :** 769
+- **line :** 776
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'shared_context_v7' sans documentation
-- **line :** 780
+- **line :** 787
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'ContextV7' sans documentation
-- **line :** 819
+- **line :** 826
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'RefUnwindSafe for ContextV7 ' sans documentation
-- **line :** 826
+- **line :** 833
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ContextV7 ' sans documentation
-- **line :** 828
+- **line :** 835
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ClockSequence for ContextV7 ' sans documentation
-- **line :** 879
+- **line :** 886
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'generate_sequence' sans documentation
-- **line :** 882
+- **line :** 889
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'generate_timestamp_sequence' sans documentation
-- **line :** 886
+- **line :** 893
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'usable_bits' sans documentation
-- **line :** 926
+- **line :** 933
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'ReseedingTimestamp' sans documentation
-- **line :** 933
+- **line :** 940
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ReseedingTimestamp ' sans documentation
-- **line :** 938
+- **line :** 945
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'saturating_from_unix_nanos' sans documentation
-- **line :** 940
+- **line :** 947
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_parts' sans documentation
-- **line :** 955
+- **line :** 962
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'advance' sans documentation
-- **line :** 965
+- **line :** 972
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'increment' sans documentation
-- **line :** 979
+- **line :** 986
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'Counter' sans documentation
-- **line :** 988
+- **line :** 995
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Counter ' sans documentation
-- **line :** 992
+- **line :** 999
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'reseed' sans documentation
-- **line :** 994
+- **line :** 1001
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'increment' sans documentation
-- **line :** 1006
+- **line :** 1013
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'has_overflowed' sans documentation
-- **line :** 1021
+- **line :** 1028
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'Adjust' sans documentation
-- **line :** 1028
+- **line :** 1035
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Adjust ' sans documentation
-- **line :** 1032
+- **line :** 1039
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'by_millis' sans documentation
-- **line :** 1034
+- **line :** 1041
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'apply' sans documentation
-- **line :** 1042
+- **line :** 1049
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'Precision' sans documentation
-- **line :** 1049
+- **line :** 1056
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Precision ' sans documentation
-- **line :** 1056
+- **line :** 1063
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
-- **line :** 1057
+- **line :** 1064
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'apply' sans documentation
-- **line :** 1077
+- **line :** 1084
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'SharedContextV7' sans documentation
-- **line :** 1090
+- **line :** 1097
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ClockSequence for SharedContextV7 ' sans documentation
-- **line :** 1093
+- **line :** 1100
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'generate_sequence' sans documentation
-- **line :** 1096
+- **line :** 1103
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'generate_timestamp_sequence' sans documentation
-- **line :** 1100
+- **line :** 1107
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'usable_bits' sans documentation
-- **line :** 1108
+- **line :** 1115
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'tests' sans documentation
-- **line :** 1117
+- **line :** 1124
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'builder' sans documentation
-- **line :** 1125
+- **line :** 1132
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'context' sans documentation
-- **line :** 1130
+- **line :** 1137
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'context_wrap' sans documentation
-- **line :** 1160
+- **line :** 1167
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'context_shift' sans documentation
-- **line :** 1194
+- **line :** 1201
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'context_additional_precision' sans documentation
-- **line :** 1206
+- **line :** 1213
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'context_additional_precision_bits' sans documentation
-- **line :** 1233
+- **line :** 1240
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'context_additional_precision_carry' sans documentation
-- **line :** 1276
+- **line :** 1283
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'context_overflow' sans documentation
-- **line :** 1307
+- **line :** 1314
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'context_subsec_ordering' sans documentation
-- **line :** 1327
+- **line :** 1334
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'context_subsec_saturated_ordering' sans documentation
-- **line :** 1357
+- **line :** 1364
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'context_additional_precision_within_millisecond' sans documentation
-- **line :** 1380
+- **line :** 1387
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'reseeding_timestamp_saturating' sans documentation
-- **line :** 1411
+- **line :** 1418
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'context_saturated_parts' sans documentation
-- **line :** 1446
+- **line :** 1453
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'NoContext' sans documentation
-- **line :** 1496
+- **line :** 1503
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ClockSequence for NoContext ' sans documentation
-- **line :** 1498
+- **line :** 1505
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'generate_sequence' sans documentation
-- **line :** 1501
+- **line :** 1508
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'usable_bits' sans documentation
-- **line :** 1505
+- **line :** 1512
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'tests' sans documentation
-- **line :** 1512
+- **line :** 1519
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'gregorian_unix_does_not_panic' sans documentation
-- **line :** 1523
+- **line :** 1530
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_gregorian_truncates_to_usable_bits' sans documentation
-- **line :** 1537
+- **line :** 1544
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'clock_sequence_usable_bits' sans documentation
-- **line :** 1548
+- **line :** 1555
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'MyContext' sans documentation
-- **line :** 1549
+- **line :** 1556
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ClockSequence for MyContext ' sans documentation
-- **line :** 1551
+- **line :** 1558
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'generate_sequence' sans documentation
-- **line :** 1554
+- **line :** 1561
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'nanos_to_parts_roundtrip' sans documentation
-- **line :** 1565
+- **line :** 1572
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'nanos_to_parts_unnormalized_roundtrip' sans documentation
-- **line :** 1588
+- **line :** 1595
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'nanos_to_parts_saturating' sans documentation
-- **line :** 1608
+- **line :** 1615
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parts_to_nanos_unnormalized' sans documentation
-- **line :** 1618
+- **line :** 1625
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'timestamp_unix_parts_boundaries' sans documentation
-- **line :** 1633
+- **line :** 1640
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'std_support' sans documentation
-- **line :** 1662
+- **line :** 1669
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'known_system_time' sans documentation
-- **line :** 1671
+- **line :** 1678
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'known_timestamp' sans documentation
-- **line :** 1677
+- **line :** 1684
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_system_time' sans documentation
-- **line :** 1682
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'from_system_time' sans documentation
 - **line :** 1689
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Function 'from_system_time_before_epoch' sans documentation
+- **Message :** Function 'from_system_time' sans documentation
 - **line :** 1696
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
+- **Message :** Function 'from_system_time_before_epoch' sans documentation
+- **line :** 1703
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
 - **Message :** Function 'from_system_time_max' sans documentation
-- **line :** 1708
+- **line :** 1715
 - **suggestion :** Ajoutez /// avant cette function
 
 ---

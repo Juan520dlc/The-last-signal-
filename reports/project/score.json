@@ -1,5 +1,5 @@
 {
-    "generated": "2026-12-22T19:42:50.461509",
+    "generated": "2026-12-24T10:46:00.434042",
     "score": 64,
     "status": "Bon",
     "scores": {
@@ -11,7 +11,7 @@
         "rust": 0,
         "organization": 95
     },
-    "problem_count": 158837,
+    "problem_count": 158829,
     "details": {
         "markdown": {
             "score": 45,
@@ -44227,9 +44227,9 @@
             "score": 0,
             "max_score": 30,
             "results": {
-                "files_checked": 6917,
-                "total_elements": 163271,
-                "elements_without_docs": 151478
+                "files_checked": 6918,
+                "total_elements": 163263,
+                "elements_without_docs": 151470
             },
             "problems": [
                 {
@@ -339250,7 +339250,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 220,
+                    "line": 219,
                     "severity": "warning",
                     "message": "Mod 'macros' sans documentation",
                     "suggestion": "Ajoutez /// avant cette mod",
@@ -339258,7 +339258,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 222,
+                    "line": 221,
                     "severity": "warning",
                     "message": "Mod 'builder' sans documentation",
                     "suggestion": "Ajoutez /// avant cette mod",
@@ -339266,7 +339266,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 223,
+                    "line": 222,
                     "severity": "warning",
                     "message": "Mod 'error' sans documentation",
                     "suggestion": "Ajoutez /// avant cette mod",
@@ -339274,7 +339274,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 224,
+                    "line": 223,
                     "severity": "warning",
                     "message": "Mod 'non_nil' sans documentation",
                     "suggestion": "Ajoutez /// avant cette mod",
@@ -339282,7 +339282,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 225,
+                    "line": 224,
                     "severity": "warning",
                     "message": "Mod 'parser' sans documentation",
                     "suggestion": "Ajoutez /// avant cette mod",
@@ -339290,7 +339290,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 227,
+                    "line": 226,
                     "severity": "warning",
                     "message": "Mod 'fmt' sans documentation",
                     "suggestion": "Ajoutez /// avant cette mod",
@@ -339298,7 +339298,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 228,
+                    "line": 227,
                     "severity": "warning",
                     "message": "Mod 'timestamp' sans documentation",
                     "suggestion": "Ajoutez /// avant cette mod",
@@ -339306,7 +339306,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 247,
+                    "line": 246,
                     "severity": "warning",
                     "message": "Mod 'v1' sans documentation",
                     "suggestion": "Ajoutez /// avant cette mod",
@@ -339314,7 +339314,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 249,
+                    "line": 248,
                     "severity": "warning",
                     "message": "Mod 'v3' sans documentation",
                     "suggestion": "Ajoutez /// avant cette mod",
@@ -339322,7 +339322,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 251,
+                    "line": 250,
                     "severity": "warning",
                     "message": "Mod 'v4' sans documentation",
                     "suggestion": "Ajoutez /// avant cette mod",
@@ -339330,7 +339330,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 253,
+                    "line": 252,
                     "severity": "warning",
                     "message": "Mod 'v5' sans documentation",
                     "suggestion": "Ajoutez /// avant cette mod",
@@ -339338,7 +339338,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 255,
+                    "line": 254,
                     "severity": "warning",
                     "message": "Mod 'v6' sans documentation",
                     "suggestion": "Ajoutez /// avant cette mod",
@@ -339346,7 +339346,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 257,
+                    "line": 256,
                     "severity": "warning",
                     "message": "Mod 'v7' sans documentation",
                     "suggestion": "Ajoutez /// avant cette mod",
@@ -339354,7 +339354,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 259,
+                    "line": 258,
                     "severity": "warning",
                     "message": "Mod 'v8' sans documentation",
                     "suggestion": "Ajoutez /// avant cette mod",
@@ -339362,7 +339362,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 262,
+                    "line": 261,
                     "severity": "warning",
                     "message": "Mod 'md5' sans documentation",
                     "suggestion": "Ajoutez /// avant cette mod",
@@ -339370,7 +339370,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 264,
+                    "line": 263,
                     "severity": "warning",
                     "message": "Mod 'rng' sans documentation",
                     "suggestion": "Ajoutez /// avant cette mod",
@@ -339378,7 +339378,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 266,
+                    "line": 265,
                     "severity": "warning",
                     "message": "Mod 'sha1' sans documentation",
                     "suggestion": "Ajoutez /// avant cette mod",
@@ -339386,7 +339386,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 268,
+                    "line": 267,
                     "severity": "warning",
                     "message": "Mod 'external' sans documentation",
                     "suggestion": "Ajoutez /// avant cette mod",
@@ -339394,7 +339394,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 271,
+                    "line": 270,
                     "severity": "warning",
                     "message": "Mod '__macro_support' sans documentation",
                     "suggestion": "Ajoutez /// avant cette mod",
@@ -339402,7 +339402,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 292,
+                    "line": 291,
                     "severity": "warning",
                     "message": "Enum 'Version' sans documentation",
                     "suggestion": "Ajoutez /// avant cette enum",
@@ -339410,7 +339410,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 327,
+                    "line": 326,
                     "severity": "warning",
                     "message": "Enum 'Variant' sans documentation",
                     "suggestion": "Ajoutez /// avant cette enum",
@@ -339418,7 +339418,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 460,
+                    "line": 459,
                     "severity": "warning",
                     "message": "Struct 'Uuid' sans documentation",
                     "suggestion": "Ajoutez /// avant cette struct",
@@ -339426,7 +339426,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 462,
+                    "line": 461,
                     "severity": "warning",
                     "message": "Impl 'Uuid ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -339434,7 +339434,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 945,
+                    "line": 944,
                     "severity": "warning",
                     "message": "Impl 'Hash for Uuid ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -339442,7 +339442,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 946,
+                    "line": 945,
                     "severity": "warning",
                     "message": "Function 'hash' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339450,7 +339450,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 951,
+                    "line": 950,
                     "severity": "warning",
                     "message": "Impl 'Default for Uuid ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -339458,7 +339458,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 953,
+                    "line": 952,
                     "severity": "warning",
                     "message": "Function 'default' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339466,7 +339466,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 958,
+                    "line": 957,
                     "severity": "warning",
                     "message": "Impl 'AsRef<Uuid> for Uuid ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -339474,7 +339474,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 960,
+                    "line": 959,
                     "severity": "warning",
                     "message": "Function 'as_ref' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339482,7 +339482,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 965,
+                    "line": 964,
                     "severity": "warning",
                     "message": "Impl 'AsRef<' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -339490,7 +339490,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 967,
+                    "line": 966,
                     "severity": "warning",
                     "message": "Function 'as_ref' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339498,7 +339498,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 973,
+                    "line": 972,
                     "severity": "warning",
                     "message": "Impl 'From<Uuid> for std' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -339506,7 +339506,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 974,
+                    "line": 973,
                     "severity": "warning",
                     "message": "Function 'from' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339514,7 +339514,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 980,
+                    "line": 979,
                     "severity": "warning",
                     "message": "Impl 'TryFrom<std' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -339522,7 +339522,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 983,
+                    "line": 982,
                     "severity": "warning",
                     "message": "Function 'try_from' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339530,7 +339530,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 989,
+                    "line": 988,
                     "severity": "warning",
                     "message": "Mod 'serde' sans documentation",
                     "suggestion": "Ajoutez /// avant cette mod",
@@ -339538,7 +339538,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 1000,
+                    "line": 999,
                     "severity": "warning",
                     "message": "Mod 'tests' sans documentation",
                     "suggestion": "Ajoutez /// avant cette mod",
@@ -339546,7 +339546,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 1019,
+                    "line": 1018,
                     "severity": "warning",
                     "message": "Function 'some_uuid_nil' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339554,7 +339554,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 1023,
+                    "line": 1022,
                     "severity": "warning",
                     "message": "Function 'some_uuid_v1' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339562,7 +339562,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 1027,
+                    "line": 1026,
                     "severity": "warning",
                     "message": "Function 'some_uuid_v3' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339570,7 +339570,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 1031,
+                    "line": 1030,
                     "severity": "warning",
                     "message": "Function 'some_uuid_v4' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339578,7 +339578,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 1035,
+                    "line": 1034,
                     "severity": "warning",
                     "message": "Function 'some_uuid_v4_2' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339586,7 +339586,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 1039,
+                    "line": 1038,
                     "severity": "warning",
                     "message": "Function 'some_uuid_v5' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339594,7 +339594,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 1043,
+                    "line": 1042,
                     "severity": "warning",
                     "message": "Function 'some_uuid_v6' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339602,7 +339602,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 1047,
+                    "line": 1046,
                     "severity": "warning",
                     "message": "Function 'some_uuid_v7' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339610,7 +339610,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 1051,
+                    "line": 1050,
                     "severity": "warning",
                     "message": "Function 'some_uuid_v8' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339618,7 +339618,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 1055,
+                    "line": 1054,
                     "severity": "warning",
                     "message": "Function 'some_uuid_max' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339626,7 +339626,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 1059,
+                    "line": 1058,
                     "severity": "warning",
                     "message": "Function 'some_uuid_iter' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339634,7 +339634,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 1074,
+                    "line": 1073,
                     "severity": "warning",
                     "message": "Function 'some_uuid_v_iter' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339642,7 +339642,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 1093,
+                    "line": 1092,
                     "severity": "warning",
                     "message": "Function 'test_compare' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339650,7 +339650,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 1122,
+                    "line": 1121,
                     "severity": "warning",
                     "message": "Function 'test_default' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339658,7 +339658,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 1134,
+                    "line": 1133,
                     "severity": "warning",
                     "message": "Function 'test_display' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339666,7 +339666,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 1154,
+                    "line": 1153,
                     "severity": "warning",
                     "message": "Function 'test_to_simple_string' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339674,7 +339674,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 1170,
+                    "line": 1169,
                     "severity": "warning",
                     "message": "Function 'test_hyphenated_string' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339682,7 +339682,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 1186,
+                    "line": 1185,
                     "severity": "warning",
                     "message": "Function 'test_upper_lower_hex' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339690,7 +339690,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 1243,
+                    "line": 1242,
                     "severity": "warning",
                     "message": "Function 'test_to_urn_string' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339698,7 +339698,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 1261,
+                    "line": 1260,
                     "severity": "warning",
                     "message": "Function 'test_nil' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339706,7 +339706,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 1286,
+                    "line": 1285,
                     "severity": "warning",
                     "message": "Function 'test_max' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339714,7 +339714,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 1311,
+                    "line": 1310,
                     "severity": "warning",
                     "message": "Function 'test_predefined_namespaces' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339722,7 +339722,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 1335,
+                    "line": 1334,
                     "severity": "warning",
                     "message": "Function 'test_get_timestamp_unsupported_version' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339730,7 +339730,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 1357,
+                    "line": 1356,
                     "severity": "warning",
                     "message": "Function 'test_get_node_id_unsupported_version' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339738,7 +339738,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 1377,
+                    "line": 1376,
                     "severity": "warning",
                     "message": "Function 'test_get_version' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339746,7 +339746,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 1378,
+                    "line": 1377,
                     "severity": "warning",
                     "message": "Function 'assert_version' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339754,7 +339754,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 1408,
+                    "line": 1407,
                     "severity": "warning",
                     "message": "Function 'test_get_version_non_conforming' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339762,7 +339762,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 1423,
+                    "line": 1422,
                     "severity": "warning",
                     "message": "Function 'test_get_variant' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339770,7 +339770,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 1424,
+                    "line": 1423,
                     "severity": "warning",
                     "message": "Function 'assert_variant' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339778,7 +339778,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 1451,
+                    "line": 1450,
                     "severity": "warning",
                     "message": "Function 'test_from_fields' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339786,7 +339786,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 1469,
+                    "line": 1468,
                     "severity": "warning",
                     "message": "Function 'test_from_fields_le' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339794,7 +339794,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 1487,
+                    "line": 1486,
                     "severity": "warning",
                     "message": "Function 'test_fields_roundtrip' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339802,7 +339802,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 1507,
+                    "line": 1506,
                     "severity": "warning",
                     "message": "Function 'test_fields_le_roundtrip' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339810,7 +339810,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 1527,
+                    "line": 1526,
                     "severity": "warning",
                     "message": "Function 'test_fields_le_are_actually_le' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339818,7 +339818,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 1547,
+                    "line": 1546,
                     "severity": "warning",
                     "message": "Function 'test_u128_roundtrip' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339826,7 +339826,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 1561,
+                    "line": 1560,
                     "severity": "warning",
                     "message": "Function 'test_u128_le_roundtrip' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339834,7 +339834,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 1575,
+                    "line": 1574,
                     "severity": "warning",
                     "message": "Function 'test_u128_le_is_actually_le' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339842,7 +339842,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 1589,
+                    "line": 1588,
                     "severity": "warning",
                     "message": "Function 'test_u64_pair_roundtrip' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339850,7 +339850,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 1605,
+                    "line": 1604,
                     "severity": "warning",
                     "message": "Function 'test_from_slice' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339858,7 +339858,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 1622,
+                    "line": 1621,
                     "severity": "warning",
                     "message": "Function 'test_from_bytes' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339866,7 +339866,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 1639,
+                    "line": 1638,
                     "severity": "warning",
                     "message": "Function 'test_as_bytes' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339874,7 +339874,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 1657,
+                    "line": 1656,
                     "severity": "warning",
                     "message": "Function 'test_convert_vec' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339882,7 +339882,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 1676,
+                    "line": 1675,
                     "severity": "warning",
                     "message": "Function 'test_bytes_roundtrip' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -339890,7 +339890,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/lib.rs",
-                    "line": 1694,
+                    "line": 1693,
                     "severity": "warning",
                     "message": "Function 'test_bytes_le_roundtrip' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340298,7 +340298,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 506,
+                    "line": 513,
                     "severity": "warning",
                     "message": "Function 'generate_sequence' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340306,7 +340306,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 510,
+                    "line": 517,
                     "severity": "warning",
                     "message": "Function 'generate_timestamp_sequence' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340314,7 +340314,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 518,
+                    "line": 525,
                     "severity": "warning",
                     "message": "Function 'usable_bits' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340322,7 +340322,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 531,
+                    "line": 538,
                     "severity": "warning",
                     "message": "Mod 'v1_support' sans documentation",
                     "suggestion": "Ajoutez /// avant cette mod",
@@ -340330,7 +340330,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 541,
+                    "line": 548,
                     "severity": "warning",
                     "message": "Function 'shared_context_v1' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340338,7 +340338,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 561,
+                    "line": 568,
                     "severity": "warning",
                     "message": "Struct 'ContextV1' sans documentation",
                     "suggestion": "Ajoutez /// avant cette struct",
@@ -340346,7 +340346,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 565,
+                    "line": 572,
                     "severity": "warning",
                     "message": "Impl 'ContextV1 ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -340354,7 +340354,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 579,
+                    "line": 586,
                     "severity": "warning",
                     "message": "Function 'new_random' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340362,7 +340362,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 586,
+                    "line": 593,
                     "severity": "warning",
                     "message": "Impl 'ClockSequence for ContextV1 ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -340370,7 +340370,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 589,
+                    "line": 596,
                     "severity": "warning",
                     "message": "Function 'generate_sequence' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340378,7 +340378,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 598,
+                    "line": 605,
                     "severity": "warning",
                     "message": "Function 'usable_bits' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340386,7 +340386,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 608,
+                    "line": 615,
                     "severity": "warning",
                     "message": "Function 'fetch_increment' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340394,7 +340394,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 624,
+                    "line": 631,
                     "severity": "warning",
                     "message": "Mod 'tests' sans documentation",
                     "suggestion": "Ajoutez /// avant cette mod",
@@ -340402,7 +340402,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 630,
+                    "line": 637,
                     "severity": "warning",
                     "message": "Function 'context' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340410,7 +340410,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 652,
+                    "line": 659,
                     "severity": "warning",
                     "message": "Function 'context_overflow' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340418,7 +340418,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 668,
+                    "line": 675,
                     "severity": "warning",
                     "message": "Mod 'std_support' sans documentation",
                     "suggestion": "Ajoutez /// avant cette mod",
@@ -340426,7 +340426,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 678,
+                    "line": 685,
                     "severity": "warning",
                     "message": "Function 'fmt' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340434,7 +340434,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 693,
+                    "line": 700,
                     "severity": "warning",
                     "message": "Function 'generate_sequence' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340442,7 +340442,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 698,
+                    "line": 705,
                     "severity": "warning",
                     "message": "Function 'generate_timestamp_sequence' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340450,7 +340450,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 707,
+                    "line": 714,
                     "severity": "warning",
                     "message": "Function 'usable_bits' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340458,7 +340458,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 715,
+                    "line": 722,
                     "severity": "warning",
                     "message": "Function 'generate_sequence' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340466,7 +340466,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 719,
+                    "line": 726,
                     "severity": "warning",
                     "message": "Function 'generate_timestamp_sequence' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340474,7 +340474,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 727,
+                    "line": 734,
                     "severity": "warning",
                     "message": "Function 'usable_bits' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340482,7 +340482,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 738,
+                    "line": 745,
                     "severity": "warning",
                     "message": "Function 'generate_sequence' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340490,7 +340490,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 744,
+                    "line": 751,
                     "severity": "warning",
                     "message": "Function 'generate_timestamp_sequence' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340498,7 +340498,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 754,
+                    "line": 761,
                     "severity": "warning",
                     "message": "Function 'usable_bits' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340506,7 +340506,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 769,
+                    "line": 776,
                     "severity": "warning",
                     "message": "Mod 'v7_support' sans documentation",
                     "suggestion": "Ajoutez /// avant cette mod",
@@ -340514,7 +340514,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 780,
+                    "line": 787,
                     "severity": "warning",
                     "message": "Function 'shared_context_v7' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340522,7 +340522,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 819,
+                    "line": 826,
                     "severity": "warning",
                     "message": "Struct 'ContextV7' sans documentation",
                     "suggestion": "Ajoutez /// avant cette struct",
@@ -340530,7 +340530,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 826,
+                    "line": 833,
                     "severity": "warning",
                     "message": "Impl 'RefUnwindSafe for ContextV7 ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -340538,7 +340538,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 828,
+                    "line": 835,
                     "severity": "warning",
                     "message": "Impl 'ContextV7 ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -340546,7 +340546,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 879,
+                    "line": 886,
                     "severity": "warning",
                     "message": "Impl 'ClockSequence for ContextV7 ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -340554,7 +340554,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 882,
+                    "line": 889,
                     "severity": "warning",
                     "message": "Function 'generate_sequence' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340562,17 +340562,9 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 886,
+                    "line": 893,
                     "severity": "warning",
                     "message": "Function 'generate_timestamp_sequence' sans documentation",
-                    "suggestion": "Ajoutez /// avant cette function",
-                    "module": "rust"
-                },
-                {
-                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 926,
-                    "severity": "warning",
-                    "message": "Function 'usable_bits' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
                     "module": "rust"
                 },
@@ -340580,13 +340572,21 @@
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
                     "line": 933,
                     "severity": "warning",
+                    "message": "Function 'usable_bits' sans documentation",
+                    "suggestion": "Ajoutez /// avant cette function",
+                    "module": "rust"
+                },
+                {
+                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
+                    "line": 940,
+                    "severity": "warning",
                     "message": "Struct 'ReseedingTimestamp' sans documentation",
                     "suggestion": "Ajoutez /// avant cette struct",
                     "module": "rust"
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 938,
+                    "line": 945,
                     "severity": "warning",
                     "message": "Impl 'ReseedingTimestamp ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -340594,7 +340594,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 940,
+                    "line": 947,
                     "severity": "warning",
                     "message": "Function 'saturating_from_unix_nanos' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340602,7 +340602,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 955,
+                    "line": 962,
                     "severity": "warning",
                     "message": "Function 'to_parts' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340610,7 +340610,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 965,
+                    "line": 972,
                     "severity": "warning",
                     "message": "Function 'advance' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340618,7 +340618,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 979,
+                    "line": 986,
                     "severity": "warning",
                     "message": "Function 'increment' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340626,7 +340626,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 988,
+                    "line": 995,
                     "severity": "warning",
                     "message": "Struct 'Counter' sans documentation",
                     "suggestion": "Ajoutez /// avant cette struct",
@@ -340634,7 +340634,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 992,
+                    "line": 999,
                     "severity": "warning",
                     "message": "Impl 'Counter ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -340642,7 +340642,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 994,
+                    "line": 1001,
                     "severity": "warning",
                     "message": "Function 'reseed' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340650,7 +340650,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1006,
+                    "line": 1013,
                     "severity": "warning",
                     "message": "Function 'increment' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340658,7 +340658,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1021,
+                    "line": 1028,
                     "severity": "warning",
                     "message": "Function 'has_overflowed' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340666,7 +340666,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1028,
+                    "line": 1035,
                     "severity": "warning",
                     "message": "Struct 'Adjust' sans documentation",
                     "suggestion": "Ajoutez /// avant cette struct",
@@ -340674,7 +340674,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1032,
+                    "line": 1039,
                     "severity": "warning",
                     "message": "Impl 'Adjust ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -340682,7 +340682,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1034,
+                    "line": 1041,
                     "severity": "warning",
                     "message": "Function 'by_millis' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340690,7 +340690,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1042,
+                    "line": 1049,
                     "severity": "warning",
                     "message": "Function 'apply' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340698,7 +340698,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1049,
+                    "line": 1056,
                     "severity": "warning",
                     "message": "Struct 'Precision' sans documentation",
                     "suggestion": "Ajoutez /// avant cette struct",
@@ -340706,7 +340706,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1056,
+                    "line": 1063,
                     "severity": "warning",
                     "message": "Impl 'Precision ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -340714,7 +340714,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1057,
+                    "line": 1064,
                     "severity": "warning",
                     "message": "Function 'new' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340722,7 +340722,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1077,
+                    "line": 1084,
                     "severity": "warning",
                     "message": "Function 'apply' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340730,7 +340730,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1090,
+                    "line": 1097,
                     "severity": "warning",
                     "message": "Struct 'SharedContextV7' sans documentation",
                     "suggestion": "Ajoutez /// avant cette struct",
@@ -340738,7 +340738,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1093,
+                    "line": 1100,
                     "severity": "warning",
                     "message": "Impl 'ClockSequence for SharedContextV7 ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -340746,7 +340746,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1096,
+                    "line": 1103,
                     "severity": "warning",
                     "message": "Function 'generate_sequence' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340754,7 +340754,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1100,
+                    "line": 1107,
                     "severity": "warning",
                     "message": "Function 'generate_timestamp_sequence' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340762,7 +340762,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1108,
+                    "line": 1115,
                     "severity": "warning",
                     "message": "Function 'usable_bits' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340770,7 +340770,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1117,
+                    "line": 1124,
                     "severity": "warning",
                     "message": "Mod 'tests' sans documentation",
                     "suggestion": "Ajoutez /// avant cette mod",
@@ -340778,7 +340778,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1125,
+                    "line": 1132,
                     "severity": "warning",
                     "message": "Function 'builder' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340786,7 +340786,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1130,
+                    "line": 1137,
                     "severity": "warning",
                     "message": "Function 'context' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340794,7 +340794,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1160,
+                    "line": 1167,
                     "severity": "warning",
                     "message": "Function 'context_wrap' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340802,7 +340802,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1194,
+                    "line": 1201,
                     "severity": "warning",
                     "message": "Function 'context_shift' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340810,7 +340810,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1206,
+                    "line": 1213,
                     "severity": "warning",
                     "message": "Function 'context_additional_precision' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340818,7 +340818,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1233,
+                    "line": 1240,
                     "severity": "warning",
                     "message": "Function 'context_additional_precision_bits' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340826,7 +340826,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1276,
+                    "line": 1283,
                     "severity": "warning",
                     "message": "Function 'context_additional_precision_carry' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340834,7 +340834,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1307,
+                    "line": 1314,
                     "severity": "warning",
                     "message": "Function 'context_overflow' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340842,7 +340842,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1327,
+                    "line": 1334,
                     "severity": "warning",
                     "message": "Function 'context_subsec_ordering' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340850,7 +340850,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1357,
+                    "line": 1364,
                     "severity": "warning",
                     "message": "Function 'context_subsec_saturated_ordering' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340858,7 +340858,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1380,
+                    "line": 1387,
                     "severity": "warning",
                     "message": "Function 'context_additional_precision_within_millisecond' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340866,7 +340866,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1411,
+                    "line": 1418,
                     "severity": "warning",
                     "message": "Function 'reseeding_timestamp_saturating' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340874,7 +340874,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1446,
+                    "line": 1453,
                     "severity": "warning",
                     "message": "Function 'context_saturated_parts' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340882,7 +340882,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1496,
+                    "line": 1503,
                     "severity": "warning",
                     "message": "Struct 'NoContext' sans documentation",
                     "suggestion": "Ajoutez /// avant cette struct",
@@ -340890,7 +340890,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1498,
+                    "line": 1505,
                     "severity": "warning",
                     "message": "Impl 'ClockSequence for NoContext ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -340898,17 +340898,9 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1501,
+                    "line": 1508,
                     "severity": "warning",
                     "message": "Function 'generate_sequence' sans documentation",
-                    "suggestion": "Ajoutez /// avant cette function",
-                    "module": "rust"
-                },
-                {
-                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1505,
-                    "severity": "warning",
-                    "message": "Function 'usable_bits' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
                     "module": "rust"
                 },
@@ -340916,13 +340908,21 @@
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
                     "line": 1512,
                     "severity": "warning",
+                    "message": "Function 'usable_bits' sans documentation",
+                    "suggestion": "Ajoutez /// avant cette function",
+                    "module": "rust"
+                },
+                {
+                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
+                    "line": 1519,
+                    "severity": "warning",
                     "message": "Mod 'tests' sans documentation",
                     "suggestion": "Ajoutez /// avant cette mod",
                     "module": "rust"
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1523,
+                    "line": 1530,
                     "severity": "warning",
                     "message": "Function 'gregorian_unix_does_not_panic' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340930,7 +340930,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1537,
+                    "line": 1544,
                     "severity": "warning",
                     "message": "Function 'to_gregorian_truncates_to_usable_bits' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340938,7 +340938,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1548,
+                    "line": 1555,
                     "severity": "warning",
                     "message": "Function 'clock_sequence_usable_bits' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340946,7 +340946,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1549,
+                    "line": 1556,
                     "severity": "warning",
                     "message": "Struct 'MyContext' sans documentation",
                     "suggestion": "Ajoutez /// avant cette struct",
@@ -340954,7 +340954,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1551,
+                    "line": 1558,
                     "severity": "warning",
                     "message": "Impl 'ClockSequence for MyContext ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -340962,7 +340962,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1554,
+                    "line": 1561,
                     "severity": "warning",
                     "message": "Function 'generate_sequence' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340970,7 +340970,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1565,
+                    "line": 1572,
                     "severity": "warning",
                     "message": "Function 'nanos_to_parts_roundtrip' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340978,7 +340978,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1588,
+                    "line": 1595,
                     "severity": "warning",
                     "message": "Function 'nanos_to_parts_unnormalized_roundtrip' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340986,7 +340986,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1608,
+                    "line": 1615,
                     "severity": "warning",
                     "message": "Function 'nanos_to_parts_saturating' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -340994,7 +340994,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1618,
+                    "line": 1625,
                     "severity": "warning",
                     "message": "Function 'parts_to_nanos_unnormalized' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -341002,7 +341002,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1633,
+                    "line": 1640,
                     "severity": "warning",
                     "message": "Function 'timestamp_unix_parts_boundaries' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -341010,7 +341010,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1662,
+                    "line": 1669,
                     "severity": "warning",
                     "message": "Mod 'std_support' sans documentation",
                     "suggestion": "Ajoutez /// avant cette mod",
@@ -341018,7 +341018,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1671,
+                    "line": 1678,
                     "severity": "warning",
                     "message": "Function 'known_system_time' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -341026,7 +341026,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1677,
+                    "line": 1684,
                     "severity": "warning",
                     "message": "Function 'known_timestamp' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -341034,7 +341034,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1682,
+                    "line": 1689,
                     "severity": "warning",
                     "message": "Function 'to_system_time' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -341042,7 +341042,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1689,
+                    "line": 1696,
                     "severity": "warning",
                     "message": "Function 'from_system_time' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -341050,7 +341050,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1696,
+                    "line": 1703,
                     "severity": "warning",
                     "message": "Function 'from_system_time_before_epoch' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -341058,7 +341058,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/timestamp.rs",
-                    "line": 1708,
+                    "line": 1715,
                     "severity": "warning",
                     "message": "Function 'from_system_time_max' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -341218,7 +341218,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/rng.rs",
-                    "line": 22,
+                    "line": 21,
                     "severity": "warning",
                     "message": "Mod 'imp' sans documentation",
                     "suggestion": "Ajoutez /// avant cette mod",
@@ -341226,7 +341226,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/rng.rs",
-                    "line": 31,
+                    "line": 47,
                     "severity": "warning",
                     "message": "Struct 'RngImp' sans documentation",
                     "suggestion": "Ajoutez /// avant cette struct",
@@ -341234,7 +341234,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/rng.rs",
-                    "line": 34,
+                    "line": 57,
                     "severity": "warning",
                     "message": "Impl 'Rng for RngImp ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -341242,7 +341242,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/rng.rs",
-                    "line": 35,
+                    "line": 58,
                     "severity": "warning",
                     "message": "Function 'u128' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -341250,7 +341250,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/rng.rs",
-                    "line": 39,
+                    "line": 69,
                     "severity": "warning",
                     "message": "Function 'u64' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -341258,7 +341258,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/rng.rs",
-                    "line": 43,
+                    "line": 80,
                     "severity": "warning",
                     "message": "Function 'u16' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -341266,7 +341266,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/rng.rs",
-                    "line": 50,
+                    "line": 94,
                     "severity": "warning",
                     "message": "Struct 'RngImp' sans documentation",
                     "suggestion": "Ajoutez /// avant cette struct",
@@ -341274,7 +341274,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/rng.rs",
-                    "line": 53,
+                    "line": 97,
                     "severity": "warning",
                     "message": "Impl 'Rng for RngImp ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -341282,7 +341282,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/rng.rs",
-                    "line": 54,
+                    "line": 98,
                     "severity": "warning",
                     "message": "Function 'u128' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -341290,7 +341290,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/rng.rs",
-                    "line": 65,
+                    "line": 102,
                     "severity": "warning",
                     "message": "Function 'u64' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -341298,7 +341298,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/rng.rs",
-                    "line": 76,
+                    "line": 106,
                     "severity": "warning",
                     "message": "Function 'u16' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -341306,15 +341306,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/rng.rs",
-                    "line": 90,
-                    "severity": "warning",
-                    "message": "Mod 'imp' sans documentation",
-                    "suggestion": "Ajoutez /// avant cette mod",
-                    "module": "rust"
-                },
-                {
-                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/rng.rs",
-                    "line": 108,
+                    "line": 128,
                     "severity": "warning",
                     "message": "Struct 'RngImp' sans documentation",
                     "suggestion": "Ajoutez /// avant cette struct",
@@ -341322,7 +341314,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/rng.rs",
-                    "line": 111,
+                    "line": 137,
                     "severity": "warning",
                     "message": "Impl 'Rng for RngImp ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -341330,47 +341322,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/rng.rs",
-                    "line": 112,
-                    "severity": "warning",
-                    "message": "Function 'u128' sans documentation",
-                    "suggestion": "Ajoutez /// avant cette function",
-                    "module": "rust"
-                },
-                {
-                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/rng.rs",
-                    "line": 116,
-                    "severity": "warning",
-                    "message": "Function 'u64' sans documentation",
-                    "suggestion": "Ajoutez /// avant cette function",
-                    "module": "rust"
-                },
-                {
-                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/rng.rs",
-                    "line": 120,
-                    "severity": "warning",
-                    "message": "Function 'u16' sans documentation",
-                    "suggestion": "Ajoutez /// avant cette function",
-                    "module": "rust"
-                },
-                {
-                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/rng.rs",
-                    "line": 127,
-                    "severity": "warning",
-                    "message": "Struct 'RngImp' sans documentation",
-                    "suggestion": "Ajoutez /// avant cette struct",
-                    "module": "rust"
-                },
-                {
-                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/rng.rs",
-                    "line": 130,
-                    "severity": "warning",
-                    "message": "Impl 'Rng for RngImp ' sans documentation",
-                    "suggestion": "Ajoutez /// avant cette impl",
-                    "module": "rust"
-                },
-                {
-                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/rng.rs",
-                    "line": 131,
+                    "line": 138,
                     "severity": "warning",
                     "message": "Function 'u128' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -341386,89 +341338,9 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/rng.rs",
-                    "line": 153,
+                    "line": 146,
                     "severity": "warning",
                     "message": "Function 'u16' sans documentation",
-                    "suggestion": "Ajoutez /// avant cette function",
-                    "module": "rust"
-                },
-                {
-                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/rng.rs",
-                    "line": 171,
-                    "severity": "warning",
-                    "message": "Struct 'RngImp' sans documentation",
-                    "suggestion": "Ajoutez /// avant cette struct",
-                    "module": "rust"
-                },
-                {
-                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/rng.rs",
-                    "line": 178,
-                    "severity": "warning",
-                    "message": "Impl 'Rng for RngImp ' sans documentation",
-                    "suggestion": "Ajoutez /// avant cette impl",
-                    "module": "rust"
-                },
-                {
-                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/rng.rs",
-                    "line": 179,
-                    "severity": "warning",
-                    "message": "Function 'u128' sans documentation",
-                    "suggestion": "Ajoutez /// avant cette function",
-                    "module": "rust"
-                },
-                {
-                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/rng.rs",
-                    "line": 189,
-                    "severity": "warning",
-                    "message": "Function 'u64' sans documentation",
-                    "suggestion": "Ajoutez /// avant cette function",
-                    "module": "rust"
-                },
-                {
-                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/rng.rs",
-                    "line": 199,
-                    "severity": "warning",
-                    "message": "Function 'u16' sans documentation",
-                    "suggestion": "Ajoutez /// avant cette function",
-                    "module": "rust"
-                },
-                {
-                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/rng.rs",
-                    "line": 211,
-                    "severity": "warning",
-                    "message": "Mod 'webcrypto' sans documentation",
-                    "suggestion": "Ajoutez /// avant cette mod",
-                    "module": "rust"
-                },
-                {
-                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/rng.rs",
-                    "line": 255,
-                    "severity": "warning",
-                    "message": "Function 'fill' sans documentation",
-                    "suggestion": "Ajoutez /// avant cette function",
-                    "module": "rust"
-                },
-                {
-                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/rng.rs",
-                    "line": 266,
-                    "severity": "warning",
-                    "message": "Function 'fill' sans documentation",
-                    "suggestion": "Ajoutez /// avant cette function",
-                    "module": "rust"
-                },
-                {
-                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/rng.rs",
-                    "line": 302,
-                    "severity": "warning",
-                    "message": "Function 'get_random_values' sans documentation",
-                    "suggestion": "Ajoutez /// avant cette function",
-                    "module": "rust"
-                },
-                {
-                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/uuid/src/rng.rs",
-                    "line": 305,
-                    "severity": "warning",
-                    "message": "Function 'get_random_values' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
                     "module": "rust"
                 },
@@ -1140890,7 +1140762,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_lints.rs",
-                    "line": 8,
+                    "line": 11,
                     "severity": "warning",
                     "message": "Function 'test_allow_attributes' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1140898,7 +1140770,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_lints.rs",
-                    "line": 13,
+                    "line": 16,
                     "severity": "warning",
                     "message": "Struct 'MyError' sans documentation",
                     "suggestion": "Ajoutez /// avant cette struct",
@@ -1140906,7 +1140778,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_lints.rs",
-                    "line": 19,
+                    "line": 22,
                     "severity": "warning",
                     "message": "Function 'test_unused_qualifications' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1140914,7 +1140786,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_lints.rs",
-                    "line": 28,
+                    "line": 31,
                     "severity": "warning",
                     "message": "Struct 'MyError' sans documentation",
                     "suggestion": "Ajoutez /// avant cette struct",
@@ -1140922,7 +1140794,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_lints.rs",
-                    "line": 34,
+                    "line": 37,
                     "severity": "warning",
                     "message": "Function 'test_needless_lifetimes' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1140930,7 +1140802,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_lints.rs",
-                    "line": 40,
+                    "line": 43,
                     "severity": "warning",
                     "message": "Enum 'MyError' sans documentation",
                     "suggestion": "Ajoutez /// avant cette enum",
@@ -1140938,7 +1140810,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_lints.rs",
-                    "line": 49,
+                    "line": 52,
                     "severity": "warning",
                     "message": "Function 'test_forbid_needless_lifetimes' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1140946,7 +1140818,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_lints.rs",
-                    "line": 54,
+                    "line": 57,
                     "severity": "warning",
                     "message": "Struct 'MyError' sans documentation",
                     "suggestion": "Ajoutez /// avant cette struct",
@@ -1140954,7 +1140826,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_lints.rs",
-                    "line": 60,
+                    "line": 63,
                     "severity": "warning",
                     "message": "Function 'test_deprecated' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1140962,7 +1140834,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_lints.rs",
-                    "line": 66,
+                    "line": 69,
                     "severity": "warning",
                     "message": "Struct 'DeprecatedStruct' sans documentation",
                     "suggestion": "Ajoutez /// avant cette struct",
@@ -1140970,7 +1140842,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_lints.rs",
-                    "line": 70,
+                    "line": 73,
                     "severity": "warning",
                     "message": "Struct 'DeprecatedStructField' sans documentation",
                     "suggestion": "Ajoutez /// avant cette struct",
@@ -1140978,7 +1140850,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_lints.rs",
-                    "line": 77,
+                    "line": 80,
                     "severity": "warning",
                     "message": "Enum 'DeprecatedEnum' sans documentation",
                     "suggestion": "Ajoutez /// avant cette enum",
@@ -1140986,7 +1140858,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_lints.rs",
-                    "line": 83,
+                    "line": 86,
                     "severity": "warning",
                     "message": "Enum 'DeprecatedVariant' sans documentation",
                     "suggestion": "Ajoutez /// avant cette enum",
@@ -1140994,7 +1140866,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_lints.rs",
-                    "line": 90,
+                    "line": 93,
                     "severity": "warning",
                     "message": "Enum 'DeprecatedFrom' sans documentation",
                     "suggestion": "Ajoutez /// avant cette enum",
@@ -1141561,6 +1141433,30 @@
                     "module": "rust"
                 },
                 {
+                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_expr.rs",
+                    "line": 136,
+                    "severity": "warning",
+                    "message": "Function 'test_shorthand_in_struct_literal' sans documentation",
+                    "suggestion": "Ajoutez /// avant cette function",
+                    "module": "rust"
+                },
+                {
+                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_expr.rs",
+                    "line": 139,
+                    "severity": "warning",
+                    "message": "Struct 'Pair' sans documentation",
+                    "suggestion": "Ajoutez /// avant cette struct",
+                    "module": "rust"
+                },
+                {
+                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_expr.rs",
+                    "line": 146,
+                    "severity": "warning",
+                    "message": "Struct 'Error' sans documentation",
+                    "suggestion": "Ajoutez /// avant cette struct",
+                    "module": "rust"
+                },
+                {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_error.rs",
                     "line": 9,
                     "severity": "warning",
@@ -1141916,7 +1141812,7 @@
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
                     "line": 230,
                     "severity": "warning",
-                    "message": "Function 'test_field' sans documentation",
+                    "message": "Function 'test_whitespace_in_spec' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
                     "module": "rust"
                 },
@@ -1141924,23 +1141820,15 @@
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
                     "line": 232,
                     "severity": "warning",
-                    "message": "Struct 'Inner' sans documentation",
-                    "suggestion": "Ajoutez /// avant cette struct",
-                    "module": "rust"
-                },
-                {
-                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 238,
-                    "severity": "warning",
-                    "message": "Struct 'Error' sans documentation",
-                    "suggestion": "Ajoutez /// avant cette struct",
+                    "message": "Enum 'Error' sans documentation",
+                    "suggestion": "Ajoutez /// avant cette enum",
                     "module": "rust"
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
                     "line": 244,
                     "severity": "warning",
-                    "message": "Function 'test_nested_tuple_field' sans documentation",
+                    "message": "Function 'test_field' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
                     "module": "rust"
                 },
@@ -1141954,7 +1141842,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 250,
+                    "line": 252,
                     "severity": "warning",
                     "message": "Struct 'Error' sans documentation",
                     "suggestion": "Ajoutez /// avant cette struct",
@@ -1141962,17 +1141850,25 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 256,
+                    "line": 258,
                     "severity": "warning",
-                    "message": "Function 'test_pointer' sans documentation",
+                    "message": "Function 'test_nested_tuple_field' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
                     "module": "rust"
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 259,
+                    "line": 260,
                     "severity": "warning",
-                    "message": "Struct 'Struct' sans documentation",
+                    "message": "Struct 'Inner' sans documentation",
+                    "suggestion": "Ajoutez /// avant cette struct",
+                    "module": "rust"
+                },
+                {
+                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
+                    "line": 264,
+                    "severity": "warning",
+                    "message": "Struct 'Error' sans documentation",
                     "suggestion": "Ajoutez /// avant cette struct",
                     "module": "rust"
                 },
@@ -1141980,13 +1141876,29 @@
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
                     "line": 270,
                     "severity": "warning",
+                    "message": "Function 'test_pointer' sans documentation",
+                    "suggestion": "Ajoutez /// avant cette function",
+                    "module": "rust"
+                },
+                {
+                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
+                    "line": 273,
+                    "severity": "warning",
+                    "message": "Struct 'Struct' sans documentation",
+                    "suggestion": "Ajoutez /// avant cette struct",
+                    "module": "rust"
+                },
+                {
+                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
+                    "line": 284,
+                    "severity": "warning",
                     "message": "Function 'test_macro_rules_variant_from_call_site' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
                     "module": "rust"
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 276,
+                    "line": 290,
                     "severity": "warning",
                     "message": "Enum 'Error0' sans documentation",
                     "suggestion": "Ajoutez /// avant cette enum",
@@ -1141994,7 +1141906,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 283,
+                    "line": 297,
                     "severity": "warning",
                     "message": "Enum 'Error1' sans documentation",
                     "suggestion": "Ajoutez /// avant cette enum",
@@ -1142002,7 +1141914,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 296,
+                    "line": 310,
                     "severity": "warning",
                     "message": "Function 'test_macro_rules_message_from_call_site' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1142010,7 +1141922,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 302,
+                    "line": 316,
                     "severity": "warning",
                     "message": "Enum 'Error' sans documentation",
                     "suggestion": "Ajoutez /// avant cette enum",
@@ -1142018,7 +1141930,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 320,
+                    "line": 334,
                     "severity": "warning",
                     "message": "Function 'test_raw' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1142026,7 +1141938,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 323,
+                    "line": 337,
                     "severity": "warning",
                     "message": "Struct 'Error' sans documentation",
                     "suggestion": "Ajoutez /// avant cette struct",
@@ -1142034,7 +1141946,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 331,
+                    "line": 345,
                     "severity": "warning",
                     "message": "Function 'test_raw_enum' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1142042,7 +1141954,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 333,
+                    "line": 347,
                     "severity": "warning",
                     "message": "Enum 'Error' sans documentation",
                     "suggestion": "Ajoutez /// avant cette enum",
@@ -1142050,7 +1141962,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 342,
+                    "line": 356,
                     "severity": "warning",
                     "message": "Function 'test_keyword' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1142058,7 +1141970,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 345,
+                    "line": 359,
                     "severity": "warning",
                     "message": "Struct 'Error' sans documentation",
                     "suggestion": "Ajoutez /// avant cette struct",
@@ -1142066,7 +1141978,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 351,
+                    "line": 365,
                     "severity": "warning",
                     "message": "Function 'test_self' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1142074,7 +1141986,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 354,
+                    "line": 368,
                     "severity": "warning",
                     "message": "Struct 'Error' sans documentation",
                     "suggestion": "Ajoutez /// avant cette struct",
@@ -1142082,7 +1141994,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 360,
+                    "line": 374,
                     "severity": "warning",
                     "message": "Function 'test_str_special_chars' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1142090,7 +1142002,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 362,
+                    "line": 376,
                     "severity": "warning",
                     "message": "Enum 'Error' sans documentation",
                     "suggestion": "Ajoutez /// avant cette enum",
@@ -1142098,7 +1142010,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 395,
+                    "line": 409,
                     "severity": "warning",
                     "message": "Function 'test_raw_str' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1142106,7 +1142018,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 397,
+                    "line": 411,
                     "severity": "warning",
                     "message": "Enum 'Error' sans documentation",
                     "suggestion": "Ajoutez /// avant cette enum",
@@ -1142114,7 +1142026,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 414,
+                    "line": 428,
                     "severity": "warning",
                     "message": "Mod 'util' sans documentation",
                     "suggestion": "Ajoutez /// avant cette mod",
@@ -1142122,7 +1142034,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 417,
+                    "line": 431,
                     "severity": "warning",
                     "message": "Function 'octal' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1142130,7 +1142042,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 423,
+                    "line": 437,
                     "severity": "warning",
                     "message": "Function 'test_fmt_path' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1142138,7 +1142050,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 424,
+                    "line": 438,
                     "severity": "warning",
                     "message": "Function 'unit' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1142146,7 +1142058,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 428,
+                    "line": 442,
                     "severity": "warning",
                     "message": "Function 'pair' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1142154,7 +1142066,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 433,
+                    "line": 447,
                     "severity": "warning",
                     "message": "Enum 'Error' sans documentation",
                     "suggestion": "Ajoutez /// avant cette enum",
@@ -1142162,7 +1142074,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 460,
+                    "line": 474,
                     "severity": "warning",
                     "message": "Function 'test_fmt_path_inherited' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1142170,7 +1142082,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 463,
+                    "line": 477,
                     "severity": "warning",
                     "message": "Enum 'Error' sans documentation",
                     "suggestion": "Ajoutez /// avant cette enum",
@@ -1142875,6 +1142787,30 @@
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/ui/transparent-display.rs",
                     "line": 8,
+                    "severity": "warning",
+                    "message": "Function 'main' sans documentation",
+                    "suggestion": "Ajoutez /// avant cette function",
+                    "module": "rust"
+                },
+                {
+                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/ui/field-access-fmt.rs",
+                    "line": 4,
+                    "severity": "warning",
+                    "message": "Struct 'Span' sans documentation",
+                    "suggestion": "Ajoutez /// avant cette struct",
+                    "module": "rust"
+                },
+                {
+                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/ui/field-access-fmt.rs",
+                    "line": 10,
+                    "severity": "warning",
+                    "message": "Struct 'ParseError' sans documentation",
+                    "suggestion": "Ajoutez /// avant cette struct",
+                    "module": "rust"
+                },
+                {
+                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/ui/field-access-fmt.rs",
+                    "line": 14,
                     "severity": "warning",
                     "message": "Function 'main' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1251354,7 +1251290,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror-impl/src/fmt.rs",
-                    "line": 166,
+                    "line": 176,
                     "severity": "warning",
                     "message": "Struct 'FmtArguments' sans documentation",
                     "suggestion": "Ajoutez /// avant cette struct",
@@ -1251362,7 +1251298,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror-impl/src/fmt.rs",
-                    "line": 172,
+                    "line": 182,
                     "severity": "warning",
                     "message": "Function 'explicit_named_args' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1251370,7 +1251306,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror-impl/src/fmt.rs",
-                    "line": 192,
+                    "line": 202,
                     "severity": "warning",
                     "message": "Function 'try_explicit_named_args' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1251378,7 +1251314,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror-impl/src/fmt.rs",
-                    "line": 231,
+                    "line": 241,
                     "severity": "warning",
                     "message": "Function 'fallback_explicit_named_args' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1251386,7 +1251322,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror-impl/src/fmt.rs",
-                    "line": 255,
+                    "line": 265,
                     "severity": "warning",
                     "message": "Function 'is_syn_full' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1251394,7 +1251330,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror-impl/src/fmt.rs",
-                    "line": 264,
+                    "line": 274,
                     "severity": "warning",
                     "message": "Trait 'Trait' sans documentation",
                     "suggestion": "Ajoutez /// avant cette trait",
@@ -1251402,7 +1251338,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror-impl/src/fmt.rs",
-                    "line": 273,
+                    "line": 283,
                     "severity": "warning",
                     "message": "Function 'take_int' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1251410,7 +1251346,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror-impl/src/fmt.rs",
-                    "line": 286,
+                    "line": 296,
                     "severity": "warning",
                     "message": "Function 'take_ident' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1251418,7 +1251354,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror-impl/src/fmt.rs",
-                    "line": 299,
+                    "line": 309,
                     "severity": "warning",
                     "message": "Function 'between' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1251858,7 +1251794,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror-impl/src/attr.rs",
-                    "line": 315,
+                    "line": 316,
                     "severity": "warning",
                     "message": "Function 'follows_path_sep' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1251866,7 +1251802,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror-impl/src/attr.rs",
-                    "line": 325,
+                    "line": 326,
                     "severity": "warning",
                     "message": "Function 'follows_hyphen' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1251874,7 +1251810,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror-impl/src/attr.rs",
-                    "line": 333,
+                    "line": 334,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for Display<' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1251882,7 +1251818,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror-impl/src/attr.rs",
-                    "line": 334,
+                    "line": 335,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1251890,7 +1251826,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror-impl/src/attr.rs",
-                    "line": 339,
+                    "line": 340,
                     "severity": "warning",
                     "message": "Function '_fmt' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1251898,7 +1251834,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror-impl/src/attr.rs",
-                    "line": 373,
+                    "line": 374,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for Trait ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1251906,7 +1251842,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror-impl/src/attr.rs",
-                    "line": 374,
+                    "line": 375,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
