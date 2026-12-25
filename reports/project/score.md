@@ -1,6 +1,6 @@
 Documentation Quality Report
 
-**Date :** 2026-12-24 23:12:51
+**Date :** 2026-12-25 18:06:34
 
 # 64/100
 
@@ -217197,7 +217197,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'stream' sans documentation
 
-- **line :** 65
+- **line :** 66
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -217207,7 +217207,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'queue' sans documentation
 
-- **line :** 67
+- **line :** 68
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -217215,9 +217215,109 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
+- **Message :** Mod 'tokio' sans documentation
+
+- **line :** 71
+
+- **suggestion :** Ajoutez /// avant cette mod
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Mod 'tokio' sans documentation
+
+- **line :** 78
+
+- **suggestion :** Ajoutez /// avant cette mod
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Trait 'ExperimentalTokioSupported' sans documentation
+
+- **line :** 84
+
+- **suggestion :** Ajoutez /// avant cette trait
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Struct 'EventLoop' sans documentation
+
+- **line :** 86
+
+- **suggestion :** Ajoutez /// avant cette struct
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'EventLoop ' sans documentation
+
+- **line :** 88
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 89
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'current' sans documentation
+
+- **line :** 93
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'schedule' sans documentation
+
+- **line :** 97
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'block_on' sans documentation
+
+- **line :** 102
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'block_on_isolated' sans documentation
+
+- **line :** 106
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
 - **Message :** Mod 'task' sans documentation
 
-- **line :** 69
+- **line :** 113
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -217227,7 +217327,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'wait_async_polyfill' sans documentation
 
-- **line :** 74
+- **line :** 118
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -217237,7 +217337,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'multithread' sans documentation
 
-- **line :** 75
+- **line :** 119
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -217247,7 +217347,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'singlethread' sans documentation
 
-- **line :** 79
+- **line :** 123
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -217257,7 +217357,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'spawn_local' sans documentation
 
-- **line :** 107
+- **line :** 151
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -217267,7 +217367,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'jspi_block_on_promise' sans documentation
 
-- **line :** 136
+- **line :** 180
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -217275,11 +217375,11 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Struct 'Inner' sans documentation
+- **Message :** Enum 'Inner' sans documentation
 
-- **line :** 140
+- **line :** 184
 
-- **suggestion :** Ajoutez /// avant cette struct
+- **suggestion :** Ajoutez /// avant cette enum
 
 - **module :** rust
 
@@ -217287,7 +217387,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'fmt' sans documentation
 
-- **line :** 184
+- **line :** 234
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -217297,7 +217397,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
 
-- **line :** 194
+- **line :** 244
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -217307,7 +217407,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'finish' sans documentation
 
-- **line :** 216
+- **line :** 259
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -217317,7 +217417,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'poll' sans documentation
 
-- **line :** 268
+- **line :** 323
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'drop' sans documentation
+
+- **line :** 342
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -217327,7 +217437,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'into_future' sans documentation
 
-- **line :** 287
+- **line :** 364
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -217337,7 +217447,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'future_to_promise' sans documentation
 
-- **line :** 313
+- **line :** 390
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -217347,7 +217457,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'future_to_promise' sans documentation
 
-- **line :** 355
+- **line :** 432
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -217930,6 +218040,330 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Message :** Function 'wait_async' sans documentation
 
 - **line :** 54
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/js-sys/src/futures/tokio.rs
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Mod 'host' sans documentation
+
+- **line :** 46
+
+- **suggestion :** Ajoutez /// avant cette mod
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Struct 'EventLoop' sans documentation
+
+- **line :** 75
+
+- **suggestion :** Ajoutez /// avant cette struct
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'EventLoop ' sans documentation
+
+- **line :** 77
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 82
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Struct 'Exit' sans documentation
+
+- **line :** 137
+
+- **suggestion :** Ajoutez /// avant cette struct
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Drop for Exit ' sans documentation
+
+- **line :** 138
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'drop' sans documentation
+
+- **line :** 139
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/js-sys/src/futures/tokio/host.rs
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'emscripten_clear_timeout' sans documentation
+
+- **line :** 49
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'emscripten_clear_immediate' sans documentation
+
+- **line :** 53
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'emscripten_runtime_keepalive_push' sans documentation
+
+- **line :** 54
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'emscripten_runtime_keepalive_pop' sans documentation
+
+- **line :** 55
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function '_exit' sans documentation
+
+- **line :** 56
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'emscripten_epoll_listener_remove' sans documentation
+
+- **line :** 61
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Driving ' sans documentation
+
+- **line :** 95
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'enter' sans documentation
+
+- **line :** 96
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'any' sans documentation
+
+- **line :** 101
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Drop for Driving ' sans documentation
+
+- **line :** 106
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'drop' sans documentation
+
+- **line :** 107
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Struct 'Hold' sans documentation
+
+- **line :** 133
+
+- **suggestion :** Ajoutez /// avant cette struct
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Hold ' sans documentation
+
+- **line :** 141
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set' sans documentation
+
+- **line :** 164
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Struct 'Deliver' sans documentation
+
+- **line :** 180
+
+- **suggestion :** Ajoutez /// avant cette struct
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'fmt' sans documentation
+
+- **line :** 182
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'fmt' sans documentation
+
+- **line :** 183
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Struct 'Host' sans documentation
+
+- **line :** 194
+
+- **suggestion :** Ajoutez /// avant cette struct
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Host ' sans documentation
+
+- **line :** 215
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'turn' sans documentation
+
+- **line :** 294
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'arm' sans documentation
+
+- **line :** 314
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'disarm' sans documentation
+
+- **line :** 332
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'user_data' sans documentation
+
+- **line :** 377
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Drop for Host ' sans documentation
+
+- **line :** 414
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'drop' sans documentation
+
+- **line :** 415
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -220099,9 +220533,89 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'new' sans documentation
+- **Message :** Impl 'ArrayBuffer ' sans documentation
 
-- **line :** 2376
+- **line :** 2361
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'From<' sans documentation
+
+- **line :** 2378
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from' sans documentation
+
+- **line :** 2379
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'From<Vec<u8>> for ArrayBuffer ' sans documentation
+
+- **line :** 2385
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from' sans documentation
+
+- **line :** 2386
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'From<' sans documentation
+
+- **line :** 2392
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from' sans documentation
+
+- **line :** 2393
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'From<ArrayBuffer> for Vec<u8> ' sans documentation
+
+- **line :** 2399
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from' sans documentation
+
+- **line :** 2400
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -220111,7 +220625,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
 
-- **line :** 2387
+- **line :** 2421
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 2432
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -220121,7 +220645,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'new_with_options' sans documentation
 
-- **line :** 2397
+- **line :** 2442
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -220131,7 +220655,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'byte_length' sans documentation
 
-- **line :** 2406
+- **line :** 2451
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -220141,7 +220665,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'byte_length' sans documentation
 
-- **line :** 2415
+- **line :** 2460
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -220151,7 +220675,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'growable' sans documentation
 
-- **line :** 2422
+- **line :** 2467
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -220161,7 +220685,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'grow' sans documentation
 
-- **line :** 2429
+- **line :** 2474
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -220171,7 +220695,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'max_byte_length' sans documentation
 
-- **line :** 2436
+- **line :** 2481
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -220180,56 +220704,6 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 - **Module :** rust
 - **Message :** Function 'slice' sans documentation
-
-- **line :** 2445
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'slice' sans documentation
-
-- **line :** 2454
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'slice_from' sans documentation
-
-- **line :** 2463
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'slice_from' sans documentation
-
-- **line :** 2472
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'slice_with_end' sans documentation
-
-- **line :** 2479
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'keys' sans documentation
 
 - **line :** 2490
 
@@ -220239,9 +220713,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'entries' sans documentation
+- **Message :** Function 'slice' sans documentation
 
-- **line :** 2500
+- **line :** 2499
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -220249,7 +220723,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'entries' sans documentation
+- **Message :** Function 'slice_from' sans documentation
 
 - **line :** 2508
 
@@ -220259,9 +220733,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'entries_typed' sans documentation
+- **Message :** Function 'slice_from' sans documentation
 
-- **line :** 2516
+- **line :** 2517
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -220269,2629 +220743,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'values' sans documentation
+- **Message :** Function 'slice_with_end' sans documentation
 
-- **line :** 2523
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Trait 'TypedArray' sans documentation
-
-- **line :** 2530
-
-- **suggestion :** Ajoutez /// avant cette trait
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'TypedArray for DataView ' sans documentation
-
-- **line :** 2532
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Mod 'Atomics' sans documentation
-
-- **line :** 2545
-
-- **suggestion :** Ajoutez /// avant cette mod
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'add' sans documentation
-
-- **line :** 2559
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'add_bigint' sans documentation
-
-- **line :** 2574
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'and' sans documentation
-
-- **line :** 2590
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'and_bigint' sans documentation
-
-- **line :** 2606
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'compare_exchange' sans documentation
-
-- **line :** 2623
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'compare_exchange_bigint' sans documentation
-
-- **line :** 2641
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'exchange' sans documentation
-
-- **line :** 2657
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'exchange_bigint' sans documentation
-
-- **line :** 2672
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'is_lock_free' sans documentation
-
-- **line :** 2685
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'load' sans documentation
-
-- **line :** 2694
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'load_bigint' sans documentation
-
-- **line :** 2706
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'notify' sans documentation
-
-- **line :** 2718
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'notify_bigint' sans documentation
-
-- **line :** 2727
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'notify_with_count' sans documentation
-
-- **line :** 2731
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'notify_bigint_with_count' sans documentation
-
-- **line :** 2739
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'or' sans documentation
-
-- **line :** 2754
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'or_bigint' sans documentation
-
-- **line :** 2769
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'pause' sans documentation
-
-- **line :** 2788
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'pause_with_hint' sans documentation
-
-- **line :** 2803
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'store' sans documentation
-
-- **line :** 2812
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'store_bigint' sans documentation
-
-- **line :** 2825
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'sub' sans documentation
-
-- **line :** 2840
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'sub_bigint' sans documentation
-
-- **line :** 2855
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'wait' sans documentation
-
-- **line :** 2872
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'wait_bigint' sans documentation
-
-- **line :** 2885
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'wait_with_timeout' sans documentation
-
-- **line :** 2897
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'wait_with_timeout_bigint' sans documentation
-
-- **line :** 2910
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'wait_async' sans documentation
-
-- **line :** 2930
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'wait_async_bigint' sans documentation
-
-- **line :** 2949
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'wait_async_with_timeout' sans documentation
-
-- **line :** 2961
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'wait_async_with_timeout_bigint' sans documentation
-
-- **line :** 2974
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'xor' sans documentation
-
-- **line :** 2991
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'xor_bigint' sans documentation
-
-- **line :** 3007
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_bigint' sans documentation
-
-- **line :** 3023
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_bigint_unchecked' sans documentation
-
-- **line :** 3026
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'as_int_n' sans documentation
-
-- **line :** 3032
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'as_uint_n' sans documentation
-
-- **line :** 3038
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'to_locale_string' sans documentation
-
-- **line :** 3045
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'to_locale_string' sans documentation
-
-- **line :** 3052
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'to_string' sans documentation
-
-- **line :** 3063
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'to_string_with_radix' sans documentation
-
-- **line :** 3070
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'to_string_unchecked' sans documentation
-
-- **line :** 3073
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'value_of' sans documentation
-
-- **line :** 3079
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'BigInt ' sans documentation
-
-- **line :** 3082
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 3087
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'pow' sans documentation
-
-- **line :** 3108
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'From<' sans documentation
-
-- **line :** 3127
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'from' sans documentation
-
-- **line :** 3129
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'PartialEq<' sans documentation
-
-- **line :** 3134
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'eq' sans documentation
-
-- **line :** 3136
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'From<' sans documentation
-
-- **line :** 3146
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'from' sans documentation
-
-- **line :** 3148
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'PartialEq<' sans documentation
-
-- **line :** 3153
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'eq' sans documentation
-
-- **line :** 3155
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'TryFrom<BigInt> for ' sans documentation
-
-- **line :** 3160
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'try_from' sans documentation
-
-- **line :** 3164
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'PartialEq<Number> for BigInt ' sans documentation
-
-- **line :** 3172
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'eq' sans documentation
-
-- **line :** 3174
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Not for ' sans documentation
-
-- **line :** 3179
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'not' sans documentation
-
-- **line :** 3183
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Default for BigInt ' sans documentation
-
-- **line :** 3204
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'default' sans documentation
-
-- **line :** 3205
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'FromStr for BigInt ' sans documentation
-
-- **line :** 3210
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'from_str' sans documentation
-
-- **line :** 3214
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'fmt' sans documentation
-
-- **line :** 3219
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-
-- **line :** 3221
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'fmt' sans documentation
-
-- **line :** 3226
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-
-- **line :** 3228
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'fmt' sans documentation
-
-- **line :** 3234
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-
-- **line :** 3236
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'fmt' sans documentation
-
-- **line :** 3242
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-
-- **line :** 3244
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'fmt' sans documentation
-
-- **line :** 3250
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-
-- **line :** 3252
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'fmt' sans documentation
-
-- **line :** 3258
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-
-- **line :** 3260
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 3282
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'value_of' sans documentation
-
-- **line :** 3288
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'UpcastFrom<bool> for Boolean ' sans documentation
-
-- **line :** 3291
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'UpcastFrom<Boolean> for bool ' sans documentation
-
-- **line :** 3292
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Boolean ' sans documentation
-
-- **line :** 3294
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'From<bool> for Boolean ' sans documentation
-
-- **line :** 3312
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'from' sans documentation
-
-- **line :** 3314
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'From<Boolean> for bool ' sans documentation
-
-- **line :** 3319
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'from' sans documentation
-
-- **line :** 3321
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'PartialEq<bool> for Boolean ' sans documentation
-
-- **line :** 3326
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'eq' sans documentation
-
-- **line :** 3328
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'fmt' sans documentation
-
-- **line :** 3333
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-
-- **line :** 3334
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'fmt' sans documentation
-
-- **line :** 3339
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-
-- **line :** 3340
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Default for Boolean ' sans documentation
-
-- **line :** 3345
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'default' sans documentation
-
-- **line :** 3346
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Not for ' sans documentation
-
-- **line :** 3351
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'not' sans documentation
-
-- **line :** 3355
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 3377
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_with_shared_array_buffer' sans documentation
-
-- **line :** 3385
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'buffer' sans documentation
-
-- **line :** 3395
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'byte_length' sans documentation
-
-- **line :** 3402
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'byte_offset' sans documentation
-
-- **line :** 3409
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_int8' sans documentation
-
-- **line :** 3416
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_uint8' sans documentation
-
-- **line :** 3423
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_int16' sans documentation
-
-- **line :** 3430
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_int16_endian' sans documentation
-
-- **line :** 3437
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_uint16' sans documentation
-
-- **line :** 3444
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_uint16_endian' sans documentation
-
-- **line :** 3451
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_int32' sans documentation
-
-- **line :** 3458
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_int32_endian' sans documentation
-
-- **line :** 3465
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_uint32' sans documentation
-
-- **line :** 3472
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_uint32_endian' sans documentation
-
-- **line :** 3479
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_float32' sans documentation
-
-- **line :** 3486
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_float32_endian' sans documentation
-
-- **line :** 3493
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_float16_as_f32' sans documentation
-
-- **line :** 3503
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_float16_endian_as_f32' sans documentation
-
-- **line :** 3513
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_float64' sans documentation
-
-- **line :** 3524
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_float64_endian' sans documentation
-
-- **line :** 3531
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_int8' sans documentation
-
-- **line :** 3538
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_uint8' sans documentation
-
-- **line :** 3545
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_int16' sans documentation
-
-- **line :** 3552
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_int16_endian' sans documentation
-
-- **line :** 3559
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_uint16' sans documentation
-
-- **line :** 3566
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_uint16_endian' sans documentation
-
-- **line :** 3573
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_int32' sans documentation
-
-- **line :** 3580
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_int32_endian' sans documentation
-
-- **line :** 3587
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_uint32' sans documentation
-
-- **line :** 3594
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_uint32_endian' sans documentation
-
-- **line :** 3601
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_float32' sans documentation
-
-- **line :** 3608
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_float32_endian' sans documentation
-
-- **line :** 3615
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_float16_from_f32' sans documentation
-
-- **line :** 3625
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_float16_endian_from_f32' sans documentation
-
-- **line :** 3635
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_float64' sans documentation
-
-- **line :** 3647
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_float64_endian' sans documentation
-
-- **line :** 3654
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 3680
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'disposed' sans documentation
-
-- **line :** 3687
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'dispose' sans documentation
-
-- **line :** 3695
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'use_' sans documentation
-
-- **line :** 3703
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'adopt' sans documentation
-
-- **line :** 3710
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'defer' sans documentation
-
-- **line :** 3721
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'move_' sans documentation
-
-- **line :** 3731
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Default for DisposableStack ' sans documentation
-
-- **line :** 3734
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'default' sans documentation
-
-- **line :** 3735
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 3764
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'disposed' sans documentation
-
-- **line :** 3771
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'dispose_async' sans documentation
-
-- **line :** 3779
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'use_' sans documentation
-
-- **line :** 3786
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'adopt' sans documentation
-
-- **line :** 3793
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'defer' sans documentation
-
-- **line :** 3804
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'move_' sans documentation
-
-- **line :** 3814
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Default for AsyncDisposableStack ' sans documentation
-
-- **line :** 3817
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'default' sans documentation
-
-- **line :** 3818
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 3837
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_with_options' sans documentation
-
-- **line :** 3848
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_with_error_options' sans documentation
-
-- **line :** 3856
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'cause' sans documentation
-
-- **line :** 3863
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_cause' sans documentation
-
-- **line :** 3865
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'message' sans documentation
-
-- **line :** 3871
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_message' sans documentation
-
-- **line :** 3873
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'name' sans documentation
-
-- **line :** 3879
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_name' sans documentation
-
-- **line :** 3881
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'to_string' sans documentation
-
-- **line :** 3888
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'stack_trace_limit' sans documentation
-
-- **line :** 3897
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_stack_trace_limit' sans documentation
-
-- **line :** 3906
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'is_error' sans documentation
-
-- **line :** 3914
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 3932
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_with_options' sans documentation
-
-- **line :** 3940
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_with_args' sans documentation
-
-- **line :** 4011
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_with_args' sans documentation
-
-- **line :** 4023
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_with_args_typed' sans documentation
-
-- **line :** 4036
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_no_args' sans documentation
-
-- **line :** 4051
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_no_args' sans documentation
-
-- **line :** 4063
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_no_args_typed' sans documentation
-
-- **line :** 4071
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'apply' sans documentation
-
-- **line :** 4078
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'call0' sans documentation
-
-- **line :** 4092
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'call1' sans documentation
-
-- **line :** 4105
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'call2' sans documentation
-
-- **line :** 4123
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'call3' sans documentation
-
-- **line :** 4146
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'call4' sans documentation
-
-- **line :** 4172
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'call5' sans documentation
-
-- **line :** 4201
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'call6' sans documentation
-
-- **line :** 4234
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'call7' sans documentation
-
-- **line :** 4270
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'call8' sans documentation
-
-- **line :** 4317
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'call9' sans documentation
-
-- **line :** 4369
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'bind' sans documentation
-
-- **line :** 4421
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'bind0' sans documentation
-
-- **line :** 4433
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'bind1' sans documentation
-
-- **line :** 4445
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'bind2' sans documentation
-
-- **line :** 4462
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'bind3' sans documentation
-
-- **line :** 4481
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'bind4' sans documentation
-
-- **line :** 4506
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'bind5' sans documentation
-
-- **line :** 4534
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'bind6' sans documentation
-
-- **line :** 4565
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'bind7' sans documentation
-
-- **line :** 4600
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'bind8' sans documentation
-
-- **line :** 4646
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'bind9' sans documentation
-
-- **line :** 4698
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'length' sans documentation
-
-- **line :** 4746
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'name' sans documentation
-
-- **line :** 4754
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'to_string' sans documentation
-
-- **line :** 4761
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'len' sans documentation
-
-- **line :** 4783
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Trait 'JsFunction1' sans documentation
-
-- **line :** 4806
-
-- **suggestion :** Ajoutez /// avant cette trait
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Trait 'JsFunction2' sans documentation
-
-- **line :** 4810
-
-- **suggestion :** Ajoutez /// avant cette trait
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Trait 'JsFunction3' sans documentation
-
-- **line :** 4814
-
-- **suggestion :** Ajoutez /// avant cette trait
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Trait 'JsFunction4' sans documentation
-
-- **line :** 4818
-
-- **suggestion :** Ajoutez /// avant cette trait
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Trait 'JsFunction5' sans documentation
-
-- **line :** 4822
-
-- **suggestion :** Ajoutez /// avant cette trait
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Trait 'JsFunction6' sans documentation
-
-- **line :** 4826
-
-- **suggestion :** Ajoutez /// avant cette trait
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Trait 'JsFunction7' sans documentation
-
-- **line :** 4830
-
-- **suggestion :** Ajoutez /// avant cette trait
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Trait 'JsFunction8' sans documentation
-
-- **line :** 4834
-
-- **suggestion :** Ajoutez /// avant cette trait
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'apply_call' sans documentation
-
-- **line :** 4927
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'apply_bind' sans documentation
-
-- **line :** 4928
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'apply_call' sans documentation
-
-- **line :** 4936
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'apply_bind' sans documentation
-
-- **line :** 4941
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'apply_call' sans documentation
-
-- **line :** 4953
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'apply_bind' sans documentation
-
-- **line :** 4958
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'call' sans documentation
-
-- **line :** 4999
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'bindn' sans documentation
-
-- **line :** 5026
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'bind' sans documentation
-
-- **line :** 5054
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Trait 'FunctionIntoClosure' sans documentation
-
-- **line :** 5059
-
-- **suggestion :** Ajoutez /// avant cette trait
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'closure_ref' sans documentation
-
-- **line :** 5092
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'from_closure' sans documentation
-
-- **line :** 5116
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Function ' sans documentation
-
-- **line :** 5127
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'try_from' sans documentation
-
-- **line :** 5134
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Default for Function ' sans documentation
-
-- **line :** 5140
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'default' sans documentation
-
-- **line :** 5141
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 5178
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'register' sans documentation
-
-- **line :** 5188
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'register_with_token' sans documentation
-
-- **line :** 5199
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'unregister' sans documentation
-
-- **line :** 5211
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'next' sans documentation
-
-- **line :** 5227
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'next' sans documentation
-
-- **line :** 5235
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'next_iterator' sans documentation
-
-- **line :** 5244
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'return_' sans documentation
-
-- **line :** 5254
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'return_' sans documentation
-
-- **line :** 5261
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'try_return' sans documentation
-
-- **line :** 5271
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'throw' sans documentation
-
-- **line :** 5282
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'throw' sans documentation
-
-- **line :** 5290
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'throw_value' sans documentation
-
-- **line :** 5301
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'next' sans documentation
-
-- **line :** 5323
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'return_' sans documentation
-
-- **line :** 5332
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'throw' sans documentation
-
-- **line :** 5342
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 5367
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 5375
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_typed' sans documentation
-
-- **line :** 5383
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_from_entries' sans documentation
-
-- **line :** 5390
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'clear' sans documentation
-
-- **line :** 5397
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'delete' sans documentation
-
-- **line :** 5403
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'for_each' sans documentation
-
-- **line :** 5417
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'try_for_each' sans documentation
-
-- **line :** 5434
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get' sans documentation
-
-- **line :** 5447
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get' sans documentation
-
-- **line :** 5455
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_checked' sans documentation
-
-- **line :** 5462
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'has' sans documentation
-
-- **line :** 5469
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set' sans documentation
-
-- **line :** 5476
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'size' sans documentation
-
-- **line :** 5484
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_or_insert' sans documentation
-
-- **line :** 5491
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_or_insert_computed' sans documentation
-
-- **line :** 5499
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'group_by' sans documentation
-
-- **line :** 5511
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Default for Map<JsValue, JsValue> ' sans documentation
-
-- **line :** 5517
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'default' sans documentation
-
-- **line :** 5518
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'entries' sans documentation
-
-- **line :** 5533
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'entries' sans documentation
-
-- **line :** 5542
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'entries_typed' sans documentation
-
-- **line :** 5551
+- **line :** 2524
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -222901,7 +220755,37 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'keys' sans documentation
 
-- **line :** 5558
+- **line :** 2535
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'entries' sans documentation
+
+- **line :** 2545
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'entries' sans documentation
+
+- **line :** 2553
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'entries_typed' sans documentation
+
+- **line :** 2561
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -222911,7 +220795,2387 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'values' sans documentation
 
-- **line :** 5565
+- **line :** 2568
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Trait 'TypedArray' sans documentation
+
+- **line :** 2575
+
+- **suggestion :** Ajoutez /// avant cette trait
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'TypedArray for DataView ' sans documentation
+
+- **line :** 2577
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Mod 'Atomics' sans documentation
+
+- **line :** 2590
+
+- **suggestion :** Ajoutez /// avant cette mod
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'add' sans documentation
+
+- **line :** 2604
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'add_bigint' sans documentation
+
+- **line :** 2619
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'and' sans documentation
+
+- **line :** 2635
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'and_bigint' sans documentation
+
+- **line :** 2651
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'compare_exchange' sans documentation
+
+- **line :** 2668
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'compare_exchange_bigint' sans documentation
+
+- **line :** 2686
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'exchange' sans documentation
+
+- **line :** 2702
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'exchange_bigint' sans documentation
+
+- **line :** 2717
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'is_lock_free' sans documentation
+
+- **line :** 2730
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'load' sans documentation
+
+- **line :** 2739
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'load_bigint' sans documentation
+
+- **line :** 2751
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'notify' sans documentation
+
+- **line :** 2763
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'notify_bigint' sans documentation
+
+- **line :** 2772
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'notify_with_count' sans documentation
+
+- **line :** 2776
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'notify_bigint_with_count' sans documentation
+
+- **line :** 2784
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'or' sans documentation
+
+- **line :** 2799
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'or_bigint' sans documentation
+
+- **line :** 2814
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'pause' sans documentation
+
+- **line :** 2833
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'pause_with_hint' sans documentation
+
+- **line :** 2848
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'store' sans documentation
+
+- **line :** 2857
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'store_bigint' sans documentation
+
+- **line :** 2870
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'sub' sans documentation
+
+- **line :** 2885
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'sub_bigint' sans documentation
+
+- **line :** 2900
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'wait' sans documentation
+
+- **line :** 2917
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'wait_bigint' sans documentation
+
+- **line :** 2930
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'wait_with_timeout' sans documentation
+
+- **line :** 2942
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'wait_with_timeout_bigint' sans documentation
+
+- **line :** 2955
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'wait_async' sans documentation
+
+- **line :** 2975
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'wait_async_bigint' sans documentation
+
+- **line :** 2994
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'wait_async_with_timeout' sans documentation
+
+- **line :** 3006
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'wait_async_with_timeout_bigint' sans documentation
+
+- **line :** 3019
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'xor' sans documentation
+
+- **line :** 3036
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'xor_bigint' sans documentation
+
+- **line :** 3052
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new_bigint' sans documentation
+
+- **line :** 3068
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new_bigint_unchecked' sans documentation
+
+- **line :** 3071
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'as_int_n' sans documentation
+
+- **line :** 3077
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'as_uint_n' sans documentation
+
+- **line :** 3083
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_locale_string' sans documentation
+
+- **line :** 3090
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_locale_string' sans documentation
+
+- **line :** 3097
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_string' sans documentation
+
+- **line :** 3108
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_string_with_radix' sans documentation
+
+- **line :** 3115
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_string_unchecked' sans documentation
+
+- **line :** 3118
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'value_of' sans documentation
+
+- **line :** 3124
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'BigInt ' sans documentation
+
+- **line :** 3127
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 3132
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'pow' sans documentation
+
+- **line :** 3153
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'From<' sans documentation
+
+- **line :** 3172
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from' sans documentation
+
+- **line :** 3174
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'PartialEq<' sans documentation
+
+- **line :** 3179
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'eq' sans documentation
+
+- **line :** 3181
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'From<' sans documentation
+
+- **line :** 3191
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from' sans documentation
+
+- **line :** 3193
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'PartialEq<' sans documentation
+
+- **line :** 3198
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'eq' sans documentation
+
+- **line :** 3200
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'TryFrom<BigInt> for ' sans documentation
+
+- **line :** 3205
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'try_from' sans documentation
+
+- **line :** 3209
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'PartialEq<Number> for BigInt ' sans documentation
+
+- **line :** 3217
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'eq' sans documentation
+
+- **line :** 3219
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Not for ' sans documentation
+
+- **line :** 3224
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'not' sans documentation
+
+- **line :** 3228
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Default for BigInt ' sans documentation
+
+- **line :** 3249
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'default' sans documentation
+
+- **line :** 3250
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'FromStr for BigInt ' sans documentation
+
+- **line :** 3255
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from_str' sans documentation
+
+- **line :** 3259
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'fmt' sans documentation
+
+- **line :** 3264
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'fmt' sans documentation
+
+- **line :** 3266
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'fmt' sans documentation
+
+- **line :** 3271
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'fmt' sans documentation
+
+- **line :** 3273
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'fmt' sans documentation
+
+- **line :** 3279
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'fmt' sans documentation
+
+- **line :** 3281
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'fmt' sans documentation
+
+- **line :** 3287
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'fmt' sans documentation
+
+- **line :** 3289
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'fmt' sans documentation
+
+- **line :** 3295
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'fmt' sans documentation
+
+- **line :** 3297
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'fmt' sans documentation
+
+- **line :** 3303
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'fmt' sans documentation
+
+- **line :** 3305
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 3327
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'value_of' sans documentation
+
+- **line :** 3333
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'UpcastFrom<bool> for Boolean ' sans documentation
+
+- **line :** 3336
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'UpcastFrom<Boolean> for bool ' sans documentation
+
+- **line :** 3337
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Boolean ' sans documentation
+
+- **line :** 3339
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'From<bool> for Boolean ' sans documentation
+
+- **line :** 3357
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from' sans documentation
+
+- **line :** 3359
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'From<Boolean> for bool ' sans documentation
+
+- **line :** 3364
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from' sans documentation
+
+- **line :** 3366
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'PartialEq<bool> for Boolean ' sans documentation
+
+- **line :** 3371
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'eq' sans documentation
+
+- **line :** 3373
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'fmt' sans documentation
+
+- **line :** 3378
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'fmt' sans documentation
+
+- **line :** 3379
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'fmt' sans documentation
+
+- **line :** 3384
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'fmt' sans documentation
+
+- **line :** 3385
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Default for Boolean ' sans documentation
+
+- **line :** 3390
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'default' sans documentation
+
+- **line :** 3391
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Not for ' sans documentation
+
+- **line :** 3396
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'not' sans documentation
+
+- **line :** 3400
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 3422
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new_with_shared_array_buffer' sans documentation
+
+- **line :** 3430
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'buffer' sans documentation
+
+- **line :** 3440
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'byte_length' sans documentation
+
+- **line :** 3447
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'byte_offset' sans documentation
+
+- **line :** 3454
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_int8' sans documentation
+
+- **line :** 3461
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_uint8' sans documentation
+
+- **line :** 3468
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_int16' sans documentation
+
+- **line :** 3475
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_int16_endian' sans documentation
+
+- **line :** 3482
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_uint16' sans documentation
+
+- **line :** 3489
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_uint16_endian' sans documentation
+
+- **line :** 3496
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_int32' sans documentation
+
+- **line :** 3503
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_int32_endian' sans documentation
+
+- **line :** 3510
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_uint32' sans documentation
+
+- **line :** 3517
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_uint32_endian' sans documentation
+
+- **line :** 3524
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_float32' sans documentation
+
+- **line :** 3531
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_float32_endian' sans documentation
+
+- **line :** 3538
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_float16_as_f32' sans documentation
+
+- **line :** 3548
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_float16_endian_as_f32' sans documentation
+
+- **line :** 3558
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_float64' sans documentation
+
+- **line :** 3569
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_float64_endian' sans documentation
+
+- **line :** 3576
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_int8' sans documentation
+
+- **line :** 3583
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_uint8' sans documentation
+
+- **line :** 3590
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_int16' sans documentation
+
+- **line :** 3597
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_int16_endian' sans documentation
+
+- **line :** 3604
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_uint16' sans documentation
+
+- **line :** 3611
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_uint16_endian' sans documentation
+
+- **line :** 3618
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_int32' sans documentation
+
+- **line :** 3625
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_int32_endian' sans documentation
+
+- **line :** 3632
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_uint32' sans documentation
+
+- **line :** 3639
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_uint32_endian' sans documentation
+
+- **line :** 3646
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_float32' sans documentation
+
+- **line :** 3653
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_float32_endian' sans documentation
+
+- **line :** 3660
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_float16_from_f32' sans documentation
+
+- **line :** 3670
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_float16_endian_from_f32' sans documentation
+
+- **line :** 3680
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_float64' sans documentation
+
+- **line :** 3692
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_float64_endian' sans documentation
+
+- **line :** 3699
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 3725
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'disposed' sans documentation
+
+- **line :** 3732
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'dispose' sans documentation
+
+- **line :** 3740
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'use_' sans documentation
+
+- **line :** 3748
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'adopt' sans documentation
+
+- **line :** 3755
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'defer' sans documentation
+
+- **line :** 3766
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'move_' sans documentation
+
+- **line :** 3776
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Default for DisposableStack ' sans documentation
+
+- **line :** 3779
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'default' sans documentation
+
+- **line :** 3780
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 3809
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'disposed' sans documentation
+
+- **line :** 3816
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'dispose_async' sans documentation
+
+- **line :** 3824
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'use_' sans documentation
+
+- **line :** 3831
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'adopt' sans documentation
+
+- **line :** 3838
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'defer' sans documentation
+
+- **line :** 3849
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'move_' sans documentation
+
+- **line :** 3859
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Default for AsyncDisposableStack ' sans documentation
+
+- **line :** 3862
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'default' sans documentation
+
+- **line :** 3863
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 3882
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new_with_options' sans documentation
+
+- **line :** 3893
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new_with_error_options' sans documentation
+
+- **line :** 3901
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'cause' sans documentation
+
+- **line :** 3908
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_cause' sans documentation
+
+- **line :** 3910
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'message' sans documentation
+
+- **line :** 3917
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'message' sans documentation
+
+- **line :** 3924
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_message' sans documentation
+
+- **line :** 3926
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'name' sans documentation
+
+- **line :** 3933
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'name' sans documentation
+
+- **line :** 3940
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_name' sans documentation
+
+- **line :** 3942
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_string' sans documentation
+
+- **line :** 3949
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_string' sans documentation
+
+- **line :** 3954
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'stack_trace_limit' sans documentation
+
+- **line :** 3963
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_stack_trace_limit' sans documentation
+
+- **line :** 3972
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'is_error' sans documentation
+
+- **line :** 3980
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'message_value' sans documentation
+
+- **line :** 3987
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'name_value' sans documentation
+
+- **line :** 3990
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'is_error_like' sans documentation
+
+- **line :** 3996
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'non_error_message' sans documentation
+
+- **line :** 4005
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'From<JsValue> for ' sans documentation
+
+- **line :** 4029
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from' sans documentation
+
+- **line :** 4031
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 4090
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new_with_options' sans documentation
+
+- **line :** 4098
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new_with_args' sans documentation
+
+- **line :** 4169
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new_with_args' sans documentation
+
+- **line :** 4181
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new_with_args_typed' sans documentation
+
+- **line :** 4194
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new_no_args' sans documentation
+
+- **line :** 4209
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new_no_args' sans documentation
+
+- **line :** 4221
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new_no_args_typed' sans documentation
+
+- **line :** 4229
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'apply' sans documentation
+
+- **line :** 4236
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'call0' sans documentation
+
+- **line :** 4250
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'call1' sans documentation
+
+- **line :** 4263
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'call2' sans documentation
+
+- **line :** 4281
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'call3' sans documentation
+
+- **line :** 4304
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'call4' sans documentation
+
+- **line :** 4330
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'call5' sans documentation
+
+- **line :** 4359
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'call6' sans documentation
+
+- **line :** 4392
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'call7' sans documentation
+
+- **line :** 4428
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'call8' sans documentation
+
+- **line :** 4475
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'call9' sans documentation
+
+- **line :** 4527
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'bind' sans documentation
+
+- **line :** 4579
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'bind0' sans documentation
+
+- **line :** 4591
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'bind1' sans documentation
+
+- **line :** 4603
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'bind2' sans documentation
+
+- **line :** 4620
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'bind3' sans documentation
+
+- **line :** 4639
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'bind4' sans documentation
+
+- **line :** 4664
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'bind5' sans documentation
+
+- **line :** 4692
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'bind6' sans documentation
+
+- **line :** 4723
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'bind7' sans documentation
+
+- **line :** 4758
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'bind8' sans documentation
+
+- **line :** 4804
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'bind9' sans documentation
+
+- **line :** 4856
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'length' sans documentation
+
+- **line :** 4904
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'name' sans documentation
+
+- **line :** 4913
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'name' sans documentation
+
+- **line :** 4920
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_string' sans documentation
+
+- **line :** 4927
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'len' sans documentation
+
+- **line :** 4949
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Trait 'JsFunction1' sans documentation
+
+- **line :** 4972
+
+- **suggestion :** Ajoutez /// avant cette trait
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Trait 'JsFunction2' sans documentation
+
+- **line :** 4976
+
+- **suggestion :** Ajoutez /// avant cette trait
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Trait 'JsFunction3' sans documentation
+
+- **line :** 4980
+
+- **suggestion :** Ajoutez /// avant cette trait
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Trait 'JsFunction4' sans documentation
+
+- **line :** 4984
+
+- **suggestion :** Ajoutez /// avant cette trait
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Trait 'JsFunction5' sans documentation
+
+- **line :** 4988
+
+- **suggestion :** Ajoutez /// avant cette trait
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Trait 'JsFunction6' sans documentation
+
+- **line :** 4992
+
+- **suggestion :** Ajoutez /// avant cette trait
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Trait 'JsFunction7' sans documentation
+
+- **line :** 4996
+
+- **suggestion :** Ajoutez /// avant cette trait
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Trait 'JsFunction8' sans documentation
+
+- **line :** 5000
+
+- **suggestion :** Ajoutez /// avant cette trait
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'apply_call' sans documentation
+
+- **line :** 5093
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'apply_bind' sans documentation
+
+- **line :** 5094
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'apply_call' sans documentation
+
+- **line :** 5102
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'apply_bind' sans documentation
+
+- **line :** 5107
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'apply_call' sans documentation
+
+- **line :** 5119
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'apply_bind' sans documentation
+
+- **line :** 5124
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'call' sans documentation
+
+- **line :** 5165
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'bindn' sans documentation
+
+- **line :** 5192
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'bind' sans documentation
+
+- **line :** 5220
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Trait 'FunctionIntoClosure' sans documentation
+
+- **line :** 5225
+
+- **suggestion :** Ajoutez /// avant cette trait
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'closure_ref' sans documentation
+
+- **line :** 5258
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from_closure' sans documentation
+
+- **line :** 5282
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Function ' sans documentation
+
+- **line :** 5293
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'try_from' sans documentation
+
+- **line :** 5300
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Default for Function ' sans documentation
+
+- **line :** 5306
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'default' sans documentation
+
+- **line :** 5307
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 5344
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'register' sans documentation
+
+- **line :** 5354
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'register_with_token' sans documentation
+
+- **line :** 5365
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'unregister' sans documentation
+
+- **line :** 5377
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -222921,7 +223185,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'next' sans documentation
 
-- **line :** 5588
+- **line :** 5393
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -222929,19 +223193,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'from_iterable' sans documentation
+- **Message :** Function 'next' sans documentation
 
-- **line :** 5597
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'concat' sans documentation
-
-- **line :** 5608
+- **line :** 5401
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -222949,19 +223203,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'map' sans documentation
+- **Message :** Function 'next_iterator' sans documentation
 
-- **line :** 5618
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'filter' sans documentation
-
-- **line :** 5632
+- **line :** 5410
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -222969,19 +223213,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'take' sans documentation
+- **Message :** Function 'return_' sans documentation
 
-- **line :** 5642
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'drop' sans documentation
-
-- **line :** 5649
+- **line :** 5420
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -222989,19 +223223,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'flat_map' sans documentation
+- **Message :** Function 'return_' sans documentation
 
-- **line :** 5659
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'reduce' sans documentation
-
-- **line :** 5669
+- **line :** 5427
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223009,9 +223233,129 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'to_array' sans documentation
+- **Message :** Function 'try_return' sans documentation
 
-- **line :** 5680
+- **line :** 5437
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'throw' sans documentation
+
+- **line :** 5448
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'throw' sans documentation
+
+- **line :** 5456
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'throw_value' sans documentation
+
+- **line :** 5467
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'next' sans documentation
+
+- **line :** 5489
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'return_' sans documentation
+
+- **line :** 5498
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'throw' sans documentation
+
+- **line :** 5508
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 5533
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 5541
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new_typed' sans documentation
+
+- **line :** 5549
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new_from_entries' sans documentation
+
+- **line :** 5556
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'clear' sans documentation
+
+- **line :** 5563
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'delete' sans documentation
+
+- **line :** 5569
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223021,7 +223365,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'for_each' sans documentation
 
-- **line :** 5687
+- **line :** 5583
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223029,19 +223373,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'some' sans documentation
+- **Message :** Function 'try_for_each' sans documentation
 
-- **line :** 5695
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'every' sans documentation
-
-- **line :** 5705
+- **line :** 5600
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223049,9 +223383,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'find' sans documentation
+- **Message :** Function 'get' sans documentation
 
-- **line :** 5715
+- **line :** 5613
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223059,9 +223393,89 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Impl 'Iterator ' sans documentation
+- **Message :** Function 'get' sans documentation
 
-- **line :** 5723
+- **line :** 5621
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_checked' sans documentation
+
+- **line :** 5628
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'has' sans documentation
+
+- **line :** 5635
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set' sans documentation
+
+- **line :** 5642
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'size' sans documentation
+
+- **line :** 5650
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_or_insert' sans documentation
+
+- **line :** 5657
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_or_insert_computed' sans documentation
+
+- **line :** 5665
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'group_by' sans documentation
+
+- **line :** 5677
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Default for Map<JsValue, JsValue> ' sans documentation
+
+- **line :** 5683
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -223069,7 +223483,47 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'looks_like_iterator' sans documentation
+- **Message :** Function 'default' sans documentation
+
+- **line :** 5684
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'entries' sans documentation
+
+- **line :** 5699
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'entries' sans documentation
+
+- **line :** 5708
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'entries_typed' sans documentation
+
+- **line :** 5717
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'keys' sans documentation
 
 - **line :** 5724
 
@@ -223079,7 +223533,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'next' sans documentation
+- **Message :** Function 'values' sans documentation
 
 - **line :** 5731
 
@@ -223091,7 +223545,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'next' sans documentation
 
-- **line :** 5766
+- **line :** 5754
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223099,7 +223553,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'next' sans documentation
+- **Message :** Function 'from_iterable' sans documentation
+
+- **line :** 5763
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'concat' sans documentation
 
 - **line :** 5774
 
@@ -223109,7 +223573,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'next_iterator' sans documentation
+- **Message :** Function 'map' sans documentation
 
 - **line :** 5784
 
@@ -223119,19 +223583,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Struct 'IterState' sans documentation
+- **Message :** Function 'filter' sans documentation
 
-- **line :** 5812
-
-- **suggestion :** Ajoutez /// avant cette struct
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'into_iter' sans documentation
-
-- **line :** 5820
+- **line :** 5798
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223139,19 +223593,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'next' sans documentation
+- **Message :** Function 'take' sans documentation
 
-- **line :** 5831
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'into_iter' sans documentation
-
-- **line :** 5840
+- **line :** 5808
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223159,29 +223603,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'next' sans documentation
+- **Message :** Function 'drop' sans documentation
 
-- **line :** 5851
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'IterState ' sans documentation
-
-- **line :** 5856
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 5857
+- **line :** 5815
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223189,7 +223613,47 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'next' sans documentation
+- **Message :** Function 'flat_map' sans documentation
+
+- **line :** 5825
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'reduce' sans documentation
+
+- **line :** 5835
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_array' sans documentation
+
+- **line :** 5846
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'for_each' sans documentation
+
+- **line :** 5853
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'some' sans documentation
 
 - **line :** 5861
 
@@ -223199,9 +223663,169 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
+- **Message :** Function 'every' sans documentation
+
+- **line :** 5871
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'find' sans documentation
+
+- **line :** 5881
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Iterator ' sans documentation
+
+- **line :** 5889
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'looks_like_iterator' sans documentation
+
+- **line :** 5890
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'next' sans documentation
+
+- **line :** 5897
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'next' sans documentation
+
+- **line :** 5932
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'next' sans documentation
+
+- **line :** 5940
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'next_iterator' sans documentation
+
+- **line :** 5950
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Struct 'IterState' sans documentation
+
+- **line :** 5978
+
+- **suggestion :** Ajoutez /// avant cette struct
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'into_iter' sans documentation
+
+- **line :** 5986
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'next' sans documentation
+
+- **line :** 5997
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'into_iter' sans documentation
+
+- **line :** 6006
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'next' sans documentation
+
+- **line :** 6017
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'IterState ' sans documentation
+
+- **line :** 6022
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 6023
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'next' sans documentation
+
+- **line :** 6027
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
 - **Message :** Function 'try_iter' sans documentation
 
-- **line :** 5884
+- **line :** 6050
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223211,7 +223835,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'AsyncIterable for JsValue ' sans documentation
 
-- **line :** 5999
+- **line :** 6165
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -223221,7 +223845,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'done' sans documentation
 
-- **line :** 6021
+- **line :** 6187
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223231,7 +223855,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'value' sans documentation
 
-- **line :** 6026
+- **line :** 6192
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223241,7 +223865,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'Math' sans documentation
 
-- **line :** 6030
+- **line :** 6196
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -223251,7 +223875,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'abs' sans documentation
 
-- **line :** 6041
+- **line :** 6207
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223261,7 +223885,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'acos' sans documentation
 
-- **line :** 6049
+- **line :** 6215
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223271,7 +223895,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'acosh' sans documentation
 
-- **line :** 6057
+- **line :** 6223
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223281,7 +223905,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'asin' sans documentation
 
-- **line :** 6065
+- **line :** 6231
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223291,7 +223915,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'asinh' sans documentation
 
-- **line :** 6072
+- **line :** 6238
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223301,7 +223925,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'atan' sans documentation
 
-- **line :** 6078
+- **line :** 6244
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223311,7 +223935,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'atan2' sans documentation
 
-- **line :** 6085
+- **line :** 6251
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223321,7 +223945,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'atanh' sans documentation
 
-- **line :** 6093
+- **line :** 6259
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223331,7 +223955,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'cbrt' sans documentation
 
-- **line :** 6100
+- **line :** 6266
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223341,7 +223965,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'ceil' sans documentation
 
-- **line :** 6107
+- **line :** 6273
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223351,7 +223975,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'clz32' sans documentation
 
-- **line :** 6114
+- **line :** 6280
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223361,7 +223985,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'cos' sans documentation
 
-- **line :** 6121
+- **line :** 6287
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223371,7 +223995,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'cosh' sans documentation
 
-- **line :** 6128
+- **line :** 6294
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223381,7 +224005,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'exp' sans documentation
 
-- **line :** 6135
+- **line :** 6301
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223391,7 +224015,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'expm1' sans documentation
 
-- **line :** 6142
+- **line :** 6308
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223401,7 +224025,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'floor' sans documentation
 
-- **line :** 6149
+- **line :** 6315
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223411,7 +224035,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'fround' sans documentation
 
-- **line :** 6156
+- **line :** 6322
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223421,7 +224045,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'hypot' sans documentation
 
-- **line :** 6162
+- **line :** 6328
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223431,7 +224055,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'imul' sans documentation
 
-- **line :** 6169
+- **line :** 6335
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223441,7 +224065,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'log' sans documentation
 
-- **line :** 6176
+- **line :** 6342
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223451,7 +224075,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'log10' sans documentation
 
-- **line :** 6182
+- **line :** 6348
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223461,7 +224085,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'log1p' sans documentation
 
-- **line :** 6187
+- **line :** 6353
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223471,7 +224095,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'log2' sans documentation
 
-- **line :** 6193
+- **line :** 6359
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223481,7 +224105,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'max' sans documentation
 
-- **line :** 6199
+- **line :** 6365
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223491,7 +224115,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'min' sans documentation
 
-- **line :** 6205
+- **line :** 6371
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223501,7 +224125,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'pow' sans documentation
 
-- **line :** 6211
+- **line :** 6377
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223511,7 +224135,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'random' sans documentation
 
-- **line :** 6221
+- **line :** 6387
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223521,7 +224145,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'round' sans documentation
 
-- **line :** 6227
+- **line :** 6393
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223531,7 +224155,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'sign' sans documentation
 
-- **line :** 6234
+- **line :** 6400
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223541,7 +224165,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'sin' sans documentation
 
-- **line :** 6240
+- **line :** 6406
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223551,7 +224175,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'sinh' sans documentation
 
-- **line :** 6247
+- **line :** 6413
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223561,7 +224185,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'sqrt' sans documentation
 
-- **line :** 6254
+- **line :** 6420
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223571,7 +224195,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'tan' sans documentation
 
-- **line :** 6260
+- **line :** 6426
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223581,7 +224205,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'tanh' sans documentation
 
-- **line :** 6267
+- **line :** 6433
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223591,7 +224215,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'trunc' sans documentation
 
-- **line :** 6274
+- **line :** 6440
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223601,7 +224225,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'f16round' sans documentation
 
-- **line :** 6281
+- **line :** 6447
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223611,7 +224235,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'sum_precise' sans documentation
 
-- **line :** 6290
+- **line :** 6456
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223621,7 +224245,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'is_finite' sans documentation
 
-- **line :** 6312
+- **line :** 6478
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223631,7 +224255,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'is_integer' sans documentation
 
-- **line :** 6318
+- **line :** 6484
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223641,7 +224265,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'is_nan' sans documentation
 
-- **line :** 6325
+- **line :** 6491
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223651,7 +224275,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'is_safe_integer' sans documentation
 
-- **line :** 6332
+- **line :** 6498
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223661,7 +224285,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
 
-- **line :** 6343
+- **line :** 6509
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223671,7 +224295,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'new_from_str' sans documentation
 
-- **line :** 6346
+- **line :** 6512
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223681,7 +224305,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'parse_int' sans documentation
 
-- **line :** 6353
+- **line :** 6519
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223691,7 +224315,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'parse_float' sans documentation
 
-- **line :** 6360
+- **line :** 6526
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223701,7 +224325,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'to_locale_string' sans documentation
 
-- **line :** 6368
+- **line :** 6534
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223711,7 +224335,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'to_locale_string' sans documentation
 
-- **line :** 6376
+- **line :** 6542
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223721,7 +224345,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'to_precision' sans documentation
 
-- **line :** 6387
+- **line :** 6554
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -223729,277 +224353,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'to_fixed' sans documentation
-
-- **line :** 6394
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'to_exponential' sans documentation
-
-- **line :** 6401
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'to_string' sans documentation
-
-- **line :** 6411
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'to_string_with_radix' sans documentation
-
-- **line :** 6418
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'value_of' sans documentation
-
-- **line :** 6425
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Number ' sans documentation
-
-- **line :** 6428
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'pow' sans documentation
-
-- **line :** 6468
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'unsigned_shr' sans documentation
-
-- **line :** 6478
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'From<' sans documentation
-
-- **line :** 6485
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'from' sans documentation
-
-- **line :** 6487
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'PartialEq<' sans documentation
-
-- **line :** 6492
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'eq' sans documentation
-
-- **line :** 6494
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'UpcastFrom<' sans documentation
-
-- **line :** 6499
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'UpcastFrom<Number> for f64 ' sans documentation
-
-- **line :** 6505
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Struct 'TryFromIntError' sans documentation
-
-- **line :** 6509
-
-- **suggestion :** Ajoutez /// avant cette struct
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'fmt' sans documentation
-
-- **line :** 6511
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-
-- **line :** 6512
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'std' sans documentation
-
-- **line :** 6518
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'TryFrom<' sans documentation
-
-- **line :** 6522
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'try_from' sans documentation
-
-- **line :** 6526
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'From<' sans documentation
-
-- **line :** 6539
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'from' sans documentation
-
-- **line :** 6541
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'From<Number> for f64 ' sans documentation
-
-- **line :** 6546
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'from' sans documentation
-
-- **line :** 6548
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'fmt' sans documentation
-
-- **line :** 6553
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-
-- **line :** 6555
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'fmt' sans documentation
-
-- **line :** 6560
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
+- **Message :** Function 'to_precision' sans documentation
 
 - **line :** 6562
 
@@ -224009,9 +224363,319 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
+- **Message :** Function 'to_fixed' sans documentation
+
+- **line :** 6570
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_fixed' sans documentation
+
+- **line :** 6578
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_exponential' sans documentation
+
+- **line :** 6586
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_exponential' sans documentation
+
+- **line :** 6594
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_string' sans documentation
+
+- **line :** 6604
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_string_with_radix' sans documentation
+
+- **line :** 6612
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_string_with_radix' sans documentation
+
+- **line :** 6620
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'value_of' sans documentation
+
+- **line :** 6627
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Number ' sans documentation
+
+- **line :** 6630
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'pow' sans documentation
+
+- **line :** 6670
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'unsigned_shr' sans documentation
+
+- **line :** 6680
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'From<' sans documentation
+
+- **line :** 6687
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from' sans documentation
+
+- **line :** 6689
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'PartialEq<' sans documentation
+
+- **line :** 6694
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'eq' sans documentation
+
+- **line :** 6696
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'UpcastFrom<' sans documentation
+
+- **line :** 6701
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'UpcastFrom<Number> for f64 ' sans documentation
+
+- **line :** 6707
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Struct 'TryFromIntError' sans documentation
+
+- **line :** 6711
+
+- **suggestion :** Ajoutez /// avant cette struct
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'fmt' sans documentation
+
+- **line :** 6713
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'fmt' sans documentation
+
+- **line :** 6714
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'std' sans documentation
+
+- **line :** 6720
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'TryFrom<' sans documentation
+
+- **line :** 6724
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'try_from' sans documentation
+
+- **line :** 6728
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'From<' sans documentation
+
+- **line :** 6741
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from' sans documentation
+
+- **line :** 6743
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'From<Number> for f64 ' sans documentation
+
+- **line :** 6748
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from' sans documentation
+
+- **line :** 6750
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'fmt' sans documentation
+
+- **line :** 6755
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'fmt' sans documentation
+
+- **line :** 6757
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'fmt' sans documentation
+
+- **line :** 6762
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'fmt' sans documentation
+
+- **line :** 6764
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
 - **Message :** Impl 'Default for Number ' sans documentation
 
-- **line :** 6567
+- **line :** 6769
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -224021,7 +224685,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'default' sans documentation
 
-- **line :** 6568
+- **line :** 6770
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -224031,7 +224695,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'PartialEq<BigInt> for Number ' sans documentation
 
-- **line :** 6573
+- **line :** 6775
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -224041,7 +224705,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'eq' sans documentation
 
-- **line :** 6575
+- **line :** 6777
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -224051,7 +224715,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Not for ' sans documentation
 
-- **line :** 6580
+- **line :** 6782
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -224061,7 +224725,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'not' sans documentation
 
-- **line :** 6584
+- **line :** 6786
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -224071,7 +224735,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'PartialOrd for Number ' sans documentation
 
-- **line :** 6604
+- **line :** 6806
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -224081,7 +224745,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'partial_cmp' sans documentation
 
-- **line :** 6606
+- **line :** 6808
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -224091,7 +224755,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'lt' sans documentation
 
-- **line :** 6619
+- **line :** 6821
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -224101,7 +224765,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'le' sans documentation
 
-- **line :** 6624
+- **line :** 6826
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -224111,7 +224775,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'ge' sans documentation
 
-- **line :** 6629
+- **line :** 6831
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -224121,7 +224785,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'gt' sans documentation
 
-- **line :** 6634
+- **line :** 6836
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -224131,7 +224795,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'FromStr for Number ' sans documentation
 
-- **line :** 6640
+- **line :** 6842
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -224141,7 +224805,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from_str' sans documentation
 
-- **line :** 6645
+- **line :** 6847
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -224151,7 +224815,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_date' sans documentation
 
-- **line :** 6662
+- **line :** 6864
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -224161,7 +224825,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_day' sans documentation
 
-- **line :** 6669
+- **line :** 6871
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -224171,7 +224835,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_full_year' sans documentation
 
-- **line :** 6675
+- **line :** 6877
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -224181,7 +224845,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_hours' sans documentation
 
-- **line :** 6681
+- **line :** 6883
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -224191,7 +224855,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_milliseconds' sans documentation
 
-- **line :** 6687
+- **line :** 6889
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -224201,7 +224865,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_minutes' sans documentation
 
-- **line :** 6693
+- **line :** 6895
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -224211,7 +224875,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_month' sans documentation
 
-- **line :** 6700
+- **line :** 6902
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -224221,7 +224885,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_seconds' sans documentation
 
-- **line :** 6706
+- **line :** 6908
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -224231,7 +224895,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_time' sans documentation
 
-- **line :** 6713
+- **line :** 6915
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -224241,7 +224905,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_timezone_offset' sans documentation
 
-- **line :** 6720
+- **line :** 6922
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -224251,7 +224915,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_utc_date' sans documentation
 
-- **line :** 6727
+- **line :** 6929
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -224261,7 +224925,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_utc_day' sans documentation
 
-- **line :** 6734
+- **line :** 6936
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -224271,7 +224935,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_utc_full_year' sans documentation
 
-- **line :** 6740
+- **line :** 6942
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -224281,7 +224945,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_utc_hours' sans documentation
 
-- **line :** 6746
+- **line :** 6948
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -224291,7 +224955,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_utc_milliseconds' sans documentation
 
-- **line :** 6753
+- **line :** 6955
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -224301,7 +224965,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_utc_minutes' sans documentation
 
-- **line :** 6759
+- **line :** 6961
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -224311,7 +224975,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_utc_month' sans documentation
 
-- **line :** 6766
+- **line :** 6968
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -224321,7 +224985,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_utc_seconds' sans documentation
 
-- **line :** 6772
+- **line :** 6974
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -224331,3107 +224995,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
 
-- **line :** 6780
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_0' sans documentation
-
-- **line :** 6787
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_with_year_month' sans documentation
-
-- **line :** 6795
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_with_year_month_day' sans documentation
-
-- **line :** 6803
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_with_year_month_day_hr' sans documentation
-
-- **line :** 6811
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_with_year_month_day_hr_min' sans documentation
-
-- **line :** 6819
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_with_year_month_day_hr_min_sec' sans documentation
-
-- **line :** 6833
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_with_year_month_day_hr_min_sec_milli' sans documentation
-
-- **line :** 6848
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'now' sans documentation
-
-- **line :** 6863
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'parse' sans documentation
-
-- **line :** 6871
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_date' sans documentation
-
-- **line :** 6877
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_full_year' sans documentation
-
-- **line :** 6884
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_full_year_with_month' sans documentation
-
-- **line :** 6891
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_full_year_with_month_date' sans documentation
-
-- **line :** 6898
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_hours' sans documentation
-
-- **line :** 6906
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_milliseconds' sans documentation
-
-- **line :** 6912
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_minutes' sans documentation
-
-- **line :** 6918
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_month' sans documentation
-
-- **line :** 6924
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_seconds' sans documentation
-
-- **line :** 6930
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_time' sans documentation
-
-- **line :** 6937
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_utc_date' sans documentation
-
-- **line :** 6944
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_utc_full_year' sans documentation
-
-- **line :** 6950
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_utc_full_year_with_month' sans documentation
-
-- **line :** 6956
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_utc_full_year_with_month_date' sans documentation
-
-- **line :** 6962
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_utc_hours' sans documentation
-
-- **line :** 6970
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_utc_milliseconds' sans documentation
-
-- **line :** 6977
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_utc_minutes' sans documentation
-
-- **line :** 6983
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_utc_month' sans documentation
-
-- **line :** 6989
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_utc_seconds' sans documentation
-
-- **line :** 6995
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'to_date_string' sans documentation
-
-- **line :** 7002
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'to_iso_string' sans documentation
-
-- **line :** 7011
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'to_json' sans documentation
-
-- **line :** 7017
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'to_locale_date_string' sans documentation
-
-- **line :** 7030
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'to_locale_date_string' sans documentation
-
-- **line :** 7038
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'to_locale_string' sans documentation
-
-- **line :** 7055
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'to_locale_string' sans documentation
-
-- **line :** 7063
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'to_locale_time_string' sans documentation
-
-- **line :** 7079
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'to_locale_time_string' sans documentation
-
-- **line :** 7087
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'to_locale_time_string_with_options' sans documentation
-
-- **line :** 7095
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'to_string' sans documentation
-
-- **line :** 7107
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'to_time_string' sans documentation
-
-- **line :** 7114
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'to_utc_string' sans documentation
-
-- **line :** 7121
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'utc' sans documentation
-
-- **line :** 7130
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'value_of' sans documentation
-
-- **line :** 7137
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'to_temporal_instant' sans documentation
-
-- **line :** 7148
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_writable' sans documentation
-
-- **line :** 7159
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_writable' sans documentation
-
-- **line :** 7162
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_enumerable' sans documentation
-
-- **line :** 7165
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_enumerable' sans documentation
-
-- **line :** 7168
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_configurable' sans documentation
-
-- **line :** 7171
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_configurable' sans documentation
-
-- **line :** 7174
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_get' sans documentation
-
-- **line :** 7177
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_get' sans documentation
-
-- **line :** 7180
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_set' sans documentation
-
-- **line :** 7183
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_set' sans documentation
-
-- **line :** 7186
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_value' sans documentation
-
-- **line :** 7189
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_value' sans documentation
-
-- **line :** 7192
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'PropertyDescriptor ' sans documentation
-
-- **line :** 7195
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 7197
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 7202
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_value' sans documentation
-
-- **line :** 7207
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_value' sans documentation
-
-- **line :** 7214
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Default for PropertyDescriptor ' sans documentation
-
-- **line :** 7221
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'default' sans documentation
-
-- **line :** 7222
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'assign' sans documentation
-
-- **line :** 7243
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'try_assign' sans documentation
-
-- **line :** 7254
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'assign2' sans documentation
-
-- **line :** 7265
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'assign3' sans documentation
-
-- **line :** 7276
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'assign_many' sans documentation
-
-- **line :** 7289
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'constructor' sans documentation
-
-- **line :** 7296
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'create' sans documentation
-
-- **line :** 7304
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'define_property' sans documentation
-
-- **line :** 7315
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'define_property' sans documentation
-
-- **line :** 7334
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'define_property_str' sans documentation
-
-- **line :** 7347
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'define_property_symbol' sans documentation
-
-- **line :** 7359
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'define_properties' sans documentation
-
-- **line :** 7373
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'try_define_properties' sans documentation
-
-- **line :** 7382
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'entries' sans documentation
-
-- **line :** 7398
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'entries' sans documentation
-
-- **line :** 7409
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'entries_typed' sans documentation
-
-- **line :** 7420
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'group_by' sans documentation
-
-- **line :** 7430
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'freeze' sans documentation
-
-- **line :** 7443
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'from_entries' sans documentation
-
-- **line :** 7453
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'from_entries' sans documentation
-
-- **line :** 7464
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'from_entries_typed' sans documentation
-
-- **line :** 7474
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_own_property_descriptor' sans documentation
-
-- **line :** 7486
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_own_property_descriptor' sans documentation
-
-- **line :** 7504
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_own_property_descriptor_str' sans documentation
-
-- **line :** 7517
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_own_property_descriptor_symbol' sans documentation
-
-- **line :** 7529
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_own_property_descriptors' sans documentation
-
-- **line :** 7540
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_own_property_descriptors' sans documentation
-
-- **line :** 7548
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_own_property_names' sans documentation
-
-- **line :** 7559
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_own_property_names' sans documentation
-
-- **line :** 7568
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_own_property_symbols' sans documentation
-
-- **line :** 7576
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_own_property_symbols' sans documentation
-
-- **line :** 7584
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_prototype_of' sans documentation
-
-- **line :** 7593
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'has_own_property' sans documentation
-
-- **line :** 7603
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'has_own' sans documentation
-
-- **line :** 7612
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'has_own' sans documentation
-
-- **line :** 7629
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'has_own_str' sans documentation
-
-- **line :** 7638
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'has_own_symbol' sans documentation
-
-- **line :** 7646
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'is' sans documentation
-
-- **line :** 7652
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'is_extensible' sans documentation
-
-- **line :** 7659
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'is_frozen' sans documentation
-
-- **line :** 7665
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'is_sealed' sans documentation
-
-- **line :** 7671
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'is_prototype_of' sans documentation
-
-- **line :** 7678
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'keys' sans documentation
-
-- **line :** 7686
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'keys' sans documentation
-
-- **line :** 7694
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 7702
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_typed' sans documentation
-
-- **line :** 7709
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'prevent_extensions' sans documentation
-
-- **line :** 7717
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'property_is_enumerable' sans documentation
-
-- **line :** 7725
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'property_is_enumerable' sans documentation
-
-- **line :** 7740
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'seal' sans documentation
-
-- **line :** 7749
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_prototype_of' sans documentation
-
-- **line :** 7760
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'try_set_prototype_of' sans documentation
-
-- **line :** 7768
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'to_locale_string' sans documentation
-
-- **line :** 7779
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'to_string' sans documentation
-
-- **line :** 7786
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'to_js_string' sans documentation
-
-- **line :** 7792
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'value_of' sans documentation
-
-- **line :** 7799
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'values' sans documentation
-
-- **line :** 7811
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'values' sans documentation
-
-- **line :** 7821
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'try_values' sans documentation
-
-- **line :** 7832
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Object ' sans documentation
-
-- **line :** 7835
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'eq' sans documentation
-
-- **line :** 7856
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Default for Object<JsValue> ' sans documentation
-
-- **line :** 7863
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'default' sans documentation
-
-- **line :** 7864
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 7882
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'revocable' sans documentation
-
-- **line :** 7889
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 7908
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_with_options' sans documentation
-
-- **line :** 7916
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 7935
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_with_options' sans documentation
-
-- **line :** 7943
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Mod 'Reflect' sans documentation
-
-- **line :** 7947
-
-- **suggestion :** Ajoutez /// avant cette mod
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'apply' sans documentation
-
-- **line :** 7958
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'construct' sans documentation
-
-- **line :** 7971
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'construct' sans documentation
-
-- **line :** 7983
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'construct_with_new_target' sans documentation
-
-- **line :** 7994
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'define_property' sans documentation
-
-- **line :** 8006
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'define_property' sans documentation
-
-- **line :** 8026
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'define_property_str' sans documentation
-
-- **line :** 8037
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'delete_property' sans documentation
-
-- **line :** 8049
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'delete_property' sans documentation
-
-- **line :** 8065
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'delete_property_str' sans documentation
-
-- **line :** 8075
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get' sans documentation
-
-- **line :** 8083
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get' sans documentation
-
-- **line :** 8094
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_str' sans documentation
-
-- **line :** 8103
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_symbol' sans documentation
-
-- **line :** 8110
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_f64' sans documentation
-
-- **line :** 8115
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_u32' sans documentation
-
-- **line :** 8120
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_own_property_descriptor' sans documentation
-
-- **line :** 8129
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_own_property_descriptor' sans documentation
-
-- **line :** 8149
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_own_property_descriptor_str' sans documentation
-
-- **line :** 8160
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_prototype_of' sans documentation
-
-- **line :** 8174
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_prototype_of' sans documentation
-
-- **line :** 8185
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'has' sans documentation
-
-- **line :** 8193
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'has' sans documentation
-
-- **line :** 8204
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'has_str' sans documentation
-
-- **line :** 8213
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'has_symbol' sans documentation
-
-- **line :** 8220
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'is_extensible' sans documentation
-
-- **line :** 8228
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'own_keys' sans documentation
-
-- **line :** 8235
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'prevent_extensions' sans documentation
-
-- **line :** 8244
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set' sans documentation
-
-- **line :** 8252
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set' sans documentation
-
-- **line :** 8267
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_symbol' sans documentation
-
-- **line :** 8281
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_str' sans documentation
-
-- **line :** 8293
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_f64' sans documentation
-
-- **line :** 8302
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_u32' sans documentation
-
-- **line :** 8311
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_with_receiver' sans documentation
-
-- **line :** 8322
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_prototype_of' sans documentation
-
-- **line :** 8337
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'exec' sans documentation
-
-- **line :** 8357
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'exec' sans documentation
-
-- **line :** 8365
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'flags' sans documentation
-
-- **line :** 8372
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'global' sans documentation
-
-- **line :** 8380
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'ignore_case' sans documentation
-
-- **line :** 8388
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'input' sans documentation
-
-- **line :** 8397
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'last_index' sans documentation
-
-- **line :** 8404
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_last_index' sans documentation
-
-- **line :** 8411
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'last_match' sans documentation
-
-- **line :** 8419
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'last_paren' sans documentation
-
-- **line :** 8428
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'left_context' sans documentation
-
-- **line :** 8437
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'multiline' sans documentation
-
-- **line :** 8445
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'n1' sans documentation
-
-- **line :** 8453
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'n2' sans documentation
-
-- **line :** 8455
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'n3' sans documentation
-
-- **line :** 8457
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'n4' sans documentation
-
-- **line :** 8459
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'n5' sans documentation
-
-- **line :** 8461
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'n6' sans documentation
-
-- **line :** 8463
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'n7' sans documentation
-
-- **line :** 8465
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'n8' sans documentation
-
-- **line :** 8467
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'n9' sans documentation
-
-- **line :** 8469
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 8475
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_regexp' sans documentation
-
-- **line :** 8477
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'right_context' sans documentation
-
-- **line :** 8486
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'source' sans documentation
-
-- **line :** 8494
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'sticky' sans documentation
-
-- **line :** 8504
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'test' sans documentation
-
-- **line :** 8512
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'to_string' sans documentation
-
-- **line :** 8520
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'unicode' sans documentation
-
-- **line :** 8528
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'dot_all' sans documentation
-
-- **line :** 8535
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'has_indices' sans documentation
-
-- **line :** 8542
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'unicode_sets' sans documentation
-
-- **line :** 8549
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'escape' sans documentation
-
-- **line :** 8557
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'index' sans documentation
-
-- **line :** 8574
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'input' sans documentation
-
-- **line :** 8578
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'groups' sans documentation
-
-- **line :** 8583
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'length' sans documentation
-
-- **line :** 8587
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get' sans documentation
-
-- **line :** 8592
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 8610
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 8618
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_typed' sans documentation
-
-- **line :** 8626
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_empty' sans documentation
-
-- **line :** 8633
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_from_items' sans documentation
-
-- **line :** 8640
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_from_iterable' sans documentation
-
-- **line :** 8647
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'add' sans documentation
-
-- **line :** 8654
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'clear' sans documentation
-
-- **line :** 8660
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'delete' sans documentation
-
-- **line :** 8667
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'for_each' sans documentation
-
-- **line :** 8675
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'for_each' sans documentation
-
-- **line :** 8683
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'try_for_each' sans documentation
-
-- **line :** 8690
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'has' sans documentation
-
-- **line :** 8700
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'size' sans documentation
-
-- **line :** 8707
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'union' sans documentation
-
-- **line :** 8714
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'intersection' sans documentation
-
-- **line :** 8721
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'difference' sans documentation
-
-- **line :** 8728
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'symmetric_difference' sans documentation
-
-- **line :** 8735
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'is_subset_of' sans documentation
-
-- **line :** 8742
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'is_superset_of' sans documentation
-
-- **line :** 8749
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'is_disjoint_from' sans documentation
-
-- **line :** 8756
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Default for Set<JsValue> ' sans documentation
-
-- **line :** 8759
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'default' sans documentation
-
-- **line :** 8760
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'entries' sans documentation
-
-- **line :** 8781
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'entries' sans documentation
-
-- **line :** 8792
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'entries_typed' sans documentation
-
-- **line :** 8803
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'keys' sans documentation
-
-- **line :** 8811
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'values' sans documentation
-
-- **line :** 8818
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 8837
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_with_message' sans documentation
-
-- **line :** 8841
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_with_message_and_error_options' sans documentation
-
-- **line :** 8849
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'error' sans documentation
-
-- **line :** 8860
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'suppressed' sans documentation
-
-- **line :** 8866
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 8887
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_with_options' sans documentation
-
-- **line :** 8895
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 8914
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_with_options' sans documentation
-
-- **line :** 8922
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 8941
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_with_options' sans documentation
-
-- **line :** 8949
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 8968
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 8977
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_typed' sans documentation
-
-- **line :** 8986
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set' sans documentation
-
-- **line :** 8993
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get' sans documentation
-
-- **line :** 9003
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get' sans documentation
-
-- **line :** 9011
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_checked' sans documentation
-
-- **line :** 9018
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'has' sans documentation
-
-- **line :** 9025
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'delete' sans documentation
-
-- **line :** 9032
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_or_insert' sans documentation
-
-- **line :** 9039
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_or_insert_computed' sans documentation
-
-- **line :** 9051
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Default for WeakMap ' sans documentation
-
-- **line :** 9058
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'default' sans documentation
-
-- **line :** 9059
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 9078
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 9085
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_typed' sans documentation
-
-- **line :** 9092
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'has' sans documentation
-
-- **line :** 9099
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'add' sans documentation
-
-- **line :** 9105
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'delete' sans documentation
-
-- **line :** 9112
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Default for WeakSet ' sans documentation
-
-- **line :** 9115
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'default' sans documentation
-
-- **line :** 9116
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 9134
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'deref' sans documentation
-
-- **line :** 9141
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Mod 'Temporal' sans documentation
-
-- **line :** 9146
-
-- **suggestion :** Ajoutez /// avant cette mod
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Mod 'WebAssembly' sans documentation
-
-- **line :** 9149
-
-- **suggestion :** Ajoutez /// avant cette mod
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'compile' sans documentation
-
-- **line :** 9163
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'compile' sans documentation
-
-- **line :** 9173
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'compile_streaming' sans documentation
-
-- **line :** 9184
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'compile_streaming' sans documentation
-
-- **line :** 9195
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'instantiate_buffer' sans documentation
-
-- **line :** 9203
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'instantiate_buffer' sans documentation
-
-- **line :** 9211
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'instantiate_module' sans documentation
-
-- **line :** 9219
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'instantiate_module' sans documentation
-
-- **line :** 9227
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'instantiate_streaming' sans documentation
-
-- **line :** 9237
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'instantiate_streaming' sans documentation
-
-- **line :** 9247
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'validate' sans documentation
-
-- **line :** 9255
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'validate_with_options' sans documentation
-
-- **line :** 9262
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'compile_with_options' sans documentation
-
-- **line :** 9272
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'compile_streaming_with_options' sans documentation
-
-- **line :** 9282
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'instantiate_buffer_with_options' sans documentation
-
-- **line :** 9293
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'instantiate_streaming_with_options' sans documentation
-
-- **line :** 9305
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_builtins' sans documentation
-
-- **line :** 9335
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_builtins' sans documentation
-
-- **line :** 9338
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_imported_string_constants' sans documentation
-
-- **line :** 9342
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_imported_string_constants' sans documentation
-
-- **line :** 9345
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'CompileOptions ' sans documentation
-
-- **line :** 9348
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Default for CompileOptions ' sans documentation
-
-- **line :** 9355
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'default' sans documentation
-
-- **line :** 9356
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'module' sans documentation
-
-- **line :** 9374
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'instance' sans documentation
-
-- **line :** 9378
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 9399
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_with_options' sans documentation
-
-- **line :** 9407
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 9430
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'exports' sans documentation
-
-- **line :** 9439
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 9460
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_with_options' sans documentation
-
-- **line :** 9468
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 9489
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_with_options' sans documentation
-
-- **line :** 9497
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 9518
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_with_options' sans documentation
-
-- **line :** 9525
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'custom_sections' sans documentation
-
-- **line :** 9536
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'exports' sans documentation
-
-- **line :** 9543
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'imports' sans documentation
-
-- **line :** 9550
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 9569
+- **line :** 6982
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -227441,7 +225005,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'new_with_value' sans documentation
 
-- **line :** 9576
+- **line :** 6991
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -227449,19 +225013,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'length' sans documentation
+- **Message :** Function 'new_0' sans documentation
 
-- **line :** 9584
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get' sans documentation
-
-- **line :** 9591
+- **line :** 6998
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -227469,19 +225023,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'get_raw' sans documentation
+- **Message :** Function 'new_with_year_month' sans documentation
 
-- **line :** 9598
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'grow' sans documentation
-
-- **line :** 9606
+- **line :** 7006
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -227489,19 +225033,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'grow_with_value' sans documentation
+- **Message :** Function 'new_with_year_month_day' sans documentation
 
-- **line :** 9614
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set' sans documentation
-
-- **line :** 9625
+- **line :** 7014
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -227509,9 +225043,609 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'set_raw' sans documentation
+- **Message :** Function 'new_with_year_month_day_hr' sans documentation
 
-- **line :** 9632
+- **line :** 7022
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new_with_year_month_day_hr_min' sans documentation
+
+- **line :** 7030
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new_with_year_month_day_hr_min_sec' sans documentation
+
+- **line :** 7044
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new_with_year_month_day_hr_min_sec_milli' sans documentation
+
+- **line :** 7059
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'now' sans documentation
+
+- **line :** 7074
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'parse' sans documentation
+
+- **line :** 7082
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_date' sans documentation
+
+- **line :** 7088
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_full_year' sans documentation
+
+- **line :** 7095
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_full_year_with_month' sans documentation
+
+- **line :** 7102
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_full_year_with_month_date' sans documentation
+
+- **line :** 7109
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_hours' sans documentation
+
+- **line :** 7117
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_milliseconds' sans documentation
+
+- **line :** 7123
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_minutes' sans documentation
+
+- **line :** 7129
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_month' sans documentation
+
+- **line :** 7135
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_seconds' sans documentation
+
+- **line :** 7141
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_time' sans documentation
+
+- **line :** 7148
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_utc_date' sans documentation
+
+- **line :** 7155
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_utc_full_year' sans documentation
+
+- **line :** 7161
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_utc_full_year_with_month' sans documentation
+
+- **line :** 7167
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_utc_full_year_with_month_date' sans documentation
+
+- **line :** 7173
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_utc_hours' sans documentation
+
+- **line :** 7181
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_utc_milliseconds' sans documentation
+
+- **line :** 7188
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_utc_minutes' sans documentation
+
+- **line :** 7194
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_utc_month' sans documentation
+
+- **line :** 7200
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_utc_seconds' sans documentation
+
+- **line :** 7206
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_date_string' sans documentation
+
+- **line :** 7214
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_date_string' sans documentation
+
+- **line :** 7222
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_iso_string' sans documentation
+
+- **line :** 7232
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_iso_string' sans documentation
+
+- **line :** 7242
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_json' sans documentation
+
+- **line :** 7249
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_json' sans documentation
+
+- **line :** 7257
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_locale_date_string' sans documentation
+
+- **line :** 7270
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_locale_date_string' sans documentation
+
+- **line :** 7278
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_locale_string' sans documentation
+
+- **line :** 7295
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_locale_string' sans documentation
+
+- **line :** 7303
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_locale_time_string' sans documentation
+
+- **line :** 7319
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_locale_time_string' sans documentation
+
+- **line :** 7327
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_locale_time_string_with_options' sans documentation
+
+- **line :** 7335
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_string' sans documentation
+
+- **line :** 7347
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_string' sans documentation
+
+- **line :** 7352
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_time_string' sans documentation
+
+- **line :** 7360
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_time_string' sans documentation
+
+- **line :** 7368
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_utc_string' sans documentation
+
+- **line :** 7376
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_utc_string' sans documentation
+
+- **line :** 7384
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'utc' sans documentation
+
+- **line :** 7393
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'value_of' sans documentation
+
+- **line :** 7400
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_temporal_instant' sans documentation
+
+- **line :** 7411
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_writable' sans documentation
+
+- **line :** 7422
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_writable' sans documentation
+
+- **line :** 7425
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_enumerable' sans documentation
+
+- **line :** 7428
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_enumerable' sans documentation
+
+- **line :** 7431
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_configurable' sans documentation
+
+- **line :** 7434
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_configurable' sans documentation
+
+- **line :** 7437
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_get' sans documentation
+
+- **line :** 7440
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_get' sans documentation
+
+- **line :** 7443
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_set' sans documentation
+
+- **line :** 7446
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_set' sans documentation
+
+- **line :** 7449
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_value' sans documentation
+
+- **line :** 7452
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_value' sans documentation
+
+- **line :** 7455
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'PropertyDescriptor ' sans documentation
+
+- **line :** 7458
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 7460
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -227521,7 +225655,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
 
-- **line :** 9649
+- **line :** 7465
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -227529,9 +225663,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'new' sans documentation
+- **Message :** Function 'new_value' sans documentation
 
-- **line :** 9666
+- **line :** 7470
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -227539,9 +225673,399 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'new_with_options' sans documentation
+- **Message :** Function 'new_value' sans documentation
 
-- **line :** 9672
+- **line :** 7477
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Default for PropertyDescriptor ' sans documentation
+
+- **line :** 7484
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'default' sans documentation
+
+- **line :** 7485
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'assign' sans documentation
+
+- **line :** 7506
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'try_assign' sans documentation
+
+- **line :** 7517
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'assign2' sans documentation
+
+- **line :** 7528
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'assign3' sans documentation
+
+- **line :** 7539
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'assign_many' sans documentation
+
+- **line :** 7552
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'constructor' sans documentation
+
+- **line :** 7559
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'create' sans documentation
+
+- **line :** 7567
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'define_property' sans documentation
+
+- **line :** 7578
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'define_property' sans documentation
+
+- **line :** 7597
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'define_property_str' sans documentation
+
+- **line :** 7610
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'define_property_symbol' sans documentation
+
+- **line :** 7622
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'define_properties' sans documentation
+
+- **line :** 7636
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'try_define_properties' sans documentation
+
+- **line :** 7645
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'entries' sans documentation
+
+- **line :** 7661
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'entries' sans documentation
+
+- **line :** 7672
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'entries_typed' sans documentation
+
+- **line :** 7683
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'group_by' sans documentation
+
+- **line :** 7693
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'freeze' sans documentation
+
+- **line :** 7706
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from_entries' sans documentation
+
+- **line :** 7716
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from_entries' sans documentation
+
+- **line :** 7727
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from_entries_typed' sans documentation
+
+- **line :** 7737
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_own_property_descriptor' sans documentation
+
+- **line :** 7749
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_own_property_descriptor' sans documentation
+
+- **line :** 7767
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_own_property_descriptor_str' sans documentation
+
+- **line :** 7780
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_own_property_descriptor_symbol' sans documentation
+
+- **line :** 7792
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_own_property_descriptors' sans documentation
+
+- **line :** 7803
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_own_property_descriptors' sans documentation
+
+- **line :** 7811
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_own_property_names' sans documentation
+
+- **line :** 7822
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_own_property_names' sans documentation
+
+- **line :** 7831
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_own_property_symbols' sans documentation
+
+- **line :** 7839
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_own_property_symbols' sans documentation
+
+- **line :** 7847
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_prototype_of' sans documentation
+
+- **line :** 7856
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'has_own_property' sans documentation
+
+- **line :** 7866
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'has_own' sans documentation
+
+- **line :** 7875
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'has_own' sans documentation
+
+- **line :** 7892
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'has_own_str' sans documentation
+
+- **line :** 7901
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'has_own_symbol' sans documentation
+
+- **line :** 7909
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -227551,7 +226075,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'is' sans documentation
 
-- **line :** 9683
+- **line :** 7915
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -227559,9 +226083,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'get_arg' sans documentation
+- **Message :** Function 'is_extensible' sans documentation
 
-- **line :** 9690
+- **line :** 7922
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -227569,9 +226093,1989 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'stack' sans documentation
+- **Message :** Function 'is_frozen' sans documentation
 
-- **line :** 9698
+- **line :** 7928
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'is_sealed' sans documentation
+
+- **line :** 7934
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'is_prototype_of' sans documentation
+
+- **line :** 7941
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'keys' sans documentation
+
+- **line :** 7949
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'keys' sans documentation
+
+- **line :** 7957
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 7965
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new_typed' sans documentation
+
+- **line :** 7972
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'prevent_extensions' sans documentation
+
+- **line :** 7980
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'property_is_enumerable' sans documentation
+
+- **line :** 7988
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'property_is_enumerable' sans documentation
+
+- **line :** 8003
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'seal' sans documentation
+
+- **line :** 8012
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_prototype_of' sans documentation
+
+- **line :** 8023
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'try_set_prototype_of' sans documentation
+
+- **line :** 8031
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_locale_string' sans documentation
+
+- **line :** 8042
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_string' sans documentation
+
+- **line :** 8049
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_js_string' sans documentation
+
+- **line :** 8055
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'value_of' sans documentation
+
+- **line :** 8062
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'values' sans documentation
+
+- **line :** 8074
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'values' sans documentation
+
+- **line :** 8084
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'try_values' sans documentation
+
+- **line :** 8095
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Object ' sans documentation
+
+- **line :** 8098
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'eq' sans documentation
+
+- **line :** 8119
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Default for Object<JsValue> ' sans documentation
+
+- **line :** 8126
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'default' sans documentation
+
+- **line :** 8127
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 8145
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'revocable' sans documentation
+
+- **line :** 8152
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 8171
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new_with_options' sans documentation
+
+- **line :** 8179
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 8198
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new_with_options' sans documentation
+
+- **line :** 8206
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Mod 'Reflect' sans documentation
+
+- **line :** 8210
+
+- **suggestion :** Ajoutez /// avant cette mod
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'apply' sans documentation
+
+- **line :** 8221
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'construct' sans documentation
+
+- **line :** 8234
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'construct' sans documentation
+
+- **line :** 8246
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'construct_with_new_target' sans documentation
+
+- **line :** 8257
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'define_property' sans documentation
+
+- **line :** 8269
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'define_property' sans documentation
+
+- **line :** 8289
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'define_property_str' sans documentation
+
+- **line :** 8300
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'delete_property' sans documentation
+
+- **line :** 8312
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'delete_property' sans documentation
+
+- **line :** 8328
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'delete_property_str' sans documentation
+
+- **line :** 8338
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get' sans documentation
+
+- **line :** 8346
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get' sans documentation
+
+- **line :** 8357
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_str' sans documentation
+
+- **line :** 8366
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_symbol' sans documentation
+
+- **line :** 8373
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_f64' sans documentation
+
+- **line :** 8378
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_u32' sans documentation
+
+- **line :** 8383
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_own_property_descriptor' sans documentation
+
+- **line :** 8392
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_own_property_descriptor' sans documentation
+
+- **line :** 8412
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_own_property_descriptor_str' sans documentation
+
+- **line :** 8423
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_prototype_of' sans documentation
+
+- **line :** 8437
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_prototype_of' sans documentation
+
+- **line :** 8448
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'has' sans documentation
+
+- **line :** 8456
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'has' sans documentation
+
+- **line :** 8467
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'has_str' sans documentation
+
+- **line :** 8476
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'has_symbol' sans documentation
+
+- **line :** 8483
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'is_extensible' sans documentation
+
+- **line :** 8491
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'own_keys' sans documentation
+
+- **line :** 8498
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'prevent_extensions' sans documentation
+
+- **line :** 8507
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set' sans documentation
+
+- **line :** 8515
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set' sans documentation
+
+- **line :** 8530
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_symbol' sans documentation
+
+- **line :** 8544
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_str' sans documentation
+
+- **line :** 8556
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_f64' sans documentation
+
+- **line :** 8565
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_u32' sans documentation
+
+- **line :** 8574
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_with_receiver' sans documentation
+
+- **line :** 8585
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_prototype_of' sans documentation
+
+- **line :** 8600
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'exec' sans documentation
+
+- **line :** 8620
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'exec' sans documentation
+
+- **line :** 8628
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'flags' sans documentation
+
+- **line :** 8636
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'flags' sans documentation
+
+- **line :** 8644
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'global' sans documentation
+
+- **line :** 8652
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'ignore_case' sans documentation
+
+- **line :** 8660
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'input' sans documentation
+
+- **line :** 8669
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'last_index' sans documentation
+
+- **line :** 8676
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_last_index' sans documentation
+
+- **line :** 8683
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'last_match' sans documentation
+
+- **line :** 8691
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'last_paren' sans documentation
+
+- **line :** 8700
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'left_context' sans documentation
+
+- **line :** 8709
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'multiline' sans documentation
+
+- **line :** 8717
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'n1' sans documentation
+
+- **line :** 8725
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'n2' sans documentation
+
+- **line :** 8727
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'n3' sans documentation
+
+- **line :** 8729
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'n4' sans documentation
+
+- **line :** 8731
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'n5' sans documentation
+
+- **line :** 8733
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'n6' sans documentation
+
+- **line :** 8735
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'n7' sans documentation
+
+- **line :** 8737
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'n8' sans documentation
+
+- **line :** 8739
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'n9' sans documentation
+
+- **line :** 8741
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 8747
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new_regexp' sans documentation
+
+- **line :** 8749
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'right_context' sans documentation
+
+- **line :** 8758
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'source' sans documentation
+
+- **line :** 8767
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'source' sans documentation
+
+- **line :** 8776
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'sticky' sans documentation
+
+- **line :** 8786
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'test' sans documentation
+
+- **line :** 8794
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_string' sans documentation
+
+- **line :** 8802
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_string' sans documentation
+
+- **line :** 8807
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'unicode' sans documentation
+
+- **line :** 8815
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'dot_all' sans documentation
+
+- **line :** 8822
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'has_indices' sans documentation
+
+- **line :** 8829
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'unicode_sets' sans documentation
+
+- **line :** 8836
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'escape' sans documentation
+
+- **line :** 8844
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'index' sans documentation
+
+- **line :** 8861
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'input' sans documentation
+
+- **line :** 8865
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'groups' sans documentation
+
+- **line :** 8870
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'length' sans documentation
+
+- **line :** 8874
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get' sans documentation
+
+- **line :** 8879
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 8897
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 8905
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new_typed' sans documentation
+
+- **line :** 8913
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new_empty' sans documentation
+
+- **line :** 8920
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new_from_items' sans documentation
+
+- **line :** 8927
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new_from_iterable' sans documentation
+
+- **line :** 8934
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'add' sans documentation
+
+- **line :** 8941
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'clear' sans documentation
+
+- **line :** 8947
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'delete' sans documentation
+
+- **line :** 8954
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'for_each' sans documentation
+
+- **line :** 8962
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'for_each' sans documentation
+
+- **line :** 8970
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'try_for_each' sans documentation
+
+- **line :** 8977
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'has' sans documentation
+
+- **line :** 8987
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'size' sans documentation
+
+- **line :** 8994
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'union' sans documentation
+
+- **line :** 9001
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'intersection' sans documentation
+
+- **line :** 9008
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'difference' sans documentation
+
+- **line :** 9015
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'symmetric_difference' sans documentation
+
+- **line :** 9022
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'is_subset_of' sans documentation
+
+- **line :** 9029
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'is_superset_of' sans documentation
+
+- **line :** 9036
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'is_disjoint_from' sans documentation
+
+- **line :** 9043
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Default for Set<JsValue> ' sans documentation
+
+- **line :** 9046
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'default' sans documentation
+
+- **line :** 9047
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'entries' sans documentation
+
+- **line :** 9068
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'entries' sans documentation
+
+- **line :** 9079
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'entries_typed' sans documentation
+
+- **line :** 9090
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'keys' sans documentation
+
+- **line :** 9098
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'values' sans documentation
+
+- **line :** 9105
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 9124
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new_with_message' sans documentation
+
+- **line :** 9128
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new_with_message_and_error_options' sans documentation
+
+- **line :** 9136
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'error' sans documentation
+
+- **line :** 9147
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'suppressed' sans documentation
+
+- **line :** 9153
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 9174
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new_with_options' sans documentation
+
+- **line :** 9182
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 9201
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new_with_options' sans documentation
+
+- **line :** 9209
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 9228
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new_with_options' sans documentation
+
+- **line :** 9236
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 9255
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 9264
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new_typed' sans documentation
+
+- **line :** 9273
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set' sans documentation
+
+- **line :** 9280
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get' sans documentation
+
+- **line :** 9290
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get' sans documentation
+
+- **line :** 9298
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_checked' sans documentation
+
+- **line :** 9305
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'has' sans documentation
+
+- **line :** 9312
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'delete' sans documentation
+
+- **line :** 9319
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_or_insert' sans documentation
+
+- **line :** 9326
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_or_insert_computed' sans documentation
+
+- **line :** 9338
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Default for WeakMap ' sans documentation
+
+- **line :** 9345
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'default' sans documentation
+
+- **line :** 9346
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 9365
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 9372
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new_typed' sans documentation
+
+- **line :** 9379
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'has' sans documentation
+
+- **line :** 9386
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'add' sans documentation
+
+- **line :** 9392
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'delete' sans documentation
+
+- **line :** 9399
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Default for WeakSet ' sans documentation
+
+- **line :** 9402
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'default' sans documentation
+
+- **line :** 9403
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 9421
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'deref' sans documentation
+
+- **line :** 9428
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Mod 'Temporal' sans documentation
+
+- **line :** 9433
+
+- **suggestion :** Ajoutez /// avant cette mod
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Mod 'WebAssembly' sans documentation
+
+- **line :** 9436
+
+- **suggestion :** Ajoutez /// avant cette mod
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'compile' sans documentation
+
+- **line :** 9450
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'compile' sans documentation
+
+- **line :** 9460
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'compile_streaming' sans documentation
+
+- **line :** 9471
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'compile_streaming' sans documentation
+
+- **line :** 9482
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'instantiate_buffer' sans documentation
+
+- **line :** 9490
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'instantiate_buffer' sans documentation
+
+- **line :** 9498
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'instantiate_module' sans documentation
+
+- **line :** 9506
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'instantiate_module' sans documentation
+
+- **line :** 9514
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'instantiate_streaming' sans documentation
+
+- **line :** 9524
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'instantiate_streaming' sans documentation
+
+- **line :** 9534
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'validate' sans documentation
+
+- **line :** 9542
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'validate_with_options' sans documentation
+
+- **line :** 9549
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'compile_with_options' sans documentation
+
+- **line :** 9559
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'compile_streaming_with_options' sans documentation
+
+- **line :** 9569
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'instantiate_buffer_with_options' sans documentation
+
+- **line :** 9580
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'instantiate_streaming_with_options' sans documentation
+
+- **line :** 9592
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_builtins' sans documentation
+
+- **line :** 9622
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_builtins' sans documentation
+
+- **line :** 9625
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_imported_string_constants' sans documentation
+
+- **line :** 9629
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_imported_string_constants' sans documentation
+
+- **line :** 9632
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'CompileOptions ' sans documentation
+
+- **line :** 9635
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Default for CompileOptions ' sans documentation
+
+- **line :** 9642
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'default' sans documentation
+
+- **line :** 9643
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'module' sans documentation
+
+- **line :** 9661
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'instance' sans documentation
+
+- **line :** 9665
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 9686
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new_with_options' sans documentation
+
+- **line :** 9694
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -227589,17 +228093,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'value' sans documentation
-
-- **line :** 9724
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_value' sans documentation
+- **Message :** Function 'exports' sans documentation
 
 - **line :** 9726
 
@@ -227609,9 +228103,19 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'value_of' sans documentation
+- **Message :** Function 'new' sans documentation
 
-- **line :** 9732
+- **line :** 9747
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new_with_options' sans documentation
+
+- **line :** 9755
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -227621,7 +228125,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
 
-- **line :** 9752
+- **line :** 9776
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -227629,39 +228133,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'buffer' sans documentation
+- **Message :** Function 'new_with_options' sans documentation
 
-- **line :** 9759
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'grow' sans documentation
-
-- **line :** 9770
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'to_resizable_buffer' sans documentation
-
-- **line :** 9779
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'to_fixed_length_buffer' sans documentation
-
-- **line :** 9787
+- **line :** 9784
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -227671,7 +228145,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
 
-- **line :** 9819
+- **line :** 9805
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -227679,7 +228153,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'promising' sans documentation
+- **Message :** Function 'new_with_options' sans documentation
+
+- **line :** 9812
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'custom_sections' sans documentation
+
+- **line :** 9823
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'exports' sans documentation
 
 - **line :** 9830
 
@@ -227689,19 +228183,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Mod 'JSON' sans documentation
+- **Message :** Function 'imports' sans documentation
 
-- **line :** 9839
-
-- **suggestion :** Ajoutez /// avant cette mod
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'parse' sans documentation
-
-- **line :** 9850
+- **line :** 9837
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -227709,7 +228193,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'stringify' sans documentation
+- **Message :** Function 'new' sans documentation
 
 - **line :** 9856
 
@@ -227719,69 +228203,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'raw_json' sans documentation
+- **Message :** Function 'new_with_value' sans documentation
 
-- **line :** 9865
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'is_raw_json' sans documentation
-
-- **line :** 9872
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'stringify_with_replacer' sans documentation
-
-- **line :** 9885
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'stringify_with_replacer' sans documentation
-
-- **line :** 9901
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'stringify_with_replacer_func' sans documentation
-
-- **line :** 9918
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'stringify_with_replacer_list' sans documentation
-
-- **line :** 9934
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'stringify_with_replacer_and_space' sans documentation
-
-- **line :** 9960
+- **line :** 9863
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -227791,7 +228215,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'length' sans documentation
 
-- **line :** 9979
+- **line :** 9871
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -227799,19 +228223,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'at' sans documentation
+- **Message :** Function 'get' sans documentation
 
-- **line :** 9987
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'char_at' sans documentation
-
-- **line :** 9995
+- **line :** 9878
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -227819,19 +228233,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'char_code_at' sans documentation
+- **Message :** Function 'get_raw' sans documentation
 
-- **line :** 10009
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'code_point_at' sans documentation
-
-- **line :** 10017
+- **line :** 9885
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -227839,19 +228243,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'code_point_at' sans documentation
+- **Message :** Function 'grow' sans documentation
 
-- **line :** 10025
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'try_code_point_at' sans documentation
-
-- **line :** 10033
+- **line :** 9893
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -227859,19 +228253,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'concat' sans documentation
+- **Message :** Function 'grow_with_value' sans documentation
 
-- **line :** 10041
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'concat' sans documentation
-
-- **line :** 10049
+- **line :** 9901
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -227879,19 +228263,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'concat_many' sans documentation
+- **Message :** Function 'set' sans documentation
 
-- **line :** 10056
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'ends_with' sans documentation
-
-- **line :** 10064
+- **line :** 9912
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -227899,19 +228273,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'ends_with' sans documentation
+- **Message :** Function 'set_raw' sans documentation
 
-- **line :** 10072
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'from_char_code' sans documentation
-
-- **line :** 10084
+- **line :** 9919
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -227919,19 +228283,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'from_char_code1' sans documentation
+- **Message :** Function 'new' sans documentation
 
-- **line :** 10089
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'from_char_code1' sans documentation
-
-- **line :** 10094
+- **line :** 9936
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -227939,19 +228293,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'from_char_code2' sans documentation
+- **Message :** Function 'new' sans documentation
 
-- **line :** 10099
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'from_char_code2' sans documentation
-
-- **line :** 10104
+- **line :** 9953
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -227959,19 +228303,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'from_char_code3' sans documentation
+- **Message :** Function 'new_with_options' sans documentation
 
-- **line :** 10109
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'from_char_code3' sans documentation
-
-- **line :** 10114
+- **line :** 9959
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -227979,19 +228313,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'from_char_code4' sans documentation
+- **Message :** Function 'is' sans documentation
 
-- **line :** 10119
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'from_char_code4' sans documentation
-
-- **line :** 10124
+- **line :** 9970
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -227999,19 +228323,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'from_char_code5' sans documentation
+- **Message :** Function 'get_arg' sans documentation
 
-- **line :** 10129
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'from_char_code5' sans documentation
-
-- **line :** 10134
+- **line :** 9977
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -228019,19 +228333,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'from_code_point' sans documentation
+- **Message :** Function 'stack' sans documentation
 
-- **line :** 10150
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'from_code_point1' sans documentation
-
-- **line :** 10154
+- **line :** 9985
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -228039,19 +228343,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'from_code_point2' sans documentation
+- **Message :** Function 'new' sans documentation
 
-- **line :** 10158
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'from_code_point3' sans documentation
-
-- **line :** 10162
+- **line :** 10004
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -228059,9 +228353,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'from_code_point4' sans documentation
+- **Message :** Function 'value' sans documentation
 
-- **line :** 10166
+- **line :** 10011
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -228069,7 +228363,147 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'from_code_point5' sans documentation
+- **Message :** Function 'set_value' sans documentation
+
+- **line :** 10013
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'value_of' sans documentation
+
+- **line :** 10019
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 10039
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'buffer' sans documentation
+
+- **line :** 10046
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'grow' sans documentation
+
+- **line :** 10057
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_resizable_buffer' sans documentation
+
+- **line :** 10066
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_fixed_length_buffer' sans documentation
+
+- **line :** 10074
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 10106
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'promising' sans documentation
+
+- **line :** 10117
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Mod 'JSON' sans documentation
+
+- **line :** 10126
+
+- **suggestion :** Ajoutez /// avant cette mod
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'parse' sans documentation
+
+- **line :** 10137
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'stringify' sans documentation
+
+- **line :** 10144
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'raw_json' sans documentation
+
+- **line :** 10153
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'is_raw_json' sans documentation
+
+- **line :** 10160
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'stringify' sans documentation
 
 - **line :** 10170
 
@@ -228079,19 +228513,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'includes' sans documentation
+- **Message :** Function 'stringify_with_replacer' sans documentation
 
-- **line :** 10177
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'index_of' sans documentation
-
-- **line :** 10185
+- **line :** 10183
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -228099,19 +228523,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'last_index_of' sans documentation
+- **Message :** Function 'stringify_with_replacer' sans documentation
 
-- **line :** 10193
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'locale_compare' sans documentation
-
-- **line :** 10202
+- **line :** 10199
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -228119,7 +228533,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'locale_compare' sans documentation
+- **Message :** Function 'stringify_with_replacer_func' sans documentation
 
 - **line :** 10216
 
@@ -228129,19 +228543,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'match_' sans documentation
+- **Message :** Function 'stringify_with_replacer_list' sans documentation
 
-- **line :** 10229
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'match_' sans documentation
-
-- **line :** 10236
+- **line :** 10232
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -228149,19 +228553,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'match_all' sans documentation
+- **Message :** Function 'stringify_with_replacer_and_space' sans documentation
 
-- **line :** 10243
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'match_all' sans documentation
-
-- **line :** 10250
+- **line :** 10258
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -228169,19 +228563,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'normalize' sans documentation
+- **Message :** Function 'length' sans documentation
 
-- **line :** 10257
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'pad_end' sans documentation
-
-- **line :** 10266
+- **line :** 10277
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -228189,19 +228573,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'pad_start' sans documentation
+- **Message :** Function 'at' sans documentation
 
-- **line :** 10275
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'repeat' sans documentation
-
-- **line :** 10282
+- **line :** 10285
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -228209,19 +228583,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'replace' sans documentation
+- **Message :** Function 'char_at' sans documentation
 
-- **line :** 10292
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'replace_with_function' sans documentation
-
-- **line :** 10297
+- **line :** 10293
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -228229,19 +228593,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'replace_with_function' sans documentation
+- **Message :** Function 'char_code_at' sans documentation
 
-- **line :** 10310
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'replace_by_pattern' sans documentation
-
-- **line :** 10317
+- **line :** 10307
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -228249,19 +228603,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'replace_by_pattern_with_function' sans documentation
+- **Message :** Function 'code_point_at' sans documentation
 
-- **line :** 10322
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'replace_by_pattern_with_function' sans documentation
-
-- **line :** 10335
+- **line :** 10315
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -228269,9 +228613,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'replace_all' sans documentation
+- **Message :** Function 'code_point_at' sans documentation
 
-- **line :** 10349
+- **line :** 10323
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -228279,7 +228623,37 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'replace_all_with_function' sans documentation
+- **Message :** Function 'try_code_point_at' sans documentation
+
+- **line :** 10331
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'concat' sans documentation
+
+- **line :** 10339
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'concat' sans documentation
+
+- **line :** 10347
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'concat_many' sans documentation
 
 - **line :** 10354
 
@@ -228289,19 +228663,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'replace_all_with_function' sans documentation
+- **Message :** Function 'ends_with' sans documentation
 
-- **line :** 10367
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'replace_all_by_pattern' sans documentation
-
-- **line :** 10374
+- **line :** 10362
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -228309,19 +228673,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'replace_all_by_pattern_with_function' sans documentation
+- **Message :** Function 'ends_with' sans documentation
 
-- **line :** 10380
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'replace_all_by_pattern_with_function' sans documentation
-
-- **line :** 10393
+- **line :** 10370
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -228329,19 +228683,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'search' sans documentation
+- **Message :** Function 'from_char_code' sans documentation
 
-- **line :** 10404
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'slice' sans documentation
-
-- **line :** 10411
+- **line :** 10382
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -228349,9 +228693,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'split' sans documentation
+- **Message :** Function 'from_char_code1' sans documentation
 
-- **line :** 10418
+- **line :** 10387
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -228359,7 +228703,67 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'split_limit' sans documentation
+- **Message :** Function 'from_char_code1' sans documentation
+
+- **line :** 10392
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from_char_code2' sans documentation
+
+- **line :** 10397
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from_char_code2' sans documentation
+
+- **line :** 10402
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from_char_code3' sans documentation
+
+- **line :** 10407
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from_char_code3' sans documentation
+
+- **line :** 10412
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from_char_code4' sans documentation
+
+- **line :** 10417
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from_char_code4' sans documentation
 
 - **line :** 10422
 
@@ -228369,19 +228773,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'split_by_pattern' sans documentation
+- **Message :** Function 'from_char_code5' sans documentation
 
-- **line :** 10426
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'split_by_pattern_limit' sans documentation
-
-- **line :** 10430
+- **line :** 10427
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -228389,19 +228783,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'starts_with' sans documentation
+- **Message :** Function 'from_char_code5' sans documentation
 
-- **line :** 10438
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'substring' sans documentation
-
-- **line :** 10445
+- **line :** 10432
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -228409,7 +228793,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'substr' sans documentation
+- **Message :** Function 'from_code_point' sans documentation
+
+- **line :** 10448
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from_code_point1' sans documentation
 
 - **line :** 10452
 
@@ -228419,19 +228813,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'to_locale_lower_case' sans documentation
+- **Message :** Function 'from_code_point2' sans documentation
 
-- **line :** 10459
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'to_locale_upper_case' sans documentation
-
-- **line :** 10466
+- **line :** 10456
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -228439,19 +228823,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'to_lower_case' sans documentation
+- **Message :** Function 'from_code_point3' sans documentation
 
-- **line :** 10473
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'to_string' sans documentation
-
-- **line :** 10481
+- **line :** 10460
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -228459,19 +228833,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'to_upper_case' sans documentation
+- **Message :** Function 'from_code_point4' sans documentation
 
-- **line :** 10488
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'trim' sans documentation
-
-- **line :** 10497
+- **line :** 10464
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -228479,19 +228843,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'is_well_formed' sans documentation
+- **Message :** Function 'from_code_point5' sans documentation
 
-- **line :** 10504
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'to_well_formed' sans documentation
-
-- **line :** 10511
+- **line :** 10468
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -228499,19 +228853,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'trim_end' sans documentation
+- **Message :** Function 'includes' sans documentation
 
-- **line :** 10518
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'trim_right' sans documentation
-
-- **line :** 10525
+- **line :** 10475
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -228519,19 +228863,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'trim_start' sans documentation
+- **Message :** Function 'index_of' sans documentation
 
-- **line :** 10532
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'trim_left' sans documentation
-
-- **line :** 10539
+- **line :** 10483
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -228539,19 +228873,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'value_of' sans documentation
+- **Message :** Function 'last_index_of' sans documentation
 
-- **line :** 10545
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'raw' sans documentation
-
-- **line :** 10552
+- **line :** 10491
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -228559,19 +228883,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'raw_0' sans documentation
+- **Message :** Function 'locale_compare' sans documentation
 
-- **line :** 10559
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'raw_1' sans documentation
-
-- **line :** 10566
+- **line :** 10500
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -228579,459 +228893,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'raw_2' sans documentation
+- **Message :** Function 'locale_compare' sans documentation
 
-- **line :** 10573
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'raw_3' sans documentation
-
-- **line :** 10584
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'raw_4' sans documentation
-
-- **line :** 10596
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'raw_5' sans documentation
-
-- **line :** 10609
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'raw_6' sans documentation
-
-- **line :** 10623
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'raw_7' sans documentation
-
-- **line :** 10638
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'UpcastFrom<String> for JsString ' sans documentation
-
-- **line :** 10653
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'UpcastFrom<JsString> for String ' sans documentation
-
-- **line :** 10654
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'UpcastFrom<' sans documentation
-
-- **line :** 10656
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'UpcastFrom<JsString> for ' sans documentation
-
-- **line :** 10657
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'UpcastFrom<char> for JsString ' sans documentation
-
-- **line :** 10659
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'UpcastFrom<JsString> for char ' sans documentation
-
-- **line :** 10660
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'wasm_bindgen' sans documentation
-
-- **line :** 10662
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'wasm_bindgen' sans documentation
-
-- **line :** 10663
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'wasm_bindgen' sans documentation
-
-- **line :** 10664
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'wasm_bindgen' sans documentation
-
-- **line :** 10665
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'JsString ' sans documentation
-
-- **line :** 10670
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'try_from' sans documentation
-
-- **line :** 10678
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'PartialEq<str> for JsString ' sans documentation
-
-- **line :** 10745
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'eq' sans documentation
-
-- **line :** 10747
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'eq' sans documentation
-
-- **line :** 10753
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'PartialEq<String> for JsString ' sans documentation
-
-- **line :** 10758
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'eq' sans documentation
-
-- **line :** 10759
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'eq' sans documentation
-
-- **line :** 10765
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Default for JsString ' sans documentation
-
-- **line :** 10770
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'default' sans documentation
-
-- **line :** 10771
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'from' sans documentation
-
-- **line :** 10777
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'From<String> for JsString ' sans documentation
-
-- **line :** 10782
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'from' sans documentation
-
-- **line :** 10783
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'From<char> for JsString ' sans documentation
-
-- **line :** 10788
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'from' sans documentation
-
-- **line :** 10790
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'from' sans documentation
-
-- **line :** 10796
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'From<JsString> for String ' sans documentation
-
-- **line :** 10801
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'from' sans documentation
-
-- **line :** 10802
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'fmt' sans documentation
-
-- **line :** 10807
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-
-- **line :** 10809
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'fmt' sans documentation
-
-- **line :** 10814
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'fmt' sans documentation
-
-- **line :** 10816
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'str' sans documentation
-
-- **line :** 10821
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'from_str' sans documentation
-
-- **line :** 10823
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'has_instance' sans documentation
-
-- **line :** 10841
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'is_concat_spreadable' sans documentation
-
-- **line :** 10849
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'async_iterator' sans documentation
-
-- **line :** 10856
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'dispose' sans documentation
-
-- **line :** 10863
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'async_dispose' sans documentation
-
-- **line :** 10871
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'iterator' sans documentation
-
-- **line :** 10878
+- **line :** 10514
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -229041,7 +228905,77 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'match_' sans documentation
 
-- **line :** 10886
+- **line :** 10527
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'match_' sans documentation
+
+- **line :** 10534
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'match_all' sans documentation
+
+- **line :** 10541
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'match_all' sans documentation
+
+- **line :** 10548
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'normalize' sans documentation
+
+- **line :** 10555
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'pad_end' sans documentation
+
+- **line :** 10564
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'pad_start' sans documentation
+
+- **line :** 10573
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'repeat' sans documentation
+
+- **line :** 10580
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -229051,7 +228985,117 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'replace' sans documentation
 
-- **line :** 10897
+- **line :** 10590
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'replace_with_function' sans documentation
+
+- **line :** 10595
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'replace_with_function' sans documentation
+
+- **line :** 10608
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'replace_by_pattern' sans documentation
+
+- **line :** 10615
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'replace_by_pattern_with_function' sans documentation
+
+- **line :** 10620
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'replace_by_pattern_with_function' sans documentation
+
+- **line :** 10633
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'replace_all' sans documentation
+
+- **line :** 10647
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'replace_all_with_function' sans documentation
+
+- **line :** 10652
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'replace_all_with_function' sans documentation
+
+- **line :** 10665
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'replace_all_by_pattern' sans documentation
+
+- **line :** 10672
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'replace_all_by_pattern_with_function' sans documentation
+
+- **line :** 10678
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'replace_all_by_pattern_with_function' sans documentation
+
+- **line :** 10691
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -229061,7 +229105,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'search' sans documentation
 
-- **line :** 10908
+- **line :** 10702
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -229069,9 +229113,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'species' sans documentation
+- **Message :** Function 'slice' sans documentation
 
-- **line :** 10915
+- **line :** 10709
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -229081,7 +229125,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'split' sans documentation
 
-- **line :** 10925
+- **line :** 10716
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -229089,19 +229133,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'to_primitive' sans documentation
+- **Message :** Function 'split_limit' sans documentation
 
-- **line :** 10933
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'to_string_tag' sans documentation
-
-- **line :** 10942
+- **line :** 10720
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -229109,9 +229143,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'for_' sans documentation
+- **Message :** Function 'split_by_pattern' sans documentation
 
-- **line :** 10950
+- **line :** 10724
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -229119,9 +229153,69 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'key_for' sans documentation
+- **Message :** Function 'split_by_pattern_limit' sans documentation
 
-- **line :** 10956
+- **line :** 10728
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'starts_with' sans documentation
+
+- **line :** 10736
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'substring' sans documentation
+
+- **line :** 10743
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'substr' sans documentation
+
+- **line :** 10750
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_locale_lower_case' sans documentation
+
+- **line :** 10757
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_locale_upper_case' sans documentation
+
+- **line :** 10764
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_lower_case' sans documentation
+
+- **line :** 10771
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -229131,7 +229225,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'to_string' sans documentation
 
-- **line :** 10963
+- **line :** 10779
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -229139,9 +229233,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'to_js_string' sans documentation
+- **Message :** Function 'to_upper_case' sans documentation
 
-- **line :** 10969
+- **line :** 10786
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -229149,9 +229243,69 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'unscopables' sans documentation
+- **Message :** Function 'trim' sans documentation
 
-- **line :** 10977
+- **line :** 10795
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'is_well_formed' sans documentation
+
+- **line :** 10802
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_well_formed' sans documentation
+
+- **line :** 10809
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'trim_end' sans documentation
+
+- **line :** 10816
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'trim_right' sans documentation
+
+- **line :** 10823
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'trim_start' sans documentation
+
+- **line :** 10830
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'trim_left' sans documentation
+
+- **line :** 10837
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -229161,7 +229315,637 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'value_of' sans documentation
 
-- **line :** 10983
+- **line :** 10843
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'raw' sans documentation
+
+- **line :** 10850
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'raw_0' sans documentation
+
+- **line :** 10857
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'raw_1' sans documentation
+
+- **line :** 10864
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'raw_2' sans documentation
+
+- **line :** 10871
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'raw_3' sans documentation
+
+- **line :** 10882
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'raw_4' sans documentation
+
+- **line :** 10894
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'raw_5' sans documentation
+
+- **line :** 10907
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'raw_6' sans documentation
+
+- **line :** 10921
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'raw_7' sans documentation
+
+- **line :** 10936
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'UpcastFrom<String> for JsString ' sans documentation
+
+- **line :** 10951
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'UpcastFrom<JsString> for String ' sans documentation
+
+- **line :** 10952
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'UpcastFrom<' sans documentation
+
+- **line :** 10954
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'UpcastFrom<JsString> for ' sans documentation
+
+- **line :** 10955
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'UpcastFrom<char> for JsString ' sans documentation
+
+- **line :** 10957
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'UpcastFrom<JsString> for char ' sans documentation
+
+- **line :** 10958
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'wasm_bindgen' sans documentation
+
+- **line :** 10960
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'wasm_bindgen' sans documentation
+
+- **line :** 10961
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'wasm_bindgen' sans documentation
+
+- **line :** 10962
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'wasm_bindgen' sans documentation
+
+- **line :** 10963
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'JsString ' sans documentation
+
+- **line :** 10968
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'try_from' sans documentation
+
+- **line :** 10976
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'PartialEq<str> for JsString ' sans documentation
+
+- **line :** 11043
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'eq' sans documentation
+
+- **line :** 11045
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'eq' sans documentation
+
+- **line :** 11051
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'PartialEq<String> for JsString ' sans documentation
+
+- **line :** 11056
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'eq' sans documentation
+
+- **line :** 11057
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'eq' sans documentation
+
+- **line :** 11063
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Default for JsString ' sans documentation
+
+- **line :** 11068
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'default' sans documentation
+
+- **line :** 11069
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from' sans documentation
+
+- **line :** 11075
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'From<String> for JsString ' sans documentation
+
+- **line :** 11080
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from' sans documentation
+
+- **line :** 11081
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'From<char> for JsString ' sans documentation
+
+- **line :** 11086
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from' sans documentation
+
+- **line :** 11088
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from' sans documentation
+
+- **line :** 11094
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'From<JsString> for String ' sans documentation
+
+- **line :** 11099
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from' sans documentation
+
+- **line :** 11100
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'fmt' sans documentation
+
+- **line :** 11105
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'fmt' sans documentation
+
+- **line :** 11107
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'fmt' sans documentation
+
+- **line :** 11112
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'fmt' sans documentation
+
+- **line :** 11114
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'str' sans documentation
+
+- **line :** 11119
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from_str' sans documentation
+
+- **line :** 11121
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'has_instance' sans documentation
+
+- **line :** 11139
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'is_concat_spreadable' sans documentation
+
+- **line :** 11147
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'async_iterator' sans documentation
+
+- **line :** 11154
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'dispose' sans documentation
+
+- **line :** 11161
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'async_dispose' sans documentation
+
+- **line :** 11169
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'iterator' sans documentation
+
+- **line :** 11176
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'match_' sans documentation
+
+- **line :** 11184
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'replace' sans documentation
+
+- **line :** 11195
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'search' sans documentation
+
+- **line :** 11206
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'species' sans documentation
+
+- **line :** 11213
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'split' sans documentation
+
+- **line :** 11223
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_primitive' sans documentation
+
+- **line :** 11231
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_string_tag' sans documentation
+
+- **line :** 11240
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'for_' sans documentation
+
+- **line :** 11248
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'key_for' sans documentation
+
+- **line :** 11254
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_string' sans documentation
+
+- **line :** 11262
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_string' sans documentation
+
+- **line :** 11269
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_js_string' sans documentation
+
+- **line :** 11275
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'unscopables' sans documentation
+
+- **line :** 11283
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'value_of' sans documentation
+
+- **line :** 11289
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -229171,7 +229955,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'description' sans documentation
 
-- **line :** 10990
+- **line :** 11296
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -229181,7 +229965,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'primitive_union_sealed' sans documentation
 
-- **line :** 10993
+- **line :** 11299
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -229191,7 +229975,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'Intl' sans documentation
 
-- **line :** 11183
+- **line :** 11489
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -229201,7 +229985,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_canonical_locales' sans documentation
 
-- **line :** 11196
+- **line :** 11502
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -229211,7 +229995,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_canonical_locales' sans documentation
 
-- **line :** 11207
+- **line :** 11513
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -229221,7 +230005,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'supported_values_of' sans documentation
 
-- **line :** 11215
+- **line :** 11521
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -229231,7 +230015,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'SupportedValuesKey' sans documentation
 
-- **line :** 11223
+- **line :** 11529
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -229241,7 +230025,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'LocaleMatcher' sans documentation
 
-- **line :** 11235
+- **line :** 11541
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -229251,7 +230035,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'CollatorUsage' sans documentation
 
-- **line :** 11243
+- **line :** 11549
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -229261,7 +230045,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'CollatorSensitivity' sans documentation
 
-- **line :** 11251
+- **line :** 11557
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -229271,7 +230055,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'CollatorCaseFirst' sans documentation
 
-- **line :** 11261
+- **line :** 11567
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -229281,7 +230065,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'NumberFormatStyle' sans documentation
 
-- **line :** 11270
+- **line :** 11576
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -229291,7 +230075,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'CurrencyDisplay' sans documentation
 
-- **line :** 11280
+- **line :** 11586
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -229301,7 +230085,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'CurrencySign' sans documentation
 
-- **line :** 11290
+- **line :** 11596
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -229311,7 +230095,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'UnitDisplay' sans documentation
 
-- **line :** 11298
+- **line :** 11604
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -229321,7 +230105,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'NumberFormatNotation' sans documentation
 
-- **line :** 11307
+- **line :** 11613
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -229331,7 +230115,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'CompactDisplay' sans documentation
 
-- **line :** 11317
+- **line :** 11623
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -229341,7 +230125,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'SignDisplay' sans documentation
 
-- **line :** 11325
+- **line :** 11631
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -229351,7 +230135,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'RoundingMode' sans documentation
 
-- **line :** 11335
+- **line :** 11641
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -229361,7 +230145,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'RoundingPriority' sans documentation
 
-- **line :** 11350
+- **line :** 11656
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -229371,7 +230155,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'TrailingZeroDisplay' sans documentation
 
-- **line :** 11359
+- **line :** 11665
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -229381,7 +230165,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'UseGrouping' sans documentation
 
-- **line :** 11378
+- **line :** 11684
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -229391,7 +230175,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'DateTimeStyle' sans documentation
 
-- **line :** 11395
+- **line :** 11701
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -229401,7 +230185,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'HourCycle' sans documentation
 
-- **line :** 11405
+- **line :** 11711
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -229411,7 +230195,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'WeekdayFormat' sans documentation
 
-- **line :** 11415
+- **line :** 11721
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -229421,7 +230205,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'EraFormat' sans documentation
 
-- **line :** 11424
+- **line :** 11730
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -229431,7 +230215,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'YearFormat' sans documentation
 
-- **line :** 11433
+- **line :** 11739
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -229441,7 +230225,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'MonthFormat' sans documentation
 
-- **line :** 11441
+- **line :** 11747
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -229451,7 +230235,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'DayFormat' sans documentation
 
-- **line :** 11457
+- **line :** 11763
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -229461,7 +230245,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'NumericFormat' sans documentation
 
-- **line :** 11467
+- **line :** 11773
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -229471,7 +230255,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'TimeZoneNameFormat' sans documentation
 
-- **line :** 11477
+- **line :** 11783
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -229481,7 +230265,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'DayPeriodFormat' sans documentation
 
-- **line :** 11489
+- **line :** 11795
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -229491,7 +230275,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'DateTimeFormatPartType' sans documentation
 
-- **line :** 11498
+- **line :** 11804
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -229501,7 +230285,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'NumberFormatPartType' sans documentation
 
-- **line :** 11518
+- **line :** 11824
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -229511,7 +230295,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'PluralRulesType' sans documentation
 
-- **line :** 11541
+- **line :** 11847
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -229521,7 +230305,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'PluralCategory' sans documentation
 
-- **line :** 11549
+- **line :** 11855
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -229531,7 +230315,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'RelativeTimeFormatNumeric' sans documentation
 
-- **line :** 11561
+- **line :** 11867
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -229541,7 +230325,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'RelativeTimeFormatStyle' sans documentation
 
-- **line :** 11569
+- **line :** 11875
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -229551,7 +230335,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'RelativeTimeFormatUnit' sans documentation
 
-- **line :** 11578
+- **line :** 11884
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -229561,7 +230345,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'RelativeTimeFormatPartType' sans documentation
 
-- **line :** 11600
+- **line :** 11906
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -229571,7 +230355,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'RangeSource' sans documentation
 
-- **line :** 11615
+- **line :** 11921
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -229581,7 +230365,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'ListFormatType' sans documentation
 
-- **line :** 11627
+- **line :** 11933
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -229591,7 +230375,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'ListFormatStyle' sans documentation
 
-- **line :** 11639
+- **line :** 11945
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -229601,7 +230385,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'ListFormatPartType' sans documentation
 
-- **line :** 11651
+- **line :** 11957
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -229611,7 +230395,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'SegmenterGranularity' sans documentation
 
-- **line :** 11661
+- **line :** 11967
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -229621,7 +230405,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'DisplayNamesType' sans documentation
 
-- **line :** 11673
+- **line :** 11979
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -229631,7 +230415,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'DisplayNamesStyle' sans documentation
 
-- **line :** 11691
+- **line :** 11997
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -229641,7 +230425,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'DisplayNamesFallback' sans documentation
 
-- **line :** 11703
+- **line :** 12009
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -229651,7 +230435,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'DisplayNamesLanguageDisplay' sans documentation
 
-- **line :** 11713
+- **line :** 12019
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -229661,606 +230445,6 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_locale_matcher' sans documentation
 
-- **line :** 11731
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_locale_matcher' sans documentation
-
-- **line :** 11733
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_numeric' sans documentation
-
-- **line :** 11736
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_numeric' sans documentation
-
-- **line :** 11738
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_style' sans documentation
-
-- **line :** 11741
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_style' sans documentation
-
-- **line :** 11743
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'RelativeTimeFormatOptions ' sans documentation
-
-- **line :** 11746
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 11747
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Default for RelativeTimeFormatOptions ' sans documentation
-
-- **line :** 11752
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'default' sans documentation
-
-- **line :** 11753
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_locale' sans documentation
-
-- **line :** 11770
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_numbering_system' sans documentation
-
-- **line :** 11774
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'type_' sans documentation
-
-- **line :** 11789
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'value' sans documentation
-
-- **line :** 11793
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'unit' sans documentation
-
-- **line :** 11797
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_locale_matcher' sans documentation
-
-- **line :** 11809
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_locale_matcher' sans documentation
-
-- **line :** 11812
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'LocaleMatcherOptions ' sans documentation
-
-- **line :** 11815
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 11816
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Default for LocaleMatcherOptions ' sans documentation
-
-- **line :** 11821
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'default' sans documentation
-
-- **line :** 11822
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_locale_matcher' sans documentation
-
-- **line :** 11838
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_locale_matcher' sans documentation
-
-- **line :** 11840
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_usage' sans documentation
-
-- **line :** 11843
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_usage' sans documentation
-
-- **line :** 11845
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_sensitivity' sans documentation
-
-- **line :** 11848
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_sensitivity' sans documentation
-
-- **line :** 11850
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_ignore_punctuation' sans documentation
-
-- **line :** 11853
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_ignore_punctuation' sans documentation
-
-- **line :** 11855
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_numeric' sans documentation
-
-- **line :** 11858
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_numeric' sans documentation
-
-- **line :** 11860
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_case_first' sans documentation
-
-- **line :** 11863
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_case_first' sans documentation
-
-- **line :** 11865
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'CollatorOptions ' sans documentation
-
-- **line :** 11867
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 11868
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Default for CollatorOptions ' sans documentation
-
-- **line :** 11872
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'default' sans documentation
-
-- **line :** 11873
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_locale' sans documentation
-
-- **line :** 11886
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_collation' sans documentation
-
-- **line :** 11888
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 11908
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 11918
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'compare' sans documentation
-
-- **line :** 11927
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'compare' sans documentation
-
-- **line :** 11937
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'resolved_options' sans documentation
-
-- **line :** 11946
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'resolved_options' sans documentation
-
-- **line :** 11955
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'supported_locales_of' sans documentation
-
-- **line :** 11965
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'supported_locales_of' sans documentation
-
-- **line :** 11977
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Default for Collator ' sans documentation
-
-- **line :** 11984
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'default' sans documentation
-
-- **line :** 11985
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Default for Collator ' sans documentation
-
-- **line :** 11994
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'default' sans documentation
-
-- **line :** 11995
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_locale_matcher' sans documentation
-
-- **line :** 12012
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_locale_matcher' sans documentation
-
-- **line :** 12014
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_calendar' sans documentation
-
-- **line :** 12018
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_calendar' sans documentation
-
-- **line :** 12020
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_numbering_system' sans documentation
-
-- **line :** 12023
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_numbering_system' sans documentation
-
-- **line :** 12025
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_time_zone' sans documentation
-
-- **line :** 12029
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_time_zone' sans documentation
-
-- **line :** 12031
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_hour12' sans documentation
-
-- **line :** 12035
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_hour12' sans documentation
-
 - **line :** 12037
 
 - **suggestion :** Ajoutez /// avant cette function
@@ -230269,9 +230453,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'get_hour_cycle' sans documentation
+- **Message :** Function 'set_locale_matcher' sans documentation
 
-- **line :** 12040
+- **line :** 12039
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -230279,7 +230463,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'set_hour_cycle' sans documentation
+- **Message :** Function 'get_numeric' sans documentation
 
 - **line :** 12042
 
@@ -230289,539 +230473,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'get_date_style' sans documentation
+- **Message :** Function 'set_numeric' sans documentation
 
-- **line :** 12046
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_date_style' sans documentation
-
-- **line :** 12048
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_time_style' sans documentation
-
-- **line :** 12051
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_time_style' sans documentation
-
-- **line :** 12053
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_weekday' sans documentation
-
-- **line :** 12057
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_weekday' sans documentation
-
-- **line :** 12059
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_era' sans documentation
-
-- **line :** 12062
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_era' sans documentation
-
-- **line :** 12064
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_year' sans documentation
-
-- **line :** 12067
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_year' sans documentation
-
-- **line :** 12069
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_month' sans documentation
-
-- **line :** 12072
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_month' sans documentation
-
-- **line :** 12074
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_day' sans documentation
-
-- **line :** 12077
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_day' sans documentation
-
-- **line :** 12079
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_hour' sans documentation
-
-- **line :** 12082
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_hour' sans documentation
-
-- **line :** 12084
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_minute' sans documentation
-
-- **line :** 12087
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_minute' sans documentation
-
-- **line :** 12089
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_second' sans documentation
-
-- **line :** 12092
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_second' sans documentation
-
-- **line :** 12094
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_fractional_second_digits' sans documentation
-
-- **line :** 12097
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_fractional_second_digits' sans documentation
-
-- **line :** 12099
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_time_zone_name' sans documentation
-
-- **line :** 12102
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_time_zone_name' sans documentation
-
-- **line :** 12104
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_day_period' sans documentation
-
-- **line :** 12107
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_day_period' sans documentation
-
-- **line :** 12109
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'DateTimeFormatOptions ' sans documentation
-
-- **line :** 12112
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 12113
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Default for DateTimeFormatOptions ' sans documentation
-
-- **line :** 12118
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'default' sans documentation
-
-- **line :** 12119
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_locale' sans documentation
-
-- **line :** 12136
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'type_' sans documentation
-
-- **line :** 12151
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'value' sans documentation
-
-- **line :** 12155
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'source' sans documentation
-
-- **line :** 12173
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 12193
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 12203
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'format' sans documentation
-
-- **line :** 12215
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'format' sans documentation
-
-- **line :** 12223
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'format_to_parts' sans documentation
-
-- **line :** 12231
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'format_to_parts' sans documentation
-
-- **line :** 12239
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'format_range' sans documentation
-
-- **line :** 12249
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'format_range_to_parts' sans documentation
-
-- **line :** 12263
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'resolved_options' sans documentation
-
-- **line :** 12276
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'resolved_options' sans documentation
-
-- **line :** 12285
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'supported_locales_of' sans documentation
-
-- **line :** 12295
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'supported_locales_of' sans documentation
-
-- **line :** 12307
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Default for DateTimeFormat ' sans documentation
-
-- **line :** 12314
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'default' sans documentation
-
-- **line :** 12315
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Default for DateTimeFormat ' sans documentation
-
-- **line :** 12324
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'default' sans documentation
-
-- **line :** 12325
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_locale_matcher' sans documentation
-
-- **line :** 12342
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_locale_matcher' sans documentation
-
-- **line :** 12344
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_numbering_system' sans documentation
-
-- **line :** 12348
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_numbering_system' sans documentation
-
-- **line :** 12350
+- **line :** 12044
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -230831,7 +230485,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_style' sans documentation
 
-- **line :** 12354
+- **line :** 12047
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -230841,7 +230495,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'set_style' sans documentation
 
-- **line :** 12356
+- **line :** 12049
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -230849,369 +230503,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'get_currency' sans documentation
+- **Message :** Impl 'RelativeTimeFormatOptions ' sans documentation
 
-- **line :** 12360
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_currency' sans documentation
-
-- **line :** 12362
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_currency_display' sans documentation
-
-- **line :** 12365
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_currency_display' sans documentation
-
-- **line :** 12367
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_currency_sign' sans documentation
-
-- **line :** 12370
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_currency_sign' sans documentation
-
-- **line :** 12372
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_unit' sans documentation
-
-- **line :** 12376
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_unit' sans documentation
-
-- **line :** 12378
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_unit_display' sans documentation
-
-- **line :** 12381
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_unit_display' sans documentation
-
-- **line :** 12383
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_notation' sans documentation
-
-- **line :** 12387
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_notation' sans documentation
-
-- **line :** 12389
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_compact_display' sans documentation
-
-- **line :** 12392
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_compact_display' sans documentation
-
-- **line :** 12394
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_sign_display' sans documentation
-
-- **line :** 12398
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_sign_display' sans documentation
-
-- **line :** 12400
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_minimum_integer_digits' sans documentation
-
-- **line :** 12404
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_minimum_integer_digits' sans documentation
-
-- **line :** 12406
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_minimum_fraction_digits' sans documentation
-
-- **line :** 12409
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_minimum_fraction_digits' sans documentation
-
-- **line :** 12411
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_maximum_fraction_digits' sans documentation
-
-- **line :** 12414
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_maximum_fraction_digits' sans documentation
-
-- **line :** 12416
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_minimum_significant_digits' sans documentation
-
-- **line :** 12419
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_minimum_significant_digits' sans documentation
-
-- **line :** 12421
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_maximum_significant_digits' sans documentation
-
-- **line :** 12424
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_maximum_significant_digits' sans documentation
-
-- **line :** 12426
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_use_grouping' sans documentation
-
-- **line :** 12430
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_use_grouping' sans documentation
-
-- **line :** 12432
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_rounding_mode' sans documentation
-
-- **line :** 12436
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_rounding_mode' sans documentation
-
-- **line :** 12438
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_rounding_priority' sans documentation
-
-- **line :** 12441
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_rounding_priority' sans documentation
-
-- **line :** 12443
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_rounding_increment' sans documentation
-
-- **line :** 12446
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_rounding_increment' sans documentation
-
-- **line :** 12448
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_trailing_zero_display' sans documentation
-
-- **line :** 12451
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_trailing_zero_display' sans documentation
-
-- **line :** 12454
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'NumberFormatOptions ' sans documentation
-
-- **line :** 12457
+- **line :** 12052
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -231221,7 +230515,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
 
-- **line :** 12458
+- **line :** 12053
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -231229,9 +230523,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Impl 'Default for NumberFormatOptions ' sans documentation
+- **Message :** Impl 'Default for RelativeTimeFormatOptions ' sans documentation
 
-- **line :** 12463
+- **line :** 12058
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -231241,7 +230535,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'default' sans documentation
 
-- **line :** 12464
+- **line :** 12059
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -231251,7 +230545,37 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_locale' sans documentation
 
-- **line :** 12481
+- **line :** 12077
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_locale' sans documentation
+
+- **line :** 12082
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_numbering_system' sans documentation
+
+- **line :** 12087
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_numbering_system' sans documentation
+
+- **line :** 12092
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -231261,7 +230585,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'type_' sans documentation
 
-- **line :** 12496
+- **line :** 12107
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -231271,7 +230595,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'value' sans documentation
 
-- **line :** 12500
+- **line :** 12112
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -231279,19 +230603,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'source' sans documentation
+- **Message :** Function 'value' sans documentation
 
-- **line :** 12518
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 12538
+- **line :** 12117
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -231299,149 +230613,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'new' sans documentation
+- **Message :** Function 'unit' sans documentation
 
-- **line :** 12548
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'format' sans documentation
-
-- **line :** 12560
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'format' sans documentation
-
-- **line :** 12571
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'format_to_parts' sans documentation
-
-- **line :** 12579
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'format_to_parts' sans documentation
-
-- **line :** 12590
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'format_range' sans documentation
-
-- **line :** 12602
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'format_range_to_parts' sans documentation
-
-- **line :** 12618
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'resolved_options' sans documentation
-
-- **line :** 12631
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'resolved_options' sans documentation
-
-- **line :** 12640
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'supported_locales_of' sans documentation
-
-- **line :** 12649
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'supported_locales_of' sans documentation
-
-- **line :** 12660
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Default for NumberFormat ' sans documentation
-
-- **line :** 12667
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'default' sans documentation
-
-- **line :** 12668
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Default for NumberFormat ' sans documentation
-
-- **line :** 12677
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'default' sans documentation
-
-- **line :** 12678
+- **line :** 12121
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -231451,7 +230625,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_locale_matcher' sans documentation
 
-- **line :** 12694
+- **line :** 12133
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -231461,7 +230635,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'set_locale_matcher' sans documentation
 
-- **line :** 12696
+- **line :** 12136
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -231469,209 +230643,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'get_type' sans documentation
+- **Message :** Impl 'LocaleMatcherOptions ' sans documentation
 
-- **line :** 12699
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_type' sans documentation
-
-- **line :** 12701
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_minimum_integer_digits' sans documentation
-
-- **line :** 12704
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_minimum_integer_digits' sans documentation
-
-- **line :** 12706
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_minimum_fraction_digits' sans documentation
-
-- **line :** 12709
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_minimum_fraction_digits' sans documentation
-
-- **line :** 12711
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_maximum_fraction_digits' sans documentation
-
-- **line :** 12714
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_maximum_fraction_digits' sans documentation
-
-- **line :** 12716
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_minimum_significant_digits' sans documentation
-
-- **line :** 12719
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_minimum_significant_digits' sans documentation
-
-- **line :** 12721
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_maximum_significant_digits' sans documentation
-
-- **line :** 12724
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_maximum_significant_digits' sans documentation
-
-- **line :** 12726
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_rounding_priority' sans documentation
-
-- **line :** 12729
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_rounding_priority' sans documentation
-
-- **line :** 12731
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_rounding_increment' sans documentation
-
-- **line :** 12734
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_rounding_increment' sans documentation
-
-- **line :** 12736
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_rounding_mode' sans documentation
-
-- **line :** 12739
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_rounding_mode' sans documentation
-
-- **line :** 12741
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_trailing_zero_display' sans documentation
-
-- **line :** 12744
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_trailing_zero_display' sans documentation
-
-- **line :** 12746
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'PluralRulesOptions ' sans documentation
-
-- **line :** 12749
+- **line :** 12139
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -231681,7 +230655,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
 
-- **line :** 12750
+- **line :** 12140
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -231689,9 +230663,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Impl 'Default for PluralRulesOptions ' sans documentation
+- **Message :** Impl 'Default for LocaleMatcherOptions ' sans documentation
 
-- **line :** 12755
+- **line :** 12145
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -231701,7 +230675,167 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'default' sans documentation
 
-- **line :** 12756
+- **line :** 12146
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_locale_matcher' sans documentation
+
+- **line :** 12162
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_locale_matcher' sans documentation
+
+- **line :** 12164
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_usage' sans documentation
+
+- **line :** 12167
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_usage' sans documentation
+
+- **line :** 12169
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_sensitivity' sans documentation
+
+- **line :** 12172
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_sensitivity' sans documentation
+
+- **line :** 12174
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_ignore_punctuation' sans documentation
+
+- **line :** 12177
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_ignore_punctuation' sans documentation
+
+- **line :** 12179
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_numeric' sans documentation
+
+- **line :** 12182
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_numeric' sans documentation
+
+- **line :** 12184
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_case_first' sans documentation
+
+- **line :** 12187
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_case_first' sans documentation
+
+- **line :** 12189
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'CollatorOptions ' sans documentation
+
+- **line :** 12191
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 12192
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Default for CollatorOptions ' sans documentation
+
+- **line :** 12196
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'default' sans documentation
+
+- **line :** 12197
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -231711,7 +230845,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_locale' sans documentation
 
-- **line :** 12773
+- **line :** 12211
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -231719,9 +230853,29 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'get_plural_categories' sans documentation
+- **Message :** Function 'get_locale' sans documentation
 
-- **line :** 12777
+- **line :** 12214
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_collation' sans documentation
+
+- **line :** 12217
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_collation' sans documentation
+
+- **line :** 12220
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -231731,7 +230885,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
 
-- **line :** 12797
+- **line :** 12240
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -231741,7 +230895,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
 
-- **line :** 12807
+- **line :** 12250
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'compare' sans documentation
+
+- **line :** 12259
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'compare' sans documentation
+
+- **line :** 12269
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -231751,7 +230925,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'resolved_options' sans documentation
 
-- **line :** 12819
+- **line :** 12278
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -231761,47 +230935,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'resolved_options' sans documentation
 
-- **line :** 12828
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'select' sans documentation
-
-- **line :** 12836
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'select' sans documentation
-
-- **line :** 12844
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'select_range' sans documentation
-
-- **line :** 12852
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'select_range' sans documentation
-
-- **line :** 12860
+- **line :** 12287
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -231811,7 +230945,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'supported_locales_of' sans documentation
 
-- **line :** 12869
+- **line :** 12297
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -231821,7 +230955,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'supported_locales_of' sans documentation
 
-- **line :** 12880
+- **line :** 12309
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -231829,9 +230963,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Impl 'Default for PluralRules ' sans documentation
+- **Message :** Impl 'Default for Collator ' sans documentation
 
-- **line :** 12887
+- **line :** 12316
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -231841,7 +230975,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'default' sans documentation
 
-- **line :** 12888
+- **line :** 12317
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -231849,9 +230983,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Impl 'Default for PluralRules ' sans documentation
+- **Message :** Impl 'Default for Collator ' sans documentation
 
-- **line :** 12897
+- **line :** 12326
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -231861,7 +230995,1187 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'default' sans documentation
 
-- **line :** 12898
+- **line :** 12327
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_locale_matcher' sans documentation
+
+- **line :** 12344
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_locale_matcher' sans documentation
+
+- **line :** 12346
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_calendar' sans documentation
+
+- **line :** 12350
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_calendar' sans documentation
+
+- **line :** 12352
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_numbering_system' sans documentation
+
+- **line :** 12355
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_numbering_system' sans documentation
+
+- **line :** 12357
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_time_zone' sans documentation
+
+- **line :** 12361
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_time_zone' sans documentation
+
+- **line :** 12363
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_hour12' sans documentation
+
+- **line :** 12367
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_hour12' sans documentation
+
+- **line :** 12369
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_hour_cycle' sans documentation
+
+- **line :** 12372
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_hour_cycle' sans documentation
+
+- **line :** 12374
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_date_style' sans documentation
+
+- **line :** 12378
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_date_style' sans documentation
+
+- **line :** 12380
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_time_style' sans documentation
+
+- **line :** 12383
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_time_style' sans documentation
+
+- **line :** 12385
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_weekday' sans documentation
+
+- **line :** 12389
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_weekday' sans documentation
+
+- **line :** 12391
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_era' sans documentation
+
+- **line :** 12394
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_era' sans documentation
+
+- **line :** 12396
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_year' sans documentation
+
+- **line :** 12399
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_year' sans documentation
+
+- **line :** 12401
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_month' sans documentation
+
+- **line :** 12404
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_month' sans documentation
+
+- **line :** 12406
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_day' sans documentation
+
+- **line :** 12409
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_day' sans documentation
+
+- **line :** 12411
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_hour' sans documentation
+
+- **line :** 12414
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_hour' sans documentation
+
+- **line :** 12416
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_minute' sans documentation
+
+- **line :** 12419
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_minute' sans documentation
+
+- **line :** 12421
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_second' sans documentation
+
+- **line :** 12424
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_second' sans documentation
+
+- **line :** 12426
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_fractional_second_digits' sans documentation
+
+- **line :** 12429
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_fractional_second_digits' sans documentation
+
+- **line :** 12431
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_time_zone_name' sans documentation
+
+- **line :** 12434
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_time_zone_name' sans documentation
+
+- **line :** 12436
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_day_period' sans documentation
+
+- **line :** 12439
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_day_period' sans documentation
+
+- **line :** 12441
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'DateTimeFormatOptions ' sans documentation
+
+- **line :** 12444
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 12445
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Default for DateTimeFormatOptions ' sans documentation
+
+- **line :** 12450
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'default' sans documentation
+
+- **line :** 12451
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_locale' sans documentation
+
+- **line :** 12469
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_locale' sans documentation
+
+- **line :** 12474
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'type_' sans documentation
+
+- **line :** 12489
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'value' sans documentation
+
+- **line :** 12494
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'value' sans documentation
+
+- **line :** 12499
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'source' sans documentation
+
+- **line :** 12517
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 12537
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 12547
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'format' sans documentation
+
+- **line :** 12559
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'format' sans documentation
+
+- **line :** 12567
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'format_to_parts' sans documentation
+
+- **line :** 12575
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'format_to_parts' sans documentation
+
+- **line :** 12583
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'format_range' sans documentation
+
+- **line :** 12594
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'format_range' sans documentation
+
+- **line :** 12609
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'format_range_to_parts' sans documentation
+
+- **line :** 12623
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'resolved_options' sans documentation
+
+- **line :** 12636
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'resolved_options' sans documentation
+
+- **line :** 12645
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'supported_locales_of' sans documentation
+
+- **line :** 12655
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'supported_locales_of' sans documentation
+
+- **line :** 12667
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Default for DateTimeFormat ' sans documentation
+
+- **line :** 12674
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'default' sans documentation
+
+- **line :** 12675
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Default for DateTimeFormat ' sans documentation
+
+- **line :** 12684
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'default' sans documentation
+
+- **line :** 12685
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_locale_matcher' sans documentation
+
+- **line :** 12702
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_locale_matcher' sans documentation
+
+- **line :** 12704
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_numbering_system' sans documentation
+
+- **line :** 12708
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_numbering_system' sans documentation
+
+- **line :** 12710
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_style' sans documentation
+
+- **line :** 12714
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_style' sans documentation
+
+- **line :** 12716
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_currency' sans documentation
+
+- **line :** 12720
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_currency' sans documentation
+
+- **line :** 12722
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_currency_display' sans documentation
+
+- **line :** 12725
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_currency_display' sans documentation
+
+- **line :** 12727
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_currency_sign' sans documentation
+
+- **line :** 12730
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_currency_sign' sans documentation
+
+- **line :** 12732
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_unit' sans documentation
+
+- **line :** 12736
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_unit' sans documentation
+
+- **line :** 12738
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_unit_display' sans documentation
+
+- **line :** 12741
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_unit_display' sans documentation
+
+- **line :** 12743
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_notation' sans documentation
+
+- **line :** 12747
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_notation' sans documentation
+
+- **line :** 12749
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_compact_display' sans documentation
+
+- **line :** 12752
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_compact_display' sans documentation
+
+- **line :** 12754
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_sign_display' sans documentation
+
+- **line :** 12758
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_sign_display' sans documentation
+
+- **line :** 12760
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_minimum_integer_digits' sans documentation
+
+- **line :** 12764
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_minimum_integer_digits' sans documentation
+
+- **line :** 12766
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_minimum_fraction_digits' sans documentation
+
+- **line :** 12769
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_minimum_fraction_digits' sans documentation
+
+- **line :** 12771
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_maximum_fraction_digits' sans documentation
+
+- **line :** 12774
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_maximum_fraction_digits' sans documentation
+
+- **line :** 12776
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_minimum_significant_digits' sans documentation
+
+- **line :** 12779
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_minimum_significant_digits' sans documentation
+
+- **line :** 12781
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_maximum_significant_digits' sans documentation
+
+- **line :** 12784
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_maximum_significant_digits' sans documentation
+
+- **line :** 12786
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_use_grouping' sans documentation
+
+- **line :** 12790
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_use_grouping' sans documentation
+
+- **line :** 12792
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_rounding_mode' sans documentation
+
+- **line :** 12796
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_rounding_mode' sans documentation
+
+- **line :** 12798
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_rounding_priority' sans documentation
+
+- **line :** 12801
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_rounding_priority' sans documentation
+
+- **line :** 12803
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_rounding_increment' sans documentation
+
+- **line :** 12806
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_rounding_increment' sans documentation
+
+- **line :** 12808
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_trailing_zero_display' sans documentation
+
+- **line :** 12811
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_trailing_zero_display' sans documentation
+
+- **line :** 12814
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'NumberFormatOptions ' sans documentation
+
+- **line :** 12817
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 12818
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Default for NumberFormatOptions ' sans documentation
+
+- **line :** 12823
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'default' sans documentation
+
+- **line :** 12824
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_locale' sans documentation
+
+- **line :** 12842
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_locale' sans documentation
+
+- **line :** 12847
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'type_' sans documentation
+
+- **line :** 12862
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'value' sans documentation
+
+- **line :** 12867
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'value' sans documentation
+
+- **line :** 12872
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'source' sans documentation
+
+- **line :** 12890
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 12910
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -231879,19 +232193,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'new' sans documentation
+- **Message :** Function 'format' sans documentation
 
-- **line :** 12930
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_with_options' sans documentation
-
-- **line :** 12940
+- **line :** 12932
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -231901,17 +232205,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'format' sans documentation
 
-- **line :** 12953
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'format' sans documentation
-
-- **line :** 12961
+- **line :** 12943
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -231921,7 +232215,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'format_to_parts' sans documentation
 
-- **line :** 12973
+- **line :** 12951
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -231931,7 +232225,37 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'format_to_parts' sans documentation
 
-- **line :** 12981
+- **line :** 12962
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'format_range' sans documentation
+
+- **line :** 12975
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'format_range' sans documentation
+
+- **line :** 12992
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'format_range_to_parts' sans documentation
+
+- **line :** 13008
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -231941,7 +232265,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'resolved_options' sans documentation
 
-- **line :** 12994
+- **line :** 13021
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -231950,48 +232274,18 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 - **Module :** rust
 - **Message :** Function 'resolved_options' sans documentation
-
-- **line :** 13003
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'supported_locales_of' sans documentation
-
-- **line :** 13012
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'supported_locales_of' sans documentation
-
-- **line :** 13023
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Default for RelativeTimeFormat ' sans documentation
 
 - **line :** 13030
 
-- **suggestion :** Ajoutez /// avant cette impl
+- **suggestion :** Ajoutez /// avant cette function
 
 - **module :** rust
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'default' sans documentation
+- **Message :** Function 'supported_locales_of' sans documentation
 
-- **line :** 13031
+- **line :** 13039
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -231999,9 +232293,19 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Impl 'Default for RelativeTimeFormat ' sans documentation
+- **Message :** Function 'supported_locales_of' sans documentation
 
-- **line :** 13040
+- **line :** 13050
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Default for NumberFormat ' sans documentation
+
+- **line :** 13057
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -232011,7 +232315,27 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'default' sans documentation
 
-- **line :** 13041
+- **line :** 13058
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Default for NumberFormat ' sans documentation
+
+- **line :** 13067
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'default' sans documentation
+
+- **line :** 13068
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -232021,7 +232345,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_locale_matcher' sans documentation
 
-- **line :** 13057
+- **line :** 13084
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -232031,7 +232355,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'set_locale_matcher' sans documentation
 
-- **line :** 13059
+- **line :** 13086
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -232041,7 +232365,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_type' sans documentation
 
-- **line :** 13062
+- **line :** 13089
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -232051,7 +232375,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'set_type' sans documentation
 
-- **line :** 13064
+- **line :** 13091
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -232059,19 +232383,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'get_style' sans documentation
+- **Message :** Function 'get_minimum_integer_digits' sans documentation
 
-- **line :** 13067
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_style' sans documentation
-
-- **line :** 13069
+- **line :** 13094
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -232079,47 +232393,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Impl 'ListFormatOptions ' sans documentation
-
-- **line :** 13072
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 13073
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Default for ListFormatOptions ' sans documentation
-
-- **line :** 13078
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'default' sans documentation
-
-- **line :** 13079
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_locale' sans documentation
+- **Message :** Function 'set_minimum_integer_digits' sans documentation
 
 - **line :** 13096
 
@@ -232129,7 +232403,57 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'type_' sans documentation
+- **Message :** Function 'get_minimum_fraction_digits' sans documentation
+
+- **line :** 13099
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_minimum_fraction_digits' sans documentation
+
+- **line :** 13101
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_maximum_fraction_digits' sans documentation
+
+- **line :** 13104
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_maximum_fraction_digits' sans documentation
+
+- **line :** 13106
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_minimum_significant_digits' sans documentation
+
+- **line :** 13109
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_minimum_significant_digits' sans documentation
 
 - **line :** 13111
 
@@ -232139,11 +232463,111 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'value' sans documentation
+- **Message :** Function 'get_maximum_significant_digits' sans documentation
 
-- **line :** 13115
+- **line :** 13114
 
 - **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_maximum_significant_digits' sans documentation
+
+- **line :** 13116
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_rounding_priority' sans documentation
+
+- **line :** 13119
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_rounding_priority' sans documentation
+
+- **line :** 13121
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_rounding_increment' sans documentation
+
+- **line :** 13124
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_rounding_increment' sans documentation
+
+- **line :** 13126
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_rounding_mode' sans documentation
+
+- **line :** 13129
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_rounding_mode' sans documentation
+
+- **line :** 13131
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_trailing_zero_display' sans documentation
+
+- **line :** 13134
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_trailing_zero_display' sans documentation
+
+- **line :** 13136
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'PluralRulesOptions ' sans documentation
+
+- **line :** 13139
+
+- **suggestion :** Ajoutez /// avant cette impl
 
 - **module :** rust
 
@@ -232151,7 +232575,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
 
-- **line :** 13133
+- **line :** 13140
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -232159,9 +232583,19 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'new' sans documentation
+- **Message :** Impl 'Default for PluralRulesOptions ' sans documentation
 
-- **line :** 13142
+- **line :** 13145
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'default' sans documentation
+
+- **line :** 13146
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -232169,19 +232603,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'format' sans documentation
+- **Message :** Function 'get_locale' sans documentation
 
-- **line :** 13152
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'format' sans documentation
-
-- **line :** 13159
+- **line :** 13164
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -232189,9 +232613,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'format_to_parts' sans documentation
+- **Message :** Function 'get_locale' sans documentation
 
-- **line :** 13166
+- **line :** 13169
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -232199,7 +232623,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'format_to_parts' sans documentation
+- **Message :** Function 'get_plural_categories' sans documentation
 
 - **line :** 13173
 
@@ -232209,19 +232633,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'resolved_options' sans documentation
+- **Message :** Function 'new' sans documentation
 
-- **line :** 13180
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'resolved_options' sans documentation
-
-- **line :** 13187
+- **line :** 13193
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -232229,17 +232643,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'supported_locales_of' sans documentation
-
-- **line :** 13194
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'supported_locales_of' sans documentation
+- **Message :** Function 'new' sans documentation
 
 - **line :** 13203
 
@@ -232249,19 +232653,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Impl 'Default for ListFormat ' sans documentation
+- **Message :** Function 'resolved_options' sans documentation
 
-- **line :** 13210
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'default' sans documentation
-
-- **line :** 13211
+- **line :** 13215
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -232269,19 +232663,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Impl 'Default for ListFormat ' sans documentation
+- **Message :** Function 'resolved_options' sans documentation
 
-- **line :** 13220
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'default' sans documentation
-
-- **line :** 13221
+- **line :** 13224
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -232289,19 +232673,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'get_locale_matcher' sans documentation
+- **Message :** Function 'select' sans documentation
 
-- **line :** 13237
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_locale_matcher' sans documentation
-
-- **line :** 13239
+- **line :** 13232
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -232309,19 +232683,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'get_granularity' sans documentation
+- **Message :** Function 'select' sans documentation
 
-- **line :** 13242
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_granularity' sans documentation
-
-- **line :** 13244
+- **line :** 13240
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -232329,17 +232693,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Impl 'SegmenterOptions ' sans documentation
-
-- **line :** 13247
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
+- **Message :** Function 'select_range' sans documentation
 
 - **line :** 13248
 
@@ -232349,9 +232703,39 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Impl 'Default for SegmenterOptions ' sans documentation
+- **Message :** Function 'select_range' sans documentation
 
-- **line :** 13253
+- **line :** 13256
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'supported_locales_of' sans documentation
+
+- **line :** 13265
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'supported_locales_of' sans documentation
+
+- **line :** 13276
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Default for PluralRules ' sans documentation
+
+- **line :** 13283
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -232361,7 +232745,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'default' sans documentation
 
-- **line :** 13254
+- **line :** 13284
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -232369,37 +232753,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'get_locale' sans documentation
+- **Message :** Impl 'Default for PluralRules ' sans documentation
 
-- **line :** 13271
+- **line :** 13293
 
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'segment' sans documentation
-
-- **line :** 13286
-
-- **suggestion :** Ajoutez /// avant cette function
+- **suggestion :** Ajoutez /// avant cette impl
 
 - **module :** rust
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'index' sans documentation
-
-- **line :** 13290
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'input' sans documentation
+- **Message :** Function 'default' sans documentation
 
 - **line :** 13294
 
@@ -232409,19 +232773,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'is_word_like' sans documentation
+- **Message :** Function 'new' sans documentation
 
-- **line :** 13298
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'containing' sans documentation
-
-- **line :** 13315
+- **line :** 13316
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -232431,337 +232785,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
 
-- **line :** 13333
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 13342
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'segment' sans documentation
-
-- **line :** 13348
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'resolved_options' sans documentation
-
-- **line :** 13355
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'resolved_options' sans documentation
-
-- **line :** 13362
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'supported_locales_of' sans documentation
-
-- **line :** 13369
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'supported_locales_of' sans documentation
-
-- **line :** 13378
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Default for Segmenter ' sans documentation
-
-- **line :** 13385
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'default' sans documentation
-
-- **line :** 13386
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Default for Segmenter ' sans documentation
-
-- **line :** 13395
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'default' sans documentation
-
-- **line :** 13396
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_locale_matcher' sans documentation
-
-- **line :** 13412
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_locale_matcher' sans documentation
-
-- **line :** 13414
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_type' sans documentation
-
-- **line :** 13417
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_type' sans documentation
-
-- **line :** 13419
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_style' sans documentation
-
-- **line :** 13422
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_style' sans documentation
-
-- **line :** 13424
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_fallback' sans documentation
-
-- **line :** 13427
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_fallback' sans documentation
-
-- **line :** 13429
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_language_display' sans documentation
-
-- **line :** 13432
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_language_display' sans documentation
-
-- **line :** 13436
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'DisplayNamesOptions ' sans documentation
-
-- **line :** 13439
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 13440
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Default for DisplayNamesOptions ' sans documentation
-
-- **line :** 13445
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'default' sans documentation
-
-- **line :** 13446
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_locale' sans documentation
-
-- **line :** 13463
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 13482
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 13491
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'of' sans documentation
-
-- **line :** 13502
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'resolved_options' sans documentation
-
-- **line :** 13509
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'resolved_options' sans documentation
-
-- **line :** 13516
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'supported_locales_of' sans documentation
-
-- **line :** 13523
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'supported_locales_of' sans documentation
-
-- **line :** 13532
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 13553
+- **line :** 13326
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -232771,1107 +232795,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'new_with_options' sans documentation
 
-- **line :** 13559
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'base_name' sans documentation
-
-- **line :** 13565
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'calendar' sans documentation
-
-- **line :** 13571
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'case_first' sans documentation
-
-- **line :** 13577
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'collation' sans documentation
-
-- **line :** 13583
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'hour_cycle' sans documentation
-
-- **line :** 13589
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'language' sans documentation
-
-- **line :** 13595
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'numbering_system' sans documentation
-
-- **line :** 13601
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'numeric' sans documentation
-
-- **line :** 13607
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'region' sans documentation
-
-- **line :** 13613
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'script' sans documentation
-
-- **line :** 13619
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'first_day_of_week' sans documentation
-
-- **line :** 13627
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'variants' sans documentation
-
-- **line :** 13634
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_calendars' sans documentation
-
-- **line :** 13640
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_collations' sans documentation
-
-- **line :** 13646
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_hour_cycles' sans documentation
-
-- **line :** 13652
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_numbering_systems' sans documentation
-
-- **line :** 13658
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_time_zones' sans documentation
-
-- **line :** 13664
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_week_info' sans documentation
-
-- **line :** 13672
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_text_info' sans documentation
-
-- **line :** 13680
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'maximize' sans documentation
-
-- **line :** 13686
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'minimize' sans documentation
-
-- **line :** 13692
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'first_day' sans documentation
-
-- **line :** 13707
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'weekend' sans documentation
-
-- **line :** 13711
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'minimal_days' sans documentation
-
-- **line :** 13715
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'direction' sans documentation
-
-- **line :** 13730
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Enum 'DurationFormatStyle' sans documentation
-
-- **line :** 13740
-
-- **suggestion :** Ajoutez /// avant cette enum
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Enum 'DurationUnitStyle' sans documentation
-
-- **line :** 13752
-
-- **suggestion :** Ajoutez /// avant cette enum
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Enum 'DurationTimeUnitStyle' sans documentation
-
-- **line :** 13763
-
-- **suggestion :** Ajoutez /// avant cette enum
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Enum 'DurationUnitDisplay' sans documentation
-
-- **line :** 13777
-
-- **suggestion :** Ajoutez /// avant cette enum
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Enum 'DurationFormatPartType' sans documentation
-
-- **line :** 13787
-
-- **suggestion :** Ajoutez /// avant cette enum
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_locale_matcher' sans documentation
-
-- **line :** 13815
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_locale_matcher' sans documentation
-
-- **line :** 13817
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_style' sans documentation
-
-- **line :** 13820
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_style' sans documentation
-
-- **line :** 13822
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_years' sans documentation
-
-- **line :** 13825
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_years' sans documentation
-
-- **line :** 13827
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_years_display' sans documentation
-
-- **line :** 13830
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_years_display' sans documentation
-
-- **line :** 13832
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_months' sans documentation
-
-- **line :** 13835
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_months' sans documentation
-
-- **line :** 13837
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_months_display' sans documentation
-
-- **line :** 13840
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_months_display' sans documentation
-
-- **line :** 13842
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_weeks' sans documentation
-
-- **line :** 13845
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_weeks' sans documentation
-
-- **line :** 13847
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_weeks_display' sans documentation
-
-- **line :** 13850
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_weeks_display' sans documentation
-
-- **line :** 13852
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_days' sans documentation
-
-- **line :** 13855
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_days' sans documentation
-
-- **line :** 13857
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_days_display' sans documentation
-
-- **line :** 13860
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_days_display' sans documentation
-
-- **line :** 13862
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_hours' sans documentation
-
-- **line :** 13865
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_hours' sans documentation
-
-- **line :** 13867
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_hours_display' sans documentation
-
-- **line :** 13870
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_hours_display' sans documentation
-
-- **line :** 13872
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_minutes' sans documentation
-
-- **line :** 13875
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_minutes' sans documentation
-
-- **line :** 13877
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_minutes_display' sans documentation
-
-- **line :** 13880
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_minutes_display' sans documentation
-
-- **line :** 13882
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_seconds' sans documentation
-
-- **line :** 13885
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_seconds' sans documentation
-
-- **line :** 13887
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_seconds_display' sans documentation
-
-- **line :** 13890
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_seconds_display' sans documentation
-
-- **line :** 13892
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_milliseconds' sans documentation
-
-- **line :** 13895
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_milliseconds' sans documentation
-
-- **line :** 13897
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_milliseconds_display' sans documentation
-
-- **line :** 13900
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_milliseconds_display' sans documentation
-
-- **line :** 13904
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_microseconds' sans documentation
-
-- **line :** 13907
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_microseconds' sans documentation
-
-- **line :** 13909
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_microseconds_display' sans documentation
-
-- **line :** 13912
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_microseconds_display' sans documentation
-
-- **line :** 13916
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_nanoseconds' sans documentation
-
-- **line :** 13919
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_nanoseconds' sans documentation
-
-- **line :** 13921
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_nanoseconds_display' sans documentation
-
-- **line :** 13924
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_nanoseconds_display' sans documentation
-
-- **line :** 13927
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_fractional_digits' sans documentation
-
-- **line :** 13930
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_fractional_digits' sans documentation
-
-- **line :** 13932
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'DurationFormatOptions ' sans documentation
-
-- **line :** 13935
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 13936
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Default for DurationFormatOptions ' sans documentation
-
-- **line :** 13941
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'default' sans documentation
-
-- **line :** 13942
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_locale' sans documentation
-
-- **line :** 13959
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_numbering_system' sans documentation
-
-- **line :** 13963
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'years' sans documentation
-
-- **line :** 13977
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_years' sans documentation
-
-- **line :** 13979
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'months' sans documentation
-
-- **line :** 13982
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_months' sans documentation
-
-- **line :** 13984
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'weeks' sans documentation
-
-- **line :** 13987
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_weeks' sans documentation
-
-- **line :** 13989
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'days' sans documentation
-
-- **line :** 13992
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_days' sans documentation
-
-- **line :** 13994
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'hours' sans documentation
-
-- **line :** 13997
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_hours' sans documentation
-
-- **line :** 13999
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'minutes' sans documentation
-
-- **line :** 14002
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_minutes' sans documentation
-
-- **line :** 14004
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'seconds' sans documentation
-
-- **line :** 14007
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_seconds' sans documentation
-
-- **line :** 14009
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'milliseconds' sans documentation
-
-- **line :** 14012
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_milliseconds' sans documentation
-
-- **line :** 14014
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'microseconds' sans documentation
-
-- **line :** 14017
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_microseconds' sans documentation
-
-- **line :** 14019
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'nanoseconds' sans documentation
-
-- **line :** 14022
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_nanoseconds' sans documentation
-
-- **line :** 14024
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Duration ' sans documentation
-
-- **line :** 14027
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 14028
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Default for Duration ' sans documentation
-
-- **line :** 14033
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'default' sans documentation
-
-- **line :** 14034
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'type_' sans documentation
-
-- **line :** 14051
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'value' sans documentation
-
-- **line :** 14055
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'unit' sans documentation
-
-- **line :** 14059
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 14078
+- **line :** 13336
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -233881,7 +232805,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'format' sans documentation
 
-- **line :** 14087
+- **line :** 13349
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'format' sans documentation
+
+- **line :** 13357
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -233891,7 +232825,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'format_to_parts' sans documentation
 
-- **line :** 14093
+- **line :** 13369
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'format_to_parts' sans documentation
+
+- **line :** 13377
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -233901,7 +232845,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'resolved_options' sans documentation
 
-- **line :** 14102
+- **line :** 13390
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'resolved_options' sans documentation
+
+- **line :** 13399
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -233911,7 +232865,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'supported_locales_of' sans documentation
 
-- **line :** 14110
+- **line :** 13408
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -233919,9 +232873,19 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Impl 'Default for DurationFormat ' sans documentation
+- **Message :** Function 'supported_locales_of' sans documentation
 
-- **line :** 14116
+- **line :** 13419
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Default for RelativeTimeFormat ' sans documentation
+
+- **line :** 13426
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -233931,7 +232895,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'default' sans documentation
 
-- **line :** 14117
+- **line :** 13427
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -233939,9 +232903,19 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'get_status' sans documentation
+- **Message :** Impl 'Default for RelativeTimeFormat ' sans documentation
 
-- **line :** 14139
+- **line :** 13436
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'default' sans documentation
+
+- **line :** 13437
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -233949,19 +232923,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'get_value' sans documentation
+- **Message :** Function 'get_locale_matcher' sans documentation
 
-- **line :** 14143
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_reason' sans documentation
-
-- **line :** 14147
+- **line :** 13453
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -233969,19 +232933,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'is_fulfilled' sans documentation
+- **Message :** Function 'set_locale_matcher' sans documentation
 
-- **line :** 14151
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'is_rejected' sans documentation
-
-- **line :** 14155
+- **line :** 13455
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -233989,19 +232943,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'from' sans documentation
+- **Message :** Function 'get_type' sans documentation
 
-- **line :** 14166
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'promise' sans documentation
-
-- **line :** 14193
+- **line :** 13458
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -234009,9 +232953,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'resolve' sans documentation
+- **Message :** Function 'set_type' sans documentation
 
-- **line :** 14197
+- **line :** 13460
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -234019,9 +232963,109 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'reject' sans documentation
+- **Message :** Function 'get_style' sans documentation
 
-- **line :** 14201
+- **line :** 13463
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_style' sans documentation
+
+- **line :** 13465
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'ListFormatOptions ' sans documentation
+
+- **line :** 13468
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 13469
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Default for ListFormatOptions ' sans documentation
+
+- **line :** 13474
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'default' sans documentation
+
+- **line :** 13475
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_locale' sans documentation
+
+- **line :** 13493
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_locale' sans documentation
+
+- **line :** 13498
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'type_' sans documentation
+
+- **line :** 13513
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'value' sans documentation
+
+- **line :** 13518
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'value' sans documentation
+
+- **line :** 13523
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -234030,6 +233074,1006 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
+
+- **line :** 13541
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 13550
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'format' sans documentation
+
+- **line :** 13560
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'format' sans documentation
+
+- **line :** 13567
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'format_to_parts' sans documentation
+
+- **line :** 13574
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'format_to_parts' sans documentation
+
+- **line :** 13581
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'resolved_options' sans documentation
+
+- **line :** 13588
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'resolved_options' sans documentation
+
+- **line :** 13595
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'supported_locales_of' sans documentation
+
+- **line :** 13602
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'supported_locales_of' sans documentation
+
+- **line :** 13611
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Default for ListFormat ' sans documentation
+
+- **line :** 13618
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'default' sans documentation
+
+- **line :** 13619
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Default for ListFormat ' sans documentation
+
+- **line :** 13628
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'default' sans documentation
+
+- **line :** 13629
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_locale_matcher' sans documentation
+
+- **line :** 13645
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_locale_matcher' sans documentation
+
+- **line :** 13647
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_granularity' sans documentation
+
+- **line :** 13650
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_granularity' sans documentation
+
+- **line :** 13652
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'SegmenterOptions ' sans documentation
+
+- **line :** 13655
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 13656
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Default for SegmenterOptions ' sans documentation
+
+- **line :** 13661
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'default' sans documentation
+
+- **line :** 13662
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_locale' sans documentation
+
+- **line :** 13680
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_locale' sans documentation
+
+- **line :** 13685
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'segment' sans documentation
+
+- **line :** 13701
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'segment' sans documentation
+
+- **line :** 13706
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'index' sans documentation
+
+- **line :** 13710
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'input' sans documentation
+
+- **line :** 13714
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'is_word_like' sans documentation
+
+- **line :** 13718
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'containing' sans documentation
+
+- **line :** 13735
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 13753
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 13762
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'segment' sans documentation
+
+- **line :** 13768
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'resolved_options' sans documentation
+
+- **line :** 13775
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'resolved_options' sans documentation
+
+- **line :** 13782
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'supported_locales_of' sans documentation
+
+- **line :** 13789
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'supported_locales_of' sans documentation
+
+- **line :** 13798
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Default for Segmenter ' sans documentation
+
+- **line :** 13805
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'default' sans documentation
+
+- **line :** 13806
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Default for Segmenter ' sans documentation
+
+- **line :** 13815
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'default' sans documentation
+
+- **line :** 13816
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_locale_matcher' sans documentation
+
+- **line :** 13832
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_locale_matcher' sans documentation
+
+- **line :** 13834
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_type' sans documentation
+
+- **line :** 13837
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_type' sans documentation
+
+- **line :** 13839
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_style' sans documentation
+
+- **line :** 13842
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_style' sans documentation
+
+- **line :** 13844
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_fallback' sans documentation
+
+- **line :** 13847
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_fallback' sans documentation
+
+- **line :** 13849
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_language_display' sans documentation
+
+- **line :** 13852
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_language_display' sans documentation
+
+- **line :** 13856
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'DisplayNamesOptions ' sans documentation
+
+- **line :** 13859
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 13860
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Default for DisplayNamesOptions ' sans documentation
+
+- **line :** 13865
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'default' sans documentation
+
+- **line :** 13866
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_locale' sans documentation
+
+- **line :** 13884
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_locale' sans documentation
+
+- **line :** 13889
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 13908
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 13917
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'of' sans documentation
+
+- **line :** 13928
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'resolved_options' sans documentation
+
+- **line :** 13935
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'resolved_options' sans documentation
+
+- **line :** 13942
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'supported_locales_of' sans documentation
+
+- **line :** 13949
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'supported_locales_of' sans documentation
+
+- **line :** 13958
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 13979
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new_with_options' sans documentation
+
+- **line :** 13985
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'base_name' sans documentation
+
+- **line :** 13992
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'base_name' sans documentation
+
+- **line :** 13999
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'calendar' sans documentation
+
+- **line :** 14005
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'case_first' sans documentation
+
+- **line :** 14011
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'collation' sans documentation
+
+- **line :** 14017
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'hour_cycle' sans documentation
+
+- **line :** 14023
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'language' sans documentation
+
+- **line :** 14030
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'language' sans documentation
+
+- **line :** 14037
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'numbering_system' sans documentation
+
+- **line :** 14043
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'numeric' sans documentation
+
+- **line :** 14049
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'region' sans documentation
+
+- **line :** 14055
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'script' sans documentation
+
+- **line :** 14061
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'first_day_of_week' sans documentation
+
+- **line :** 14069
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'variants' sans documentation
+
+- **line :** 14076
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_calendars' sans documentation
+
+- **line :** 14082
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_collations' sans documentation
+
+- **line :** 14088
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_hour_cycles' sans documentation
+
+- **line :** 14094
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_numbering_systems' sans documentation
+
+- **line :** 14100
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_time_zones' sans documentation
+
+- **line :** 14106
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_week_info' sans documentation
+
+- **line :** 14114
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_text_info' sans documentation
+
+- **line :** 14122
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'maximize' sans documentation
+
+- **line :** 14128
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'minimize' sans documentation
+
+- **line :** 14134
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'first_day' sans documentation
+
+- **line :** 14149
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'weekend' sans documentation
+
+- **line :** 14153
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'minimal_days' sans documentation
+
+- **line :** 14157
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'direction' sans documentation
+
+- **line :** 14173
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'direction' sans documentation
+
+- **line :** 14178
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Enum 'DurationFormatStyle' sans documentation
+
+- **line :** 14188
+
+- **suggestion :** Ajoutez /// avant cette enum
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Enum 'DurationUnitStyle' sans documentation
+
+- **line :** 14200
+
+- **suggestion :** Ajoutez /// avant cette enum
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Enum 'DurationTimeUnitStyle' sans documentation
+
+- **line :** 14211
+
+- **suggestion :** Ajoutez /// avant cette enum
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Enum 'DurationUnitDisplay' sans documentation
+
+- **line :** 14225
+
+- **suggestion :** Ajoutez /// avant cette enum
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Enum 'DurationFormatPartType' sans documentation
+
+- **line :** 14235
+
+- **suggestion :** Ajoutez /// avant cette enum
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_locale_matcher' sans documentation
+
+- **line :** 14263
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_locale_matcher' sans documentation
 
 - **line :** 14265
 
@@ -234039,7 +234083,77 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'new' sans documentation
+- **Message :** Function 'get_style' sans documentation
+
+- **line :** 14268
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_style' sans documentation
+
+- **line :** 14270
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_years' sans documentation
+
+- **line :** 14273
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_years' sans documentation
+
+- **line :** 14275
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_years_display' sans documentation
+
+- **line :** 14278
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_years_display' sans documentation
+
+- **line :** 14280
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_months' sans documentation
+
+- **line :** 14283
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_months' sans documentation
 
 - **line :** 14285
 
@@ -234049,19 +234163,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'new_typed' sans documentation
+- **Message :** Function 'get_months_display' sans documentation
 
-- **line :** 14294
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'all' sans documentation
-
-- **line :** 14306
+- **line :** 14288
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -234069,9 +234173,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'all' sans documentation
+- **Message :** Function 'set_months_display' sans documentation
 
-- **line :** 14316
+- **line :** 14290
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -234079,7 +234183,147 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'all_iterable' sans documentation
+- **Message :** Function 'get_weeks' sans documentation
+
+- **line :** 14293
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_weeks' sans documentation
+
+- **line :** 14295
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_weeks_display' sans documentation
+
+- **line :** 14298
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_weeks_display' sans documentation
+
+- **line :** 14300
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_days' sans documentation
+
+- **line :** 14303
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_days' sans documentation
+
+- **line :** 14305
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_days_display' sans documentation
+
+- **line :** 14308
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_days_display' sans documentation
+
+- **line :** 14310
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_hours' sans documentation
+
+- **line :** 14313
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_hours' sans documentation
+
+- **line :** 14315
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_hours_display' sans documentation
+
+- **line :** 14318
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_hours_display' sans documentation
+
+- **line :** 14320
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_minutes' sans documentation
+
+- **line :** 14323
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_minutes' sans documentation
+
+- **line :** 14325
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_minutes_display' sans documentation
 
 - **line :** 14328
 
@@ -234089,9 +234333,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'all_settled' sans documentation
+- **Message :** Function 'set_minutes_display' sans documentation
 
-- **line :** 14339
+- **line :** 14330
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -234099,7 +234343,67 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'all_settled' sans documentation
+- **Message :** Function 'get_seconds' sans documentation
+
+- **line :** 14333
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_seconds' sans documentation
+
+- **line :** 14335
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_seconds_display' sans documentation
+
+- **line :** 14338
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_seconds_display' sans documentation
+
+- **line :** 14340
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_milliseconds' sans documentation
+
+- **line :** 14343
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_milliseconds' sans documentation
+
+- **line :** 14345
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_milliseconds_display' sans documentation
 
 - **line :** 14348
 
@@ -234109,9 +234413,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'all_settled_iterable' sans documentation
+- **Message :** Function 'set_milliseconds_display' sans documentation
 
-- **line :** 14361
+- **line :** 14352
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -234119,7 +234423,77 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'any' sans documentation
+- **Message :** Function 'get_microseconds' sans documentation
+
+- **line :** 14355
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_microseconds' sans documentation
+
+- **line :** 14357
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_microseconds_display' sans documentation
+
+- **line :** 14360
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_microseconds_display' sans documentation
+
+- **line :** 14364
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_nanoseconds' sans documentation
+
+- **line :** 14367
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_nanoseconds' sans documentation
+
+- **line :** 14369
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_nanoseconds_display' sans documentation
+
+- **line :** 14372
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_nanoseconds_display' sans documentation
 
 - **line :** 14375
 
@@ -234129,19 +234503,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'any' sans documentation
+- **Message :** Function 'get_fractional_digits' sans documentation
 
-- **line :** 14385
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'any_iterable' sans documentation
-
-- **line :** 14397
+- **line :** 14378
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -234149,7 +234513,57 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'race' sans documentation
+- **Message :** Function 'set_fractional_digits' sans documentation
+
+- **line :** 14380
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'DurationFormatOptions ' sans documentation
+
+- **line :** 14383
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 14384
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Default for DurationFormatOptions ' sans documentation
+
+- **line :** 14389
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'default' sans documentation
+
+- **line :** 14390
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_locale' sans documentation
 
 - **line :** 14408
 
@@ -234159,19 +234573,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'race' sans documentation
+- **Message :** Function 'get_locale' sans documentation
 
-- **line :** 14417
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'race_iterable' sans documentation
-
-- **line :** 14428
+- **line :** 14413
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -234179,19 +234583,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'reject' sans documentation
+- **Message :** Function 'get_numbering_system' sans documentation
 
-- **line :** 14438
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'reject' sans documentation
-
-- **line :** 14446
+- **line :** 14418
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -234199,7 +234593,87 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'reject_typed' sans documentation
+- **Message :** Function 'get_numbering_system' sans documentation
+
+- **line :** 14423
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'years' sans documentation
+
+- **line :** 14437
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_years' sans documentation
+
+- **line :** 14439
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'months' sans documentation
+
+- **line :** 14442
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_months' sans documentation
+
+- **line :** 14444
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'weeks' sans documentation
+
+- **line :** 14447
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_weeks' sans documentation
+
+- **line :** 14449
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'days' sans documentation
+
+- **line :** 14452
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_days' sans documentation
 
 - **line :** 14454
 
@@ -234209,7 +234683,37 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'resolve' sans documentation
+- **Message :** Function 'hours' sans documentation
+
+- **line :** 14457
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_hours' sans documentation
+
+- **line :** 14459
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'minutes' sans documentation
+
+- **line :** 14462
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_minutes' sans documentation
 
 - **line :** 14464
 
@@ -234219,7 +234723,37 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'catch' sans documentation
+- **Message :** Function 'seconds' sans documentation
+
+- **line :** 14467
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_seconds' sans documentation
+
+- **line :** 14469
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'milliseconds' sans documentation
+
+- **line :** 14472
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_milliseconds' sans documentation
 
 - **line :** 14474
 
@@ -234229,29 +234763,59 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'catch' sans documentation
+- **Message :** Function 'microseconds' sans documentation
+
+- **line :** 14477
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_microseconds' sans documentation
+
+- **line :** 14479
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'nanoseconds' sans documentation
+
+- **line :** 14482
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_nanoseconds' sans documentation
+
+- **line :** 14484
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Duration ' sans documentation
 
 - **line :** 14487
 
-- **suggestion :** Ajoutez /// avant cette function
+- **suggestion :** Ajoutez /// avant cette impl
 
 - **module :** rust
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'catch_map' sans documentation
+- **Message :** Function 'new' sans documentation
 
-- **line :** 14495
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'then' sans documentation
-
-- **line :** 14506
+- **line :** 14488
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -234259,9 +234823,19 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'then' sans documentation
+- **Message :** Impl 'Default for Duration ' sans documentation
 
-- **line :** 14517
+- **line :** 14493
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'default' sans documentation
+
+- **line :** 14494
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -234269,19 +234843,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'then_with_reject' sans documentation
+- **Message :** Function 'type_' sans documentation
 
-- **line :** 14527
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'then_map' sans documentation
-
-- **line :** 14540
+- **line :** 14511
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -234289,9 +234853,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'then2' sans documentation
+- **Message :** Function 'value' sans documentation
 
-- **line :** 14549
+- **line :** 14516
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -234299,7 +234863,57 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'finally' sans documentation
+- **Message :** Function 'value' sans documentation
+
+- **line :** 14521
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'unit' sans documentation
+
+- **line :** 14525
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 14544
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'format' sans documentation
+
+- **line :** 14554
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'format' sans documentation
+
+- **line :** 14561
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'format_to_parts' sans documentation
 
 - **line :** 14567
 
@@ -234309,19 +234923,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'try_' sans documentation
+- **Message :** Function 'resolved_options' sans documentation
 
-- **line :** 14578
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'with_resolvers' sans documentation
-
-- **line :** 14586
+- **line :** 14576
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -234329,19 +234933,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Trait 'PromiseTuple' sans documentation
+- **Message :** Function 'supported_locales_of' sans documentation
 
-- **line :** 14612
-
-- **suggestion :** Ajoutez /// avant cette trait
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'all' sans documentation
-
-- **line :** 14647
+- **line :** 14584
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -234349,259 +234943,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'all_settled' sans documentation
+- **Message :** Impl 'Default for DurationFormat ' sans documentation
 
-- **line :** 14654
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'all' sans documentation
-
-- **line :** 14678
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'all_settled' sans documentation
-
-- **line :** 14683
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Promise ' sans documentation
-
-- **line :** 14700
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'all_tuple' sans documentation
-
-- **line :** 14722
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'all_settled_tuple' sans documentation
-
-- **line :** 14744
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_global_object' sans documentation
-
-- **line :** 14761
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new' sans documentation
-
-- **line :** 14822
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_with_length' sans documentation
-
-- **line :** 14829
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_with_byte_offset' sans documentation
-
-- **line :** 14836
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_with_byte_offset_and_length' sans documentation
-
-- **line :** 14843
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'fill_with_f32' sans documentation
-
-- **line :** 14854
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'buffer' sans documentation
-
-- **line :** 14859
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'subarray' sans documentation
-
-- **line :** 14864
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'slice' sans documentation
-
-- **line :** 14869
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'for_each_as_f32' sans documentation
-
-- **line :** 14874
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'try_for_each_as_f32' sans documentation
-
-- **line :** 14879
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'length' sans documentation
-
-- **line :** 14887
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'byte_length' sans documentation
-
-- **line :** 14892
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'byte_offset' sans documentation
-
-- **line :** 14897
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set' sans documentation
-
-- **line :** 14902
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'at_as_f32' sans documentation
-
-- **line :** 14906
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'copy_within' sans documentation
-
-- **line :** 14913
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_index_as_f32' sans documentation
-
-- **line :** 14918
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_index_from_f32' sans documentation
-
-- **line :** 14923
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Default for Float16Array ' sans documentation
-
-- **line :** 14926
+- **line :** 14590
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -234611,7 +234955,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'default' sans documentation
 
-- **line :** 14927
+- **line :** 14591
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -234619,29 +234963,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Impl 'TypedArray for Float16Array ' sans documentation
+- **Message :** Function 'get_status' sans documentation
 
-- **line :** 14932
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Float16Array ' sans documentation
-
-- **line :** 14934
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'as_uint16_view' sans documentation
-
-- **line :** 14935
+- **line :** 14613
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -234649,19 +234973,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'new' sans documentation
+- **Message :** Function 'get_value' sans documentation
 
-- **line :** 15022
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_with_length' sans documentation
-
-- **line :** 15033
+- **line :** 14617
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -234669,19 +234983,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'new_from_slice' sans documentation
+- **Message :** Function 'get_reason' sans documentation
 
-- **line :** 15043
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'new_with_byte_offset' sans documentation
-
-- **line :** 15054
+- **line :** 14621
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -234689,19 +234993,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'new_with_byte_offset_and_length' sans documentation
+- **Message :** Function 'is_fulfilled' sans documentation
 
-- **line :** 15065
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'fill' sans documentation
-
-- **line :** 15076
+- **line :** 14625
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -234709,219 +235003,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'buffer' sans documentation
+- **Message :** Function 'is_rejected' sans documentation
 
-- **line :** 15081
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'subarray' sans documentation
-
-- **line :** 15087
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'slice' sans documentation
-
-- **line :** 15093
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'to_reversed' sans documentation
-
-- **line :** 15098
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'to_sorted' sans documentation
-
-- **line :** 15104
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'with' sans documentation
-
-- **line :** 15110
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'find_last' sans documentation
-
-- **line :** 15115
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'find_last_index' sans documentation
-
-- **line :** 15120
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'includes' sans documentation
-
-- **line :** 15126
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'index_of' sans documentation
-
-- **line :** 15132
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'for_each' sans documentation
-
-- **line :** 15139
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'try_for_each' sans documentation
-
-- **line :** 15146
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'length' sans documentation
-
-- **line :** 15151
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'byte_length' sans documentation
-
-- **line :** 15156
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'byte_offset' sans documentation
-
-- **line :** 15161
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set' sans documentation
-
-- **line :** 15166
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'at' sans documentation
-
-- **line :** 15170
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'copy_within' sans documentation
-
-- **line :** 15177
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_index' sans documentation
-
-- **line :** 15181
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_index' sans documentation
-
-- **line :** 15185
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'copy_from_slice' sans documentation
-
-- **line :** 15192
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'copy_to_slice' sans documentation
-
-- **line :** 15208
+- **line :** 14629
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -234931,7 +235015,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
 
-- **line :** 15335
+- **line :** 14640
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -234939,19 +235023,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Impl 'Default for ' sans documentation
+- **Message :** Function 'promise' sans documentation
 
-- **line :** 15341
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'default' sans documentation
-
-- **line :** 15342
+- **line :** 14667
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -234959,19 +235033,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Impl 'TypedArray for ' sans documentation
+- **Message :** Function 'resolve' sans documentation
 
-- **line :** 15347
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_alphabet' sans documentation
-
-- **line :** 15415
+- **line :** 14671
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -234979,81 +235043,11 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'get_alphabet' sans documentation
+- **Message :** Function 'reject' sans documentation
 
-- **line :** 15419
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_last_chunk_handling' sans documentation
-
-- **line :** 15423
+- **line :** 14675
 
 - **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_last_chunk_handling' sans documentation
-
-- **line :** 15430
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'set_omit_padding' sans documentation
-
-- **line :** 15434
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'get_omit_padding' sans documentation
-
-- **line :** 15438
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Enum 'Base64Alphabet' sans documentation
-
-- **line :** 15444
-
-- **suggestion :** Ajoutez /// avant cette enum
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Enum 'Base64LastChunkHandling' sans documentation
-
-- **line :** 15454
-
-- **suggestion :** Ajoutez /// avant cette enum
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Base64Options ' sans documentation
-
-- **line :** 15463
-
-- **suggestion :** Ajoutez /// avant cette impl
 
 - **module :** rust
 
@@ -235061,7 +235055,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
 
-- **line :** 15464
+- **line :** 14739
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -235069,9 +235063,579 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Impl 'Default for Base64Options ' sans documentation
+- **Message :** Function 'new' sans documentation
 
-- **line :** 15469
+- **line :** 14759
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new_typed' sans documentation
+
+- **line :** 14768
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'all' sans documentation
+
+- **line :** 14780
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'all' sans documentation
+
+- **line :** 14790
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'all_iterable' sans documentation
+
+- **line :** 14802
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'all_settled' sans documentation
+
+- **line :** 14813
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'all_settled' sans documentation
+
+- **line :** 14822
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'all_settled_iterable' sans documentation
+
+- **line :** 14835
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'any' sans documentation
+
+- **line :** 14849
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'any' sans documentation
+
+- **line :** 14859
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'any_iterable' sans documentation
+
+- **line :** 14871
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'race' sans documentation
+
+- **line :** 14882
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'race' sans documentation
+
+- **line :** 14891
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'race_iterable' sans documentation
+
+- **line :** 14902
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'reject' sans documentation
+
+- **line :** 14912
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'reject' sans documentation
+
+- **line :** 14920
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'reject_typed' sans documentation
+
+- **line :** 14928
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'resolve' sans documentation
+
+- **line :** 14938
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'catch' sans documentation
+
+- **line :** 14948
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'catch' sans documentation
+
+- **line :** 14961
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'catch_map' sans documentation
+
+- **line :** 14969
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'then' sans documentation
+
+- **line :** 14980
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'then' sans documentation
+
+- **line :** 14991
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'then_with_reject' sans documentation
+
+- **line :** 15001
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'then_map' sans documentation
+
+- **line :** 15014
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'then2' sans documentation
+
+- **line :** 15023
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'finally' sans documentation
+
+- **line :** 15041
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'try_' sans documentation
+
+- **line :** 15052
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'with_resolvers' sans documentation
+
+- **line :** 15060
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from_caught_exception' sans documentation
+
+- **line :** 15070
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Trait 'PromiseTuple' sans documentation
+
+- **line :** 15094
+
+- **suggestion :** Ajoutez /// avant cette trait
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'all' sans documentation
+
+- **line :** 15129
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'all_settled' sans documentation
+
+- **line :** 15136
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'all' sans documentation
+
+- **line :** 15160
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'all_settled' sans documentation
+
+- **line :** 15165
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Promise ' sans documentation
+
+- **line :** 15182
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'all_tuple' sans documentation
+
+- **line :** 15204
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'all_settled_tuple' sans documentation
+
+- **line :** 15226
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_global_object' sans documentation
+
+- **line :** 15243
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 15304
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new_with_length' sans documentation
+
+- **line :** 15311
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new_with_byte_offset' sans documentation
+
+- **line :** 15318
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new_with_byte_offset_and_length' sans documentation
+
+- **line :** 15325
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'fill_with_f32' sans documentation
+
+- **line :** 15336
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'buffer' sans documentation
+
+- **line :** 15341
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'subarray' sans documentation
+
+- **line :** 15346
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'slice' sans documentation
+
+- **line :** 15351
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'for_each_as_f32' sans documentation
+
+- **line :** 15356
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'try_for_each_as_f32' sans documentation
+
+- **line :** 15361
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'length' sans documentation
+
+- **line :** 15369
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'byte_length' sans documentation
+
+- **line :** 15374
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'byte_offset' sans documentation
+
+- **line :** 15379
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set' sans documentation
+
+- **line :** 15384
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'at_as_f32' sans documentation
+
+- **line :** 15388
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'copy_within' sans documentation
+
+- **line :** 15395
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_index_as_f32' sans documentation
+
+- **line :** 15400
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_index_from_f32' sans documentation
+
+- **line :** 15405
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Default for Float16Array ' sans documentation
+
+- **line :** 15408
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -235081,7 +235645,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'default' sans documentation
 
-- **line :** 15470
+- **line :** 15409
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -235089,9 +235653,29 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'read' sans documentation
+- **Message :** Impl 'TypedArray for Float16Array ' sans documentation
 
-- **line :** 15489
+- **line :** 15414
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Float16Array ' sans documentation
+
+- **line :** 15416
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'as_uint16_view' sans documentation
+
+- **line :** 15417
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -235099,17 +235683,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'written' sans documentation
-
-- **line :** 15493
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'from_base64' sans documentation
+- **Message :** Function 'new' sans documentation
 
 - **line :** 15504
 
@@ -235119,19 +235693,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'from_base64_with_options' sans documentation
+- **Message :** Function 'new_with_length' sans documentation
 
-- **line :** 15512
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'from_hex' sans documentation
-
-- **line :** 15522
+- **line :** 15515
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -235139,9 +235703,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'to_base64' sans documentation
+- **Message :** Function 'new_from_slice' sans documentation
 
-- **line :** 15529
+- **line :** 15525
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -235149,7 +235713,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'to_base64_with_options' sans documentation
+- **Message :** Function 'new_with_byte_offset' sans documentation
 
 - **line :** 15536
 
@@ -235159,9 +235723,479 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
+- **Message :** Function 'new_with_byte_offset_and_length' sans documentation
+
+- **line :** 15547
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'fill' sans documentation
+
+- **line :** 15558
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'buffer' sans documentation
+
+- **line :** 15563
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'subarray' sans documentation
+
+- **line :** 15569
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'slice' sans documentation
+
+- **line :** 15575
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_reversed' sans documentation
+
+- **line :** 15580
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_sorted' sans documentation
+
+- **line :** 15586
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'with' sans documentation
+
+- **line :** 15592
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'find_last' sans documentation
+
+- **line :** 15597
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'find_last_index' sans documentation
+
+- **line :** 15602
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'includes' sans documentation
+
+- **line :** 15608
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'index_of' sans documentation
+
+- **line :** 15614
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'for_each' sans documentation
+
+- **line :** 15621
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'try_for_each' sans documentation
+
+- **line :** 15628
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'length' sans documentation
+
+- **line :** 15633
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'byte_length' sans documentation
+
+- **line :** 15638
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'byte_offset' sans documentation
+
+- **line :** 15643
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set' sans documentation
+
+- **line :** 15648
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'at' sans documentation
+
+- **line :** 15652
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'copy_within' sans documentation
+
+- **line :** 15659
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_index' sans documentation
+
+- **line :** 15663
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_index' sans documentation
+
+- **line :** 15667
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'copy_from_slice' sans documentation
+
+- **line :** 15674
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'copy_to_slice' sans documentation
+
+- **line :** 15690
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from' sans documentation
+
+- **line :** 15817
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Default for ' sans documentation
+
+- **line :** 15823
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'default' sans documentation
+
+- **line :** 15824
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'TypedArray for ' sans documentation
+
+- **line :** 15829
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_alphabet' sans documentation
+
+- **line :** 15897
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_alphabet' sans documentation
+
+- **line :** 15901
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_last_chunk_handling' sans documentation
+
+- **line :** 15905
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_last_chunk_handling' sans documentation
+
+- **line :** 15912
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'set_omit_padding' sans documentation
+
+- **line :** 15916
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'get_omit_padding' sans documentation
+
+- **line :** 15920
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Enum 'Base64Alphabet' sans documentation
+
+- **line :** 15926
+
+- **suggestion :** Ajoutez /// avant cette enum
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Enum 'Base64LastChunkHandling' sans documentation
+
+- **line :** 15936
+
+- **suggestion :** Ajoutez /// avant cette enum
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Base64Options ' sans documentation
+
+- **line :** 15945
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 15946
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Default for Base64Options ' sans documentation
+
+- **line :** 15951
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'default' sans documentation
+
+- **line :** 15952
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'read' sans documentation
+
+- **line :** 15971
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'written' sans documentation
+
+- **line :** 15975
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from_base64' sans documentation
+
+- **line :** 15986
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from_base64_with_options' sans documentation
+
+- **line :** 15994
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from_hex' sans documentation
+
+- **line :** 16004
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_base64' sans documentation
+
+- **line :** 16011
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_base64_with_options' sans documentation
+
+- **line :** 16018
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
 - **Message :** Function 'to_hex' sans documentation
 
-- **line :** 15543
+- **line :** 16025
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -235171,7 +236205,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'set_from_base64' sans documentation
 
-- **line :** 15551
+- **line :** 16033
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -235181,7 +236215,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'set_from_base64_with_options' sans documentation
 
-- **line :** 15559
+- **line :** 16041
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -235191,9 +236225,169 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'set_from_hex' sans documentation
 
-- **line :** 15571
+- **line :** 16053
 
 - **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Mod 'buffer_source_sealed' sans documentation
+
+- **line :** 16056
+
+- **suggestion :** Ajoutez /// avant cette mod
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Trait 'Sealed' sans documentation
+
+- **line :** 16057
+
+- **suggestion :** Ajoutez /// avant cette trait
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'buffer_source_sealed' sans documentation
+
+- **line :** 16075
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'BufferSourceLike for ' sans documentation
+
+- **line :** 16076
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'buffer_source_sealed' sans documentation
+
+- **line :** 16077
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'BufferSourceLike for ' sans documentation
+
+- **line :** 16078
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'buffer_source_sealed' sans documentation
+
+- **line :** 16099
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'BufferSourceLike for ' sans documentation
+
+- **line :** 16100
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'buffer_source_sealed' sans documentation
+
+- **line :** 16101
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'BufferSourceLike for Vec<u8> ' sans documentation
+
+- **line :** 16102
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Mod 'typed_array_like_sealed' sans documentation
+
+- **line :** 16106
+
+- **suggestion :** Ajoutez /// avant cette mod
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Trait 'Sealed' sans documentation
+
+- **line :** 16107
+
+- **suggestion :** Ajoutez /// avant cette trait
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'typed_array_like_sealed' sans documentation
+
+- **line :** 16132
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'typed_array_like_sealed' sans documentation
+
+- **line :** 16134
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'typed_array_like_sealed' sans documentation
+
+- **line :** 16137
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'typed_array_like_sealed' sans documentation
+
+- **line :** 16139
+
+- **suggestion :** Ajoutez /// avant cette impl
 
 - **module :** rust
 
@@ -930899,7 +932093,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'ImportFunctionKind' sans documentation
 
-- **line :** 244
+- **line :** 247
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -930909,7 +932103,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'MethodKind' sans documentation
 
-- **line :** 261
+- **line :** 264
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -930919,7 +932113,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'Operation' sans documentation
 
-- **line :** 271
+- **line :** 274
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -930929,7 +932123,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'OperationKind' sans documentation
 
-- **line :** 281
+- **line :** 284
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -930939,7 +932133,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'ImportStatic' sans documentation
 
-- **line :** 301
+- **line :** 304
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -930949,7 +932143,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'ThreadLocal' sans documentation
 
-- **line :** 322
+- **line :** 325
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -930959,7 +932153,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'ImportString' sans documentation
 
-- **line :** 332
+- **line :** 335
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -930969,7 +932163,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'ImportType' sans documentation
 
-- **line :** 356
+- **line :** 359
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -930979,7 +932173,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'StringEnum' sans documentation
 
-- **line :** 394
+- **line :** 399
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -930989,7 +932183,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'DynamicUnion' sans documentation
 
-- **line :** 424
+- **line :** 429
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -930999,7 +932193,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'TokioMode' sans documentation
 
-- **line :** 456
+- **line :** 461
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -931009,7 +932203,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'Function' sans documentation
 
-- **line :** 469
+- **line :** 474
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -931019,7 +932213,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'FunctionReturnData' sans documentation
 
-- **line :** 506
+- **line :** 511
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -931029,7 +932223,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'FunctionArgumentData' sans documentation
 
-- **line :** 518
+- **line :** 523
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -931039,7 +932233,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'SeqMode' sans documentation
 
-- **line :** 540
+- **line :** 545
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -931049,7 +932243,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'SeqKey' sans documentation
 
-- **line :** 550
+- **line :** 555
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -931059,7 +932253,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'SeqValue' sans documentation
 
-- **line :** 561
+- **line :** 566
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -931069,7 +932263,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'Struct' sans documentation
 
-- **line :** 579
+- **line :** 584
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -931079,7 +932273,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'StructField' sans documentation
 
-- **line :** 623
+- **line :** 628
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -931089,7 +932283,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'Enum' sans documentation
 
-- **line :** 662
+- **line :** 667
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -931099,7 +932293,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'Variant' sans documentation
 
-- **line :** 689
+- **line :** 694
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -931109,7 +932303,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'LitOrExpr' sans documentation
 
-- **line :** 703
+- **line :** 708
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -931119,7 +932313,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Export ' sans documentation
 
-- **line :** 710
+- **line :** 715
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -931129,7 +932323,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'ImportKind ' sans documentation
 
-- **line :** 754
+- **line :** 759
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -931139,7 +932333,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Function ' sans documentation
 
-- **line :** 768
+- **line :** 773
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -931251,7 +932445,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'describe' sans documentation
 
-- **line :** 465
+- **line :** 476
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931261,7 +932455,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'into_abi' sans documentation
 
-- **line :** 479
+- **line :** 490
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931271,7 +932465,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
 
-- **line :** 507
+- **line :** 518
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'js_class' sans documentation
+
+- **line :** 542
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931281,7 +932485,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'none' sans documentation
 
-- **line :** 607
+- **line :** 640
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931291,7 +932495,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'is_none' sans documentation
 
-- **line :** 613
+- **line :** 646
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931301,7 +932505,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'null' sans documentation
 
-- **line :** 619
+- **line :** 652
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931311,7 +932515,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'is_null' sans documentation
 
-- **line :** 625
+- **line :** 658
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931321,7 +932525,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'unwrap' sans documentation
 
-- **line :** 642
+- **line :** 670
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931331,7 +932535,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'try_from_js_value' sans documentation
 
-- **line :** 648
+- **line :** 676
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931341,7 +932545,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'try_from_js_value_ref' sans documentation
 
-- **line :** 651
+- **line :** 679
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931351,7 +932555,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'describe_vector' sans documentation
 
-- **line :** 704
+- **line :** 732
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931361,7 +932565,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'vector_into_abi' sans documentation
 
-- **line :** 718
+- **line :** 746
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931371,7 +932575,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'as_ref' sans documentation
 
-- **line :** 778
+- **line :** 806
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931381,7 +932585,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'ToTokens for ast' sans documentation
 
-- **line :** 810
+- **line :** 838
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -931391,7 +932595,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
 
-- **line :** 811
+- **line :** 839
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931401,7 +932605,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'assert_copy' sans documentation
 
-- **line :** 867
+- **line :** 895
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931411,7 +932615,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'TryToTokens for ast' sans documentation
 
-- **line :** 955
+- **line :** 983
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -931421,7 +932625,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'try_to_tokens' sans documentation
 
-- **line :** 956
+- **line :** 984
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931431,7 +932635,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'unwrap_nested_types' sans documentation
 
-- **line :** 1096
+- **line :** 1124
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931441,7 +932645,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'ArgDeref' sans documentation
 
-- **line :** 1528
+- **line :** 1568
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -931451,7 +932655,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'TryToTokens for ast' sans documentation
 
-- **line :** 1614
+- **line :** 1654
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -931461,7 +932665,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'try_to_tokens' sans documentation
 
-- **line :** 1615
+- **line :** 1655
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931471,7 +932675,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'TryToTokens for ast' sans documentation
 
-- **line :** 1629
+- **line :** 1669
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -931480,16 +932684,6 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 - **Module :** rust
 - **Message :** Function 'try_to_tokens' sans documentation
-
-- **line :** 1630
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'is_type_of' sans documentation
 
 - **line :** 1670
 
@@ -931499,9 +932693,29 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
+- **Message :** Function 'is_type_of' sans documentation
+
+- **line :** 1710
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from' sans documentation
+
+- **line :** 1811
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
 - **Message :** Function 'to_js' sans documentation
 
-- **line :** 1803
+- **line :** 1863
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931511,7 +932725,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'eq' sans documentation
 
-- **line :** 1827
+- **line :** 1887
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931521,7 +932735,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'describe' sans documentation
 
-- **line :** 1868
+- **line :** 1928
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931531,7 +932745,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'into_abi' sans documentation
 
-- **line :** 1878
+- **line :** 1938
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931541,7 +932755,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'none' sans documentation
 
-- **line :** 1886
+- **line :** 1946
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931551,7 +932765,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'none' sans documentation
 
-- **line :** 1894
+- **line :** 1954
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931561,7 +932775,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'null' sans documentation
 
-- **line :** 1902
+- **line :** 1962
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931571,7 +932785,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'null' sans documentation
 
-- **line :** 1908
+- **line :** 1968
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931581,7 +932795,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'is_none' sans documentation
 
-- **line :** 1927
+- **line :** 1987
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931591,7 +932805,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'is_null' sans documentation
 
-- **line :** 1933
+- **line :** 1993
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931601,7 +932815,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'into_abi' sans documentation
 
-- **line :** 1941
+- **line :** 2001
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931611,7 +932825,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'slice_into_abi' sans documentation
 
-- **line :** 1951
+- **line :** 2011
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931621,7 +932835,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'as_ref' sans documentation
 
-- **line :** 1992
+- **line :** 2052
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931631,7 +932845,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'as_ref' sans documentation
 
-- **line :** 1998
+- **line :** 2058
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931641,17 +932855,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
 
-- **line :** 2009
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'from' sans documentation
-
-- **line :** 2020
+- **line :** 2068
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931661,7 +932865,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'instanceof' sans documentation
 
-- **line :** 2027
+- **line :** 2075
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931671,7 +932875,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'unchecked_from_js' sans documentation
 
-- **line :** 2046
+- **line :** 2094
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931681,7 +932885,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'unchecked_from_js_ref' sans documentation
 
-- **line :** 2054
+- **line :** 2102
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931691,7 +932895,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deref' sans documentation
 
-- **line :** 2087
+- **line :** 2135
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931701,7 +932905,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
 
-- **line :** 2101
+- **line :** 2149
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931711,7 +932915,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'as_ref' sans documentation
 
-- **line :** 2111
+- **line :** 2159
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931721,7 +932925,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'ToTokens for ast' sans documentation
 
-- **line :** 2331
+- **line :** 2379
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -931731,7 +932935,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
 
-- **line :** 2332
+- **line :** 2380
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931741,7 +932945,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from_str' sans documentation
 
-- **line :** 2377
+- **line :** 2425
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931751,7 +932955,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'to_str' sans documentation
 
-- **line :** 2384
+- **line :** 2432
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931760,46 +932964,6 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 - **Module :** rust
 - **Message :** Function 'into_abi' sans documentation
-
-- **line :** 2401
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'is_none' sans documentation
-
-- **line :** 2431
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'none' sans documentation
-
-- **line :** 2437
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'is_null' sans documentation
-
-- **line :** 2443
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'null' sans documentation
 
 - **line :** 2449
 
@@ -931809,79 +932973,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'describe' sans documentation
+- **Message :** Function 'is_none' sans documentation
 
-- **line :** 2454
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'from' sans documentation
-
-- **line :** 2468
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'try_from_js_value_ref' sans documentation
-
-- **line :** 2477
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'ToTokens for ast' sans documentation
-
-- **line :** 2489
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'to_tokens' sans documentation
-
-- **line :** 2490
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'into_abi' sans documentation
-
-- **line :** 2668
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'describe' sans documentation
-
-- **line :** 2700
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'from' sans documentation
-
-- **line :** 2713
+- **line :** 2479
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931891,27 +932985,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'none' sans documentation
 
-- **line :** 2728
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'is_none' sans documentation
-
-- **line :** 2736
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'null' sans documentation
-
-- **line :** 2744
+- **line :** 2485
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931921,7 +932995,137 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'is_null' sans documentation
 
-- **line :** 2750
+- **line :** 2491
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'null' sans documentation
+
+- **line :** 2497
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'describe' sans documentation
+
+- **line :** 2502
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from' sans documentation
+
+- **line :** 2516
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'try_from_js_value_ref' sans documentation
+
+- **line :** 2525
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'ToTokens for ast' sans documentation
+
+- **line :** 2537
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_tokens' sans documentation
+
+- **line :** 2538
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'into_abi' sans documentation
+
+- **line :** 2716
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'describe' sans documentation
+
+- **line :** 2748
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from' sans documentation
+
+- **line :** 2761
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'none' sans documentation
+
+- **line :** 2776
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'is_none' sans documentation
+
+- **line :** 2784
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'null' sans documentation
+
+- **line :** 2792
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'is_null' sans documentation
+
+- **line :** 2798
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931931,7 +933135,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'try_from_js_value' sans documentation
 
-- **line :** 2758
+- **line :** 2806
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931941,7 +933145,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'try_from_js_value_ref' sans documentation
 
-- **line :** 2774
+- **line :** 2822
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931951,7 +933155,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'TryToTokens for ast' sans documentation
 
-- **line :** 2803
+- **line :** 2851
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -931961,7 +933165,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'try_to_tokens' sans documentation
 
-- **line :** 2804
+- **line :** 2852
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931971,7 +933175,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'ast' sans documentation
 
-- **line :** 2809
+- **line :** 2857
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -931981,7 +933185,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'try_to_tokens_with_class_generics' sans documentation
 
-- **line :** 2810
+- **line :** 2858
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -931991,7 +933195,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'ast' sans documentation
 
-- **line :** 3406
+- **line :** 3465
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -932001,7 +933205,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'DescribeImport' sans documentation
 
-- **line :** 4332
+- **line :** 4405
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -932011,7 +933215,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'FnClassGenerics' sans documentation
 
-- **line :** 4339
+- **line :** 4412
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -932021,7 +933225,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'class_path_arguments' sans documentation
 
-- **line :** 4364
+- **line :** 4437
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -932031,7 +933235,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'ClassGenericSubstituter' sans documentation
 
-- **line :** 4383
+- **line :** 4456
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -932041,7 +933245,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'VisitMut for ClassGenericSubstituter<' sans documentation
 
-- **line :** 4389
+- **line :** 4462
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -932051,7 +933255,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'visit_type_mut' sans documentation
 
-- **line :** 4390
+- **line :** 4463
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -932061,7 +933265,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'visit_lifetime_mut' sans documentation
 
-- **line :** 4454
+- **line :** 4527
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -932071,7 +933275,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'class_generic_substituter' sans documentation
 
-- **line :** 4461
+- **line :** 4534
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -932081,7 +933285,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'substitute_class_type' sans documentation
 
-- **line :** 4472
+- **line :** 4545
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -932091,7 +933295,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'substitute_class_predicate' sans documentation
 
-- **line :** 4482
+- **line :** 4555
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -932101,7 +933305,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'class_argument_has_elided_lifetime' sans documentation
 
-- **line :** 4492
+- **line :** 4565
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -932111,7 +933315,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'Visitor' sans documentation
 
-- **line :** 4493
+- **line :** 4566
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -932121,7 +933325,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'visit_lifetime' sans documentation
 
-- **line :** 4498
+- **line :** 4571
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -932131,7 +933335,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'visit_type_reference' sans documentation
 
-- **line :** 4502
+- **line :** 4575
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -932141,7 +933345,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'class_argument_has_inferred_type' sans documentation
 
-- **line :** 4513
+- **line :** 4586
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -932151,7 +933355,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'Visitor' sans documentation
 
-- **line :** 4514
+- **line :** 4587
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -932161,7 +933365,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'visit_type_infer' sans documentation
 
-- **line :** 4519
+- **line :** 4592
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -932171,7 +933375,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'class_argument_has_impl_trait' sans documentation
 
-- **line :** 4529
+- **line :** 4602
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -932181,7 +933385,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'Visitor' sans documentation
 
-- **line :** 4530
+- **line :** 4603
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -932191,7 +933395,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'visit_type_impl_trait' sans documentation
 
-- **line :** 4535
+- **line :** 4608
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -932201,7 +933405,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'predicate_binds_replacement_lifetime' sans documentation
 
-- **line :** 4545
+- **line :** 4618
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -932211,7 +933415,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'Visitor' sans documentation
 
-- **line :** 4551
+- **line :** 4624
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -932221,7 +933425,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'visit_bound_lifetimes' sans documentation
 
-- **line :** 4557
+- **line :** 4630
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -932231,7 +933435,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'ReplacementVisitor' sans documentation
 
-- **line :** 4574
+- **line :** 4647
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -932241,7 +933445,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'visit_lifetime' sans documentation
 
-- **line :** 4577
+- **line :** 4650
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -932251,7 +933455,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'add_class_bounds' sans documentation
 
-- **line :** 4604
+- **line :** 4677
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -932261,7 +933465,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'ast' sans documentation
 
-- **line :** 4773
+- **line :** 4846
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -932271,7 +933475,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_fn_generics' sans documentation
 
-- **line :** 4774
+- **line :** 4847
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -932281,7 +933485,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'validate_unhoisted_class_return_lifetimes' sans documentation
 
-- **line :** 5306
+- **line :** 5379
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -932291,7 +933495,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'TryToTokens for DescribeImport<' sans documentation
 
-- **line :** 5355
+- **line :** 5428
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -932301,7 +933505,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'try_to_tokens' sans documentation
 
-- **line :** 5356
+- **line :** 5429
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -932311,7 +933515,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'ToTokens for ast' sans documentation
 
-- **line :** 5473
+- **line :** 5546
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -932321,7 +933525,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
 
-- **line :** 5474
+- **line :** 5547
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -932331,7 +933535,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'into_abi' sans documentation
 
-- **line :** 5510
+- **line :** 5583
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -932341,7 +933545,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'is_none' sans documentation
 
-- **line :** 5548
+- **line :** 5624
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -932351,7 +933555,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'none' sans documentation
 
-- **line :** 5554
+- **line :** 5630
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -932361,7 +933565,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'is_null' sans documentation
 
-- **line :** 5560
+- **line :** 5636
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -932371,7 +933575,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'null' sans documentation
 
-- **line :** 5566
+- **line :** 5642
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -932381,7 +933585,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'describe' sans documentation
 
-- **line :** 5571
+- **line :** 5647
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -932391,7 +933595,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
 
-- **line :** 5585
+- **line :** 5661
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -932401,7 +933605,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'try_from_js_value_ref' sans documentation
 
-- **line :** 5592
+- **line :** 5668
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -932411,7 +933615,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'ToTokens for ast' sans documentation
 
-- **line :** 5602
+- **line :** 5678
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -932421,7 +933625,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
 
-- **line :** 5603
+- **line :** 5679
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -932431,7 +933635,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'init' sans documentation
 
-- **line :** 5634
+- **line :** 5710
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -932441,7 +933645,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'ToTokens for ast' sans documentation
 
-- **line :** 5659
+- **line :** 5735
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -932451,7 +933655,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
 
-- **line :** 5660
+- **line :** 5736
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -932461,7 +933665,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'thread_local_import' sans documentation
 
-- **line :** 5678
+- **line :** 5754
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -932471,7 +933675,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'init' sans documentation
 
-- **line :** 5705
+- **line :** 5781
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -932481,7 +933685,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'static_init' sans documentation
 
-- **line :** 5715
+- **line :** 5791
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -932491,7 +933695,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
 
-- **line :** 5751
+- **line :** 5826
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -932501,7 +933705,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'extern_fn' sans documentation
 
-- **line :** 5821
+- **line :** 5896
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -932511,7 +933715,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'respan_path' sans documentation
 
-- **line :** 5905
+- **line :** 6009
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -932521,7 +933725,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_ty' sans documentation
 
-- **line :** 5971
+- **line :** 6075
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -932531,7 +933735,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'tests' sans documentation
 
-- **line :** 6190
+- **line :** 6305
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -932541,7 +933745,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'projection_replacement_does_not_recurse_into_its_arguments' sans documentation
 
-- **line :** 6194
+- **line :** 6309
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -932551,7 +933755,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'qualified_self_replacement_is_applied_once' sans documentation
 
-- **line :** 6213
+- **line :** 6328
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -933933,7 +935137,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'AttributeParseState' sans documentation
 
-- **line :** 47
+- **line :** 48
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -933943,7 +935147,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'UnusedState' sans documentation
 
-- **line :** 54
+- **line :** 55
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -933953,7 +935157,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'BindgenAttrs' sans documentation
 
-- **line :** 67
+- **line :** 68
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -933963,7 +935167,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'JsNamespace' sans documentation
 
-- **line :** 79
+- **line :** 80
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -933973,7 +935177,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'enforce_used' sans documentation
 
-- **line :** 160
+- **line :** 162
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -933983,7 +935187,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'check_used' sans documentation
 
-- **line :** 177
+- **line :** 179
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -933993,7 +935197,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'BindgenAttrs ' sans documentation
 
-- **line :** 260
+- **line :** 262
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -934003,7 +935207,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_thread_local' sans documentation
 
-- **line :** 303
+- **line :** 305
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934013,7 +935217,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Default for BindgenAttrs ' sans documentation
 
-- **line :** 338
+- **line :** 340
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -934023,7 +935227,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'default' sans documentation
 
-- **line :** 339
+- **line :** 341
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934033,7 +935237,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Parse for BindgenAttrs ' sans documentation
 
-- **line :** 348
+- **line :** 350
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -934043,7 +935247,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
 
-- **line :** 349
+- **line :** 351
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934053,7 +935257,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'BindgenAttr' sans documentation
 
-- **line :** 365
+- **line :** 367
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -934063,7 +935267,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Parse for BindgenAttr ' sans documentation
 
-- **line :** 372
+- **line :** 374
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -934073,7 +935277,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
 
-- **line :** 373
+- **line :** 375
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934083,7 +935287,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'AnyIdent' sans documentation
 
-- **line :** 561
+- **line :** 563
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -934093,7 +935297,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Parse for AnyIdent ' sans documentation
 
-- **line :** 563
+- **line :** 565
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -934103,7 +935307,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
 
-- **line :** 564
+- **line :** 566
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934113,7 +935317,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'ConvertToAst<' sans documentation
 
-- **line :** 585
+- **line :** 587
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -934123,7 +935327,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'convert' sans documentation
 
-- **line :** 588
+- **line :** 590
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934133,7 +935337,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_ty' sans documentation
 
-- **line :** 775
+- **line :** 778
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934143,7 +935347,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_expr' sans documentation
 
-- **line :** 934
+- **line :** 937
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934153,7 +935357,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'convert' sans documentation
 
-- **line :** 955
+- **line :** 958
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934163,7 +935367,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'convert' sans documentation
 
-- **line :** 1357
+- **line :** 1366
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934173,7 +935377,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'convert' sans documentation
 
-- **line :** 1457
+- **line :** 1468
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934183,7 +935387,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'convert' sans documentation
 
-- **line :** 1516
+- **line :** 1527
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934193,7 +935397,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'ConvertToAst<' sans documentation
 
-- **line :** 1573
+- **line :** 1584
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -934203,7 +935407,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'convert' sans documentation
 
-- **line :** 1576
+- **line :** 1587
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934213,7 +935417,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'FunctionPosition' sans documentation
 
-- **line :** 1643
+- **line :** 1654
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -934223,7 +935427,37 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'function_from_decl' sans documentation
 
-- **line :** 1651
+- **line :** 1662
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Struct 'FindSelf' sans documentation
+
+- **line :** 1687
+
+- **suggestion :** Ajoutez /// avant cette struct
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'visit_ident' sans documentation
+
+- **line :** 1689
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'visit_item' sans documentation
+
+- **line :** 1696
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934233,7 +935467,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'SelfReplace' sans documentation
 
-- **line :** 1685
+- **line :** 1723
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -934243,7 +935477,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'VisitMut for SelfReplace ' sans documentation
 
-- **line :** 1686
+- **line :** 1724
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -934253,7 +935487,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'visit_ident_mut' sans documentation
 
-- **line :** 1687
+- **line :** 1725
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934263,7 +935497,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'FnArgAttrs' sans documentation
 
-- **line :** 1886
+- **line :** 1924
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -934273,7 +935507,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Trait 'MacroParse' sans documentation
 
-- **line :** 2156
+- **line :** 2194
 
 - **suggestion :** Ajoutez /// avant cette trait
 
@@ -934283,7 +935517,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'macro_parse' sans documentation
 
-- **line :** 2165
+- **line :** 2203
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934293,7 +935527,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'MacroParse<BindgenAttrs> for ' sans documentation
 
-- **line :** 2302
+- **line :** 2340
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -934303,7 +935537,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'macro_parse' sans documentation
 
-- **line :** 2303
+- **line :** 2341
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934313,7 +935547,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'prepare_for_impl_recursion' sans documentation
 
-- **line :** 2356
+- **line :** 2394
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934323,7 +935557,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'MacroParse<' sans documentation
 
-- **line :** 2450
+- **line :** 2488
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -934333,7 +935567,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'macro_parse' sans documentation
 
-- **line :** 2451
+- **line :** 2489
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934343,7 +935577,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'string_enum' sans documentation
 
-- **line :** 2572
+- **line :** 2610
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934353,7 +935587,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'dynamic_union' sans documentation
 
-- **line :** 2628
+- **line :** 2666
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934363,7 +935597,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from_expr' sans documentation
 
-- **line :** 2715
+- **line :** 2753
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934373,7 +935607,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
 
-- **line :** 2733
+- **line :** 2771
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934383,7 +935617,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'neg' sans documentation
 
-- **line :** 2741
+- **line :** 2779
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934393,7 +935627,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'macro_parse' sans documentation
 
-- **line :** 2750
+- **line :** 2788
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934403,7 +935637,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'MacroParse<BindgenAttrs> for syn' sans documentation
 
-- **line :** 2956
+- **line :** 2994
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -934413,7 +935647,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'macro_parse' sans documentation
 
-- **line :** 2957
+- **line :** 2995
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934423,7 +935657,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'MacroParse<BindgenAttrs> for syn' sans documentation
 
-- **line :** 2981
+- **line :** 3019
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -934432,16 +935666,6 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 - **Module :** rust
 - **Message :** Function 'macro_parse' sans documentation
-
-- **line :** 2982
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'add_class_cfg_to_function_shims' sans documentation
 
 - **line :** 3020
 
@@ -934451,9 +935675,19 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
+- **Message :** Function 'add_class_cfg_to_function_shims' sans documentation
+
+- **line :** 3058
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
 - **Message :** Struct 'ForeignItemCtx' sans documentation
 
-- **line :** 3147
+- **line :** 3185
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -934463,7 +935697,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'macro_parse' sans documentation
 
-- **line :** 3170
+- **line :** 3208
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934473,7 +935707,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'module_from_opts' sans documentation
 
-- **line :** 3325
+- **line :** 3363
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934483,7 +935717,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'hash' sans documentation
 
-- **line :** 3408
+- **line :** 3446
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934493,7 +935727,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'ImportCallStyle<' sans documentation
 
-- **line :** 3437
+- **line :** 3475
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -934503,7 +935737,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'try_unescape' sans documentation
 
-- **line :** 3532
+- **line :** 3570
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934513,7 +935747,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'unescape_unicode' sans documentation
 
-- **line :** 3564
+- **line :** 3602
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934523,7 +935757,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'bail_generic_unsupported' sans documentation
 
-- **line :** 3604
+- **line :** 3642
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934533,7 +935767,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'validate_generic_type_param_bound' sans documentation
 
-- **line :** 3608
+- **line :** 3646
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934543,7 +935777,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'reset_attrs_used' sans documentation
 
-- **line :** 3664
+- **line :** 3702
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934553,7 +935787,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'operation_kind' sans documentation
 
-- **line :** 3715
+- **line :** 3753
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934563,7 +935797,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'link_to' sans documentation
 
-- **line :** 3787
+- **line :** 3825
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934573,7 +935807,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'main' sans documentation
 
-- **line :** 3805
+- **line :** 3843
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934583,7 +935817,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wasm_bindgen_generated_main' sans documentation
 
-- **line :** 3835
+- **line :** 3873
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934593,7 +935827,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wasm_bindgen_generated_main' sans documentation
 
-- **line :** 3849
+- **line :** 3887
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'last_segment_is' sans documentation
+
+- **line :** 3901
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934603,7 +935847,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'tests' sans documentation
 
-- **line :** 3864
+- **line :** 3911
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -934611,9 +935855,49 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
+- **Message :** Function 'free_signature_self_in_nested_item_is_ignored' sans documentation
+
+- **line :** 3913
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'with_const' sans documentation
+
+- **line :** 3917
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Struct 'Local' sans documentation
+
+- **line :** 3919
+
+- **suggestion :** Ajoutez /// avant cette struct
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Local ' sans documentation
+
+- **line :** 3920
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
 - **Message :** Function 'test_try_unescape' sans documentation
 
-- **line :** 3866
+- **line :** 3942
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934623,7 +935907,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'ns' sans documentation
 
-- **line :** 3899
+- **line :** 3975
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934633,7 +935917,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'js_namespace_only_on_block' sans documentation
 
-- **line :** 3904
+- **line :** 3980
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934643,7 +935927,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'my_function' sans documentation
 
-- **line :** 3909
+- **line :** 3985
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934653,7 +935937,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'js_namespace_only_on_item' sans documentation
 
-- **line :** 3918
+- **line :** 3994
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934663,7 +935947,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'my_function' sans documentation
 
-- **line :** 3924
+- **line :** 4000
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934673,7 +935957,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'js_namespace_absent_everywhere' sans documentation
 
-- **line :** 3933
+- **line :** 4009
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934683,7 +935967,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'my_function' sans documentation
 
-- **line :** 3938
+- **line :** 4014
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934693,7 +935977,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'conflicting_options_warn_once_with_js_name' sans documentation
 
-- **line :** 3953
+- **line :** 4029
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -934703,7 +935987,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'set_renamed' sans documentation
 
-- **line :** 3961
+- **line :** 4037
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -935069,7 +936353,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'free_function' sans documentation
+- **Message :** Function 'class_function' sans documentation
 
 - **line :** 315
 
@@ -935079,7 +936363,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'unwrap_function' sans documentation
+- **Message :** Function 'free_function' sans documentation
 
 - **line :** 322
 
@@ -935089,9 +936373,19 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
+- **Message :** Function 'unwrap_function' sans documentation
+
+- **line :** 329
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
 - **Message :** Function 'free_function_export_name' sans documentation
 
-- **line :** 367
+- **line :** 374
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -935101,7 +936395,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'struct_function_export_name' sans documentation
 
-- **line :** 371
+- **line :** 378
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -935111,7 +936405,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'struct_field_get' sans documentation
 
-- **line :** 381
+- **line :** 388
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -935121,7 +936415,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'struct_field_set' sans documentation
 
-- **line :** 389
+- **line :** 396
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -935131,7 +936425,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'dynamic_union_variant' sans documentation
 
-- **line :** 397
+- **line :** 404
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -935141,7 +936435,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'version' sans documentation
 
-- **line :** 405
+- **line :** 412
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -935151,7 +936445,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'escape_string' sans documentation
 
-- **line :** 415
+- **line :** 422
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -935313,7 +936607,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'wrap_maybe_aborting' sans documentation
 
-- **line :** 355
+- **line :** 383
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -935323,7 +936617,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'wrap_borrow' sans documentation
 
-- **line :** 454
+- **line :** 482
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -935333,7 +936627,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'wrap_borrow_mut' sans documentation
 
-- **line :** 533
+- **line :** 561
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -935343,7 +936637,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Trait 'WasmClosureFnOnce' sans documentation
 
-- **line :** 713
+- **line :** 715
 
 - **suggestion :** Ajoutez /// avant cette trait
 
@@ -935352,16 +936646,6 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 - **Module :** rust
 - **Message :** Function 'into_fn_mut' sans documentation
-
-- **line :** 714
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'into_js_function' sans documentation
 
 - **line :** 716
 
@@ -935371,9 +936655,19 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
+- **Message :** Function 'into_js_function' sans documentation
+
+- **line :** 718
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
 - **Message :** Trait 'WasmClosureFnOnceAbort' sans documentation
 
-- **line :** 722
+- **line :** 724
 
 - **suggestion :** Ajoutez /// avant cette trait
 
@@ -935383,7 +936677,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'into_fn_mut' sans documentation
 
-- **line :** 723
+- **line :** 725
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -935393,7 +936687,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'into_js_function' sans documentation
 
-- **line :** 725
+- **line :** 727
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -935403,7 +936697,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'as_ref' sans documentation
 
-- **line :** 729
+- **line :** 731
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -935413,7 +936707,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'OwnedClosure' sans documentation
 
-- **line :** 737
+- **line :** 739
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -935423,7 +936717,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Trait 'ErasedPlaceholderForDrop' sans documentation
 
-- **line :** 765
+- **line :** 767
 
 - **suggestion :** Ajoutez /// avant cette trait
 
@@ -935433,7 +936727,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'describe' sans documentation
 
-- **line :** 777
+- **line :** 779
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -935443,7 +936737,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'describe' sans documentation
 
-- **line :** 790
+- **line :** 792
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -935453,7 +936747,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'into_abi' sans documentation
 
-- **line :** 804
+- **line :** 806
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -935463,7 +936757,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'into_abi' sans documentation
 
-- **line :** 815
+- **line :** 817
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -935473,7 +936767,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'describe' sans documentation
 
-- **line :** 825
+- **line :** 827
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -935483,7 +936777,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'into_abi' sans documentation
 
-- **line :** 837
+- **line :** 839
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -935493,7 +936787,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'none' sans documentation
 
-- **line :** 846
+- **line :** 848
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -935503,7 +936797,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'into_abi' sans documentation
 
-- **line :** 880
+- **line :** 882
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -935513,7 +936807,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'none' sans documentation
 
-- **line :** 891
+- **line :** 893
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -935523,7 +936817,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '_check' sans documentation
 
-- **line :** 901
+- **line :** 903
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -935533,7 +936827,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '_assert' sans documentation
 
-- **line :** 902
+- **line :** 904
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -935543,7 +936837,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'fmt' sans documentation
 
-- **line :** 921
+- **line :** 923
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -935553,7 +936847,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'describe_invoke' sans documentation
 
-- **line :** 950
+- **line :** 952
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -935563,7 +936857,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Trait 'IntoWasmClosure' sans documentation
 
-- **line :** 960
+- **line :** 962
 
 - **suggestion :** Ajoutez /// avant cette trait
 
@@ -935573,7 +936867,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'unsize' sans documentation
 
-- **line :** 961
+- **line :** 963
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -935583,7 +936877,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'unsize' sans documentation
 
-- **line :** 965
+- **line :** 967
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -935593,7 +936887,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Trait 'IntoWasmClosureRef' sans documentation
 
-- **line :** 975
+- **line :** 977
 
 - **suggestion :** Ajoutez /// avant cette trait
 
@@ -935603,7 +936897,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'unsize_closure_ref' sans documentation
 
-- **line :** 976
+- **line :** 978
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -935613,7 +936907,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Trait 'IntoWasmClosureRefMut' sans documentation
 
-- **line :** 984
+- **line :** 986
 
 - **suggestion :** Ajoutez /// avant cette trait
 
@@ -935623,7 +936917,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'unsize_closure_ref' sans documentation
 
-- **line :** 985
+- **line :** 987
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -935633,7 +936927,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'unsize_closure_ref' sans documentation
 
-- **line :** 993
+- **line :** 995
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -935643,7 +936937,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'unsize_closure_ref' sans documentation
 
-- **line :** 1002
+- **line :** 1004
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -937447,7 +938741,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'into_maybe_abi' sans documentation
 
-- **line :** 588
+- **line :** 591
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -937457,7 +938751,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'none' sans documentation
 
-- **line :** 593
+- **line :** 596
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -937467,7 +938761,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'null' sans documentation
 
-- **line :** 600
+- **line :** 603
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -937477,7 +938771,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'is_none' sans documentation
 
-- **line :** 614
+- **line :** 617
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -937487,7 +938781,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'is_null' sans documentation
 
-- **line :** 621
+- **line :** 624
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -937497,7 +938791,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'into_abi' sans documentation
 
-- **line :** 634
+- **line :** 637
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -937507,7 +938801,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'into_abi' sans documentation
 
-- **line :** 652
+- **line :** 655
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -937517,7 +938811,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'none' sans documentation
 
-- **line :** 659
+- **line :** 662
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -937527,7 +938821,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'is_none' sans documentation
 
-- **line :** 676
+- **line :** 679
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -937537,7 +938831,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'IntoWasmAbi for JsValue ' sans documentation
 
-- **line :** 681
+- **line :** 684
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -937547,7 +938841,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'into_abi' sans documentation
 
-- **line :** 685
+- **line :** 688
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -937557,7 +938851,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'FromWasmAbi for JsValue ' sans documentation
 
-- **line :** 692
+- **line :** 695
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -937567,7 +938861,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'IntoWasmAbi for ' sans documentation
 
-- **line :** 701
+- **line :** 704
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -937577,7 +938871,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'into_abi' sans documentation
 
-- **line :** 705
+- **line :** 708
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -937587,7 +938881,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'RefFromWasmAbi for JsValue ' sans documentation
 
-- **line :** 710
+- **line :** 713
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -937597,7 +938891,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'LongRefFromWasmAbi for JsValue ' sans documentation
 
-- **line :** 720
+- **line :** 723
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -937607,7 +938901,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'OptionIntoWasmAbi for JsValue ' sans documentation
 
-- **line :** 730
+- **line :** 733
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -937617,7 +938911,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'none' sans documentation
 
-- **line :** 732
+- **line :** 735
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -937627,7 +938921,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'OptionIntoWasmAbi for ' sans documentation
 
-- **line :** 737
+- **line :** 740
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -937637,7 +938931,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'none' sans documentation
 
-- **line :** 739
+- **line :** 742
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -937647,7 +938941,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'OptionFromWasmAbi for JsValue ' sans documentation
 
-- **line :** 744
+- **line :** 747
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -937657,7 +938951,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'is_none' sans documentation
 
-- **line :** 746
+- **line :** 749
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -937667,7 +938961,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'into_maybe_abi' sans documentation
 
-- **line :** 765
+- **line :** 768
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -937677,7 +938971,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'none' sans documentation
 
-- **line :** 770
+- **line :** 773
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -937687,7 +938981,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'is_none' sans documentation
 
-- **line :** 789
+- **line :** 792
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -937697,7 +938991,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'into_abi' sans documentation
 
-- **line :** 798
+- **line :** 801
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -937707,27 +939001,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'into_abi' sans documentation
 
-- **line :** 832
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'none' sans documentation
-
-- **line :** 843
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'is_none' sans documentation
-
-- **line :** 874
+- **line :** 835
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -937737,19 +939011,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'into_abi' sans documentation
 
-- **line :** 905
+- **line :** 849
 
 - **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'IntoWasmAbi for ' sans documentation
-
-- **line :** 924
-
-- **suggestion :** Ajoutez /// avant cette impl
 
 - **module :** rust
 
@@ -937765,79 +939029,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Impl 'FromWasmAbi for ' sans documentation
+- **Message :** Impl 'IntoWasmAbi for ' sans documentation
 
-- **line :** 933
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'Promising for ' sans documentation
-
-- **line :** 940
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'UpcastFrom<' sans documentation
-
-- **line :** 944
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'UpcastFrom<' sans documentation
-
-- **line :** 945
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'split' sans documentation
-
-- **line :** 965
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'join' sans documentation
-
-- **line :** 976
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'return_abi' sans documentation
-
-- **line :** 994
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'IntoWasmAbi for JsError ' sans documentation
-
-- **line :** 1036
+- **line :** 947
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -937847,7 +939041,97 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'into_abi' sans documentation
 
-- **line :** 1039
+- **line :** 951
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'FromWasmAbi for ' sans documentation
+
+- **line :** 956
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Promising for ' sans documentation
+
+- **line :** 963
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'UpcastFrom<' sans documentation
+
+- **line :** 967
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'UpcastFrom<' sans documentation
+
+- **line :** 968
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'split' sans documentation
+
+- **line :** 988
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'join' sans documentation
+
+- **line :** 999
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'return_abi' sans documentation
+
+- **line :** 1017
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'IntoWasmAbi for JsError ' sans documentation
+
+- **line :** 1059
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'into_abi' sans documentation
+
+- **line :** 1062
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -937857,7 +939141,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'FromWasmAbi for JsError ' sans documentation
 
-- **line :** 1045
+- **line :** 1068
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -937867,7 +939151,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Promising for JsError ' sans documentation
 
-- **line :** 1056
+- **line :** 1079
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -937877,7 +939161,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'UpcastFrom<JsError> for JsValue ' sans documentation
 
-- **line :** 1060
+- **line :** 1083
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -937887,7 +939171,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'UpcastFrom<JsError> for JsOption<JsValue> ' sans documentation
 
-- **line :** 1061
+- **line :** 1084
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -937897,7 +939181,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'UpcastFrom<JsError> for JsNullable<JsValue> ' sans documentation
 
-- **line :** 1062
+- **line :** 1085
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -937907,7 +939191,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'UpcastFrom<JsError> for JsError ' sans documentation
 
-- **line :** 1063
+- **line :** 1086
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -937917,7 +939201,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'js_value_vector_into_abi' sans documentation
 
-- **line :** 1078
+- **line :** 1101
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -938909,9 +940193,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'none' sans documentation
+- **Message :** Function 'into_abi' sans documentation
 
-- **line :** 864
+- **line :** 866
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -939003,7 +940287,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'upcast' sans documentation
 
-- **line :** 657
+- **line :** 647
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -939013,7 +940297,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'upcast_into' sans documentation
 
-- **line :** 682
+- **line :** 672
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -939023,9 +940307,19 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'IntoJsGeneric for JsValue ' sans documentation
 
-- **line :** 850
+- **line :** 840
 
 - **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_js' sans documentation
+
+- **line :** 843
+
+- **suggestion :** Ajoutez /// avant cette function
 
 - **module :** rust
 
@@ -939041,19 +940335,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'to_js' sans documentation
-
-- **line :** 863
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
 - **Message :** Impl 'crate' sans documentation
 
-- **line :** 904
+- **line :** 894
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -939063,9 +940347,19 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'JsStringLike for ' sans documentation
 
-- **line :** 905
+- **line :** 895
 
 - **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from_caught_exception' sans documentation
+
+- **line :** 911
+
+- **suggestion :** Ajoutez /// avant cette function
 
 - **module :** rust
 
@@ -939489,7 +940783,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'closure' sans documentation
 
-- **line :** 148
+- **line :** 155
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -939499,7 +940793,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'convert' sans documentation
 
-- **line :** 149
+- **line :** 156
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -939509,7 +940803,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'describe' sans documentation
 
-- **line :** 150
+- **line :** 157
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -939519,7 +940813,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'link' sans documentation
 
-- **line :** 151
+- **line :** 158
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -939529,7 +940823,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'nullable' sans documentation
 
-- **line :** 152
+- **line :** 159
+
+- **suggestion :** Ajoutez /// avant cette mod
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Mod 'safe_integer' sans documentation
+
+- **line :** 160
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -939539,7 +940843,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'sys' sans documentation
 
-- **line :** 153
+- **line :** 161
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -939549,7 +940853,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'externref' sans documentation
 
-- **line :** 158
+- **line :** 167
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -939559,7 +940863,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'handler' sans documentation
 
-- **line :** 166
+- **line :** 175
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -939569,7 +940873,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'cast' sans documentation
 
-- **line :** 168
+- **line :** 177
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -939579,7 +940883,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'parent' sans documentation
 
-- **line :** 171
+- **line :** 180
+
+- **suggestion :** Ajoutez /// avant cette mod
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Mod 'exported_class' sans documentation
+
+- **line :** 183
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -939589,7 +940903,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'cache' sans documentation
 
-- **line :** 174
+- **line :** 186
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -939599,7 +940913,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod '__rt' sans documentation
 
-- **line :** 179
+- **line :** 191
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -939609,7 +940923,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Promising for JsValue ' sans documentation
 
-- **line :** 202
+- **line :** 214
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -939619,7 +940933,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'JsValue ' sans documentation
 
-- **line :** 206
+- **line :** 218
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -939629,7 +940943,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from_str' sans documentation
 
-- **line :** 233
+- **line :** 245
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -939639,7 +940953,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from_utf8_lossy' sans documentation
 
-- **line :** 244
+- **line :** 256
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -939649,7 +940963,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from_f64' sans documentation
 
-- **line :** 257
+- **line :** 269
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -939659,7 +940973,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'bigint_from_str' sans documentation
 
-- **line :** 266
+- **line :** 278
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -939669,7 +940983,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from_serde' sans documentation
 
-- **line :** 328
+- **line :** 340
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -939679,7 +940993,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'into_serde' sans documentation
 
-- **line :** 359
+- **line :** 371
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -939689,7 +941003,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'as_f64' sans documentation
 
-- **line :** 376
+- **line :** 388
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -939699,7 +941013,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'is_string' sans documentation
 
-- **line :** 382
+- **line :** 394
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -939709,7 +941023,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'as_string' sans documentation
 
-- **line :** 407
+- **line :** 419
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -939719,7 +941033,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'as_bool' sans documentation
 
-- **line :** 417
+- **line :** 429
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -939729,7 +941043,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'is_null' sans documentation
 
-- **line :** 423
+- **line :** 435
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -939739,7 +941053,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'is_undefined' sans documentation
 
-- **line :** 429
+- **line :** 441
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -939749,7 +941063,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'is_null_or_undefined' sans documentation
 
-- **line :** 435
+- **line :** 447
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -939759,7 +941073,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'is_symbol' sans documentation
 
-- **line :** 441
+- **line :** 453
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -939769,7 +941083,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'is_object' sans documentation
 
-- **line :** 447
+- **line :** 459
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -939779,7 +941093,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'is_array' sans documentation
 
-- **line :** 453
+- **line :** 465
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -939789,7 +941103,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'is_function' sans documentation
 
-- **line :** 459
+- **line :** 471
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -939799,7 +941113,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'is_bigint' sans documentation
 
-- **line :** 465
+- **line :** 477
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -939809,7 +941123,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'js_typeof' sans documentation
 
-- **line :** 473
+- **line :** 485
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -939819,7 +941133,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'js_in' sans documentation
 
-- **line :** 481
+- **line :** 493
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -939829,7 +941143,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'is_truthy' sans documentation
 
-- **line :** 489
+- **line :** 501
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -939839,7 +941153,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'is_falsy' sans documentation
 
-- **line :** 497
+- **line :** 509
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -939849,7 +941163,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'loose_eq' sans documentation
 
-- **line :** 510
+- **line :** 522
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -939859,7 +941173,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'bit_not' sans documentation
 
-- **line :** 518
+- **line :** 530
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -939869,7 +941183,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'unsigned_shr' sans documentation
 
-- **line :** 526
+- **line :** 538
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -939879,7 +941193,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'checked_div' sans documentation
 
-- **line :** 534
+- **line :** 546
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -939889,7 +941203,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'pow' sans documentation
 
-- **line :** 542
+- **line :** 554
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -939899,7 +941213,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'lt' sans documentation
 
-- **line :** 550
+- **line :** 562
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -939909,7 +941223,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'le' sans documentation
 
-- **line :** 558
+- **line :** 570
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -939919,7 +941233,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'ge' sans documentation
 
-- **line :** 566
+- **line :** 578
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -939929,7 +941243,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'gt' sans documentation
 
-- **line :** 574
+- **line :** 586
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -939939,7 +941253,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'unchecked_into_f64' sans documentation
 
-- **line :** 582
+- **line :** 594
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -939949,7 +941263,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'PartialEq for JsValue ' sans documentation
 
-- **line :** 589
+- **line :** 601
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -939959,7 +941273,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'eq' sans documentation
 
-- **line :** 594
+- **line :** 606
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -939969,7 +941283,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'PartialEq<bool> for JsValue ' sans documentation
 
-- **line :** 599
+- **line :** 611
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -939979,7 +941293,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'eq' sans documentation
 
-- **line :** 601
+- **line :** 613
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -939989,7 +941303,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'PartialEq<str> for JsValue ' sans documentation
 
-- **line :** 606
+- **line :** 618
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -939999,7 +941313,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'eq' sans documentation
 
-- **line :** 608
+- **line :** 620
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -940009,7 +941323,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'eq' sans documentation
 
-- **line :** 615
+- **line :** 627
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -940019,7 +941333,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'PartialEq<String> for JsValue ' sans documentation
 
-- **line :** 620
+- **line :** 632
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -940029,7 +941343,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'eq' sans documentation
 
-- **line :** 622
+- **line :** 634
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -940039,7 +941353,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'eq' sans documentation
 
-- **line :** 628
+- **line :** 640
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -940049,7 +941363,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Not for ' sans documentation
 
-- **line :** 677
+- **line :** 689
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -940059,7 +941373,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'not' sans documentation
 
-- **line :** 684
+- **line :** 696
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -940069,7 +941383,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'TryFrom<JsValue> for f64 ' sans documentation
 
-- **line :** 691
+- **line :** 703
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -940079,7 +941393,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'try_from' sans documentation
 
-- **line :** 699
+- **line :** 711
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -940089,7 +941403,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'TryFrom<' sans documentation
 
-- **line :** 704
+- **line :** 716
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -940099,7 +941413,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'try_from' sans documentation
 
-- **line :** 712
+- **line :** 724
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -940109,7 +941423,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Neg for ' sans documentation
 
-- **line :** 721
+- **line :** 733
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -940119,7 +941433,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'neg' sans documentation
 
-- **line :** 728
+- **line :** 740
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -940129,7 +941443,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'BitAnd for ' sans documentation
 
-- **line :** 735
+- **line :** 747
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -940139,7 +941453,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'bitand' sans documentation
 
-- **line :** 742
+- **line :** 754
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -940149,7 +941463,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'BitOr for ' sans documentation
 
-- **line :** 749
+- **line :** 761
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -940159,7 +941473,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'bitor' sans documentation
 
-- **line :** 756
+- **line :** 768
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -940169,7 +941483,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'BitXor for ' sans documentation
 
-- **line :** 763
+- **line :** 775
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -940179,7 +941493,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'bitxor' sans documentation
 
-- **line :** 770
+- **line :** 782
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -940189,7 +941503,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Shl for ' sans documentation
 
-- **line :** 777
+- **line :** 789
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -940199,7 +941513,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'shl' sans documentation
 
-- **line :** 784
+- **line :** 796
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -940209,7 +941523,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Shr for ' sans documentation
 
-- **line :** 791
+- **line :** 803
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -940219,7 +941533,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'shr' sans documentation
 
-- **line :** 798
+- **line :** 810
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -940229,7 +941543,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Add for ' sans documentation
 
-- **line :** 805
+- **line :** 817
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -940239,7 +941553,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'add' sans documentation
 
-- **line :** 812
+- **line :** 824
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -940249,7 +941563,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Sub for ' sans documentation
 
-- **line :** 819
+- **line :** 831
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -940259,7 +941573,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'sub' sans documentation
 
-- **line :** 826
+- **line :** 838
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -940269,7 +941583,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Div for ' sans documentation
 
-- **line :** 833
+- **line :** 845
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -940279,7 +941593,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'div' sans documentation
 
-- **line :** 840
+- **line :** 852
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -940289,7 +941603,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Mul for ' sans documentation
 
-- **line :** 847
+- **line :** 859
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -940299,7 +941613,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'mul' sans documentation
 
-- **line :** 854
+- **line :** 866
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -940309,7 +941623,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Rem for ' sans documentation
 
-- **line :** 861
+- **line :** 873
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -940319,7 +941633,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'rem' sans documentation
 
-- **line :** 868
+- **line :** 880
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -940329,7 +941643,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
 
-- **line :** 877
+- **line :** 889
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -940339,7 +941653,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
 
-- **line :** 884
+- **line :** 896
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -940349,7 +941663,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
 
-- **line :** 891
+- **line :** 903
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -940359,7 +941673,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
 
-- **line :** 898
+- **line :** 910
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -940369,7 +941683,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
 
-- **line :** 905
+- **line :** 917
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -940379,7 +941693,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'From<String> for JsValue ' sans documentation
 
-- **line :** 910
+- **line :** 922
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -940389,7 +941703,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
 
-- **line :** 912
+- **line :** 924
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -940399,7 +941713,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'TryFrom<JsValue> for String ' sans documentation
 
-- **line :** 917
+- **line :** 929
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -940409,7 +941723,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'try_from' sans documentation
 
-- **line :** 920
+- **line :** 932
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -940419,7 +941733,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'TryFromJsValue for String ' sans documentation
 
-- **line :** 928
+- **line :** 940
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -940429,7 +941743,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'try_from_js_value_ref' sans documentation
 
-- **line :** 929
+- **line :** 941
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -940439,7 +941753,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'From<bool> for JsValue ' sans documentation
 
-- **line :** 934
+- **line :** 946
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -940448,46 +941762,6 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
-
-- **line :** 936
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'TryFromJsValue for bool ' sans documentation
-
-- **line :** 941
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'try_from_js_value_ref' sans documentation
-
-- **line :** 942
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'TryFromJsValue for char ' sans documentation
-
-- **line :** 947
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'try_from_js_value_ref' sans documentation
 
 - **line :** 948
 
@@ -940497,9 +941771,39 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'from' sans documentation
+- **Message :** Impl 'TryFromJsValue for bool ' sans documentation
 
-- **line :** 963
+- **line :** 953
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'try_from_js_value_ref' sans documentation
+
+- **line :** 954
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'TryFromJsValue for char ' sans documentation
+
+- **line :** 959
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'try_from_js_value_ref' sans documentation
+
+- **line :** 960
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -940509,7 +941813,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
 
-- **line :** 973
+- **line :** 975
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from' sans documentation
+
+- **line :** 985
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -940519,7 +941833,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'JsCast for JsValue ' sans documentation
 
-- **line :** 982
+- **line :** 994
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -940529,7 +941843,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'instanceof' sans documentation
 
-- **line :** 984
+- **line :** 996
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -940539,7 +941853,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'unchecked_from_js' sans documentation
 
-- **line :** 988
+- **line :** 1000
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -940549,7 +941863,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'unchecked_from_js_ref' sans documentation
 
-- **line :** 992
+- **line :** 1004
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -940559,7 +941873,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'AsRef<JsValue> for JsValue ' sans documentation
 
-- **line :** 997
+- **line :** 1009
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -940569,7 +941883,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'as_ref' sans documentation
 
-- **line :** 999
+- **line :** 1011
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -940579,7 +941893,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'UpcastFrom<JsValue> for JsValue ' sans documentation
 
-- **line :** 1004
+- **line :** 1016
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -940589,7 +941903,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'to_uint_32' sans documentation
 
-- **line :** 1010
+- **line :** 1022
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -940599,7 +941913,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'PartialEq<' sans documentation
 
-- **line :** 1022
+- **line :** 1034
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -940609,7 +941923,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'eq' sans documentation
 
-- **line :** 1024
+- **line :** 1036
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -940619,7 +941933,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'From<' sans documentation
 
-- **line :** 1029
+- **line :** 1041
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -940629,7 +941943,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
 
-- **line :** 1031
+- **line :** 1043
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -940639,7 +941953,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'TryFromJsValue for ' sans documentation
 
-- **line :** 1037
+- **line :** 1049
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -940649,7 +941963,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'try_from_js_value_ref' sans documentation
 
-- **line :** 1039
+- **line :** 1051
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -940659,7 +941973,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'PartialEq<' sans documentation
 
-- **line :** 1050
+- **line :** 1062
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -940668,69 +941982,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 - **Module :** rust
 - **Message :** Function 'eq' sans documentation
-
-- **line :** 1052
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'From<' sans documentation
-
-- **line :** 1057
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'from' sans documentation
-
-- **line :** 1059
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'TryFromJsValue for ' sans documentation
 
 - **line :** 1064
 
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'try_from_js_value_ref' sans documentation
-
-- **line :** 1066
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'PartialEq<' sans documentation
-
-- **line :** 1077
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'eq' sans documentation
-
-- **line :** 1079
-
 - **suggestion :** Ajoutez /// avant cette function
 
 - **module :** rust
@@ -940739,7 +941993,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'From<' sans documentation
 
-- **line :** 1084
+- **line :** 1069
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -940749,7 +942003,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
 
-- **line :** 1086
+- **line :** 1071
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -940757,60 +942011,40 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Impl 'TryFrom<JsValue> for ' sans documentation
+- **Message :** Impl 'TryFromJsValue for ' sans documentation
+
+- **line :** 1076
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'try_from_js_value_ref' sans documentation
+
+- **line :** 1078
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'PartialEq<' sans documentation
+
+- **line :** 1089
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'eq' sans documentation
 
 - **line :** 1091
 
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'try_from' sans documentation
-
-- **line :** 1095
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'TryFromJsValue for ' sans documentation
-
-- **line :** 1100
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'try_from_js_value_ref' sans documentation
-
-- **line :** 1102
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'PartialEq<' sans documentation
-
-- **line :** 1122
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'eq' sans documentation
-
-- **line :** 1124
-
 - **suggestion :** Ajoutez /// avant cette function
 
 - **module :** rust
@@ -940819,7 +942053,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'From<' sans documentation
 
-- **line :** 1129
+- **line :** 1096
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -940829,7 +942063,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
 
-- **line :** 1131
+- **line :** 1098
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -940839,7 +942073,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'TryFrom<JsValue> for ' sans documentation
 
-- **line :** 1136
+- **line :** 1103
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -940849,7 +942083,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'try_from' sans documentation
 
-- **line :** 1140
+- **line :** 1107
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -940859,7 +942093,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'TryFromJsValue for ' sans documentation
 
-- **line :** 1145
+- **line :** 1112
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -940869,7 +942103,67 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'try_from_js_value_ref' sans documentation
 
-- **line :** 1147
+- **line :** 1114
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'PartialEq<' sans documentation
+
+- **line :** 1134
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'eq' sans documentation
+
+- **line :** 1136
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'From<' sans documentation
+
+- **line :** 1141
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from' sans documentation
+
+- **line :** 1143
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'TryFrom<JsValue> for ' sans documentation
+
+- **line :** 1148
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'try_from' sans documentation
+
+- **line :** 1152
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -940879,7 +942173,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'TryFromJsValue for ' sans documentation
 
-- **line :** 1166
+- **line :** 1157
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -940889,9 +942183,19 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'try_from_js_value_ref' sans documentation
 
-- **line :** 1167
+- **line :** 1159
 
 - **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'TryFromJsValue for ' sans documentation
+
+- **line :** 1178
+
+- **suggestion :** Ajoutez /// avant cette impl
 
 - **module :** rust
 
@@ -940909,7 +942213,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'try_from_js_value_ref' sans documentation
 
-- **line :** 1196
+- **line :** 1189
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -940919,7 +942223,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'try_from_js_value_ref' sans documentation
 
-- **line :** 1210
+- **line :** 1199
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'try_from_js_value_ref' sans documentation
+
+- **line :** 1213
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -940929,7 +942243,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'PartialEq<usize> for JsValue ' sans documentation
 
-- **line :** 1226
+- **line :** 1229
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -940939,7 +942253,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'eq' sans documentation
 
-- **line :** 1228
+- **line :** 1231
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -940949,7 +942263,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'From<usize> for JsValue ' sans documentation
 
-- **line :** 1233
+- **line :** 1236
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -940959,7 +942273,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
 
-- **line :** 1235
+- **line :** 1238
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -940969,7 +942283,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'PartialEq<isize> for JsValue ' sans documentation
 
-- **line :** 1240
+- **line :** 1243
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -940979,7 +942293,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'eq' sans documentation
 
-- **line :** 1242
+- **line :** 1245
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -940989,7 +942303,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'From<isize> for JsValue ' sans documentation
 
-- **line :** 1247
+- **line :** 1250
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -940999,7 +942313,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
 
-- **line :** 1249
+- **line :** 1252
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941009,7 +942323,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'TryFromJsValue for isize ' sans documentation
 
-- **line :** 1255
+- **line :** 1258
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -941019,7 +942333,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'try_from_js_value_ref' sans documentation
 
-- **line :** 1257
+- **line :** 1260
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941029,7 +942343,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'TryFromJsValue for usize ' sans documentation
 
-- **line :** 1263
+- **line :** 1266
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -941039,7 +942353,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'try_from_js_value_ref' sans documentation
 
-- **line :** 1265
+- **line :** 1268
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941049,7 +942363,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_is_array' sans documentation
 
-- **line :** 1274
+- **line :** 1277
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941059,7 +942373,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_reflect_get' sans documentation
 
-- **line :** 1277
+- **line :** 1280
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941069,7 +942383,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_bigint_from_str' sans documentation
 
-- **line :** 1280
+- **line :** 1283
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941079,7 +942393,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_symbol_new' sans documentation
 
-- **line :** 1283
+- **line :** 1286
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941089,7 +942403,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_error_new' sans documentation
 
-- **line :** 1286
+- **line :** 1289
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941099,7 +942413,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_json_parse' sans documentation
 
-- **line :** 1289
+- **line :** 1292
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941109,7 +942423,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_json_serialize' sans documentation
 
-- **line :** 1292
+- **line :** 1295
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941119,7 +942433,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_as_number' sans documentation
 
-- **line :** 1295
+- **line :** 1298
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941129,7 +942443,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_externref_heap_live_count' sans documentation
 
-- **line :** 1303
+- **line :** 1306
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941139,7 +942453,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_is_null' sans documentation
 
-- **line :** 1305
+- **line :** 1308
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941149,7 +942463,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_is_undefined' sans documentation
 
-- **line :** 1306
+- **line :** 1309
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941159,7 +942473,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_is_null_or_undefined' sans documentation
 
-- **line :** 1307
+- **line :** 1310
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941169,7 +942483,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_is_symbol' sans documentation
 
-- **line :** 1308
+- **line :** 1311
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941179,7 +942493,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_is_object' sans documentation
 
-- **line :** 1309
+- **line :** 1312
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941189,7 +942503,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_is_function' sans documentation
 
-- **line :** 1310
+- **line :** 1313
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941199,7 +942513,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_is_string' sans documentation
 
-- **line :** 1311
+- **line :** 1314
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941209,7 +942523,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_is_bigint' sans documentation
 
-- **line :** 1312
+- **line :** 1315
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941219,7 +942533,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_typeof' sans documentation
 
-- **line :** 1313
+- **line :** 1316
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941229,7 +942543,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_in' sans documentation
 
-- **line :** 1315
+- **line :** 1318
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941239,7 +942553,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_is_falsy' sans documentation
 
-- **line :** 1317
+- **line :** 1320
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941249,7 +942563,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_try_into_number' sans documentation
 
-- **line :** 1318
+- **line :** 1321
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941259,7 +942573,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_neg' sans documentation
 
-- **line :** 1319
+- **line :** 1322
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941269,7 +942583,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_bit_and' sans documentation
 
-- **line :** 1320
+- **line :** 1323
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941279,7 +942593,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_bit_or' sans documentation
 
-- **line :** 1321
+- **line :** 1324
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941289,7 +942603,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_bit_xor' sans documentation
 
-- **line :** 1322
+- **line :** 1325
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941299,7 +942613,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_bit_not' sans documentation
 
-- **line :** 1323
+- **line :** 1326
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941309,7 +942623,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_shl' sans documentation
 
-- **line :** 1324
+- **line :** 1327
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941319,7 +942633,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_shr' sans documentation
 
-- **line :** 1325
+- **line :** 1328
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941329,7 +942643,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_unsigned_shr' sans documentation
 
-- **line :** 1326
+- **line :** 1329
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941339,7 +942653,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_add' sans documentation
 
-- **line :** 1327
+- **line :** 1330
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941349,7 +942663,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_sub' sans documentation
 
-- **line :** 1328
+- **line :** 1331
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941359,7 +942673,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_div' sans documentation
 
-- **line :** 1329
+- **line :** 1332
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941369,7 +942683,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_checked_div' sans documentation
 
-- **line :** 1330
+- **line :** 1333
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941379,7 +942693,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_mul' sans documentation
 
-- **line :** 1331
+- **line :** 1334
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941389,7 +942703,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_rem' sans documentation
 
-- **line :** 1332
+- **line :** 1335
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941399,7 +942713,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_pow' sans documentation
 
-- **line :** 1333
+- **line :** 1336
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941409,7 +942723,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_lt' sans documentation
 
-- **line :** 1334
+- **line :** 1337
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941419,7 +942733,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_le' sans documentation
 
-- **line :** 1335
+- **line :** 1338
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941429,7 +942743,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_ge' sans documentation
 
-- **line :** 1336
+- **line :** 1339
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941439,7 +942753,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_gt' sans documentation
 
-- **line :** 1337
+- **line :** 1340
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941449,7 +942763,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_number_get' sans documentation
 
-- **line :** 1339
+- **line :** 1342
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941459,7 +942773,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_boolean_get' sans documentation
 
-- **line :** 1340
+- **line :** 1343
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941469,7 +942783,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_string_get' sans documentation
 
-- **line :** 1341
+- **line :** 1344
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941479,7 +942793,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_string_from_utf8_lossy' sans documentation
 
-- **line :** 1342
+- **line :** 1345
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941489,7 +942803,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_bigint_get_as_i64' sans documentation
 
-- **line :** 1343
+- **line :** 1346
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941499,7 +942813,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_debug_string' sans documentation
 
-- **line :** 1345
+- **line :** 1348
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941509,7 +942823,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_throw' sans documentation
 
-- **line :** 1347
+- **line :** 1350
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941519,7 +942833,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_rethrow' sans documentation
 
-- **line :** 1348
+- **line :** 1351
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941529,7 +942843,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_jsval_eq' sans documentation
 
-- **line :** 1350
+- **line :** 1353
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941539,7 +942853,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_jsval_loose_eq' sans documentation
 
-- **line :** 1351
+- **line :** 1354
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941549,7 +942863,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_copy_to_typed_array' sans documentation
 
-- **line :** 1353
+- **line :** 1356
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941559,7 +942873,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_init_externref_table' sans documentation
 
-- **line :** 1355
+- **line :** 1358
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941569,7 +942883,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_exports' sans documentation
 
-- **line :** 1357
+- **line :** 1360
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941579,7 +942893,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_memory' sans documentation
 
-- **line :** 1358
+- **line :** 1361
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941589,7 +942903,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_module' sans documentation
 
-- **line :** 1359
+- **line :** 1362
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941599,7 +942913,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_instance' sans documentation
 
-- **line :** 1360
+- **line :** 1363
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941609,7 +942923,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_function_table' sans documentation
 
-- **line :** 1361
+- **line :** 1364
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941619,7 +942933,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_reinit' sans documentation
 
-- **line :** 1363
+- **line :** 1366
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941629,7 +942943,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_object_clone_ref' sans documentation
 
-- **line :** 1371
+- **line :** 1374
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941639,7 +942953,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_object_drop_ref' sans documentation
 
-- **line :** 1372
+- **line :** 1375
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941649,7 +942963,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_describe' sans documentation
 
-- **line :** 1374
+- **line :** 1377
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941659,7 +942973,17 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wbindgen_describe_generic_import' sans documentation
 
-- **line :** 1383
+- **line :** 1396
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function '__wbindgen_describe_generic_import' sans documentation
+
+- **line :** 1402
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941669,7 +942993,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'externref_statics_end' sans documentation
 
-- **line :** 1391
+- **line :** 1418
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941679,7 +943003,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Clone for JsValue ' sans documentation
 
-- **line :** 1398
+- **line :** 1425
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -941689,7 +943013,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'clone' sans documentation
 
-- **line :** 1400
+- **line :** 1427
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941699,7 +943023,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'core' sans documentation
 
-- **line :** 1409
+- **line :** 1436
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -941709,7 +943033,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'fmt' sans documentation
 
-- **line :** 1410
+- **line :** 1437
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941719,7 +943043,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Drop for JsValue ' sans documentation
 
-- **line :** 1415
+- **line :** 1442
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -941729,7 +943053,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'drop' sans documentation
 
-- **line :** 1417
+- **line :** 1444
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941739,7 +943063,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Default for JsValue ' sans documentation
 
-- **line :** 1436
+- **line :** 1463
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -941749,7 +943073,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'default' sans documentation
 
-- **line :** 1437
+- **line :** 1464
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941759,7 +943083,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'JsStatic' sans documentation
 
-- **line :** 1464
+- **line :** 1491
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -941769,7 +943093,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deref' sans documentation
 
-- **line :** 1474
+- **line :** 1501
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941779,7 +943103,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'with' sans documentation
 
-- **line :** 1507
+- **line :** 1534
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941789,7 +943113,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'throw' sans documentation
 
-- **line :** 1522
+- **line :** 1549
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941799,7 +943123,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'throw_str' sans documentation
 
-- **line :** 1542
+- **line :** 1569
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941809,7 +943133,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'throw_val' sans documentation
 
-- **line :** 1563
+- **line :** 1590
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941819,7 +943143,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'anyref_heap_live_count' sans documentation
 
-- **line :** 1617
+- **line :** 1644
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941829,7 +943153,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'unwrap_throw' sans documentation
 
-- **line :** 1660
+- **line :** 1687
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941839,7 +943163,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'expect_throw' sans documentation
 
-- **line :** 1689
+- **line :** 1716
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941849,7 +943173,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'unwrap_throw' sans documentation
 
-- **line :** 1693
+- **line :** 1720
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941859,7 +943183,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'expect_throw' sans documentation
 
-- **line :** 1712
+- **line :** 1739
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941868,16 +943192,6 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 - **Module :** rust
 - **Message :** Function 'unwrap_throw' sans documentation
-
-- **line :** 1735
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'expect_throw' sans documentation
 
 - **line :** 1762
 
@@ -941887,9 +943201,19 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
+- **Message :** Function 'expect_throw' sans documentation
+
+- **line :** 1789
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
 - **Message :** Struct 'Clamped' sans documentation
 
-- **line :** 1834
+- **line :** 1861
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -941899,7 +943223,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deref' sans documentation
 
-- **line :** 1839
+- **line :** 1866
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941909,7 +943233,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deref_mut' sans documentation
 
-- **line :** 1845
+- **line :** 1872
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941919,7 +943243,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'JsError' sans documentation
 
-- **line :** 1908
+- **line :** 1935
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -941929,7 +943253,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'JsError ' sans documentation
 
-- **line :** 1912
+- **line :** 1939
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -941939,7 +943263,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
 
-- **line :** 1915
+- **line :** 1942
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941949,7 +943273,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
 
-- **line :** 1926
+- **line :** 1953
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941959,7 +943283,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'From<JsError> for JsValue ' sans documentation
 
-- **line :** 1933
+- **line :** 1960
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -941969,7 +943293,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
 
-- **line :** 1934
+- **line :** 1961
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941979,7 +943303,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
 
-- **line :** 1940
+- **line :** 1967
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941989,7 +943313,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
 
-- **line :** 1946
+- **line :** 1973
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -941999,7 +943323,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
 
-- **line :** 1952
+- **line :** 1979
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942009,7 +943333,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
 
-- **line :** 1958
+- **line :** 1985
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942033,7 +943357,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'Nullable' sans documentation
 
-- **line :** 37
+- **line :** 39
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -942043,7 +943367,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'default' sans documentation
 
-- **line :** 46
+- **line :** 48
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942053,7 +943377,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'as_mut' sans documentation
 
-- **line :** 75
+- **line :** 77
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942063,7 +943387,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'map' sans documentation
 
-- **line :** 85
+- **line :** 87
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942073,7 +943397,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'value' sans documentation
 
-- **line :** 94
+- **line :** 96
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942083,7 +943407,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'into_option' sans documentation
 
-- **line :** 103
+- **line :** 105
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942093,7 +943417,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'unwrap' sans documentation
 
-- **line :** 114
+- **line :** 116
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942103,7 +943427,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'expect' sans documentation
 
-- **line :** 128
+- **line :** 130
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942113,7 +943437,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'unwrap_or' sans documentation
 
-- **line :** 137
+- **line :** 139
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942123,7 +943447,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'unwrap_or_else' sans documentation
 
-- **line :** 143
+- **line :** 145
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942133,7 +943457,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'unwrap_or_default' sans documentation
 
-- **line :** 149
+- **line :** 151
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942143,7 +943467,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'is_value_and' sans documentation
 
-- **line :** 158
+- **line :** 160
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942153,7 +943477,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'is_null_or' sans documentation
 
-- **line :** 167
+- **line :** 169
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942163,7 +943487,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'ok_or' sans documentation
 
-- **line :** 176
+- **line :** 178
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942173,7 +943497,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'ok_or_else' sans documentation
 
-- **line :** 185
+- **line :** 187
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942183,7 +943507,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'and_then' sans documentation
 
-- **line :** 194
+- **line :** 196
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942193,7 +943517,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'filter' sans documentation
 
-- **line :** 204
+- **line :** 206
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942203,7 +943527,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'take' sans documentation
 
-- **line :** 213
+- **line :** 215
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942213,7 +943537,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'replace' sans documentation
 
-- **line :** 219
+- **line :** 221
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942223,7 +943547,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'iter' sans documentation
 
-- **line :** 225
+- **line :** 227
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942233,7 +943557,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'iter_mut' sans documentation
 
-- **line :** 231
+- **line :** 233
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942243,7 +943567,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'as_deref' sans documentation
 
-- **line :** 240
+- **line :** 242
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942253,7 +943577,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'as_deref_mut' sans documentation
 
-- **line :** 249
+- **line :** 251
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942263,7 +943587,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'copied' sans documentation
 
-- **line :** 257
+- **line :** 259
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942273,7 +943597,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'cloned' sans documentation
 
-- **line :** 265
+- **line :** 267
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942283,7 +943607,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'copied' sans documentation
 
-- **line :** 273
+- **line :** 275
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942293,7 +943617,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'cloned' sans documentation
 
-- **line :** 281
+- **line :** 283
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942303,7 +943627,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'into_iter' sans documentation
 
-- **line :** 291
+- **line :** 293
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942313,7 +943637,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'into_iter' sans documentation
 
-- **line :** 301
+- **line :** 303
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942323,7 +943647,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'into_iter' sans documentation
 
-- **line :** 311
+- **line :** 313
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942333,7 +943657,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'try_trait' sans documentation
 
-- **line :** 322
+- **line :** 324
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -942343,7 +943667,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from_output' sans documentation
 
-- **line :** 337
+- **line :** 339
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942353,7 +943677,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'branch' sans documentation
 
-- **line :** 342
+- **line :** 344
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942363,7 +943687,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from_residual' sans documentation
 
-- **line :** 352
+- **line :** 354
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942373,7 +943697,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from_residual' sans documentation
 
-- **line :** 359
+- **line :** 361
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942383,7 +943707,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from_residual' sans documentation
 
-- **line :** 366
+- **line :** 368
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942393,7 +943717,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
 
-- **line :** 374
+- **line :** 376
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942403,7 +943727,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
 
-- **line :** 381
+- **line :** 383
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942413,7 +943737,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
 
-- **line :** 391
+- **line :** 393
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942423,7 +943747,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
 
-- **line :** 398
+- **line :** 400
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942433,7 +943757,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
 
-- **line :** 408
+- **line :** 410
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942443,7 +943767,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
 
-- **line :** 419
+- **line :** 422
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942453,7 +943777,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
 
-- **line :** 429
+- **line :** 433
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942619,7 +943943,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'ThreadLocalWrapper' sans documentation
 
-- **line :** 138
+- **line :** 141
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -942629,7 +943953,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'force' sans documentation
 
-- **line :** 154
+- **line :** 157
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942639,7 +943963,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deref' sans documentation
 
-- **line :** 162
+- **line :** 165
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942649,7 +943973,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'LazyLock' sans documentation
 
-- **line :** 171
+- **line :** 174
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -942659,7 +943983,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Enum 'Data' sans documentation
 
-- **line :** 177
+- **line :** 180
 
 - **suggestion :** Ajoutez /// avant cette enum
 
@@ -942669,7 +943993,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deref' sans documentation
 
-- **line :** 200
+- **line :** 203
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942679,7 +944003,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'assert_not_null' sans documentation
 
-- **line :** 294
+- **line :** 297
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942689,7 +944013,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'WasmWord' sans documentation
 
-- **line :** 315
+- **line :** 318
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -942699,7 +944023,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'WasmWord ' sans documentation
 
-- **line :** 317
+- **line :** 320
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -942709,7 +944033,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from_usize' sans documentation
 
-- **line :** 319
+- **line :** 322
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942719,7 +944043,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'into_usize' sans documentation
 
-- **line :** 331
+- **line :** 334
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942729,7 +944053,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from_isize' sans documentation
 
-- **line :** 336
+- **line :** 339
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942739,7 +944063,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'into_isize' sans documentation
 
-- **line :** 348
+- **line :** 351
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942749,7 +944073,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'is_zero' sans documentation
 
-- **line :** 353
+- **line :** 356
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942759,7 +944083,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'WasmAbi for WasmWord ' sans documentation
 
-- **line :** 365
+- **line :** 368
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -942769,7 +944093,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'split' sans documentation
 
-- **line :** 372
+- **line :** 375
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942779,7 +944103,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'join' sans documentation
 
-- **line :** 377
+- **line :** 380
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942789,7 +944113,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'WasmPtr' sans documentation
 
-- **line :** 385
+- **line :** 388
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -942799,7 +944123,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'default' sans documentation
 
-- **line :** 392
+- **line :** 395
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942809,7 +944133,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from_ptr' sans documentation
 
-- **line :** 399
+- **line :** 402
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942819,7 +944143,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'into_ptr' sans documentation
 
-- **line :** 404
+- **line :** 407
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942829,7 +944153,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'from_usize' sans documentation
 
-- **line :** 409
+- **line :** 412
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942839,7 +944163,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'into_usize' sans documentation
 
-- **line :** 417
+- **line :** 420
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942849,7 +944173,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'null' sans documentation
 
-- **line :** 422
+- **line :** 425
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942859,7 +944183,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'is_null' sans documentation
 
-- **line :** 427
+- **line :** 430
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942869,7 +944193,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'js_null' sans documentation
 
-- **line :** 434
+- **line :** 437
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942879,7 +944203,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'is_js_null' sans documentation
 
-- **line :** 439
+- **line :** 442
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942889,7 +944213,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'split' sans documentation
 
-- **line :** 451
+- **line :** 454
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942899,7 +944223,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'join' sans documentation
 
-- **line :** 456
+- **line :** 459
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942909,7 +944233,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Mod 'tests' sans documentation
 
-- **line :** 468
+- **line :** 471
 
 - **suggestion :** Ajoutez /// avant cette mod
 
@@ -942919,7 +944243,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'wasm_word_roundtrips_large_pointer_values' sans documentation
 
-- **line :** 472
+- **line :** 475
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942929,7 +944253,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'throw_null' sans documentation
 
-- **line :** 483
+- **line :** 486
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942939,7 +944263,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
 
-- **line :** 596
+- **line :** 599
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942949,7 +944273,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'get_mut' sans documentation
 
-- **line :** 605
+- **line :** 608
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942959,7 +944283,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'borrow' sans documentation
 
-- **line :** 609
+- **line :** 612
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942969,7 +944293,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'borrow_mut' sans documentation
 
-- **line :** 616
+- **line :** 619
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942979,7 +944303,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'try_borrow' sans documentation
 
-- **line :** 623
+- **line :** 626
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942989,7 +944313,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'try_borrow_mut' sans documentation
 
-- **line :** 627
+- **line :** 630
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -942999,7 +944323,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'into_inner' sans documentation
 
-- **line :** 634
+- **line :** 637
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -943009,7 +944333,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'Ref' sans documentation
 
-- **line :** 642
+- **line :** 645
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -943019,7 +944343,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deref' sans documentation
 
-- **line :** 650
+- **line :** 653
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -943029,7 +944353,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'borrow' sans documentation
 
-- **line :** 657
+- **line :** 660
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -943039,7 +944363,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'RefMut' sans documentation
 
-- **line :** 662
+- **line :** 665
 
 - **suggestion :** Ajoutez /// avant cette struct
 
@@ -943049,7 +944373,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deref' sans documentation
 
-- **line :** 670
+- **line :** 673
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -943059,7 +944383,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deref_mut' sans documentation
 
-- **line :** 677
+- **line :** 680
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -943069,7 +944393,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'borrow' sans documentation
 
-- **line :** 684
+- **line :** 687
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -943079,7 +944403,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'borrow_mut' sans documentation
 
-- **line :** 691
+- **line :** 694
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -943089,7 +944413,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'borrow_fail' sans documentation
 
-- **line :** 697
+- **line :** 700
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -943099,7 +944423,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'borrow_fail' sans documentation
 
-- **line :** 702
+- **line :** 705
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -943109,7 +944433,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
 
-- **line :** 727
+- **line :** 730
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -943119,7 +944443,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deref' sans documentation
 
-- **line :** 745
+- **line :** 748
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -943129,7 +944453,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'borrow' sans documentation
 
-- **line :** 752
+- **line :** 755
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -943139,7 +944463,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
 
-- **line :** 768
+- **line :** 771
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -943149,7 +944473,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deref' sans documentation
 
-- **line :** 786
+- **line :** 789
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -943159,7 +944483,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'deref_mut' sans documentation
 
-- **line :** 793
+- **line :** 796
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -943169,7 +944493,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'borrow' sans documentation
 
-- **line :** 800
+- **line :** 803
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -943179,7 +944503,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'borrow_mut' sans documentation
 
-- **line :** 807
+- **line :** 810
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -943189,7 +944513,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'malloc_failure' sans documentation
 
-- **line :** 855
+- **line :** 858
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -943199,7 +944523,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'link_mem_intrinsics' sans documentation
 
-- **line :** 921
+- **line :** 924
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -943209,7 +944533,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'jspi_rejected' sans documentation
 
-- **line :** 949
+- **line :** 952
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -943219,7 +944543,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'no_op' sans documentation
 
-- **line :** 953
+- **line :** 956
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -943229,7 +944553,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'take_last_exception' sans documentation
 
-- **line :** 1004
+- **line :** 1026
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -943239,27 +944563,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'into_js_result' sans documentation
 
-- **line :** 1019
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Impl 'IntoJsResult for ' sans documentation
-
-- **line :** 1022
-
-- **suggestion :** Ajoutez /// avant cette impl
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'into_js_result' sans documentation
-
-- **line :** 1023
+- **line :** 1041
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -943269,7 +944573,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'into_js_result' sans documentation
 
-- **line :** 1029
+- **line :** 1047
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -943279,17 +944583,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'into_js_result' sans documentation
 
-- **line :** 1035
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'into_js_result' sans documentation
-
-- **line :** 1044
+- **line :** 1053
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -943299,7 +944593,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'start' sans documentation
 
-- **line :** 1055
+- **line :** 1064
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -943309,7 +944603,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Start for ' sans documentation
 
-- **line :** 1058
+- **line :** 1067
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -943319,7 +944613,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'start' sans documentation
 
-- **line :** 1060
+- **line :** 1069
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -943329,7 +944623,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'start' sans documentation
 
-- **line :** 1065
+- **line :** 1074
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -943339,7 +944633,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Trait 'Main' sans documentation
 
-- **line :** 1076
+- **line :** 1085
 
 - **suggestion :** Ajoutez /// avant cette trait
 
@@ -943349,7 +944643,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wasm_bindgen_main' sans documentation
 
-- **line :** 1077
+- **line :** 1086
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -943359,7 +944653,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Main for ' sans documentation
 
-- **line :** 1080
+- **line :** 1089
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -943369,7 +944663,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wasm_bindgen_main' sans documentation
 
-- **line :** 1082
+- **line :** 1091
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -943379,7 +944673,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Impl 'Main for ' sans documentation
 
-- **line :** 1085
+- **line :** 1094
 
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -943389,17 +944683,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function '__wasm_bindgen_main' sans documentation
 
-- **line :** 1087
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function '__wasm_bindgen_main' sans documentation
-
-- **line :** 1092
+- **line :** 1096
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -943417,9 +944701,19 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
+- **Message :** Function '__wasm_bindgen_main' sans documentation
+
+- **line :** 1110
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
 - **Message :** Function '__wbindgen_panic_error' sans documentation
 
-- **line :** 1163
+- **line :** 1172
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -943429,7 +944723,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'panic_to_panic_error' sans documentation
 
-- **line :** 1171
+- **line :** 1180
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -943439,7 +944733,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'maybe_catch_unwind' sans documentation
 
-- **line :** 1196
+- **line :** 1205
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -943449,7 +944743,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'maybe_catch_unwind' sans documentation
 
-- **line :** 1211
+- **line :** 1220
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -943459,7 +944753,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'ensure_ref_unwind_safe' sans documentation
 
-- **line :** 1240
+- **line :** 1249
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -943469,7 +944763,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'ensure_ref_unwind_safe' sans documentation
 
-- **line :** 1248
+- **line :** 1257
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -943479,7 +944773,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'ensure_unwind_safe' sans documentation
 
-- **line :** 1264
+- **line :** 1273
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -943489,7 +944783,509 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'ensure_unwind_safe' sans documentation
 
-- **line :** 1272
+- **line :** 1281
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/wasm-bindgen/src/safe_integer.rs
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Mod 'sealed' sans documentation
+
+- **line :** 22
+
+- **suggestion :** Ajoutez /// avant cette mod
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Trait 'Sealed' sans documentation
+
+- **line :** 23
+
+- **suggestion :** Ajoutez /// avant cette trait
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_f64' sans documentation
+
+- **line :** 27
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from_f64' sans documentation
+
+- **line :** 28
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Sealed for u64 ' sans documentation
+
+- **line :** 31
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_f64' sans documentation
+
+- **line :** 36
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from_f64' sans documentation
+
+- **line :** 40
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Sealed for i64 ' sans documentation
+
+- **line :** 45
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_f64' sans documentation
+
+- **line :** 50
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from_f64' sans documentation
+
+- **line :** 54
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'SafeIntegerPrimitive for u64 ' sans documentation
+
+- **line :** 64
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'SafeIntegerPrimitive for i64 ' sans documentation
+
+- **line :** 65
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Struct 'SafeInteger' sans documentation
+
+- **line :** 111
+
+- **suggestion :** Ajoutez /// avant cette struct
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'is_safe' sans documentation
+
+- **line :** 120
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+
+- **line :** 137
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'checked' sans documentation
+
+- **line :** 146
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'to_f64' sans documentation
+
+- **line :** 155
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from_f64' sans documentation
+
+- **line :** 160
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'deref' sans documentation
+
+- **line :** 170
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from' sans documentation
+
+- **line :** 177
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'eq' sans documentation
+
+- **line :** 184
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'partial_cmp' sans documentation
+
+- **line :** 191
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'fmt' sans documentation
+
+- **line :** 197
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'fmt' sans documentation
+
+- **line :** 203
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'Neg for SafeInteger<i64> ' sans documentation
+
+- **line :** 252
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'neg' sans documentation
+
+- **line :** 256
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'From<SafeInteger<' sans documentation
+
+- **line :** 263
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from' sans documentation
+
+- **line :** 265
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'PartialEq<SafeInteger<' sans documentation
+
+- **line :** 270
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'eq' sans documentation
+
+- **line :** 272
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Impl 'PartialOrd<SafeInteger<' sans documentation
+
+- **line :** 277
+
+- **suggestion :** Ajoutez /// avant cette impl
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'partial_cmp' sans documentation
+
+- **line :** 279
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'describe' sans documentation
+
+- **line :** 290
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'into_abi' sans documentation
+
+- **line :** 299
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'into_maybe_abi' sans documentation
+
+- **line :** 319
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'none' sans documentation
+
+- **line :** 324
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'null' sans documentation
+
+- **line :** 331
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'is_none' sans documentation
+
+- **line :** 345
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'is_null' sans documentation
+
+- **line :** 352
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'into_abi' sans documentation
+
+- **line :** 362
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'into_maybe_abi' sans documentation
+
+- **line :** 371
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'none' sans documentation
+
+- **line :** 376
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'null' sans documentation
+
+- **line :** 383
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'describe_vector' sans documentation
+
+- **line :** 400
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'vector_into_abi' sans documentation
+
+- **line :** 409
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'from' sans documentation
+
+- **line :** 487
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'eq' sans documentation
+
+- **line :** 494
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'try_from_js_value_ref' sans documentation
+
+- **line :** 503
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'try_from' sans documentation
+
+- **line :** 517
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'try_from' sans documentation
+
+- **line :** 526
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -1084663,7 +1086459,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'entries' sans documentation
+- **Message :** Function 'values' sans documentation
 
 - **line :** 141
 
@@ -1084673,19 +1086469,9 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
-- **Message :** Function 'keys' sans documentation
+- **Message :** Function 'values_with_options' sans documentation
 
-- **line :** 148
-
-- **suggestion :** Ajoutez /// avant cette function
-
-- **module :** rust
-
-## ⚠️ Warning
-- **Module :** rust
-- **Message :** Function 'values' sans documentation
-
-- **line :** 155
+- **line :** 149
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -1161043,9 +1162829,29 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** rust
+- **Message :** Function 'entries' sans documentation
+
+- **line :** 57
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
 - **Message :** Function 'keys' sans documentation
 
-- **line :** 56
+- **line :** 70
+
+- **suggestion :** Ajoutez /// avant cette function
+
+- **module :** rust
+
+## ⚠️ Warning
+- **Module :** rust
+- **Message :** Function 'values' sans documentation
+
+- **line :** 82
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -1161193,7 +1162999,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'keys' sans documentation
 
-- **line :** 82
+- **line :** 84
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -1161203,7 +1163009,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'values' sans documentation
 
-- **line :** 94
+- **line :** 96
 
 - **suggestion :** Ajoutez /// avant cette function
 
@@ -1558871,7 +1560677,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/mio/README.md:153 titre dupliqué (déjà présent dans server_rust/vendor/wasm-bindgen/README.md:109).
+- **Message :** server_rust/vendor/mio/README.md:153 titre dupliqué (déjà présent dans server_rust/vendor/wasm-bindgen/README.md:102).
 
 - **module :** titles
 
@@ -1572101,13 +1573907,13 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/wasm-bindgen/README.md:126 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
+- **Message :** server_rust/vendor/wasm-bindgen/README.md:120 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 - **module :** titles
 
 ## ⚠️ Warning
 - **Module :** titles
-- **Message :** server_rust/vendor/wasm-bindgen/README.md:137 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
+- **Message :** server_rust/vendor/wasm-bindgen/README.md:131 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:27).
 
 - **module :** titles
 
