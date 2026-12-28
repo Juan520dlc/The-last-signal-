@@ -1,14 +1,14 @@
 # 📚 Documentation Problems
 
-Generated: 2026-12-27 21:00:48
+Generated: 2026-12-28 01:08:47
 
 ## Summary
 
 |Type|Count|
 |---|---:|
-|❌ Errors|468|
-|⚠️ Warnings|158546|
-|**Total**|**159020**|
+|❌ Errors|469|
+|⚠️ Warnings|159137|
+|**Total**|**159612**|
 
 ---
 
@@ -3796,6 +3796,597 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test' sans documentation
 - **line :** 275
+- **suggestion :** Ajoutez /// avant cette function
+
+---
+
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/adler32furious/src/arm.rs
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'available' sans documentation
+- **line :** 11
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'has_dotprod' sans documentation
+- **line :** 21
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'has_dotprod' sans documentation
+- **line :** 27
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'align' sans documentation
+- **line :** 55
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'load4' sans documentation
+- **line :** 67
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'load1' sans documentation
+- **line :** 81
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'tail' sans documentation
+- **line :** 96
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'neon' sans documentation
+- **line :** 119
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'udot' sans documentation
+- **line :** 198
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'neon_dotprod' sans documentation
+- **line :** 216
+- **suggestion :** Ajoutez /// avant cette function
+
+---
+
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/adler32furious/src/lib.rs
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'arm' sans documentation
+- **line :** 38
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'scalar' sans documentation
+- **line :** 39
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'x86' sans documentation
+- **line :** 48
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'adler32' sans documentation
+- **line :** 69
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Adler32' sans documentation
+- **line :** 80
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'Adler32 ' sans documentation
+- **line :** 84
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'update' sans documentation
+- **line :** 106
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'Default for Adler32 ' sans documentation
+- **line :** 155
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'default' sans documentation
+- **line :** 156
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'core' sans documentation
+- **line :** 161
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'finish' sans documentation
+- **line :** 162
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'write' sans documentation
+- **line :** 166
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'std' sans documentation
+- **line :** 172
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'write' sans documentation
+- **line :** 173
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'write_all' sans documentation
+- **line :** 178
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'flush' sans documentation
+- **line :** 183
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Implementation' sans documentation
+- **line :** 195
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'Implementation ' sans documentation
+- **line :** 200
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'update' sans documentation
+- **line :** 208
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'core' sans documentation
+- **line :** 215
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'fmt' sans documentation
+- **line :** 216
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'implementations' sans documentation
+- **line :** 226
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'available' sans documentation
+- **line :** 239
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'select' sans documentation
+- **line :** 260
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'init' sans documentation
+- **line :** 265
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'select' sans documentation
+- **line :** 287
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'best' sans documentation
+- **line :** 292
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'tests' sans documentation
+- **line :** 301
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'pattern' sans documentation
+- **line :** 322
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'known_values' sans documentation
+- **line :** 335
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'all_lengths_and_offsets' sans documentation
+- **line :** 346
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'reads_stay_in_bounds' sans documentation
+- **line :** 371
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'worst_case_bytes_do_not_overflow' sans documentation
+- **line :** 387
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'incremental_matches_one_shot' sans documentation
+- **line :** 397
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'from_checksum_reduces_out_of_range_values' sans documentation
+- **line :** 412
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'combine_matches_concatenation' sans documentation
+- **line :** 419
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'combine_with_lengths_beyond_u32' sans documentation
+- **line :** 430
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'hasher' sans documentation
+- **line :** 447
+- **suggestion :** Ajoutez /// avant cette function
+
+---
+
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/adler32furious/src/scalar.rs
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'chunk' sans documentation
+- **line :** 26
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'lane_sum' sans documentation
+- **line :** 55
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'weighted_sum' sans documentation
+- **line :** 63
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'adler32_generic' sans documentation
+- **line :** 74
+- **suggestion :** Ajoutez /// avant cette function
+
+---
+
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/adler32furious/src/x86.rs
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'available' sans documentation
+- **line :** 14
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Features' sans documentation
+- **line :** 33
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'features' sans documentation
+- **line :** 45
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'features' sans documentation
+- **line :** 63
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'allow_512bit_vectors' sans documentation
+- **line :** 86
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'detect_512bit_vectors' sans documentation
+- **line :** 104
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'reduce128' sans documentation
+- **line :** 134
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'reduce256' sans documentation
+- **line :** 148
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'narrow256' sans documentation
+- **line :** 156
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'narrow128' sans documentation
+- **line :** 163
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'load128' sans documentation
+- **line :** 169
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'tail_mask' sans documentation
+- **line :** 178
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'weighted128' sans documentation
+- **line :** 194
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'tail128' sans documentation
+- **line :** 214
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'reduce512' sans documentation
+- **line :** 237
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'align' sans documentation
+- **line :** 252
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Mults' sans documentation
+- **line :** 276
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Mults' sans documentation
+- **line :** 373
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'sse2_impl' sans documentation
+- **line :** 518
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'avx2_impl' sans documentation
+- **line :** 546
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'avx2_vnni_impl' sans documentation
+- **line :** 574
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'avx512_vl256_vnni_impl' sans documentation
+- **line :** 613
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'avx512_vl512_vnni_impl' sans documentation
+- **line :** 642
+- **suggestion :** Ajoutez /// avant cette mod
+
+---
+
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/adler32furious/tests/dispatch.rs
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'picks_the_expected_implementation' sans documentation
+- **line :** 8
+- **suggestion :** Ajoutez /// avant cette function
+
+---
+
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/adler32furious/tests/libdeflate.rs
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'with' sans documentation
+- **line :** 6
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'reference' sans documentation
+- **line :** 12
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'large_buffers' sans documentation
+- **line :** 19
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'matches_libdeflate' sans documentation
+- **line :** 42
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'split_update_and_combine' sans documentation
+- **line :** 55
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -67941,6 +68532,38 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ---
 
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/flate2/benches/backends.rs
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'main' sans documentation
+- **line :** 25
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'deflate_with_miniz' sans documentation
+- **line :** 77
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'large' sans documentation
+- **line :** 95
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'small' sans documentation
+- **line :** 174
+- **suggestion :** Ajoutez /// avant cette function
+
+---
+
 # 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/flate2/examples/compress_file.rs
 
 ## ⚠️ Warning
@@ -68656,77 +69279,77 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Function 'reset_encoder_data' sans documentation
-- **line :** 57
+- **line :** 75
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'read' sans documentation
-- **line :** 113
+- **line :** 186
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'write' sans documentation
-- **line :** 119
+- **line :** 192
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'flush' sans documentation
-- **line :** 123
+- **line :** 196
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'DeflateDecoder' sans documentation
-- **line :** 166
+- **line :** 239
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'reset_decoder_data' sans documentation
-- **line :** 171
+- **line :** 244
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'read' sans documentation
-- **line :** 243
+- **line :** 393
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'write' sans documentation
-- **line :** 249
+- **line :** 399
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'flush' sans documentation
-- **line :** 253
+- **line :** 403
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'test' sans documentation
-- **line :** 259
+- **line :** 409
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'decode_extra_data' sans documentation
-- **line :** 269
+- **line :** 419
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -69527,105 +70150,361 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Trait 'InflateBackend' sans documentation
-- **line :** 24
+- **line :** 29
 - **suggestion :** Ajoutez /// avant cette trait
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'make' sans documentation
-- **line :** 25
+- **line :** 30
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'decompress' sans documentation
-- **line :** 26
+- **line :** 31
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'decompress_uninit' sans documentation
-- **line :** 32
+- **line :** 37
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'reset' sans documentation
-- **line :** 40
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Trait 'DeflateBackend' sans documentation
-- **line :** 43
-- **suggestion :** Ajoutez /// avant cette trait
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'make' sans documentation
-- **line :** 44
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'compress' sans documentation
 - **line :** 45
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
+- **Message :** Trait 'DeflateBackend' sans documentation
+- **line :** 48
+- **suggestion :** Ajoutez /// avant cette trait
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'make' sans documentation
+- **line :** 49
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'compress' sans documentation
+- **line :** 50
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
 - **Message :** Function 'compress_uninit' sans documentation
-- **line :** 51
+- **line :** 56
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'reset' sans documentation
-- **line :** 59
+- **line :** 64
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'c' sans documentation
-- **line :** 64
+- **line :** 69
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'zlib_rs' sans documentation
-- **line :** 70
+- **line :** 75
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'miniz_oxide' sans documentation
-- **line :** 76
+- **line :** 81
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'sirocco' sans documentation
+- **line :** 90
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'core' sans documentation
-- **line :** 84
+- **line :** 101
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'fmt' sans documentation
-- **line :** 85
+- **line :** 102
+- **suggestion :** Ajoutez /// avant cette function
+
+---
+
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/flate2/src/ffi/sirocco.rs
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'ErrorMessage' sans documentation
+- **line :** 40
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'ErrorMessage ' sans documentation
+- **line :** 42
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'get' sans documentation
+- **line :** 43
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'format_from_bool' sans documentation
+- **line :** 48
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'message' sans documentation
+- **line :** 56
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Inflate' sans documentation
+- **line :** 77
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'fmt' sans documentation
+- **line :** 98
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'fmt' sans documentation
+- **line :** 99
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'Inflate ' sans documentation
+- **line :** 108
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'decompress_with_window' sans documentation
+- **line :** 172
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'InflateBackend for Inflate ' sans documentation
+- **line :** 250
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'make' sans documentation
+- **line :** 251
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'decompress' sans documentation
+- **line :** 266
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'decompress_uninit' sans documentation
+- **line :** 297
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'reset' sans documentation
+- **line :** 326
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'Backend for Inflate ' sans documentation
+- **line :** 345
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'total_in' sans documentation
+- **line :** 347
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'total_out' sans documentation
+- **line :** 352
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'can_read_without_input' sans documentation
+- **line :** 356
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Deflate' sans documentation
+- **line :** 361
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'fmt' sans documentation
+- **line :** 375
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'fmt' sans documentation
+- **line :** 376
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'From<FlushCompress> for Flush ' sans documentation
+- **line :** 386
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'from' sans documentation
+- **line :** 387
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'DeflateBackend for Deflate ' sans documentation
+- **line :** 398
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'make' sans documentation
+- **line :** 399
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'compress' sans documentation
+- **line :** 412
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'reset' sans documentation
+- **line :** 483
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'Backend for Deflate ' sans documentation
+- **line :** 492
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'total_in' sans documentation
+- **line :** 494
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'total_out' sans documentation
+- **line :** 499
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'can_read_without_input' sans documentation
+- **line :** 503
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'tests' sans documentation
+- **line :** 510
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'checksum_error_preserves_decompression_progress' sans documentation
+- **line :** 517
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'decompresses_across_buffer_boundaries' sans documentation
+- **line :** 552
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -70769,112 +71648,112 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Mod 'bufreader' sans documentation
-- **line :** 150
-- **suggestion :** Ajoutez /// avant cette mod
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Mod 'crc' sans documentation
-- **line :** 151
-- **suggestion :** Ajoutez /// avant cette mod
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Mod 'deflate' sans documentation
-- **line :** 152
-- **suggestion :** Ajoutez /// avant cette mod
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Mod 'ffi' sans documentation
-- **line :** 153
-- **suggestion :** Ajoutez /// avant cette mod
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Mod 'gz' sans documentation
 - **line :** 154
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Mod 'mem' sans documentation
+- **Message :** Mod 'crc' sans documentation
 - **line :** 155
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Mod 'zio' sans documentation
+- **Message :** Mod 'deflate' sans documentation
 - **line :** 156
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Mod 'zlib' sans documentation
+- **Message :** Mod 'ffi' sans documentation
 - **line :** 157
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
+- **Message :** Mod 'gz' sans documentation
+- **line :** 158
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'mem' sans documentation
+- **line :** 159
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'zio' sans documentation
+- **line :** 160
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'zlib' sans documentation
+- **line :** 161
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
 - **Message :** Function '_assert_send_sync' sans documentation
-- **line :** 208
+- **line :** 212
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function '_assert_send_sync' sans documentation
-- **line :** 209
+- **line :** 213
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'Compression' sans documentation
-- **line :** 229
+- **line :** 233
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Compression ' sans documentation
-- **line :** 231
+- **line :** 235
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Default for Compression ' sans documentation
-- **line :** 264
+- **line :** 268
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'default' sans documentation
-- **line :** 265
+- **line :** 269
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'random_bytes' sans documentation
-- **line :** 271
+- **line :** 275
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'readme' sans documentation
-- **line :** 280
+- **line :** 284
 - **suggestion :** Ajoutez /// avant cette mod
 
 ---
@@ -70989,232 +71868,253 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Function 'set_dictionary' sans documentation
-- **line :** 271
+- **Message :** Function 'can_read_without_input' sans documentation
+- **line :** 267
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'set_dictionary' sans documentation
-- **line :** 294
+- **line :** 275
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'set_dictionary' sans documentation
+- **line :** 298
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'set_level' sans documentation
-- **line :** 316
+- **line :** 320
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Decompress ' sans documentation
-- **line :** 399
+- **line :** 403
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'new_with_window_bits' sans documentation
-- **line :** 421
+- **line :** 425
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'new_gzip' sans documentation
-- **line :** 441
+- **line :** 445
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'can_read_without_input' sans documentation
+- **line :** 467
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'set_dictionary' sans documentation
-- **line :** 541
+- **line :** 549
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'set_dictionary' sans documentation
-- **line :** 563
+- **line :** 571
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Error for DecompressError ' sans documentation
-- **line :** 580
+- **line :** 588
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'DecompressError ' sans documentation
-- **line :** 582
+- **line :** 590
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'From<DecompressError> for io' sans documentation
-- **line :** 592
+- **line :** 600
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
-- **line :** 593
+- **line :** 601
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'fmt' sans documentation
-- **line :** 598
+- **line :** 606
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'fmt' sans documentation
-- **line :** 599
+- **line :** 607
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Error for CompressError ' sans documentation
-- **line :** 611
+- **line :** 619
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'CompressError ' sans documentation
-- **line :** 613
+- **line :** 621
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'From<CompressError> for io' sans documentation
-- **line :** 620
+- **line :** 628
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
-- **line :** 621
+- **line :** 629
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'fmt' sans documentation
-- **line :** 626
+- **line :** 634
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'fmt' sans documentation
-- **line :** 627
+- **line :** 635
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'tests' sans documentation
-- **line :** 661
+- **line :** 669
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'issue51' sans documentation
-- **line :** 671
+- **line :** 679
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'reset' sans documentation
-- **line :** 698
+- **line :** 706
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Function 'reset_clears_miniz_oxide_dictionary' sans documentation
-- **line :** 729
+- **Message :** Function 'reset_clears_dictionary' sans documentation
+- **line :** 740
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Function 'unfinished_compressor_can_be_dropped' sans documentation
-- **line :** 770
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'reset_preserves_gzip_configuration' sans documentation
+- **Message :** Function 'trailer_decodes_without_output_space' sans documentation
 - **line :** 780
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
+- **Message :** Function 'unfinished_compressor_can_be_dropped' sans documentation
+- **line :** 803
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'reset_preserves_gzip_configuration' sans documentation
+- **line :** 813
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
 - **Message :** Function 'reset_preserves_window_bits' sans documentation
-- **line :** 806
+- **line :** 839
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_gzip_flate' sans documentation
-- **line :** 824
+- **line :** 857
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_error_message' sans documentation
-- **line :** 850
+- **line :** 883
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'compress_with_flush' sans documentation
-- **line :** 862
+- **line :** 895
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_partial_flush' sans documentation
-- **line :** 896
+- **line :** 929
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_sync_flush' sans documentation
-- **line :** 905
+- **line :** 938
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_full_flush' sans documentation
-- **line :** 913
+- **line :** 946
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -71252,274 +72152,295 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Function 'run' sans documentation
+- **Message :** Function 'can_read_without_input' sans documentation
 - **line :** 27
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
+- **Message :** Function 'run' sans documentation
+- **line :** 28
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
 - **Message :** Function 'run_vec' sans documentation
-- **line :** 33
+- **line :** 34
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'flush' sans documentation
-- **line :** 39
+- **line :** 40
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Ops for Compress ' sans documentation
-- **line :** 44
+- **line :** 45
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'total_in' sans documentation
-- **line :** 52
+- **line :** 53
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'total_out' sans documentation
-- **line :** 55
+- **line :** 56
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'can_read_without_input' sans documentation
+- **line :** 59
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'run' sans documentation
-- **line :** 58
+- **line :** 62
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'run_vec' sans documentation
-- **line :** 66
+- **line :** 70
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'flush' sans documentation
-- **line :** 75
+- **line :** 79
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Ops for Decompress ' sans documentation
-- **line :** 89
+- **line :** 93
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'total_in' sans documentation
-- **line :** 97
+- **line :** 101
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'total_out' sans documentation
-- **line :** 100
+- **line :** 104
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'can_read_without_input' sans documentation
+- **line :** 107
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'run' sans documentation
-- **line :** 103
+- **line :** 110
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'run_vec' sans documentation
-- **line :** 111
+- **line :** 118
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'flush' sans documentation
-- **line :** 120
+- **line :** 127
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Trait 'Flush' sans documentation
-- **line :** 140
+- **line :** 147
 - **suggestion :** Ajoutez /// avant cette trait
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'none' sans documentation
-- **line :** 141
+- **line :** 148
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'finish' sans documentation
-- **line :** 142
+- **line :** 149
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Flush for FlushCompress ' sans documentation
-- **line :** 145
+- **line :** 152
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'none' sans documentation
-- **line :** 146
+- **line :** 153
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'finish' sans documentation
-- **line :** 150
+- **line :** 157
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Flush for FlushDecompress ' sans documentation
-- **line :** 155
+- **line :** 162
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'none' sans documentation
-- **line :** 156
+- **line :** 163
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'finish' sans documentation
-- **line :** 160
+- **line :** 167
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'read' sans documentation
-- **line :** 165
+- **line :** 172
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
-- **line :** 215
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'finish' sans documentation
 - **line :** 225
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
+- **Message :** Function 'finish' sans documentation
+- **line :** 235
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
 - **Message :** Function 'drain' sans documentation
-- **line :** 229
+- **line :** 239
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'finish_inner' sans documentation
-- **line :** 233
+- **line :** 243
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'replace' sans documentation
-- **line :** 264
+- **line :** 274
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'get_ref' sans documentation
-- **line :** 271
+- **line :** 281
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'get_mut' sans documentation
-- **line :** 275
+- **line :** 285
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'take_inner' sans documentation
-- **line :** 283
+- **line :** 293
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'is_present' sans documentation
-- **line :** 287
+- **line :** 297
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'write_with_status' sans documentation
-- **line :** 292
+- **line :** 302
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'dump' sans documentation
-- **line :** 331
+- **line :** 341
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'write' sans documentation
-- **line :** 350
+- **line :** 360
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'flush' sans documentation
-- **line :** 354
+- **line :** 364
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'drop' sans documentation
-- **line :** 365
+- **line :** 375
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -71537,77 +72458,77 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Function 'reset_encoder_data' sans documentation
-- **line :** 62
+- **line :** 71
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'read' sans documentation
-- **line :** 118
+- **line :** 182
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'write' sans documentation
-- **line :** 124
+- **line :** 188
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'flush' sans documentation
-- **line :** 128
+- **line :** 192
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'ZlibDecoder' sans documentation
-- **line :** 173
+- **line :** 237
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'reset_decoder_data' sans documentation
-- **line :** 198
+- **line :** 270
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'read' sans documentation
-- **line :** 251
+- **line :** 365
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'write' sans documentation
-- **line :** 257
+- **line :** 371
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'flush' sans documentation
-- **line :** 261
+- **line :** 375
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'test' sans documentation
-- **line :** 267
+- **line :** 381
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'decode_extra_data' sans documentation
-- **line :** 277
+- **line :** 391
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -71666,85 +72587,127 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Function 'roundtrip2' sans documentation
-- **line :** 72
-- **suggestion :** Ajoutez /// avant cette function
+- **Message :** Mod 'sirocco' sans documentation
+- **line :** 75
+- **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Function 'roundtrip3' sans documentation
+- **Message :** Struct 'OpenStream' sans documentation
+- **line :** 78
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'Read for OpenStream<' sans documentation
+- **line :** 80
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'read' sans documentation
 - **line :** 81
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Function 'reset_decoder' sans documentation
+- **Message :** Function 'read_decoder_drains_pending_output_before_refill' sans documentation
 - **line :** 91
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
+- **Message :** Function 'read_encoder_drains_pending_output_before_refill' sans documentation
+- **line :** 109
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'roundtrip2' sans documentation
+- **line :** 140
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'roundtrip3' sans documentation
+- **line :** 149
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'reset_decoder' sans documentation
+- **line :** 159
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
 - **Message :** Function 'bad_input' sans documentation
-- **line :** 124
+- **line :** 192
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'rejects_incomplete_stream' sans documentation
-- **line :** 136
+- **line :** 204
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'write_decoder_rejects_incomplete_stream' sans documentation
-- **line :** 150
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'assert_incomplete' sans documentation
-- **line :** 180
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'write_decoder_reset_drains_pending_output' sans documentation
-- **line :** 187
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'qc_reader' sans documentation
-- **line :** 205
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'test' sans documentation
-- **line :** 208
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'qc_writer' sans documentation
 - **line :** 218
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
+- **Message :** Function 'assert_incomplete' sans documentation
+- **line :** 248
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'write_decoder_reset_drains_pending_output' sans documentation
+- **line :** 255
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'qc_reader' sans documentation
+- **line :** 273
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
 - **Message :** Function 'test' sans documentation
-- **line :** 221
+- **line :** 276
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'qc_writer' sans documentation
+- **line :** 286
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'test' sans documentation
+- **line :** 289
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -71889,70 +72852,77 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Function 'compress_new_with_window_bits_is_present_and_works' sans documentation
-- **line :** 8
+- **line :** 9
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'decompress_new_gzip_window_bits_is_present_and_works' sans documentation
-- **line :** 45
+- **line :** 46
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'compress_new_with_window_bits_invalid_low' sans documentation
-- **line :** 74
+- **line :** 75
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'compress_new_with_window_bits_invalid_high' sans documentation
-- **line :** 82
+- **line :** 83
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'compress_new_gzip_invalid_low' sans documentation
-- **line :** 90
+- **line :** 91
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'compress_new_gzip_invalid_high' sans documentation
-- **line :** 98
+- **line :** 99
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'set_dictionary_with_zlib_header' sans documentation
-- **line :** 105
+- **line :** 106
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'set_dictionary_raw' sans documentation
-- **line :** 155
+- **line :** 156
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'compression_levels_are_effective' sans documentation
-- **line :** 187
+- **line :** 186
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'set_level_is_effective' sans documentation
-- **line :** 213
+- **line :** 195
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'compressed_len' sans documentation
+- **line :** 211
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -72236,6 +73206,38 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ---
 
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/flate2/tests/uninit.rs
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'uninit_compression_matches_initialized_compression' sans documentation
+- **line :** 5
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'uninit_decompression_matches_initialized_decompression' sans documentation
+- **line :** 31
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'highly_compressible_input' sans documentation
+- **line :** 62
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'initialized_prefix' sans documentation
+- **line :** 66
+- **suggestion :** Ajoutez /// avant cette function
+
+---
+
 # 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/flate2/tests/write-after-finish.rs
 
 ## ⚠️ Warning
@@ -72366,38 +73368,6 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'gzip_footer_zero_write_is_error' sans documentation
 - **line :** 107
-- **suggestion :** Ajoutez /// avant cette function
-
----
-
-# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/flate2/tests/zlib-rs-uninit.rs
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'uninit_compression_matches_initialized_compression' sans documentation
-- **line :** 7
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'uninit_decompression_matches_initialized_decompression' sans documentation
-- **line :** 32
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'highly_compressible_input' sans documentation
-- **line :** 61
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'initialized_prefix' sans documentation
-- **line :** 65
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -349464,217 +350434,217 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Function 'ident_any' sans documentation
-- **line :** 306
+- **line :** 309
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'ident_not_raw' sans documentation
-- **line :** 328
+- **line :** 333
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'literal' sans documentation
-- **line :** 347
+- **line :** 352
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'literal_nocapture' sans documentation
-- **line :** 353
+- **line :** 358
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'literal_suffix' sans documentation
-- **line :** 373
+- **line :** 378
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'string' sans documentation
-- **line :** 381
+- **line :** 386
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'cooked_string' sans documentation
-- **line :** 391
+- **line :** 396
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'raw_string' sans documentation
-- **line :** 425
+- **line :** 430
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'byte_string' sans documentation
-- **line :** 444
+- **line :** 449
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'cooked_byte_string' sans documentation
-- **line :** 454
+- **line :** 459
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'delimiter_of_raw_string' sans documentation
-- **line :** 485
+- **line :** 490
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'raw_byte_string' sans documentation
-- **line :** 502
+- **line :** 507
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'c_string' sans documentation
-- **line :** 525
+- **line :** 530
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'raw_c_string' sans documentation
-- **line :** 535
+- **line :** 540
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'cooked_c_string' sans documentation
-- **line :** 555
+- **line :** 560
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'byte' sans documentation
-- **line :** 592
+- **line :** 597
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'character' sans documentation
-- **line :** 615
+- **line :** 620
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'backslash_x_char' sans documentation
-- **line :** 648
+- **line :** 653
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'backslash_x_byte' sans documentation
-- **line :** 657
+- **line :** 662
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'backslash_x_nonzero' sans documentation
-- **line :** 666
+- **line :** 671
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'backslash_u' sans documentation
-- **line :** 679
+- **line :** 684
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'trailing_backslash' sans documentation
-- **line :** 705
+- **line :** 710
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'float' sans documentation
-- **line :** 724
+- **line :** 729
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'float_digits' sans documentation
-- **line :** 734
+- **line :** 739
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'int' sans documentation
-- **line :** 819
+- **line :** 824
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'digits' sans documentation
-- **line :** 829
+- **line :** 834
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'punct' sans documentation
-- **line :** 895
+- **line :** 900
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'punct_char' sans documentation
-- **line :** 915
+- **line :** 923
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'doc_comment' sans documentation
-- **line :** 933
+- **line :** 941
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'doc_comment_contents' sans documentation
-- **line :** 981
+- **line :** 989
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'take_until_newline_or_eof' sans documentation
-- **line :** 1004
+- **line :** 1012
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -351334,239 +352304,239 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** rust
+- **Message :** Function 'token_count' sans documentation
+- **line :** 16
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
 - **Message :** Function 'idents' sans documentation
-- **line :** 17
+- **line :** 21
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'raw_idents' sans documentation
-- **line :** 27
+- **line :** 31
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'ident_raw_underscore' sans documentation
-- **line :** 37
+- **line :** 41
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'ident_raw_reserved' sans documentation
-- **line :** 43
+- **line :** 47
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'ident_empty' sans documentation
-- **line :** 49
+- **line :** 53
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'ident_number' sans documentation
-- **line :** 55
+- **line :** 59
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'ident_invalid' sans documentation
-- **line :** 61
+- **line :** 65
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'raw_ident_empty' sans documentation
-- **line :** 67
+- **line :** 71
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'raw_ident_number' sans documentation
-- **line :** 73
+- **line :** 77
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'raw_ident_invalid' sans documentation
-- **line :** 79
+- **line :** 83
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'lifetime_empty' sans documentation
-- **line :** 85
+- **line :** 89
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'lifetime_number' sans documentation
-- **line :** 91
+- **line :** 95
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'lifetime_invalid' sans documentation
-- **line :** 97
+- **line :** 101
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'literal_string' sans documentation
-- **line :** 102
+- **line :** 106
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'assert' sans documentation
-- **line :** 104
+- **line :** 108
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'literal_raw_string' sans documentation
-- **line :** 126
+- **line :** 130
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'raw_string_literal_with_hashes' sans documentation
-- **line :** 129
+- **line :** 133
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'literal_string_value' sans documentation
-- **line :** 151
+- **line :** 155
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'literal_byte_character' sans documentation
-- **line :** 174
+- **line :** 178
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'assert' sans documentation
-- **line :** 176
+- **line :** 180
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'literal_byte_string' sans documentation
-- **line :** 192
+- **line :** 196
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'assert' sans documentation
-- **line :** 194
+- **line :** 198
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'literal_byte_string_value' sans documentation
-- **line :** 220
+- **line :** 224
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'literal_c_string' sans documentation
-- **line :** 255
+- **line :** 259
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'assert' sans documentation
-- **line :** 257
+- **line :** 261
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'literal_c_string_value' sans documentation
-- **line :** 327
+- **line :** 331
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'literal_character' sans documentation
-- **line :** 362
+- **line :** 366
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'assert' sans documentation
-- **line :** 364
+- **line :** 368
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'literal_integer' sans documentation
-- **line :** 378
+- **line :** 382
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'assert' sans documentation
-- **line :** 380
+- **line :** 384
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'literal_float' sans documentation
-- **line :** 417
+- **line :** 421
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'assert' sans documentation
-- **line :** 419
+- **line :** 423
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'literal_suffix' sans documentation
-- **line :** 440
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'token_count' sans documentation
-- **line :** 441
+- **line :** 444
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
@@ -351643,154 +352613,161 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Function 'span_test' sans documentation
-- **line :** 774
+- **line :** 777
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'default_span' sans documentation
-- **line :** 799
+- **line :** 802
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'span_join' sans documentation
-- **line :** 812
+- **line :** 815
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'no_panic' sans documentation
-- **line :** 843
+- **line :** 846
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'punct_before_comment' sans documentation
-- **line :** 849
+- **line :** 852
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'joint_last_token' sans documentation
-- **line :** 861
+- **line :** 864
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'raw_identifier' sans documentation
-- **line :** 876
+- **line :** 879
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'forced_keyword' sans documentation
+- **line :** 889
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_display_ident' sans documentation
-- **line :** 886
+- **line :** 901
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_debug_ident' sans documentation
-- **line :** 897
+- **line :** 912
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_display_tokenstream' sans documentation
-- **line :** 916
+- **line :** 931
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_debug_tokenstream' sans documentation
-- **line :** 923
+- **line :** 938
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'default_tokenstream_is_empty' sans documentation
-- **line :** 1027
+- **line :** 1042
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'tokenstream_size_hint' sans documentation
-- **line :** 1034
+- **line :** 1049
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'tuple_indexing' sans documentation
-- **line :** 1041
+- **line :** 1056
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'non_ascii_tokens' sans documentation
-- **line :** 1052
+- **line :** 1067
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'check_spans' sans documentation
-- **line :** 1089
+- **line :** 1104
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'check_spans_internal' sans documentation
-- **line :** 1096
+- **line :** 1111
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'whitespace' sans documentation
-- **line :** 1117
+- **line :** 1132
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'byte_order_mark' sans documentation
-- **line :** 1129
+- **line :** 1144
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'create_span' sans documentation
-- **line :** 1142
+- **line :** 1157
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_invalidate_current_thread_spans' sans documentation
-- **line :** 1152
+- **line :** 1167
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_use_span_after_invalidation' sans documentation
-- **line :** 1169
+- **line :** 1184
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -419297,6 +420274,2854 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'test_from_checksum' sans documentation
 - **line :** 310
+- **suggestion :** Ajoutez /// avant cette function
+
+---
+
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/sirocco/build.rs
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'main' sans documentation
+- **line :** 8
+- **suggestion :** Ajoutez /// avant cette function
+
+---
+
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/sirocco/examples/gzip.rs
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'main' sans documentation
+- **line :** 13
+- **suggestion :** Ajoutez /// avant cette function
+
+---
+
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/sirocco/src/checksum.rs
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'adler32' sans documentation
+- **line :** 12
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'crc32' sans documentation
+- **line :** 22
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'tests' sans documentation
+- **line :** 29
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'adler32_known_values' sans documentation
+- **line :** 33
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'known_values' sans documentation
+- **line :** 40
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'incremental_matches_whole' sans documentation
+- **line :** 46
+- **suggestion :** Ajoutez /// avant cette function
+
+---
+
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/sirocco/src/deflate/block.rs
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Seq' sans documentation
+- **line :** 39
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'Seq ' sans documentation
+- **line :** 61
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'load' sans documentation
+- **line :** 62
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'store' sans documentation
+- **line :** 70
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'litrun' sans documentation
+- **line :** 79
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'SplitStats' sans documentation
+- **line :** 97
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'SplitStats ' sans documentation
+- **line :** 108
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'Block ' sans documentation
+- **line :** 176
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'has_room' sans documentation
+- **line :** 216
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'open_seq' sans documentation
+- **line :** 223
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'set_open_seq' sans documentation
+- **line :** 228
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'literal' sans documentation
+- **line :** 233
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'count_literal' sans documentation
+- **line :** 241
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'matched' sans documentation
+- **line :** 249
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'store_match' sans documentation
+- **line :** 258
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'should_end' sans documentation
+- **line :** 284
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'tests' sans documentation
+- **line :** 353
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'min_len_steps_where_libdeflates_do' sans documentation
+- **line :** 359
+- **suggestion :** Ajoutez /// avant cette function
+
+---
+
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/sirocco/src/deflate/encoder.rs
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Enum 'Stage' sans documentation
+- **line :** 16
+- **suggestion :** Ajoutez /// avant cette enum
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Encoder' sans documentation
+- **line :** 41
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Encoder' sans documentation
+- **line :** 44
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'fmt' sans documentation
+- **line :** 153
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Progress' sans documentation
+- **line :** 167
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'Encoder ' sans documentation
+- **line :** 215
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+- **line :** 218
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'total_in' sans documentation
+- **line :** 299
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'total_out' sans documentation
+- **line :** 305
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'State ' sans documentation
+- **line :** 349
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'reset' sans documentation
+- **line :** 350
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'compress' sans documentation
+- **line :** 361
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'make_room' sans documentation
+- **line :** 388
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'begin_stream' sans documentation
+- **line :** 476
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'reset_matches' sans documentation
+- **line :** 510
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'update_check' sans documentation
+- **line :** 578
+- **suggestion :** Ajoutez /// avant cette function
+
+---
+
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/sirocco/src/deflate/huffman.rs
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'tests' sans documentation
+- **line :** 220
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'codes_are_complete_and_limited' sans documentation
+- **line :** 233
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'optimal_when_unconstrained' sans documentation
+- **line :** 274
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'fewer_than_two_symbols' sans documentation
+- **line :** 283
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'canonical_matches_built' sans documentation
+- **line :** 294
+- **suggestion :** Ajoutez /// avant cette function
+
+---
+
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/sirocco/src/deflate/lz.rs
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Limits' sans documentation
+- **line :** 41
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'Limits ' sans documentation
+- **line :** 46
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'at' sans documentation
+- **line :** 50
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'MatchFinder' sans documentation
+- **line :** 84
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'hash' sans documentation
+- **line :** 110
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'load32' sans documentation
+- **line :** 115
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'extend' sans documentation
+- **line :** 122
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'rebase_one' sans documentation
+- **line :** 142
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'rebase' sans documentation
+- **line :** 149
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'slide' sans documentation
+- **line :** 159
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+- **line :** 179
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'here' sans documentation
+- **line :** 194
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'candidate' sans documentation
+- **line :** 202
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'MatchFinder ' sans documentation
+- **line :** 211
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'relative' sans documentation
+- **line :** 270
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'relative_span' sans documentation
+- **line :** 299
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'jump' sans documentation
+- **line :** 316
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'hc_longest' sans documentation
+- **line :** 343
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'hc_skip' sans documentation
+- **line :** 446
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'hc_skip_match' sans documentation
+- **line :** 482
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'ht_longest' sans documentation
+- **line :** 510
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'ht_longer' sans documentation
+- **line :** 579
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'ht_skip' sans documentation
+- **line :** 657
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'ht_bucket' sans documentation
+- **line :** 687
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'tests' sans documentation
+- **line :** 696
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'extend_counts_matching_bytes' sans documentation
+- **line :** 710
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'rebase_saturates' sans documentation
+- **line :** 723
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Repeating' sans documentation
+- **line :** 738
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'skip_match_leaves_out_only_unreachable_inserts' sans documentation
+- **line :** 797
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'hc_skip_match_case' sans documentation
+- **line :** 809
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'matches_are_real' sans documentation
+- **line :** 854
+- **suggestion :** Ajoutez /// avant cette function
+
+---
+
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/sirocco/src/deflate/mod.rs
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'block' sans documentation
+- **line :** 24
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'encoder' sans documentation
+- **line :** 25
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'huffman' sans documentation
+- **line :** 26
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'lz' sans documentation
+- **line :** 27
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'parse' sans documentation
+- **line :** 28
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'tables' sans documentation
+- **line :** 29
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'tests' sans documentation
+- **line :** 31
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'write' sans documentation
+- **line :** 32
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'writer' sans documentation
+- **line :** 34
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Level' sans documentation
+- **line :** 54
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'Level ' sans documentation
+- **line :** 56
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'Default for Level ' sans documentation
+- **line :** 84
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'default' sans documentation
+- **line :** 85
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Enum 'Flush' sans documentation
+- **line :** 93
+- **suggestion :** Ajoutez /// avant cette enum
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'compress' sans documentation
+- **line :** 132
+- **suggestion :** Ajoutez /// avant cette function
+
+---
+
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/sirocco/src/deflate/parse.rs
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Enum 'Strategy' sans documentation
+- **line :** 31
+- **suggestion :** Ajoutez /// avant cette enum
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Enum 'FastLevel' sans documentation
+- **line :** 47
+- **suggestion :** Ajoutez /// avant cette enum
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'FastLevel ' sans documentation
+- **line :** 53
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Params' sans documentation
+- **line :** 68
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'bsr' sans documentation
+- **line :** 125
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'Parser ' sans documentation
+- **line :** 129
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'parse_fast' sans documentation
+- **line :** 203
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'parse_greedy' sans documentation
+- **line :** 217
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'parse_lazy' sans documentation
+- **line :** 232
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'stored' sans documentation
+- **line :** 246
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'fast' sans documentation
+- **line :** 253
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'greedy' sans documentation
+- **line :** 355
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'lazy' sans documentation
+- **line :** 405
+- **suggestion :** Ajoutez /// avant cette function
+
+---
+
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/sirocco/src/deflate/tables.rs
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'offset_slot' sans documentation
+- **line :** 93
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Codes' sans documentation
+- **line :** 103
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'Codes ' sans documentation
+- **line :** 110
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'tests' sans documentation
+- **line :** 142
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'slots_cover_their_ranges' sans documentation
+- **line :** 146
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'static_codes' sans documentation
+- **line :** 165
+- **suggestion :** Ajoutez /// avant cette function
+
+---
+
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/sirocco/src/deflate/tests.rs
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'one_shot_round_trips' sans documentation
+- **line :** 83
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'headers_match_zlib' sans documentation
+- **line :** 107
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'incompressible_input_is_stored' sans documentation
+- **line :** 135
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Step' sans documentation
+- **line :** 146
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'flush_strategy' sans documentation
+- **line :** 152
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'steps' sans documentation
+- **line :** 161
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'streams_round_trip' sans documentation
+- **line :** 238
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'full_flush_cuts_history' sans documentation
+- **line :** 256
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'repeated_sync_flushes_add_nothing' sans documentation
+- **line :** 273
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'partial_flush_marker' sans documentation
+- **line :** 292
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'make_room_between_blocks' sans documentation
+- **line :** 322
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'one_byte_outputs' sans documentation
+- **line :** 341
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'reuse_after_done' sans documentation
+- **line :** 361
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'writer_round_trips' sans documentation
+- **line :** 374
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'encoder_size' sans documentation
+- **line :** 393
+- **suggestion :** Ajoutez /// avant cette function
+
+---
+
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/sirocco/src/deflate/write.rs
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Bits' sans documentation
+- **line :** 23
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'Bits ' sans documentation
+- **line :** 29
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'add' sans documentation
+- **line :** 33
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'flush_word' sans documentation
+- **line :** 41
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'push' sans documentation
+- **line :** 61
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Enum 'Emit' sans documentation
+- **line :** 83
+- **suggestion :** Ajoutez /// avant cette enum
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Writer' sans documentation
+- **line :** 99
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'Writer ' sans documentation
+- **line :** 131
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'reset' sans documentation
+- **line :** 151
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'stage_put' sans documentation
+- **line :** 169
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'stage_dynamic_header' sans documentation
+- **line :** 297
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'drain_stage' sans documentation
+- **line :** 390
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'drain_stored' sans documentation
+- **line :** 404
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'drain_body' sans documentation
+- **line :** 445
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Cursor' sans documentation
+- **line :** 477
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'Cursor ' sans documentation
+- **line :** 483
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Packed' sans documentation
+- **line :** 503
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'Body<' sans documentation
+- **line :** 524
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'literal' sans documentation
+- **line :** 526
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'end_of_block' sans documentation
+- **line :** 532
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'matched' sans documentation
+- **line :** 539
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'whole' sans documentation
+- **line :** 553
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'fast' sans documentation
+- **line :** 579
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'literals' sans documentation
+- **line :** 641
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'run' sans documentation
+- **line :** 664
+- **suggestion :** Ajoutez /// avant cette function
+
+---
+
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/sirocco/src/deflate/writer.rs
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'fmt' sans documentation
+- **line :** 44
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'write' sans documentation
+- **line :** 101
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'flush' sans documentation
+- **line :** 118
+- **suggestion :** Ajoutez /// avant cette function
+
+---
+
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/sirocco/src/format.rs
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Enum 'Format' sans documentation
+- **line :** 6
+- **suggestion :** Ajoutez /// avant cette enum
+
+---
+
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/sirocco/src/inflate/decode.rs
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'copy' sans documentation
+- **line :** 24
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'step_loop' sans documentation
+- **line :** 25
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'step_table' sans documentation
+- **line :** 26
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'symbol_loop' sans documentation
+- **line :** 27
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'entry_value' sans documentation
+- **line :** 85
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Bits' sans documentation
+- **line :** 92
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'Bits ' sans documentation
+- **line :** 100
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'avail' sans documentation
+- **line :** 103
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'peek' sans documentation
+- **line :** 109
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'consume' sans documentation
+- **line :** 114
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'consume_entry' sans documentation
+- **line :** 121
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'unconsume_entry' sans documentation
+- **line :** 129
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'subtable_index' sans documentation
+- **line :** 137
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'refill' sans documentation
+- **line :** 145
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Cursor' sans documentation
+- **line :** 155
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'Cursor ' sans documentation
+- **line :** 163
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Resume' sans documentation
+- **line :** 200
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'Resume ' sans documentation
+- **line :** 219
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Enum 'Status' sans documentation
+- **line :** 276
+- **suggestion :** Ajoutez /// avant cette enum
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Enum 'Loop' sans documentation
+- **line :** 286
+- **suggestion :** Ajoutez /// avant cette enum
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'bad_offset' sans documentation
+- **line :** 315
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+- **line :** 367
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'finish' sans documentation
+- **line :** 380
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'steps_input' sans documentation
+- **line :** 393
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'run' sans documentation
+- **line :** 450
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'run_bmi2' sans documentation
+- **line :** 485
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'stored_stream' sans documentation
+- **line :** 510
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'decompress' sans documentation
+- **line :** 532
+- **suggestion :** Ajoutez /// avant cette function
+
+---
+
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/sirocco/src/inflate/decode/copy.rs
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'copy_match' sans documentation
+- **line :** 14
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'copy_match_tail' sans documentation
+- **line :** 96
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'copy_other_match' sans documentation
+- **line :** 114
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'copy_match_slow' sans documentation
+- **line :** 125
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'tests' sans documentation
+- **line :** 147
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'copy_match_matches_byte_copy' sans documentation
+- **line :** 182
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'copy_match_tail_matches_byte_copy' sans documentation
+- **line :** 187
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'copy_match_slow_matches_byte_copy' sans documentation
+- **line :** 194
+- **suggestion :** Ajoutez /// avant cette function
+
+---
+
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/sirocco/src/inflate/decode/step_loop.rs
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'step_loop_default' sans documentation
+- **line :** 11
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'step_loop_bmi2' sans documentation
+- **line :** 22
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'touch_ahead' sans documentation
+- **line :** 60
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'prefetch_ahead' sans documentation
+- **line :** 74
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'choose_default' sans documentation
+- **line :** 84
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'choose_sse' sans documentation
+- **line :** 96
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'step_loops' sans documentation
+- **line :** 144
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'other_symbol' sans documentation
+- **line :** 182
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'step_loop' sans documentation
+- **line :** 233
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'decode_offset' sans documentation
+- **line :** 418
+- **suggestion :** Ajoutez /// avant cette function
+
+---
+
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/sirocco/src/inflate/decode/step_table.rs
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Step' sans documentation
+- **line :** 69
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'Step ' sans documentation
+- **line :** 74
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'first_bytes' sans documentation
+- **line :** 92
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'value' sans documentation
+- **line :** 99
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'extra' sans documentation
+- **line :** 106
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'is_literals' sans documentation
+- **line :** 112
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'word' sans documentation
+- **line :** 118
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'len' sans documentation
+- **line :** 124
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'Entry for Step ' sans documentation
+- **line :** 129
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+- **line :** 131
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'get' sans documentation
+- **line :** 135
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Worth' sans documentation
+- **line :** 142
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'Worth ' sans documentation
+- **line :** 149
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+- **line :** 164
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'pays_off' sans documentation
+- **line :** 175
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'StepTable' sans documentation
+- **line :** 202
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'StepTable ' sans documentation
+- **line :** 219
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'index' sans documentation
+- **line :** 232
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'bits' sans documentation
+- **line :** 239
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'step' sans documentation
+- **line :** 245
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'second' sans documentation
+- **line :** 252
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'build' sans documentation
+- **line :** 268
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'put' sans documentation
+- **line :** 457
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'reverse' sans documentation
+- **line :** 468
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'tests' sans documentation
+- **line :** 483
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'steps_match_single_symbols' sans documentation
+- **line :** 521
+- **suggestion :** Ajoutez /// avant cette function
+
+---
+
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/sirocco/src/inflate/decode/symbol_loop.rs
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'symbol_loop_default' sans documentation
+- **line :** 9
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'symbol_loop_bmi2' sans documentation
+- **line :** 20
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'subtable_symbol' sans documentation
+- **line :** 61
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'symbol_loop' sans documentation
+- **line :** 92
+- **suggestion :** Ajoutez /// avant cette function
+
+---
+
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/sirocco/src/inflate/mod.rs
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'decode' sans documentation
+- **line :** 11
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'reader' sans documentation
+- **line :** 13
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'stream' sans documentation
+- **line :** 14
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'tables' sans documentation
+- **line :** 15
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'tests' sans documentation
+- **line :** 17
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'wrapper' sans documentation
+- **line :** 18
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Enum 'Error' sans documentation
+- **line :** 44
+- **suggestion :** Ajoutez /// avant cette enum
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'fmt' sans documentation
+- **line :** 64
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'fmt' sans documentation
+- **line :** 65
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'core' sans documentation
+- **line :** 78
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'From<Error> for std' sans documentation
+- **line :** 86
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'from' sans documentation
+- **line :** 87
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'decompress' sans documentation
+- **line :** 99
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'VecDecoder' sans documentation
+- **line :** 105
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'VecDecoder ' sans documentation
+- **line :** 111
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+- **line :** 113
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'next_len' sans documentation
+- **line :** 232
+- **suggestion :** Ajoutez /// avant cette function
+
+---
+
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/sirocco/src/inflate/reader.rs
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'fmt' sans documentation
+- **line :** 55
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'read' sans documentation
+- **line :** 152
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'read_to_end' sans documentation
+- **line :** 163
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'read_to_string' sans documentation
+- **line :** 178
+- **suggestion :** Ajoutez /// avant cette function
+
+---
+
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/sirocco/src/inflate/stream.rs
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Enum 'Stage' sans documentation
+- **line :** 19
+- **suggestion :** Ajoutez /// avant cette enum
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Enum 'Stop' sans documentation
+- **line :** 46
+- **suggestion :** Ajoutez /// avant cette enum
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Core' sans documentation
+- **line :** 55
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'pos' sans documentation
+- **line :** 135
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'run_whole' sans documentation
+- **line :** 215
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'whole' sans documentation
+- **line :** 224
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'carry_on' sans documentation
+- **line :** 293
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'reset' sans documentation
+- **line :** 577
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'total_in' sans documentation
+- **line :** 583
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'total_out' sans documentation
+- **line :** 589
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Decoder' sans documentation
+- **line :** 684
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'core' sans documentation
+- **line :** 688
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'fmt' sans documentation
+- **line :** 689
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Progress' sans documentation
+- **line :** 698
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'Decoder ' sans documentation
+- **line :** 716
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Scanner' sans documentation
+- **line :** 817
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'core' sans documentation
+- **line :** 821
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'fmt' sans documentation
+- **line :** 822
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Lengths' sans documentation
+- **line :** 830
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'Scanner ' sans documentation
+- **line :** 837
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'scan_reader' sans documentation
+- **line :** 892
+- **suggestion :** Ajoutez /// avant cette function
+
+---
+
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/sirocco/src/inflate/tables.rs
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'build_decode_table' sans documentation
+- **line :** 230
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'fill_decode_table' sans documentation
+- **line :** 339
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'count_lens' sans documentation
+- **line :** 460
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'double' sans documentation
+- **line :** 471
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'bsr32' sans documentation
+- **line :** 485
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+- **line :** 491
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'get' sans documentation
+- **line :** 492
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'Entry for u32 ' sans documentation
+- **line :** 495
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+- **line :** 497
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'get' sans documentation
+- **line :** 501
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'CodeTables for WideCodes ' sans documentation
+- **line :** 529
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'litlen' sans documentation
+- **line :** 532
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'offset' sans documentation
+- **line :** 536
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'litlen_mask' sans documentation
+- **line :** 540
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'CodeTables for Codes ' sans documentation
+- **line :** 545
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'litlen' sans documentation
+- **line :** 548
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'offset' sans documentation
+- **line :** 552
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'litlen_mask' sans documentation
+- **line :** 558
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'CodeTables for StaticCodes ' sans documentation
+- **line :** 566
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'litlen' sans documentation
+- **line :** 570
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'offset' sans documentation
+- **line :** 574
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'litlen_mask' sans documentation
+- **line :** 578
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Codes' sans documentation
+- **line :** 585
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Dynamic' sans documentation
+- **line :** 596
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Tables' sans documentation
+- **line :** 617
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'Codes ' sans documentation
+- **line :** 638
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'widen_litlen' sans documentation
+- **line :** 644
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'Dynamic ' sans documentation
+- **line :** 653
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'build_precode' sans documentation
+- **line :** 673
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'build_narrow' sans documentation
+- **line :** 681
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'split_lens' sans documentation
+- **line :** 698
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'cleared' sans documentation
+- **line :** 705
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'clear' sans documentation
+- **line :** 709
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'Tables ' sans documentation
+- **line :** 718
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'dynamic' sans documentation
+- **line :** 737
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'wide_codes' sans documentation
+- **line :** 743
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'litlen_is_full' sans documentation
+- **line :** 752
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'codes' sans documentation
+- **line :** 758
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'steps' sans documentation
+- **line :** 768
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'widen_litlen' sans documentation
+- **line :** 778
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'use_steps' sans documentation
+- **line :** 787
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'build_static_steps' sans documentation
+- **line :** 827
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'start_static' sans documentation
+- **line :** 846
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'build_dynamic' sans documentation
+- **line :** 857
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'build_precode_table' sans documentation
+- **line :** 916
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'build_litlen_table' sans documentation
+- **line :** 938
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'build_wide_table' sans documentation
+- **line :** 960
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'build_offset_table' sans documentation
+- **line :** 981
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'tests' sans documentation
+- **line :** 1079
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'static_tables_match_built_tables' sans documentation
+- **line :** 1083
+- **suggestion :** Ajoutez /// avant cette function
+
+---
+
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/sirocco/src/inflate/tests.rs
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'buf_len' sans documentation
+- **line :** 222
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'one_shot_decodes_into_an_exact_buffer' sans documentation
+- **line :** 232
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'a_short_buffer_is_filled_completely' sans documentation
+- **line :** 252
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'a_full_buffer_needs_room' sans documentation
+- **line :** 268
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'the_buffer_can_move_and_grow' sans documentation
+- **line :** 298
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'a_buffer_shorter_than_its_output_is_rejected' sans documentation
+- **line :** 330
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'a_buffer_can_change_before_there_is_output' sans documentation
+- **line :** 345
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'concatenated_streams_start_by_themselves' sans documentation
+- **line :** 359
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'input_too_short_for_a_trailer_is_truncated' sans documentation
+- **line :** 385
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'a_preset_dictionary_is_its_own_error' sans documentation
+- **line :** 397
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'blocks_decode_the_same_up_to_their_ends' sans documentation
+- **line :** 408
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'an_error_ends_the_stream' sans documentation
+- **line :** 473
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'truncated_input_is_reported_as_such' sans documentation
+- **line :** 486
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'BitWriter' sans documentation
+- **line :** 512
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'BitWriter ' sans documentation
+- **line :** 518
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'put' sans documentation
+- **line :** 519
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'finish' sans documentation
+- **line :** 534
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Enum 'Codeword' sans documentation
+- **line :** 574
+- **suggestion :** Ajoutez /// avant cette enum
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'carry_holds_the_longest_block_header' sans documentation
+- **line :** 641
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'a_header_with_too_many_symbols_is_rejected' sans documentation
+- **line :** 714
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'reserved_fixed_symbols_are_rejected' sans documentation
+- **line :** 757
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'missing_codewords_are_rejected' sans documentation
+- **line :** 780
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'a_litlen_code_without_end_of_block_is_rejected' sans documentation
+- **line :** 821
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'an_incomplete_precode_is_rejected' sans documentation
+- **line :** 832
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'reader_stops_at_the_end_of_the_stream' sans documentation
+- **line :** 846
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'reader_errors_wrap_the_decode_error' sans documentation
+- **line :** 894
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'a_bomb_is_scanned_up_to_the_max_len' sans documentation
+- **line :** 937
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'a_scan_allows_exactly_the_max_len' sans documentation
+- **line :** 950
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'a_max_len_holds_until_set_again' sans documentation
+- **line :** 974
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'scan_reader_honors_the_max_len' sans documentation
+- **line :** 990
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'scan_reader_stops_at_the_end_of_each_stream' sans documentation
+- **line :** 1005
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'vec_grows_past_the_first_guess' sans documentation
+- **line :** 1033
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'vec_rejects_trailing_data' sans documentation
+- **line :** 1051
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'gzip_vec_reads_every_member' sans documentation
+- **line :** 1065
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'gzip_vec_survives_a_wrong_size_footer' sans documentation
+- **line :** 1083
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'checksum_mismatch_is_reported' sans documentation
+- **line :** 1100
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'empty_input_round_trips' sans documentation
+- **line :** 1135
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'resume_after_reading_past_the_end' sans documentation
+- **line :** 1184
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'chunked_matches_one_shot' sans documentation
+- **line :** 1196
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'short_buffers_get_the_start' sans documentation
+- **line :** 1227
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'truncated_input_is_an_error' sans documentation
+- **line :** 1238
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'resumed_decode_matches' sans documentation
+- **line :** 1259
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'resumed_decode_errors_match' sans documentation
+- **line :** 1274
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'corrupt_input_scans_as_it_decodes' sans documentation
+- **line :** 1284
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'a_stored_block_cut_off_at_a_full_buffer_is_truncated' sans documentation
+- **line :** 1303
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'header_and_trailer_parts_are_checked_as_they_come_in' sans documentation
+- **line :** 1317
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'a_gzip_header_crc_is_checked' sans documentation
+- **line :** 1341
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'an_empty_precode_reads_a_bit_per_length' sans documentation
+- **line :** 1368
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'a_leading_repeat_is_checked_after_its_count' sans documentation
+- **line :** 1384
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'long_streams_match_one_shot' sans documentation
+- **line :** 1399
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'a_window_sized_buffer_cannot_make_room' sans documentation
+- **line :** 1430
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'literal_runs_decode_in_every_way' sans documentation
+- **line :** 1475
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'steps_check_their_offsets' sans documentation
+- **line :** 1515
+- **suggestion :** Ajoutez /// avant cette function
+
+---
+
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/sirocco/src/inflate/wrapper.rs
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Enum 'Field' sans documentation
+- **line :** 15
+- **suggestion :** Ajoutez /// avant cette enum
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'HeaderParser' sans documentation
+- **line :** 35
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'HeaderParser ' sans documentation
+- **line :** 48
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'update_crc' sans documentation
+- **line :** 86
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'body_start' sans documentation
+- **line :** 243
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Check' sans documentation
+- **line :** 269
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'Check ' sans documentation
+- **line :** 278
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'update' sans documentation
+- **line :** 303
+- **suggestion :** Ajoutez /// avant cette function
+
+---
+
+# 📄 /home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/sirocco/src/lib.rs
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'checksum' sans documentation
+- **line :** 69
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'deflate' sans documentation
+- **line :** 70
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'format' sans documentation
+- **line :** 71
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'inflate' sans documentation
+- **line :** 72
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'ReadmeDoctests' sans documentation
+- **line :** 79
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'compress' sans documentation
+- **line :** 96
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'decompress' sans documentation
+- **line :** 110
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -566333,21 +570158,21 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Mod 'pool' sans documentation
-- **line :** 176
+- **line :** 180
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'len' sans documentation
-- **line :** 179
+- **line :** 183
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'run_one' sans documentation
-- **line :** 183
+- **line :** 187
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -566917,42 +570742,56 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Impl 'ReadDir ' sans documentation
-- **line :** 72
+- **line :** 73
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'next_chunk' sans documentation
-- **line :** 127
+- **line :** 134
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'DirEntry ' sans documentation
-- **line :** 164
+- **line :** 171
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'DirEntry' sans documentation
-- **line :** 200
+- **line :** 207
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'DirEntry ' sans documentation
-- **line :** 214
+- **line :** 221
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'as_inner' sans documentation
-- **line :** 354
+- **line :** 361
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'tests' sans documentation
+- **line :** 368
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'poll_after_join_error_is_terminal' sans documentation
+- **line :** 374
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -567978,42 +571817,42 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Mod 'tests' sans documentation
-- **line :** 414
+- **line :** 413
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'MockWriter' sans documentation
-- **line :** 422
+- **line :** 421
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Write for MockWriter ' sans documentation
-- **line :** 428
+- **line :** 427
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'write' sans documentation
-- **line :** 429
+- **line :** 428
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'flush' sans documentation
-- **line :** 437
+- **line :** 436
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'shutdown_flushes_in_flight_write' sans documentation
-- **line :** 444
+- **line :** 443
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -570326,21 +574165,21 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Function 'poll' sans documentation
-- **line :** 91
+- **line :** 93
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'tests' sans documentation
-- **line :** 168
+- **line :** 187
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'assert_unpin' sans documentation
-- **line :** 172
+- **line :** 191
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -580984,49 +584823,49 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Function 'submit' sans documentation
-- **line :** 107
+- **line :** 108
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'remove_op' sans documentation
-- **line :** 130
+- **line :** 131
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'drop' sans documentation
-- **line :** 137
+- **line :** 138
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Handle ' sans documentation
-- **line :** 193
+- **line :** 195
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'get_uring' sans documentation
-- **line :** 194
+- **line :** 196
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'is_uring_ready' sans documentation
-- **line :** 203
+- **line :** 205
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'is_uring_probed' sans documentation
-- **line :** 214
+- **line :** 216
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
@@ -581143,6 +584982,125 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'register_op_keeps_entry_on_submit_failure' sans documentation
 - **line :** 132
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Mod 'panics' sans documentation
+- **line :** 157
+- **suggestion :** Ajoutez /// avant cette mod
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'PanicWaker' sans documentation
+- **line :** 167
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'Wake for PanicWaker ' sans documentation
+- **line :** 169
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'wake' sans documentation
+- **line :** 170
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'Drop for PanicWaker ' sans documentation
+- **line :** 173
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'drop' sans documentation
+- **line :** 174
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'register_nop' sans documentation
+- **line :** 179
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'check_register_op_with_full_cq' sans documentation
+- **line :** 190
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'register_op_catches_completion_waker_panic' sans documentation
+- **line :** 217
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'cancel_op_with_panicking_buffer' sans documentation
+- **line :** 233
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'PanicOwner' sans documentation
+- **line :** 237
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'AsRef<' sans documentation
+- **line :** 239
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'as_ref' sans documentation
+- **line :** 240
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'Drop for PanicOwner ' sans documentation
+- **line :** 245
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'drop' sans documentation
+- **line :** 246
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'register_op_catches_cancelled_buffer_panic' sans documentation
+- **line :** 272
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'shutdown_catches_cancelled_buffer_panic' sans documentation
+- **line :** 286
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -582485,168 +586443,175 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Function 'value_to_bucket' sans documentation
-- **line :** 80
+- **line :** 81
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'bucket_range' sans documentation
-- **line :** 87
+- **line :** 88
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'LogHistogramBuilder' sans documentation
-- **line :** 144
+- **line :** 145
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'From<LogHistogramBuilder> for LogHistogram ' sans documentation
-- **line :** 150
+- **line :** 151
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'from' sans documentation
-- **line :** 151
+- **line :** 152
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'LogHistogramBuilder ' sans documentation
-- **line :** 156
+- **line :** 157
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'InvalidHistogramConfiguration' sans documentation
-- **line :** 262
+- **line :** 263
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Display for InvalidHistogramConfiguration ' sans documentation
-- **line :** 270
+- **line :** 271
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'fmt' sans documentation
-- **line :** 271
+- **line :** 272
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Error for InvalidHistogramConfiguration ' sans documentation
-- **line :** 279
+- **line :** 280
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'test' sans documentation
-- **line :** 300
+- **line :** 301
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'proptests' sans documentation
-- **line :** 306
+- **line :** 307
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'valid_log_histogram_strategy' sans documentation
-- **line :** 313
+- **line :** 314
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'log_histogram_settings' sans documentation
-- **line :** 321
+- **line :** 322
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'log_histogram_settings_maintain_invariants' sans documentation
-- **line :** 332
+- **line :** 333
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'proptest_log_histogram_invariants' sans documentation
-- **line :** 358
+- **line :** 359
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'bucket_ranges_are_correct' sans documentation
-- **line :** 420
+- **line :** 421
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'bucket_computation_spot_check' sans documentation
-- **line :** 451
+- **line :** 452
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'T' sans documentation
-- **line :** 458
+- **line :** 459
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'last_bucket_goes_to_infinity' sans documentation
-- **line :** 487
+- **line :** 488
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'bucket_offset' sans documentation
-- **line :** 493
+- **line :** 494
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'max_buckets_enforcement' sans documentation
-- **line :** 508
+- **line :** 509
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'max_error_caps_precision' sans documentation
-- **line :** 522
+- **line :** 523
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'default_configuration_size' sans documentation
-- **line :** 528
+- **line :** 529
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'small_max_value_does_not_underflow' sans documentation
+- **line :** 535
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -583358,147 +587323,147 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Impl 'ParkThread ' sans documentation
-- **line :** 46
+- **line :** 45
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
-- **line :** 47
+- **line :** 46
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'unpark' sans documentation
-- **line :** 59
+- **line :** 58
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'park' sans documentation
-- **line :** 64
+- **line :** 63
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'park_timeout' sans documentation
-- **line :** 70
+- **line :** 69
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'shutdown' sans documentation
-- **line :** 76
+- **line :** 75
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Inner ' sans documentation
-- **line :** 83
+- **line :** 82
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'park' sans documentation
-- **line :** 85
+- **line :** 84
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'park' sans documentation
-- **line :** 133
+- **line :** 132
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'park_jspi' sans documentation
-- **line :** 139
+- **line :** 138
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'Unpark' sans documentation
-- **line :** 186
+- **line :** 185
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Drop for Unpark<' sans documentation
-- **line :** 187
+- **line :** 186
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'drop' sans documentation
-- **line :** 188
+- **line :** 187
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'park_timeout' sans documentation
-- **line :** 203
+- **line :** 202
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'park_timeout' sans documentation
-- **line :** 263
+- **line :** 262
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'unpark' sans documentation
-- **line :** 267
+- **line :** 266
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'shutdown' sans documentation
-- **line :** 300
+- **line :** 299
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Default for ParkThread ' sans documentation
-- **line :** 305
+- **line :** 304
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'default' sans documentation
-- **line :** 306
+- **line :** 305
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'UnparkThread ' sans documentation
-- **line :** 313
+- **line :** 312
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'unpark' sans documentation
-- **line :** 314
+- **line :** 313
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
@@ -583511,78 +587476,99 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** rust
+- **Message :** Enum 'CachedParkThreadInner' sans documentation
+- **line :** 333
+- **suggestion :** Ajoutez /// avant cette enum
+
+## ⚠️ Warning
+
+- **Module :** rust
 - **Message :** Impl 'CachedParkThread ' sans documentation
-- **line :** 337
+- **line :** 340
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'waker' sans documentation
-- **line :** 350
+- **line :** 357
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'unpark' sans documentation
-- **line :** 354
+- **line :** 361
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'park' sans documentation
-- **line :** 358
+- **line :** 365
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'park_timeout' sans documentation
-- **line :** 363
+- **line :** 370
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'block_on' sans documentation
-- **line :** 381
+- **line :** 390
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Impl 'UnparkThread ' sans documentation
-- **line :** 400
-- **suggestion :** Ajoutez /// avant cette impl
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'into_waker' sans documentation
-- **line :** 401
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Impl 'Inner ' sans documentation
+- **Message :** Impl 'Drop for CachedParkThread ' sans documentation
 - **line :** 409
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
+- **Message :** Function 'drop' sans documentation
+- **line :** 410
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'UnparkThread ' sans documentation
+- **line :** 421
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'into_waker' sans documentation
+- **line :** 422
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'Inner ' sans documentation
+- **line :** 430
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
 - **Message :** Function 'into_raw' sans documentation
-- **line :** 411
+- **line :** 432
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'current_thread_park_count' sans documentation
-- **line :** 467
+- **line :** 488
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -592603,182 +596589,182 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Function 'downgrade' sans documentation
-- **line :** 731
+- **line :** 735
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'close_channel' sans documentation
-- **line :** 934
+- **line :** 938
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'drop' sans documentation
-- **line :** 983
+- **line :** 987
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
-- **line :** 994
+- **line :** 998
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'notify_rx' sans documentation
-- **line :** 1022
+- **line :** 1026
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'clone' sans documentation
-- **line :** 1088
+- **line :** 1092
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'drop' sans documentation
-- **line :** 1097
+- **line :** 1101
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'upgrade' sans documentation
-- **line :** 1110
+- **line :** 1114
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'clone' sans documentation
-- **line :** 1146
+- **line :** 1150
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'drop' sans documentation
-- **line :** 1155
+- **line :** 1159
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'drop' sans documentation
-- **line :** 1586
+- **line :** 1590
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'NotifyGuard' sans documentation
-- **line :** 1587
+- **line :** 1591
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'drop' sans documentation
-- **line :** 1593
+- **line :** 1597
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'new' sans documentation
-- **line :** 1632
+- **line :** 1636
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'poll' sans documentation
-- **line :** 1663
+- **line :** 1667
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'drop' sans documentation
-- **line :** 1680
+- **line :** 1684
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'as_raw' sans documentation
-- **line :** 1726
+- **line :** 1730
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'fmt' sans documentation
-- **line :** 1740
+- **line :** 1744
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'fmt' sans documentation
-- **line :** 1746
+- **line :** 1750
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'fmt' sans documentation
-- **line :** 1752
+- **line :** 1756
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'clone_value' sans documentation
-- **line :** 1758
+- **line :** 1762
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'drop' sans documentation
-- **line :** 1767
+- **line :** 1771
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'is_unpin' sans documentation
-- **line :** 1776
+- **line :** 1783
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'tests' sans documentation
-- **line :** 1780
+- **line :** 1787
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'receiver_count_on_sender_constructor' sans documentation
-- **line :** 1784
+- **line :** 1791
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'receiver_count_on_channel_constructor' sans documentation
-- **line :** 1807
+- **line :** 1814
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -596187,140 +600173,147 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Function 'closing_tx' sans documentation
-- **line :** 10
+- **line :** 11
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'closing_unbounded_tx' sans documentation
-- **line :** 28
+- **line :** 29
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'closing_bounded_rx' sans documentation
-- **line :** 46
+- **line :** 47
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'closing_and_sending' sans documentation
-- **line :** 60
+- **line :** 61
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'closing_unbounded_rx' sans documentation
-- **line :** 87
+- **line :** 88
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'unbounded_len_and_is_empty_after_close' sans documentation
-- **line :** 101
+- **line :** 102
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'unbounded_try_recv_after_close' sans documentation
-- **line :** 118
+- **line :** 119
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'dropping_tx' sans documentation
-- **line :** 136
+- **line :** 137
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'dropping_unbounded_tx' sans documentation
-- **line :** 154
+- **line :** 155
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'try_recv' sans documentation
-- **line :** 172
+- **line :** 173
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'Context' sans documentation
-- **line :** 181
+- **line :** 182
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'run' sans documentation
-- **line :** 187
+- **line :** 188
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'len_nonzero_after_send' sans documentation
-- **line :** 228
+- **line :** 229
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'nonempty_after_send' sans documentation
-- **line :** 245
+- **line :** 246
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'is_empty_during_close' sans documentation
-- **line :** 262
+- **line :** 263
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'len_during_close_helper' sans documentation
-- **line :** 276
+- **line :** 277
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'len_during_close_0' sans documentation
-- **line :** 295
+- **line :** 296
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'len_during_close_1' sans documentation
-- **line :** 300
+- **line :** 301
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'len_during_close_block_cap' sans documentation
-- **line :** 305
+- **line :** 306
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'len_during_close_block_cap_plus_1' sans documentation
-- **line :** 310
+- **line :** 311
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'try_recv_does_not_consume_block_on_wakeup' sans documentation
+- **line :** 316
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -603722,7 +607715,35 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Function 'retry_on_io_interrupted' sans documentation
-- **line :** 7
+- **line :** 10
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'no_read_after_eof' sans documentation
+- **line :** 32
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Rd' sans documentation
+- **line :** 33
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'AsyncRead for Rd ' sans documentation
+- **line :** 38
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'poll_read' sans documentation
+- **line :** 39
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -611901,6 +615922,97 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Function 'receiver_len_after_lag_error_advances_cursor' sans documentation
 - **line :** 984
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'OnDrop' sans documentation
+- **line :** 1003
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'OnDrop ' sans documentation
+- **line :** 1005
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'new' sans documentation
+- **line :** 1006
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'noop' sans documentation
+- **line :** 1010
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'std' sans documentation
+- **line :** 1015
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'fmt' sans documentation
+- **line :** 1016
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'Clone for OnDrop ' sans documentation
+- **line :** 1021
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'clone' sans documentation
+- **line :** 1022
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'Drop for OnDrop ' sans documentation
+- **line :** 1028
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'drop' sans documentation
+- **line :** 1029
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'drop_evicted_value_outside_lock' sans documentation
+- **line :** 1037
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'drop_consumed_value_outside_lock' sans documentation
+- **line :** 1063
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'panic_in_evicted_value_drop_still_notifies' sans documentation
+- **line :** 1096
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -1100173,22 +1104285,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** markdown
-- **Message :** Ligne 44 > 120 caractères.
+- **Message :** Ligne 39 > 120 caractères.
 
 ## ⚠️ Warning
 
 - **Module :** markdown
-- **Message :** Ligne 73 > 120 caractères.
+- **Message :** Ligne 63 > 120 caractères.
 
 ## ⚠️ Warning
 
 - **Module :** markdown
-- **Message :** Ligne 79 > 120 caractères.
+- **Message :** Ligne 67 > 120 caractères.
 
 ## ⚠️ Warning
 
 - **Module :** markdown
-- **Message :** Ligne 83 > 120 caractères.
+- **Message :** Ligne 69 > 120 caractères.
 
 ---
 
@@ -1100301,6 +1104413,30 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** titles
 - **Message :** server_rust/vendor/adler2/README.md:43 titre dupliqué (déjà présent dans server_rust/vendor/serde_json/README.md:315).
+
+---
+
+# 📄 server_rust/vendor/adler32furious/README.md
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/adler32furious/README.md:29 titre dupliqué (déjà présent dans server_rust/vendor/serde_json/README.md:315).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/adler32furious/README.md:70 titre dupliqué (déjà présent dans server_rust/vendor/crc/README.md:50).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/adler32furious/README.md:90 titre dupliqué (déjà présent dans server_rust/vendor/wasm-bindgen/README.md:77).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/adler32furious/README.md:107 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
 
 ---
 
@@ -1107263,7 +1111399,12 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/flate2/CHANGELOG.md:10 titre très long (87 caractères).
+- **Message :** server_rust/vendor/flate2/CHANGELOG.md:10 titre très long (85 caractères).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/flate2/CHANGELOG.md:47 titre très long (87 caractères).
 
 ## ⚠️ Warning
 
@@ -1107278,12 +1111419,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/flate2/CHANGELOG.md:12 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/flate2/CHANGELOG.md:12 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
 - **Message :** server_rust/vendor/flate2/CHANGELOG.md:19 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/flate2/CHANGELOG.md:49 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/flate2/CHANGELOG.md:56 titre dupliqué (déjà présent dans server_rust/vendor/rand_core/CHANGELOG.md:93).
 
 ---
 
@@ -1108231,6 +1112382,11 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** titles
 - **Message :** server_rust/vendor/foldhash/README.md:204 titre dupliqué (déjà présent dans server_rust/vendor/indexmap/README.md:39).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/foldhash/README.md:280 titre dupliqué (déjà présent dans server_rust/vendor/sirocco/README.md:278).
 
 ---
 
@@ -1118879,6 +1123035,45 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 ---
 
+# 📄 server_rust/vendor/sirocco/README.md
+
+## ❌ Error
+
+- **Module :** titles
+- **Message :** server_rust/vendor/sirocco/README.md: contient 3 titres H1 (1 attendu).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/sirocco/README.md:113 saut de niveau H1 → H3.
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/sirocco/README.md:87 titre sans ligne vide avant.
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/sirocco/README.md:36 titre dupliqué (déjà présent dans server_rust/vendor/flume/README.md:46).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/sirocco/README.md:113 titre dupliqué (déjà présent dans server_rust/vendor/wasm-bindgen/README.md:77).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/sirocco/README.md:126 titre dupliqué (déjà présent dans server_rust/vendor/chrono/README.md:48).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/sirocco/README.md:256 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/README.md:18).
+
+---
+
 # 📄 server_rust/vendor/slab/CHANGELOG.md
 
 ## ❌ Error
@@ -1120933,297 +1125128,302 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ❌ Error
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md: contient 188 titres H1 (1 attendu).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md: contient 191 titres H1 (1 attendu).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:9 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:161 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:23 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:176 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:175 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:188 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:190 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:342 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:202 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:357 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:356 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:381 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:380 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:409 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:395 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:429 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:419 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:515 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:447 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:527 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:467 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:595 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:553 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:618 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:565 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:645 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:633 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:684 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:674 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:692 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:697 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:709 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:724 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:726 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:763 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:758 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:771 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:852 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:788 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:924 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:805 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1027 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:837 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1041 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:931 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1049 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1003 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1055 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1106 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1069 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1120 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1190 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1128 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1200 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1134 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1233 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1148 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1241 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1269 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1258 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1279 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1330 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1312 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1338 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1320 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1350 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1337 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1364 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1409 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1374 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1417 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1434 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1429 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1444 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1443 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1471 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1453 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1483 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1513 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1547 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1523 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1625 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1550 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1705 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1562 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1716 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1626 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1729 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1704 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1825 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1784 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1895 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1795 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1950 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1808 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1958 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1904 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2004 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1974 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2034 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2029 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2117 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2037 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2125 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2083 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2145 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2113 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2164 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2196 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2220 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2204 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2233 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2224 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2297 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2243 saut de niveau H1 → H3.
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2299 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
@@ -1121233,257 +1125433,252 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2361 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2376 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2410 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2391 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2493 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2440 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2502 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2489 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2512 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2572 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2522 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2581 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2542 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2591 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2558 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2601 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2587 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2621 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2596 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2637 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2618 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2666 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2757 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2675 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2773 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2697 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2866 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2836 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2876 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2852 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2886 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2945 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2896 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2955 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2912 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2965 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2922 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2975 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2982 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2991 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3034 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3001 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3042 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3061 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3050 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3113 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3084 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3121 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3168 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3129 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3252 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3163 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3292 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3247 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3322 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3331 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3356 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3371 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3365 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3401 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3421 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3435 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3463 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3444 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3496 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3500 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3504 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3542 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3547 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3575 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3582 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3583 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3594 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3626 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3604 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3661 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3614 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3673 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3654 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3683 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3662 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3693 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3672 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3733 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3708 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3741 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3716 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3751 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3734 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3787 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3780 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3795 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3788 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3813 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3837 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3859 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3869 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3867 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3921 saut de niveau H1 → H3.
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3941 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3916 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
@@ -1121493,897 +1125688,907 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3998 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4000 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4005 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4020 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4022 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4027 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4038 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4077 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4099 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4084 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4122 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4101 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4139 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4117 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4177 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4178 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4199 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4201 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4223 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4218 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4260 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4256 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4356 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4278 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4427 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4302 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4456 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4339 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4466 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4435 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4499 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4506 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4509 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4535 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4522 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4545 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4540 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4578 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4553 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4588 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4583 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4601 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4591 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4619 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4638 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4632 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4681 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4662 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4721 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4670 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4735 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4717 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4741 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4760 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4789 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4800 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4797 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4814 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4841 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4820 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4849 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4868 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4886 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4876 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4916 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4920 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4936 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4928 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4956 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4965 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4964 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4995 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4973 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:5015 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4981 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:5035 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4989 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:5043 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4997 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:5052 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:5012 saut de niveau H1 → H3.
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:5060 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:9 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:5068 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:20 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:5076 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:32 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:5091 saut de niveau H1 → H3.
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:73 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:161 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:23 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:176 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:34 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:188 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:46 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:200 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:87 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:223 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:175 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:247 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:64).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:183 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:10).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:256 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:190 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:342 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:202 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:350 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:169).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:214 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:357 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:237 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:361 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:261 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:78).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:365 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:270 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:373 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:169).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:356 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:381 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:372 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:10).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:395 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:169).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:380 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:409 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:388 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:10).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:413 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:169).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:395 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:417 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:399 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:429 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:403 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:435 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:411 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:10).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:449 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:419 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:465 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:433 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:10).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:515 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:447 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:519 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:169).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:451 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:10).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:527 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:455 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:541 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:467 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:553 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:473 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:565 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:487 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:570 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:503 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:574 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:553 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:595 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:557 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:10).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:603 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:169).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:565 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:618 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:579 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:622 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:591 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:626 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:603 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:645 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:608 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:659 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:169).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:612 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:684 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:633 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:692 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:649 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:10).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:709 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:674 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:714 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:169).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:682 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:10).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:726 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:697 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:734 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:701 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:738 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:705 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:758 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:724 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:763 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:738 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:10).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:772 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:763 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:784 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:64).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:771 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:789 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:788 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:852 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:793 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:10).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:859 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:805 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:863 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:813 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:870 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:64).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:817 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:877 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:837 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:924 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:842 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:934 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:851 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:945 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:863 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:78).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:950 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:64).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:868 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:958 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:931 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1027 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:938 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1041 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:942 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1049 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:949 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:78).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1055 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:956 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1069 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1003 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1086 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1013 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1092 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1024 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1098 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1029 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:78).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1119 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:64).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1037 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1130 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1106 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1134 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1120 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1142 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1128 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1147 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:64).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1134 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1152 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1148 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1190 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1165 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1200 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1171 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1206 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1177 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1212 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:64).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1198 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:78).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1233 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1209 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1241 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1213 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1258 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1221 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1267 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1226 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:78).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1274 titre dupliqué (déjà présent dans server_rust/vendor/flume/CHANGELOG.md:98).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1231 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1287 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1269 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1330 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1279 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1338 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1285 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1350 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1291 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:78).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1364 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1312 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1374 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1320 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1382 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1337 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1388 titre dupliqué (déjà présent dans server_rust/vendor/flume/CHANGELOG.md:98).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1346 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1394 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:1282).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1353 titre dupliqué (déjà présent dans server_rust/vendor/flume/CHANGELOG.md:98).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1399 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1366 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1434 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1409 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1444 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1417 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1448 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1429 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1453 titre dupliqué (déjà présent dans server_rust/vendor/flume/CHANGELOG.md:98).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1443 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1457 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1453 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1471 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1461 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1483 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1467 titre dupliqué (déjà présent dans server_rust/vendor/flume/CHANGELOG.md:98).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1491 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:558).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1473 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:1361).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1497 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1478 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1506 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1513 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1510 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1523 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1547 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1527 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1554 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:558).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1532 titre dupliqué (déjà présent dans server_rust/vendor/flume/CHANGELOG.md:98).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1558 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1536 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1569 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1550 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1625 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1562 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1636 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1570 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:596).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1646 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1576 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1652 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:558).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1585 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1659 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1589 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1705 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1626 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1716 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1633 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:596).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1729 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1637 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1743 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1648 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1760 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1704 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1766 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1715 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1825 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1725 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1837 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1731 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:596).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1841 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1738 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1847 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1784 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1895 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1795 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1907 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1808 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1915 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1822 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1950 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1839 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1958 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1845 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1962 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1904 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1969 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1916 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1979 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1920 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2004 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1926 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2011 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1974 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2015 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1986 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2034 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:1994 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2029 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2037 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
@@ -1122393,142 +1126598,142 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2045 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2048 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2056 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2058 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2060 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2083 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2072 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:64).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2090 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2117 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2094 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2125 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2113 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2129 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2120 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2134 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:64).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2124 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2145 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2135 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2149 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:64).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2139 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2164 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2151 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:78).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2172 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2196 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2180 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2204 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2185 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2208 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2193 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:64).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2213 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:78).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2220 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2224 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2233 titre dupliqué (déjà présent dans server_rust/vendor/sqlx/CHANGELOG.md:191).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2228 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:78).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2237 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2243 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2246 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2251 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2250 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2259 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2263 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:64).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2264 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2297 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2272 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:78).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2312 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2299 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2322 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2312 titre dupliqué (déjà présent dans server_rust/vendor/sqlx/CHANGELOG.md:191).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2330 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2316 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2335 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2325 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2361 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2329 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2369 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2342 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:78).
 
 ## ⚠️ Warning
 
@@ -1122538,42 +1126743,52 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2382 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2391 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2410 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2401 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2417 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2409 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2423 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2414 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2432 titre dupliqué (déjà présent dans server_rust/vendor/bytes/CHANGELOG.md:58).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2440 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2440 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:64).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2448 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2444 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2455 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2493 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2461 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2489 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2496 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
@@ -1122583,387 +1126798,372 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2512 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2511 titre dupliqué (déjà présent dans server_rust/vendor/bytes/CHANGELOG.md:58).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2522 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2519 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:78).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2526 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2523 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2530 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2572 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2542 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2581 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2558 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2591 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2561 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2601 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2567 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2605 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2587 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2609 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2596 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2621 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2618 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2637 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2625 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:558).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2640 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2631 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2646 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2644 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2666 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2649 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2675 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2659 titre dupliqué (déjà présent dans server_rust/vendor/bytes/CHANGELOG.md:58).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2697 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2757 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2704 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:596).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2773 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2710 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2786 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2723 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2794 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2728 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2801 titre dupliqué (déjà présent dans server_rust/vendor/bytes/CHANGELOG.md:58).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2738 titre dupliqué (déjà présent dans server_rust/vendor/bytes/CHANGELOG.md:58).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2807 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2836 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2818 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:64).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2852 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2866 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2865 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2876 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2873 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2886 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2880 titre dupliqué (déjà présent dans server_rust/vendor/bytes/CHANGELOG.md:58).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2896 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2886 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2912 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2897 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:78).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2922 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2945 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2926 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2955 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2934 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2965 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2942 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:64).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2975 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2982 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2991 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2991 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3001 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2995 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3005 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:2999 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3013 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3004 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:64).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3021 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:78).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3034 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3061 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3042 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3070 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3050 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3074 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3084 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3078 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3091 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3083 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:78).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3102 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3113 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3108 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3121 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3117 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:64).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3129 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3168 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3163 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3176 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3170 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3188 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3181 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3192 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:64).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3187 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3252 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3196 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:78).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3261 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3247 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3270 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:64).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3255 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3292 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3267 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3297 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3271 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:78).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3301 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3331 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3307 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:558).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3340 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3322 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3349 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:78).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3331 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3371 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3335 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3376 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3339 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3380 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3356 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3386 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:596).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3365 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3401 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3370 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3410 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3380 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3414 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3388 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3418 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3421 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3435 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3427 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3444 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3435 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3449 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3463 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3459 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3468 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3467 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3474 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3500 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3479 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3506 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3496 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3514 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3504 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3510 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3518 titre dupliqué (déjà présent dans server_rust/vendor/flume/CHANGELOG.md:98).
-
-## ⚠️ Warning
-
-- **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3524 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3542 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1122973,167 +1127173,172 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3553 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3553 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3558 titre dupliqué (déjà présent dans server_rust/vendor/flume/CHANGELOG.md:98).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3558 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3582 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3575 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3594 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3583 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3604 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3589 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3614 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3597 titre dupliqué (déjà présent dans server_rust/vendor/flume/CHANGELOG.md:98).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3623 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:558).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3603 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3627 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3626 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3631 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3632 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3654 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3637 titre dupliqué (déjà présent dans server_rust/vendor/flume/CHANGELOG.md:98).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3662 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3661 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3672 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3673 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3680 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3683 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3686 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3693 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3708 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3702 titre dupliqué (déjà présent dans server_rust/vendor/tokio/CHANGELOG.md:596).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3716 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3706 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3734 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3710 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3744 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3733 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3753 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3741 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3780 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3751 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3788 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3759 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3801 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3765 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3809 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3787 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3837 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3795 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3842 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3813 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3848 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3823 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3869 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3832 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3877 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3859 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3882 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3867 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3921 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3880 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3925 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3888 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3929 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3916 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3941 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3921 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3927 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
@@ -1123143,137 +1127348,147 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3955 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3956 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3961 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3961 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3966 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4000 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:3998 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4004 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4005 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4008 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4022 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4020 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4026 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4027 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4034 titre dupliqué (déjà présent dans server_rust/vendor/tokio-macros/CHANGELOG.md:184).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4034 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4038 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4040 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4042 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4045 titre dupliqué (déjà présent dans server_rust/vendor/tokio-stream/CHANGELOG.md:48).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4052 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4077 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4062 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4084 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4099 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4101 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4107 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4105 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4122 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4113 titre dupliqué (déjà présent dans server_rust/vendor/tokio-macros/CHANGELOG.md:184).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4127 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4117 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4139 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4121 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4144 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4131 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4148 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4141 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4177 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4178 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4182 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4186 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4199 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4201 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4204 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4206 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4223 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4218 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4228 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4223 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4243 titre dupliqué (déjà présent dans server_rust/vendor/tokio-macros/CHANGELOG.md:194).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4227 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4260 titre dupliqué (déjà présent dans server_rust/vendor/flume/CHANGELOG.md:98).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4256 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4261 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4278 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
@@ -1123283,267 +1127498,292 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4301 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4302 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4310 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4307 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4356 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4322 titre dupliqué (déjà présent dans server_rust/vendor/tokio-macros/CHANGELOG.md:194).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4372 titre dupliqué (déjà présent dans server_rust/vendor/flume/CHANGELOG.md:98).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4339 titre dupliqué (déjà présent dans server_rust/vendor/flume/CHANGELOG.md:98).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4376 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4362 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4427 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4380 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4435 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4389 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4456 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4435 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4466 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4451 titre dupliqué (déjà présent dans server_rust/vendor/flume/CHANGELOG.md:98).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4473 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4455 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4499 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4506 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4509 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4514 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4513 titre dupliqué (déjà présent dans server_rust/vendor/flume/CHANGELOG.md:98).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4535 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4522 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4545 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4528 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4552 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4540 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4578 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4544 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4588 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4553 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4592 titre dupliqué (déjà présent dans server_rust/vendor/flume/CHANGELOG.md:98).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4560 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4601 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4566 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4607 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4583 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4619 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4591 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4623 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4602 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4632 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4638 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4639 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4645 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4645 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4681 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4662 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4687 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4670 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4721 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4681 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4735 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4717 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4741 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4724 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4750 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4760 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4789 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4766 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4797 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4800 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4809 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4814 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4816 titre dupliqué (déjà présent dans server_rust/vendor/flume/CHANGELOG.md:98).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4820 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4841 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4829 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4849 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4868 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4861 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4876 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4886 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4888 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4896 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4895 titre dupliqué (déjà présent dans server_rust/vendor/flume/CHANGELOG.md:98).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4916 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4920 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4920 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4928 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4931 titre dupliqué (déjà présent dans server_rust/vendor/tokio-macros/CHANGELOG.md:230).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4940 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4936 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4965 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4948 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4975 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4956 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4995 titre dupliqué (déjà présent dans server_rust/vendor/adler2/CHANGELOG.md:36).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4964 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4999 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4973 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:5010 titre dupliqué (déjà présent dans server_rust/vendor/tokio-macros/CHANGELOG.md:230).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4981 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:5015 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4989 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:5027 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:18).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:4997 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:5035 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:15).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:5001 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:5043 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ## ⚠️ Warning
 
 - **Module :** titles
-- **Message :** server_rust/vendor/tokio/CHANGELOG.md:5012 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:5052 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:5060 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:5068 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:5076 titre dupliqué (déjà présent dans server_rust/vendor/crypto-common/CHANGELOG.md:81).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:5080 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
+
+## ⚠️ Warning
+
+- **Module :** titles
+- **Message :** server_rust/vendor/tokio/CHANGELOG.md:5091 titre dupliqué (déjà présent dans CHANGELOG_ENG.md:9).
 
 ---
 
