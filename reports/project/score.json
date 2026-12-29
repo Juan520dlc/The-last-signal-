@@ -1,5 +1,5 @@
 {
-    "generated": "2026-12-28T01:08:31.023553",
+    "generated": "2026-12-29T01:33:29.618672",
     "score": 64,
     "status": "Bon",
     "scores": {
@@ -11,7 +11,7 @@
         "rust": 0,
         "organization": 95
     },
-    "problem_count": 159612,
+    "problem_count": 159627,
     "details": {
         "markdown": {
             "score": 45,
@@ -1116,25 +1116,25 @@
                 {
                     "file": "lychee/out.md",
                     "severity": "warning",
-                    "message": "Ligne 39 > 120 caractères.",
+                    "message": "Ligne 44 > 120 caractères.",
                     "module": "markdown"
                 },
                 {
                     "file": "lychee/out.md",
                     "severity": "warning",
-                    "message": "Ligne 63 > 120 caractères.",
+                    "message": "Ligne 73 > 120 caractères.",
                     "module": "markdown"
                 },
                 {
                     "file": "lychee/out.md",
                     "severity": "warning",
-                    "message": "Ligne 67 > 120 caractères.",
+                    "message": "Ligne 79 > 120 caractères.",
                     "module": "markdown"
                 },
                 {
                     "file": "lychee/out.md",
                     "severity": "warning",
-                    "message": "Ligne 69 > 120 caractères.",
+                    "message": "Ligne 83 > 120 caractères.",
                     "module": "markdown"
                 },
                 {
@@ -44396,8 +44396,8 @@
             "max_score": 30,
             "results": {
                 "files_checked": 6956,
-                "total_elements": 164227,
-                "elements_without_docs": 152225
+                "total_elements": 164242,
+                "elements_without_docs": 152240
             },
             "problems": [
                 {
@@ -1013442,9 +1013442,25 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/verbatim.rs",
-                    "line": 6,
+                    "line": 11,
                     "severity": "warning",
                     "message": "Function 'between' sans documentation",
+                    "suggestion": "Ajoutez /// avant cette function",
+                    "module": "rust"
+                },
+                {
+                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/verbatim.rs",
+                    "line": 39,
+                    "severity": "warning",
+                    "message": "Function 'peek_builtin' sans documentation",
+                    "suggestion": "Ajoutez /// avant cette function",
+                    "module": "rust"
+                },
+                {
+                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/verbatim.rs",
+                    "line": 53,
+                    "severity": "warning",
+                    "message": "Function 'parse_builtin' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
                     "module": "rust"
                 },
@@ -1021818,15 +1021834,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2042,
-                    "severity": "warning",
-                    "message": "Function 'expr_builtin' sans documentation",
-                    "suggestion": "Ajoutez /// avant cette function",
-                    "module": "rust"
-                },
-                {
-                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2056,
+                    "line": 2041,
                     "severity": "warning",
                     "message": "Function 'path_or_macro_or_struct' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1021834,7 +1021842,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2071,
+                    "line": 2056,
                     "severity": "warning",
                     "message": "Function 'rest_of_path_or_macro_or_struct' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1021842,7 +1021850,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2109,
+                    "line": 2094,
                     "severity": "warning",
                     "message": "Impl 'Parse for ExprMacro ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1021850,7 +1021858,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2110,
+                    "line": 2095,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1021858,7 +1021866,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2118,
+                    "line": 2103,
                     "severity": "warning",
                     "message": "Function 'paren_or_tuple' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1021866,7 +1021874,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2157,
+                    "line": 2142,
                     "severity": "warning",
                     "message": "Function 'array_or_repeat' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1021874,7 +1021882,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2203,
+                    "line": 2188,
                     "severity": "warning",
                     "message": "Impl 'Parse for ExprArray ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1021882,7 +1021890,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2204,
+                    "line": 2189,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1021890,7 +1021898,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2229,
+                    "line": 2214,
                     "severity": "warning",
                     "message": "Impl 'Parse for ExprRepeat ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1021898,7 +1021906,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2230,
+                    "line": 2215,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1021906,7 +1021914,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2243,
+                    "line": 2228,
                     "severity": "warning",
                     "message": "Function 'continue_parsing_early' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1021914,7 +1021922,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2262,
+                    "line": 2247,
                     "severity": "warning",
                     "message": "Impl 'Parse for ExprLit ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1021922,7 +1021930,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2263,
+                    "line": 2248,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1021930,7 +1021938,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2271,
+                    "line": 2256,
                     "severity": "warning",
                     "message": "Function 'expr_group' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1021938,7 +1021946,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2307,
+                    "line": 2292,
                     "severity": "warning",
                     "message": "Impl 'Parse for ExprParen ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1021946,7 +1021954,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2308,
+                    "line": 2293,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1021954,7 +1021962,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2320,
+                    "line": 2305,
                     "severity": "warning",
                     "message": "Impl 'Parse for ExprLet ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1021962,7 +1021970,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2321,
+                    "line": 2306,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1021970,7 +1021978,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2328,
+                    "line": 2313,
                     "severity": "warning",
                     "message": "Function 'expr_let' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1021978,7 +1021986,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2343,
+                    "line": 2328,
                     "severity": "warning",
                     "message": "Impl 'Parse for ExprIf ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1021986,7 +1021994,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2344,
+                    "line": 2329,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1021994,7 +1022002,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2397,
+                    "line": 2382,
                     "severity": "warning",
                     "message": "Impl 'Parse for ExprInfer ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1022002,7 +1022010,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2398,
+                    "line": 2383,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022010,7 +1022018,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2408,
+                    "line": 2393,
                     "severity": "warning",
                     "message": "Impl 'Parse for ExprForLoop ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1022018,7 +1022026,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2409,
+                    "line": 2394,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022026,7 +1022034,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2438,
+                    "line": 2423,
                     "severity": "warning",
                     "message": "Impl 'Parse for ExprLoop ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1022034,7 +1022042,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2439,
+                    "line": 2424,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022042,7 +1022050,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2460,
+                    "line": 2445,
                     "severity": "warning",
                     "message": "Impl 'Parse for ExprMatch ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1022050,7 +1022058,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2461,
+                    "line": 2446,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022058,7 +1022066,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2491,
+                    "line": 2476,
                     "severity": "warning",
                     "message": "Impl 'Parse for ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1022066,7 +1022074,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2492,
+                    "line": 2477,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022074,7 +1022082,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2523,
+                    "line": 2508,
                     "severity": "warning",
                     "message": "Impl 'Parse for ExprUnary ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1022082,7 +1022090,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2524,
+                    "line": 2509,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022090,7 +1022098,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2532,
+                    "line": 2517,
                     "severity": "warning",
                     "message": "Function 'expr_unary' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022098,7 +1022106,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2546,
+                    "line": 2531,
                     "severity": "warning",
                     "message": "Impl 'Parse for ExprClosure ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1022106,7 +1022114,23 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2547,
+                    "line": 2532,
+                    "severity": "warning",
+                    "message": "Function 'parse' sans documentation",
+                    "suggestion": "Ajoutez /// avant cette function",
+                    "module": "rust"
+                },
+                {
+                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
+                    "line": 2540,
+                    "severity": "warning",
+                    "message": "Impl 'Parse for ExprRawAddr ' sans documentation",
+                    "suggestion": "Ajoutez /// avant cette impl",
+                    "module": "rust"
+                },
+                {
+                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
+                    "line": 2541,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022116,7 +1022140,7 @@
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
                     "line": 2555,
                     "severity": "warning",
-                    "message": "Impl 'Parse for ExprRawAddr ' sans documentation",
+                    "message": "Impl 'Parse for ExprReference ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
                     "module": "rust"
                 },
@@ -1022130,23 +1022154,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2570,
-                    "severity": "warning",
-                    "message": "Impl 'Parse for ExprReference ' sans documentation",
-                    "suggestion": "Ajoutez /// avant cette impl",
-                    "module": "rust"
-                },
-                {
-                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2571,
-                    "severity": "warning",
-                    "message": "Function 'parse' sans documentation",
-                    "suggestion": "Ajoutez /// avant cette function",
-                    "module": "rust"
-                },
-                {
-                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2584,
+                    "line": 2569,
                     "severity": "warning",
                     "message": "Impl 'Parse for ExprBreak ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1022154,7 +1022162,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2585,
+                    "line": 2570,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022162,7 +1022170,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2593,
+                    "line": 2578,
                     "severity": "warning",
                     "message": "Impl 'Parse for ExprReturn ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1022170,7 +1022178,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2594,
+                    "line": 2579,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022178,7 +1022186,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2610,
+                    "line": 2595,
                     "severity": "warning",
                     "message": "Function 'expr_become' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022186,7 +1022194,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2619,
+                    "line": 2604,
                     "severity": "warning",
                     "message": "Impl 'Parse for ExprTryBlock ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1022194,7 +1022202,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2620,
+                    "line": 2605,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022202,7 +1022210,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2632,
+                    "line": 2617,
                     "severity": "warning",
                     "message": "Impl 'Parse for ExprYield ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1022210,7 +1022218,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2633,
+                    "line": 2618,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022218,7 +1022226,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2649,
+                    "line": 2634,
                     "severity": "warning",
                     "message": "Function 'expr_closure' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022226,7 +1022234,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2705,
+                    "line": 2690,
                     "severity": "warning",
                     "message": "Impl 'Parse for ExprAsync ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1022234,7 +1022242,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2706,
+                    "line": 2691,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022242,7 +1022250,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2718,
+                    "line": 2703,
                     "severity": "warning",
                     "message": "Function 'closure_arg' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022250,7 +1022258,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2756,
+                    "line": 2741,
                     "severity": "warning",
                     "message": "Impl 'Parse for ExprWhile ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1022258,7 +1022266,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2757,
+                    "line": 2742,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022266,7 +1022274,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2780,
+                    "line": 2765,
                     "severity": "warning",
                     "message": "Impl 'Parse for ExprConst ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1022274,7 +1022282,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2781,
+                    "line": 2766,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022282,7 +1022290,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2800,
+                    "line": 2785,
                     "severity": "warning",
                     "message": "Impl 'Parse for Label ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1022290,7 +1022298,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2801,
+                    "line": 2786,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022298,7 +1022306,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2811,
+                    "line": 2796,
                     "severity": "warning",
                     "message": "Impl 'Parse for Option<Label> ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1022306,7 +1022314,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2812,
+                    "line": 2797,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022314,7 +1022322,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2823,
+                    "line": 2808,
                     "severity": "warning",
                     "message": "Impl 'Parse for ExprContinue ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1022322,7 +1022330,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2824,
+                    "line": 2809,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022330,7 +1022338,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2834,
+                    "line": 2819,
                     "severity": "warning",
                     "message": "Function 'expr_break' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022338,7 +1022346,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2866,
+                    "line": 2851,
                     "severity": "warning",
                     "message": "Impl 'Parse for FieldValue ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1022346,7 +1022354,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2867,
+                    "line": 2852,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022354,7 +1022362,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2895,
+                    "line": 2880,
                     "severity": "warning",
                     "message": "Impl 'Parse for ExprStruct ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1022362,7 +1022370,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2896,
+                    "line": 2881,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022370,7 +1022378,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2903,
+                    "line": 2888,
                     "severity": "warning",
                     "message": "Function 'expr_struct_helper' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022378,7 +1022386,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2950,
+                    "line": 2935,
                     "severity": "warning",
                     "message": "Impl 'Parse for ExprUnsafe ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1022386,7 +1022394,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2951,
+                    "line": 2936,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022394,7 +1022402,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2969,
+                    "line": 2954,
                     "severity": "warning",
                     "message": "Impl 'Parse for ExprBlock ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1022402,7 +1022410,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2970,
+                    "line": 2955,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022410,7 +1022418,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 2988,
+                    "line": 2973,
                     "severity": "warning",
                     "message": "Function 'expr_range' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022418,7 +1022426,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3000,
+                    "line": 2985,
                     "severity": "warning",
                     "message": "Function 'parse_range_end' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022426,7 +1022434,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3037,
+                    "line": 3022,
                     "severity": "warning",
                     "message": "Impl 'Parse for RangeLimits ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1022434,7 +1022442,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3038,
+                    "line": 3023,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022442,7 +1022450,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3054,
+                    "line": 3039,
                     "severity": "warning",
                     "message": "Impl 'RangeLimits ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1022450,7 +1022458,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3055,
+                    "line": 3040,
                     "severity": "warning",
                     "message": "Function 'parse_obsolete' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022458,9 +1022466,25 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3074,
+                    "line": 3059,
                     "severity": "warning",
                     "message": "Impl 'Parse for ExprPath ' sans documentation",
+                    "suggestion": "Ajoutez /// avant cette impl",
+                    "module": "rust"
+                },
+                {
+                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
+                    "line": 3060,
+                    "severity": "warning",
+                    "message": "Function 'parse' sans documentation",
+                    "suggestion": "Ajoutez /// avant cette function",
+                    "module": "rust"
+                },
+                {
+                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
+                    "line": 3074,
+                    "severity": "warning",
+                    "message": "Impl 'Parse for Member ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
                     "module": "rust"
                 },
@@ -1022474,23 +1022498,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3089,
-                    "severity": "warning",
-                    "message": "Impl 'Parse for Member ' sans documentation",
-                    "suggestion": "Ajoutez /// avant cette impl",
-                    "module": "rust"
-                },
-                {
-                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3090,
-                    "severity": "warning",
-                    "message": "Function 'parse' sans documentation",
-                    "suggestion": "Ajoutez /// avant cette function",
-                    "module": "rust"
-                },
-                {
-                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3102,
+                    "line": 3087,
                     "severity": "warning",
                     "message": "Impl 'Arm ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1022498,7 +1022506,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3103,
+                    "line": 3088,
                     "severity": "warning",
                     "message": "Function 'parse_multiple' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022506,7 +1022514,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3114,
+                    "line": 3099,
                     "severity": "warning",
                     "message": "Impl 'Parse for Arm ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1022514,7 +1022522,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3115,
+                    "line": 3100,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022522,7 +1022530,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3138,
+                    "line": 3123,
                     "severity": "warning",
                     "message": "Impl 'Parse for Index ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1022530,7 +1022538,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3139,
+                    "line": 3124,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022538,7 +1022546,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3155,
+                    "line": 3140,
                     "severity": "warning",
                     "message": "Function 'multi_index' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022546,7 +1022554,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3189,
+                    "line": 3174,
                     "severity": "warning",
                     "message": "Function 'check_cast' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022554,7 +1022562,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3213,
+                    "line": 3198,
                     "severity": "warning",
                     "message": "Mod 'printing' sans documentation",
                     "suggestion": "Ajoutez /// avant cette mod",
@@ -1022562,7 +1022570,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3243,
+                    "line": 3228,
                     "severity": "warning",
                     "message": "Function 'outer_attrs_to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022570,7 +1022578,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3248,
+                    "line": 3233,
                     "severity": "warning",
                     "message": "Function 'inner_attrs_to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022578,7 +1022586,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3253,
+                    "line": 3238,
                     "severity": "warning",
                     "message": "Function 'outer_attrs_to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022586,7 +1022594,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3255,
+                    "line": 3240,
                     "severity": "warning",
                     "message": "Function 'print_subexpression' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022594,7 +1022602,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3285,
+                    "line": 3270,
                     "severity": "warning",
                     "message": "Function 'print_expr' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022602,7 +1022610,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3374,
+                    "line": 3359,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for ExprArray ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1022610,7 +1022618,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3375,
+                    "line": 3360,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022618,7 +1022626,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3385,
+                    "line": 3370,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for ExprAssign ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1022626,7 +1022634,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3386,
+                    "line": 3371,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022634,7 +1022642,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3392,
+                    "line": 3377,
                     "severity": "warning",
                     "message": "Function 'print_expr_assign' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022642,7 +1022650,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3425,
+                    "line": 3410,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for ExprAsync ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1022650,7 +1022658,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3426,
+                    "line": 3411,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022658,7 +1022666,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3436,
+                    "line": 3421,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for ExprAwait ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1022666,7 +1022674,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3437,
+                    "line": 3422,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022674,7 +1022682,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3443,
+                    "line": 3428,
                     "severity": "warning",
                     "message": "Function 'print_expr_await' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022682,7 +1022690,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3457,
+                    "line": 3442,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for ExprBinary ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1022690,7 +1022698,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3458,
+                    "line": 3443,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022698,7 +1022706,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3463,
+                    "line": 3448,
                     "severity": "warning",
                     "message": "Function 'print_expr_binary' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022706,7 +1022714,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3525,
+                    "line": 3510,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for ExprBlock ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1022714,7 +1022722,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3526,
+                    "line": 3511,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022722,7 +1022730,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3538,
+                    "line": 3523,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for ExprBreak ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1022730,7 +1022738,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3539,
+                    "line": 3524,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022738,7 +1022746,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3545,
+                    "line": 3530,
                     "severity": "warning",
                     "message": "Function 'print_expr_break' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022746,7 +1022754,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3562,
+                    "line": 3547,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for ExprCall ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1022754,7 +1022762,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3563,
+                    "line": 3548,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022762,7 +1022770,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3568,
+                    "line": 3553,
                     "severity": "warning",
                     "message": "Function 'print_expr_call' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022770,7 +1022778,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3592,
+                    "line": 3577,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for ExprCast ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1022778,7 +1022786,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3593,
+                    "line": 3578,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022786,7 +1022794,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3598,
+                    "line": 3583,
                     "severity": "warning",
                     "message": "Function 'print_expr_cast' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022794,7 +1022802,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3629,
+                    "line": 3614,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for ExprClosure ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1022802,7 +1022810,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3630,
+                    "line": 3615,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022810,7 +1022818,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3636,
+                    "line": 3621,
                     "severity": "warning",
                     "message": "Function 'print_expr_closure' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022818,7 +1022826,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3663,
+                    "line": 3648,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for ExprConst ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1022826,7 +1022834,39 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3664,
+                    "line": 3649,
+                    "severity": "warning",
+                    "message": "Function 'to_tokens' sans documentation",
+                    "suggestion": "Ajoutez /// avant cette function",
+                    "module": "rust"
+                },
+                {
+                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
+                    "line": 3661,
+                    "severity": "warning",
+                    "message": "Impl 'ToTokens for ExprContinue ' sans documentation",
+                    "suggestion": "Ajoutez /// avant cette impl",
+                    "module": "rust"
+                },
+                {
+                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
+                    "line": 3662,
+                    "severity": "warning",
+                    "message": "Function 'to_tokens' sans documentation",
+                    "suggestion": "Ajoutez /// avant cette function",
+                    "module": "rust"
+                },
+                {
+                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
+                    "line": 3670,
+                    "severity": "warning",
+                    "message": "Impl 'ToTokens for ExprField ' sans documentation",
+                    "suggestion": "Ajoutez /// avant cette impl",
+                    "module": "rust"
+                },
+                {
+                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
+                    "line": 3671,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022836,31 +1022876,7 @@
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
                     "line": 3676,
                     "severity": "warning",
-                    "message": "Impl 'ToTokens for ExprContinue ' sans documentation",
-                    "suggestion": "Ajoutez /// avant cette impl",
-                    "module": "rust"
-                },
-                {
-                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3677,
-                    "severity": "warning",
-                    "message": "Function 'to_tokens' sans documentation",
-                    "suggestion": "Ajoutez /// avant cette function",
-                    "module": "rust"
-                },
-                {
-                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3685,
-                    "severity": "warning",
-                    "message": "Impl 'ToTokens for ExprField ' sans documentation",
-                    "suggestion": "Ajoutez /// avant cette impl",
-                    "module": "rust"
-                },
-                {
-                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3686,
-                    "severity": "warning",
-                    "message": "Function 'to_tokens' sans documentation",
+                    "message": "Function 'print_expr_field' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
                     "module": "rust"
                 },
@@ -1022868,21 +1022884,13 @@
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
                     "line": 3691,
                     "severity": "warning",
-                    "message": "Function 'print_expr_field' sans documentation",
-                    "suggestion": "Ajoutez /// avant cette function",
-                    "module": "rust"
-                },
-                {
-                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3706,
-                    "severity": "warning",
                     "message": "Impl 'ToTokens for ExprForLoop ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
                     "module": "rust"
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3707,
+                    "line": 3692,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022890,7 +1022898,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3722,
+                    "line": 3707,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for ExprGroup ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1022898,7 +1022906,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3723,
+                    "line": 3708,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022906,7 +1022914,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3733,
+                    "line": 3718,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for ExprIf ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1022914,7 +1022922,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3734,
+                    "line": 3719,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022922,7 +1022930,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3771,
+                    "line": 3756,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for ExprIndex ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1022930,7 +1022938,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3772,
+                    "line": 3757,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022938,7 +1022946,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3777,
+                    "line": 3762,
                     "severity": "warning",
                     "message": "Function 'print_expr_index' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022946,7 +1022954,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3800,
+                    "line": 3785,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for ExprInfer ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1022954,7 +1022962,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3801,
+                    "line": 3786,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022962,7 +1022970,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3809,
+                    "line": 3794,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for ExprLet ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1022970,7 +1022978,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3810,
+                    "line": 3795,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022978,7 +1022986,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3816,
+                    "line": 3801,
                     "severity": "warning",
                     "message": "Function 'print_expr_let' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1022986,7 +1022994,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3826,
+                    "line": 3811,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for ExprLit ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1022994,7 +1023002,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3827,
+                    "line": 3812,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1023002,7 +1023010,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3835,
+                    "line": 3820,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for ExprLoop ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1023010,7 +1023018,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3836,
+                    "line": 3821,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1023018,7 +1023026,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3848,
+                    "line": 3833,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for ExprMacro ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1023026,7 +1023034,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3849,
+                    "line": 3834,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1023034,7 +1023042,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3857,
+                    "line": 3842,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for ExprMatch ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1023042,7 +1023050,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3858,
+                    "line": 3843,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1023050,7 +1023058,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3881,
+                    "line": 3866,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for ExprMethodCall ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1023058,7 +1023066,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3882,
+                    "line": 3867,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1023066,7 +1023074,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3887,
+                    "line": 3872,
                     "severity": "warning",
                     "message": "Function 'print_expr_method_call' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1023074,7 +1023082,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3911,
+                    "line": 3896,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for ExprParen ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1023082,7 +1023090,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3912,
+                    "line": 3897,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1023090,7 +1023098,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3921,
+                    "line": 3906,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for ExprPath ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1023098,7 +1023106,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3922,
+                    "line": 3907,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1023106,7 +1023114,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3930,
+                    "line": 3915,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for ExprRange ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1023114,7 +1023122,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3931,
+                    "line": 3916,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1023122,7 +1023130,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3937,
+                    "line": 3922,
                     "severity": "warning",
                     "message": "Function 'print_expr_range' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1023130,7 +1023138,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3973,
+                    "line": 3958,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for ExprRawAddr ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1023138,7 +1023146,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3974,
+                    "line": 3959,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1023146,7 +1023154,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3980,
+                    "line": 3965,
                     "severity": "warning",
                     "message": "Function 'print_expr_raw_addr' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1023154,7 +1023162,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3995,
+                    "line": 3980,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for ExprReference ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1023162,7 +1023170,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 3996,
+                    "line": 3981,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1023170,7 +1023178,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 4001,
+                    "line": 3986,
                     "severity": "warning",
                     "message": "Function 'print_expr_reference' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1023178,7 +1023186,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 4020,
+                    "line": 4005,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for ExprRepeat ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1023186,7 +1023194,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 4021,
+                    "line": 4006,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1023194,7 +1023202,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 4033,
+                    "line": 4018,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for ExprReturn ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1023202,7 +1023210,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 4034,
+                    "line": 4019,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1023210,7 +1023218,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 4040,
+                    "line": 4025,
                     "severity": "warning",
                     "message": "Function 'print_expr_return' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1023218,7 +1023226,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 4053,
+                    "line": 4038,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for ExprStruct ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1023226,7 +1023234,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 4054,
+                    "line": 4039,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1023234,7 +1023242,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 4071,
+                    "line": 4056,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for ExprTry ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1023242,7 +1023250,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 4072,
+                    "line": 4057,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1023250,7 +1023258,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 4078,
+                    "line": 4063,
                     "severity": "warning",
                     "message": "Function 'print_expr_try' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1023258,7 +1023266,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 4092,
+                    "line": 4077,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for ExprTryBlock ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1023266,7 +1023274,23 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 4093,
+                    "line": 4078,
+                    "severity": "warning",
+                    "message": "Function 'to_tokens' sans documentation",
+                    "suggestion": "Ajoutez /// avant cette function",
+                    "module": "rust"
+                },
+                {
+                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
+                    "line": 4086,
+                    "severity": "warning",
+                    "message": "Impl 'ToTokens for ExprTuple ' sans documentation",
+                    "suggestion": "Ajoutez /// avant cette impl",
+                    "module": "rust"
+                },
+                {
+                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
+                    "line": 4087,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1023276,7 +1023300,7 @@
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
                     "line": 4101,
                     "severity": "warning",
-                    "message": "Impl 'ToTokens for ExprTuple ' sans documentation",
+                    "message": "Impl 'ToTokens for ExprUnary ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
                     "module": "rust"
                 },
@@ -1023290,23 +1023314,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 4116,
-                    "severity": "warning",
-                    "message": "Impl 'ToTokens for ExprUnary ' sans documentation",
-                    "suggestion": "Ajoutez /// avant cette impl",
-                    "module": "rust"
-                },
-                {
-                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 4117,
-                    "severity": "warning",
-                    "message": "Function 'to_tokens' sans documentation",
-                    "suggestion": "Ajoutez /// avant cette function",
-                    "module": "rust"
-                },
-                {
-                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 4122,
+                    "line": 4107,
                     "severity": "warning",
                     "message": "Function 'print_expr_unary' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1023314,7 +1023322,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 4140,
+                    "line": 4125,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for ExprUnsafe ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1023322,7 +1023330,23 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 4141,
+                    "line": 4126,
+                    "severity": "warning",
+                    "message": "Function 'to_tokens' sans documentation",
+                    "suggestion": "Ajoutez /// avant cette function",
+                    "module": "rust"
+                },
+                {
+                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
+                    "line": 4138,
+                    "severity": "warning",
+                    "message": "Impl 'ToTokens for ExprWhile ' sans documentation",
+                    "suggestion": "Ajoutez /// avant cette impl",
+                    "module": "rust"
+                },
+                {
+                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
+                    "line": 4139,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1023332,7 +1023356,7 @@
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
                     "line": 4153,
                     "severity": "warning",
-                    "message": "Impl 'ToTokens for ExprWhile ' sans documentation",
+                    "message": "Impl 'ToTokens for ExprYield ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
                     "module": "rust"
                 },
@@ -1023346,23 +1023370,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 4168,
-                    "severity": "warning",
-                    "message": "Impl 'ToTokens for ExprYield ' sans documentation",
-                    "suggestion": "Ajoutez /// avant cette impl",
-                    "module": "rust"
-                },
-                {
-                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 4169,
-                    "severity": "warning",
-                    "message": "Function 'to_tokens' sans documentation",
-                    "suggestion": "Ajoutez /// avant cette function",
-                    "module": "rust"
-                },
-                {
-                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 4175,
+                    "line": 4160,
                     "severity": "warning",
                     "message": "Function 'print_expr_yield' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1023370,7 +1023378,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 4189,
+                    "line": 4174,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for Arm ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1023378,7 +1023386,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 4190,
+                    "line": 4175,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1023386,7 +1023394,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 4200,
+                    "line": 4185,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for FieldValue ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1023394,7 +1023402,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 4201,
+                    "line": 4186,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1023402,7 +1023410,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 4212,
+                    "line": 4197,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for Index ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1023410,7 +1023418,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 4213,
+                    "line": 4198,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1023418,7 +1023426,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 4222,
+                    "line": 4207,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for Label ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1023426,7 +1023434,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 4223,
+                    "line": 4208,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1023434,7 +1023442,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 4230,
+                    "line": 4215,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for Member ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1023442,7 +1023450,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 4231,
+                    "line": 4216,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1023450,7 +1023458,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 4241,
+                    "line": 4226,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for RangeLimits ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1023458,7 +1023466,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/expr.rs",
-                    "line": 4242,
+                    "line": 4227,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1024562,7 +1024570,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 323,
+                    "line": 322,
                     "severity": "warning",
                     "message": "Impl 'Parse for Type ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1024570,7 +1024578,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 324,
+                    "line": 323,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1024578,7 +1024586,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 331,
+                    "line": 330,
                     "severity": "warning",
                     "message": "Impl 'Type ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1024586,7 +1024594,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 338,
+                    "line": 337,
                     "severity": "warning",
                     "message": "Function 'without_plus' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1024594,7 +1024602,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 345,
+                    "line": 344,
                     "severity": "warning",
                     "message": "Function 'ambig_ty' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1024602,7 +1024610,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 683,
+                    "line": 673,
                     "severity": "warning",
                     "message": "Impl 'Parse for TypeSlice ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1024610,7 +1024618,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 684,
+                    "line": 674,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1024618,7 +1024626,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 695,
+                    "line": 685,
                     "severity": "warning",
                     "message": "Impl 'Parse for TypeArray ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1024626,7 +1024634,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 696,
+                    "line": 686,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1024634,7 +1024642,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 709,
+                    "line": 699,
                     "severity": "warning",
                     "message": "Impl 'Parse for TypePtr ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1024642,7 +1024650,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 710,
+                    "line": 700,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1024650,7 +1024658,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 721,
+                    "line": 711,
                     "severity": "warning",
                     "message": "Impl 'Parse for TypeReference ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1024658,7 +1024666,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 722,
+                    "line": 712,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1024666,7 +1024674,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 735,
+                    "line": 725,
                     "severity": "warning",
                     "message": "Impl 'Parse for TypeFnPtr ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1024674,7 +1024682,23 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 736,
+                    "line": 726,
+                    "severity": "warning",
+                    "message": "Function 'parse' sans documentation",
+                    "suggestion": "Ajoutez /// avant cette function",
+                    "module": "rust"
+                },
+                {
+                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
+                    "line": 773,
+                    "severity": "warning",
+                    "message": "Impl 'Parse for TypeNever ' sans documentation",
+                    "suggestion": "Ajoutez /// avant cette impl",
+                    "module": "rust"
+                },
+                {
+                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
+                    "line": 774,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1024684,7 +1024708,7 @@
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
                     "line": 783,
                     "severity": "warning",
-                    "message": "Impl 'Parse for TypeNever ' sans documentation",
+                    "message": "Impl 'Parse for TypeInfer ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
                     "module": "rust"
                 },
@@ -1024700,7 +1024724,7 @@
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
                     "line": 793,
                     "severity": "warning",
-                    "message": "Impl 'Parse for TypeInfer ' sans documentation",
+                    "message": "Impl 'Parse for TypeTuple ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
                     "module": "rust"
                 },
@@ -1024714,15 +1024738,15 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 803,
+                    "line": 828,
                     "severity": "warning",
-                    "message": "Impl 'Parse for TypeTuple ' sans documentation",
+                    "message": "Impl 'Parse for TypeMacro ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
                     "module": "rust"
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 804,
+                    "line": 829,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1024732,7 +1024756,7 @@
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
                     "line": 838,
                     "severity": "warning",
-                    "message": "Impl 'Parse for TypeMacro ' sans documentation",
+                    "message": "Impl 'Parse for TypePath ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
                     "module": "rust"
                 },
@@ -1024746,23 +1024770,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 848,
-                    "severity": "warning",
-                    "message": "Impl 'Parse for TypePath ' sans documentation",
-                    "suggestion": "Ajoutez /// avant cette impl",
-                    "module": "rust"
-                },
-                {
-                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 849,
-                    "severity": "warning",
-                    "message": "Function 'parse' sans documentation",
-                    "suggestion": "Ajoutez /// avant cette function",
-                    "module": "rust"
-                },
-                {
-                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 860,
+                    "line": 850,
                     "severity": "warning",
                     "message": "Impl 'ReturnType ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1024770,7 +1024778,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 862,
+                    "line": 852,
                     "severity": "warning",
                     "message": "Function 'without_plus' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1024778,7 +1024786,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 867,
+                    "line": 857,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1024786,7 +1024794,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 880,
+                    "line": 870,
                     "severity": "warning",
                     "message": "Impl 'Parse for ReturnType ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1024794,7 +1024802,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 881,
+                    "line": 871,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1024802,7 +1024810,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 888,
+                    "line": 878,
                     "severity": "warning",
                     "message": "Impl 'Parse for TypeTraitObject ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1024810,7 +1024818,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 889,
+                    "line": 879,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1024818,7 +1024826,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 895,
+                    "line": 885,
                     "severity": "warning",
                     "message": "Impl 'TypeTraitObject ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1024826,7 +1024834,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 897,
+                    "line": 887,
                     "severity": "warning",
                     "message": "Function 'without_plus' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1024834,7 +1024842,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 903,
+                    "line": 893,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1024842,7 +1024850,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 914,
+                    "line": 904,
                     "severity": "warning",
                     "message": "Function 'parse_bounds' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1024850,7 +1024858,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 950,
+                    "line": 940,
                     "severity": "warning",
                     "message": "Impl 'Parse for TypeImplTrait ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1024858,7 +1024866,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 951,
+                    "line": 941,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1024866,7 +1024874,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 957,
+                    "line": 947,
                     "severity": "warning",
                     "message": "Impl 'TypeImplTrait ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1024874,7 +1024882,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 959,
+                    "line": 949,
                     "severity": "warning",
                     "message": "Function 'without_plus' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1024882,7 +1024890,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 964,
+                    "line": 954,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1024890,7 +1024898,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1003,
+                    "line": 993,
                     "severity": "warning",
                     "message": "Impl 'Parse for TypeGroup ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1024898,7 +1024906,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1004,
+                    "line": 994,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1024906,7 +1024914,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1015,
+                    "line": 1005,
                     "severity": "warning",
                     "message": "Impl 'Parse for TypeParen ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1024914,7 +1024922,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1016,
+                    "line": 1006,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1024922,7 +1024930,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1022,
+                    "line": 1012,
                     "severity": "warning",
                     "message": "Impl 'TypeParen ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1024930,7 +1024938,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1023,
+                    "line": 1013,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1024938,7 +1024946,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1037,
+                    "line": 1027,
                     "severity": "warning",
                     "message": "Impl 'Parse for NamedArg ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1024946,7 +1024954,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1038,
+                    "line": 1028,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1024954,7 +1024962,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1044,
+                    "line": 1034,
                     "severity": "warning",
                     "message": "Function 'parse_fn_ptr_arg' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1024962,7 +1024970,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1092,
+                    "line": 1082,
                     "severity": "warning",
                     "message": "Function 'parse_fn_ptr_variadic' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1024970,9 +1024978,25 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1108,
+                    "line": 1098,
                     "severity": "warning",
                     "message": "Impl 'Parse for Abi ' sans documentation",
+                    "suggestion": "Ajoutez /// avant cette impl",
+                    "module": "rust"
+                },
+                {
+                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
+                    "line": 1099,
+                    "severity": "warning",
+                    "message": "Function 'parse' sans documentation",
+                    "suggestion": "Ajoutez /// avant cette function",
+                    "module": "rust"
+                },
+                {
+                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
+                    "line": 1108,
+                    "severity": "warning",
+                    "message": "Impl 'Parse for Option<Abi> ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
                     "module": "rust"
                 },
@@ -1024986,23 +1025010,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1118,
-                    "severity": "warning",
-                    "message": "Impl 'Parse for Option<Abi> ' sans documentation",
-                    "suggestion": "Ajoutez /// avant cette impl",
-                    "module": "rust"
-                },
-                {
-                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
                     "line": 1119,
-                    "severity": "warning",
-                    "message": "Function 'parse' sans documentation",
-                    "suggestion": "Ajoutez /// avant cette function",
-                    "module": "rust"
-                },
-                {
-                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1129,
                     "severity": "warning",
                     "message": "Impl 'Parse for PointerMutability ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1025010,7 +1025018,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1130,
+                    "line": 1120,
                     "severity": "warning",
                     "message": "Function 'parse' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1025018,7 +1025026,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1144,
+                    "line": 1134,
                     "severity": "warning",
                     "message": "Mod 'printing' sans documentation",
                     "suggestion": "Ajoutez /// avant cette mod",
@@ -1025026,7 +1025034,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1157,
+                    "line": 1147,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for TypeSlice ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1025034,7 +1025042,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1158,
+                    "line": 1148,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1025042,7 +1025050,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1166,
+                    "line": 1156,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for TypeArray ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1025050,7 +1025058,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1167,
+                    "line": 1157,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1025058,7 +1025066,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1177,
+                    "line": 1167,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for TypePtr ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1025066,7 +1025074,23 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1178,
+                    "line": 1168,
+                    "severity": "warning",
+                    "message": "Function 'to_tokens' sans documentation",
+                    "suggestion": "Ajoutez /// avant cette function",
+                    "module": "rust"
+                },
+                {
+                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
+                    "line": 1176,
+                    "severity": "warning",
+                    "message": "Impl 'ToTokens for TypeReference ' sans documentation",
+                    "suggestion": "Ajoutez /// avant cette impl",
+                    "module": "rust"
+                },
+                {
+                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
+                    "line": 1177,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1025076,7 +1025100,7 @@
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
                     "line": 1186,
                     "severity": "warning",
-                    "message": "Impl 'ToTokens for TypeReference ' sans documentation",
+                    "message": "Impl 'ToTokens for TypeFnPtr ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
                     "module": "rust"
                 },
@@ -1025090,23 +1025114,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1196,
-                    "severity": "warning",
-                    "message": "Impl 'ToTokens for TypeFnPtr ' sans documentation",
-                    "suggestion": "Ajoutez /// avant cette impl",
-                    "module": "rust"
-                },
-                {
-                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1197,
-                    "severity": "warning",
-                    "message": "Function 'to_tokens' sans documentation",
-                    "suggestion": "Ajoutez /// avant cette function",
-                    "module": "rust"
-                },
-                {
-                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1217,
+                    "line": 1207,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for TypeNever ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1025114,7 +1025122,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1218,
+                    "line": 1208,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1025122,7 +1025130,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1224,
+                    "line": 1214,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for TypeTuple ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1025130,7 +1025138,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1225,
+                    "line": 1215,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1025138,7 +1025146,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1238,
+                    "line": 1228,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for TypePath ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1025146,7 +1025154,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1239,
+                    "line": 1229,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1025154,7 +1025162,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1245,
+                    "line": 1235,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for TypeTraitObject ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1025162,7 +1025170,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1246,
+                    "line": 1236,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1025170,7 +1025178,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1253,
+                    "line": 1243,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for TypeImplTrait ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1025178,7 +1025186,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1254,
+                    "line": 1244,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1025186,7 +1025194,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1261,
+                    "line": 1251,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for TypeGroup ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1025194,7 +1025202,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1262,
+                    "line": 1252,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1025202,7 +1025210,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1270,
+                    "line": 1260,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for TypeParen ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1025210,7 +1025218,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1271,
+                    "line": 1261,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1025218,7 +1025226,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1279,
+                    "line": 1269,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for TypeInfer ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1025226,7 +1025234,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1280,
+                    "line": 1270,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1025234,7 +1025242,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1286,
+                    "line": 1276,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for TypeMacro ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1025242,7 +1025250,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1287,
+                    "line": 1277,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1025250,7 +1025258,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1293,
+                    "line": 1283,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for ReturnType ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1025258,7 +1025266,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1294,
+                    "line": 1284,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1025266,7 +1025274,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1306,
+                    "line": 1296,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for NamedArg ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1025274,7 +1025282,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1307,
+                    "line": 1297,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1025282,7 +1025290,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1318,
+                    "line": 1308,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for FnPtrVariadic ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1025290,7 +1025298,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1319,
+                    "line": 1309,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1025298,7 +1025306,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1331,
+                    "line": 1321,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for Abi ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1025306,7 +1025314,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1332,
+                    "line": 1322,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1025314,7 +1025322,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1339,
+                    "line": 1329,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for PointerMutability ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1025322,7 +1025330,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/syn/src/ty.rs",
-                    "line": 1340,
+                    "line": 1330,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1147313,6 +1147321,46 @@
                     "module": "rust"
                 },
                 {
+                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_expr.rs",
+                    "line": 156,
+                    "severity": "warning",
+                    "message": "Function 'test_shorthand_after_range' sans documentation",
+                    "suggestion": "Ajoutez /// avant cette function",
+                    "module": "rust"
+                },
+                {
+                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_expr.rs",
+                    "line": 159,
+                    "severity": "warning",
+                    "message": "Struct 'RangeError' sans documentation",
+                    "suggestion": "Ajoutez /// avant cette struct",
+                    "module": "rust"
+                },
+                {
+                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_expr.rs",
+                    "line": 163,
+                    "severity": "warning",
+                    "message": "Struct 'RangeToError' sans documentation",
+                    "suggestion": "Ajoutez /// avant cette struct",
+                    "module": "rust"
+                },
+                {
+                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_expr.rs",
+                    "line": 169,
+                    "severity": "warning",
+                    "message": "Struct 'RangeEndError' sans documentation",
+                    "suggestion": "Ajoutez /// avant cette struct",
+                    "module": "rust"
+                },
+                {
+                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_expr.rs",
+                    "line": 173,
+                    "severity": "warning",
+                    "message": "Struct 'OtherRanges' sans documentation",
+                    "suggestion": "Ajoutez /// avant cette struct",
+                    "module": "rust"
+                },
+                {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_error.rs",
                     "line": 9,
                     "severity": "warning",
@@ -1147378,7 +1147426,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 12,
+                    "line": 13,
                     "severity": "warning",
                     "message": "Function 'assert' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1147386,7 +1147434,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 17,
+                    "line": 18,
                     "severity": "warning",
                     "message": "Function 'test_braced' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1147394,7 +1147442,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 20,
+                    "line": 21,
                     "severity": "warning",
                     "message": "Struct 'Error' sans documentation",
                     "suggestion": "Ajoutez /// avant cette struct",
@@ -1147402,7 +1147450,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 29,
+                    "line": 30,
                     "severity": "warning",
                     "message": "Function 'test_braced_unused' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1147410,7 +1147458,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 32,
+                    "line": 33,
                     "severity": "warning",
                     "message": "Struct 'Error' sans documentation",
                     "suggestion": "Ajoutez /// avant cette struct",
@@ -1147418,7 +1147466,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 40,
+                    "line": 41,
                     "severity": "warning",
                     "message": "Function 'test_tuple' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1147426,7 +1147474,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 43,
+                    "line": 44,
                     "severity": "warning",
                     "message": "Struct 'Error' sans documentation",
                     "suggestion": "Ajoutez /// avant cette struct",
@@ -1147434,7 +1147482,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 49,
+                    "line": 50,
                     "severity": "warning",
                     "message": "Function 'test_unit' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1147442,7 +1147490,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 52,
+                    "line": 53,
                     "severity": "warning",
                     "message": "Struct 'Error' sans documentation",
                     "suggestion": "Ajoutez /// avant cette struct",
@@ -1147450,7 +1147498,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 58,
+                    "line": 59,
                     "severity": "warning",
                     "message": "Function 'test_enum' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1147458,7 +1147506,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 60,
+                    "line": 61,
                     "severity": "warning",
                     "message": "Enum 'Error' sans documentation",
                     "suggestion": "Ajoutez /// avant cette enum",
@@ -1147466,7 +1147514,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 75,
+                    "line": 76,
                     "severity": "warning",
                     "message": "Function 'test_constants' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1147474,7 +1147522,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 78,
+                    "line": 79,
                     "severity": "warning",
                     "message": "Struct 'Error' sans documentation",
                     "suggestion": "Ajoutez /// avant cette struct",
@@ -1147482,7 +1147530,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 89,
+                    "line": 90,
                     "severity": "warning",
                     "message": "Function 'test_inherit' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1147490,7 +1147538,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 92,
+                    "line": 93,
                     "severity": "warning",
                     "message": "Enum 'Error' sans documentation",
                     "suggestion": "Ajoutez /// avant cette enum",
@@ -1147498,7 +1147546,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 103,
+                    "line": 104,
                     "severity": "warning",
                     "message": "Function 'test_brace_escape' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1147506,7 +1147554,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 106,
+                    "line": 107,
                     "severity": "warning",
                     "message": "Struct 'Error' sans documentation",
                     "suggestion": "Ajoutez /// avant cette struct",
@@ -1147514,7 +1147562,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 112,
+                    "line": 113,
                     "severity": "warning",
                     "message": "Function 'test_expr' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1147522,7 +1147570,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 115,
+                    "line": 116,
                     "severity": "warning",
                     "message": "Struct 'Error' sans documentation",
                     "suggestion": "Ajoutez /// avant cette struct",
@@ -1147530,7 +1147578,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 120,
+                    "line": 121,
                     "severity": "warning",
                     "message": "Function 'test_nested' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1147538,7 +1147586,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 123,
+                    "line": 124,
                     "severity": "warning",
                     "message": "Struct 'Error' sans documentation",
                     "suggestion": "Ajoutez /// avant cette struct",
@@ -1147546,7 +1147594,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 126,
+                    "line": 127,
                     "severity": "warning",
                     "message": "Function 'not' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1147554,7 +1147602,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 134,
+                    "line": 135,
                     "severity": "warning",
                     "message": "Function 'test_match' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1147562,7 +1147610,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 140,
+                    "line": 141,
                     "severity": "warning",
                     "message": "Struct 'Error' sans documentation",
                     "suggestion": "Ajoutez /// avant cette struct",
@@ -1147570,7 +1147618,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 153,
+                    "line": 154,
                     "severity": "warning",
                     "message": "Function 'test_nested_display' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1147578,7 +1147626,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 157,
+                    "line": 158,
                     "severity": "warning",
                     "message": "Struct 'Msg' sans documentation",
                     "suggestion": "Ajoutez /// avant cette struct",
@@ -1147586,7 +1147634,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 159,
+                    "line": 160,
                     "severity": "warning",
                     "message": "Function 'fmt' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1147594,7 +1147642,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 169,
+                    "line": 170,
                     "severity": "warning",
                     "message": "Struct 'Error' sans documentation",
                     "suggestion": "Ajoutez /// avant cette struct",
@@ -1147602,7 +1147650,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 182,
+                    "line": 183,
                     "severity": "warning",
                     "message": "Function 'test_void' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1147610,7 +1147658,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 186,
+                    "line": 187,
                     "severity": "warning",
                     "message": "Enum 'Error' sans documentation",
                     "suggestion": "Ajoutez /// avant cette enum",
@@ -1147618,7 +1147666,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 192,
+                    "line": 193,
                     "severity": "warning",
                     "message": "Function 'test_mixed' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1147626,7 +1147674,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 195,
+                    "line": 196,
                     "severity": "warning",
                     "message": "Struct 'Error' sans documentation",
                     "suggestion": "Ajoutez /// avant cette struct",
@@ -1147634,7 +1147682,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 204,
+                    "line": 205,
                     "severity": "warning",
                     "message": "Function 'test_ints' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1147642,7 +1147690,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 206,
+                    "line": 207,
                     "severity": "warning",
                     "message": "Enum 'Error' sans documentation",
                     "suggestion": "Ajoutez /// avant cette enum",
@@ -1147650,7 +1147698,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 218,
+                    "line": 219,
                     "severity": "warning",
                     "message": "Function 'test_trailing_comma' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1147658,7 +1147706,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 224,
+                    "line": 225,
                     "severity": "warning",
                     "message": "Struct 'Error' sans documentation",
                     "suggestion": "Ajoutez /// avant cette struct",
@@ -1147666,7 +1147714,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 230,
+                    "line": 231,
                     "severity": "warning",
                     "message": "Function 'test_whitespace_in_spec' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1147674,7 +1147722,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 232,
+                    "line": 233,
                     "severity": "warning",
                     "message": "Enum 'Error' sans documentation",
                     "suggestion": "Ajoutez /// avant cette enum",
@@ -1147682,7 +1147730,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 244,
+                    "line": 245,
                     "severity": "warning",
                     "message": "Function 'test_field' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1147690,7 +1147738,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 246,
+                    "line": 247,
                     "severity": "warning",
                     "message": "Struct 'Inner' sans documentation",
                     "suggestion": "Ajoutez /// avant cette struct",
@@ -1147698,7 +1147746,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 252,
+                    "line": 253,
                     "severity": "warning",
                     "message": "Struct 'Error' sans documentation",
                     "suggestion": "Ajoutez /// avant cette struct",
@@ -1147706,7 +1147754,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 258,
+                    "line": 259,
                     "severity": "warning",
                     "message": "Function 'test_nested_tuple_field' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1147714,7 +1147762,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 260,
+                    "line": 261,
                     "severity": "warning",
                     "message": "Struct 'Inner' sans documentation",
                     "suggestion": "Ajoutez /// avant cette struct",
@@ -1147722,7 +1147770,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 264,
+                    "line": 265,
                     "severity": "warning",
                     "message": "Struct 'Error' sans documentation",
                     "suggestion": "Ajoutez /// avant cette struct",
@@ -1147730,7 +1147778,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 270,
+                    "line": 271,
                     "severity": "warning",
                     "message": "Function 'test_pointer' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1147738,7 +1147786,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 273,
+                    "line": 274,
                     "severity": "warning",
                     "message": "Struct 'Struct' sans documentation",
                     "suggestion": "Ajoutez /// avant cette struct",
@@ -1147746,7 +1147794,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 284,
+                    "line": 285,
                     "severity": "warning",
                     "message": "Function 'test_macro_rules_variant_from_call_site' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1147754,7 +1147802,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 290,
+                    "line": 291,
                     "severity": "warning",
                     "message": "Enum 'Error0' sans documentation",
                     "suggestion": "Ajoutez /// avant cette enum",
@@ -1147762,7 +1147810,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 297,
+                    "line": 298,
                     "severity": "warning",
                     "message": "Enum 'Error1' sans documentation",
                     "suggestion": "Ajoutez /// avant cette enum",
@@ -1147770,7 +1147818,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 310,
+                    "line": 311,
                     "severity": "warning",
                     "message": "Function 'test_macro_rules_message_from_call_site' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1147778,7 +1147826,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 316,
+                    "line": 317,
                     "severity": "warning",
                     "message": "Enum 'Error' sans documentation",
                     "suggestion": "Ajoutez /// avant cette enum",
@@ -1147786,7 +1147834,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 334,
+                    "line": 335,
                     "severity": "warning",
                     "message": "Function 'test_raw' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1147794,7 +1147842,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 337,
+                    "line": 338,
                     "severity": "warning",
                     "message": "Struct 'Error' sans documentation",
                     "suggestion": "Ajoutez /// avant cette struct",
@@ -1147802,7 +1147850,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 345,
+                    "line": 346,
                     "severity": "warning",
                     "message": "Function 'test_raw_enum' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1147810,7 +1147858,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 347,
+                    "line": 348,
                     "severity": "warning",
                     "message": "Enum 'Error' sans documentation",
                     "suggestion": "Ajoutez /// avant cette enum",
@@ -1147818,7 +1147866,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 356,
+                    "line": 357,
                     "severity": "warning",
                     "message": "Function 'test_keyword' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1147826,7 +1147874,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 359,
+                    "line": 360,
                     "severity": "warning",
                     "message": "Struct 'Error' sans documentation",
                     "suggestion": "Ajoutez /// avant cette struct",
@@ -1147834,7 +1147882,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 365,
+                    "line": 366,
                     "severity": "warning",
                     "message": "Function 'test_self' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1147842,7 +1147890,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 368,
+                    "line": 369,
                     "severity": "warning",
                     "message": "Struct 'Error' sans documentation",
                     "suggestion": "Ajoutez /// avant cette struct",
@@ -1147850,7 +1147898,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 374,
+                    "line": 375,
                     "severity": "warning",
                     "message": "Function 'test_str_special_chars' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1147858,7 +1147906,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 376,
+                    "line": 377,
                     "severity": "warning",
                     "message": "Enum 'Error' sans documentation",
                     "suggestion": "Ajoutez /// avant cette enum",
@@ -1147866,7 +1147914,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 409,
+                    "line": 410,
                     "severity": "warning",
                     "message": "Function 'test_raw_str' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1147874,7 +1147922,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 411,
+                    "line": 412,
                     "severity": "warning",
                     "message": "Enum 'Error' sans documentation",
                     "suggestion": "Ajoutez /// avant cette enum",
@@ -1147882,7 +1147930,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 428,
+                    "line": 429,
                     "severity": "warning",
                     "message": "Mod 'util' sans documentation",
                     "suggestion": "Ajoutez /// avant cette mod",
@@ -1147890,7 +1147938,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 431,
+                    "line": 432,
                     "severity": "warning",
                     "message": "Function 'octal' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1147898,7 +1147946,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 437,
+                    "line": 438,
                     "severity": "warning",
                     "message": "Function 'test_fmt_path' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1147906,7 +1147954,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 438,
+                    "line": 439,
                     "severity": "warning",
                     "message": "Function 'unit' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1147914,7 +1147962,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 442,
+                    "line": 443,
                     "severity": "warning",
                     "message": "Function 'pair' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1147922,7 +1147970,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 447,
+                    "line": 448,
                     "severity": "warning",
                     "message": "Enum 'Error' sans documentation",
                     "suggestion": "Ajoutez /// avant cette enum",
@@ -1147930,7 +1147978,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 474,
+                    "line": 475,
                     "severity": "warning",
                     "message": "Function 'test_fmt_path_inherited' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1147938,10 +1147986,66 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
-                    "line": 477,
+                    "line": 478,
                     "severity": "warning",
                     "message": "Enum 'Error' sans documentation",
                     "suggestion": "Ajoutez /// avant cette enum",
+                    "module": "rust"
+                },
+                {
+                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
+                    "line": 496,
+                    "severity": "warning",
+                    "message": "Function 'test_closing_brace_fill' sans documentation",
+                    "suggestion": "Ajoutez /// avant cette function",
+                    "module": "rust"
+                },
+                {
+                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
+                    "line": 500,
+                    "severity": "warning",
+                    "message": "Struct 'OnlyDebug' sans documentation",
+                    "suggestion": "Ajoutez /// avant cette struct",
+                    "module": "rust"
+                },
+                {
+                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
+                    "line": 504,
+                    "severity": "warning",
+                    "message": "Struct 'FillBraceError' sans documentation",
+                    "suggestion": "Ajoutez /// avant cette struct",
+                    "module": "rust"
+                },
+                {
+                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
+                    "line": 510,
+                    "severity": "warning",
+                    "message": "Struct 'OtherFill' sans documentation",
+                    "suggestion": "Ajoutez /// avant cette struct",
+                    "module": "rust"
+                },
+                {
+                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
+                    "line": 518,
+                    "severity": "warning",
+                    "message": "Struct 'Escaped' sans documentation",
+                    "suggestion": "Ajoutez /// avant cette struct",
+                    "module": "rust"
+                },
+                {
+                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
+                    "line": 524,
+                    "severity": "warning",
+                    "message": "Function 'test_unicode_shorthand' sans documentation",
+                    "suggestion": "Ajoutez /// avant cette function",
+                    "module": "rust"
+                },
+                {
+                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_display.rs",
+                    "line": 527,
+                    "severity": "warning",
+                    "message": "Struct 'Error' sans documentation",
+                    "suggestion": "Ajoutez /// avant cette struct",
                     "module": "rust"
                 },
                 {
@@ -1148294,6 +1148398,22 @@
                     "severity": "warning",
                     "message": "Function 'test_display' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
+                    "module": "rust"
+                },
+                {
+                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_path.rs",
+                    "line": 57,
+                    "severity": "warning",
+                    "message": "Function 'test_unicode_path' sans documentation",
+                    "suggestion": "Ajoutez /// avant cette function",
+                    "module": "rust"
+                },
+                {
+                    "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror/tests/test_path.rs",
+                    "line": 60,
+                    "severity": "warning",
+                    "message": "Struct 'Error' sans documentation",
+                    "suggestion": "Ajoutez /// avant cette struct",
                     "module": "rust"
                 },
                 {
@@ -1257498,7 +1257618,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror-impl/src/fmt.rs",
-                    "line": 176,
+                    "line": 184,
                     "severity": "warning",
                     "message": "Struct 'FmtArguments' sans documentation",
                     "suggestion": "Ajoutez /// avant cette struct",
@@ -1257506,7 +1257626,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror-impl/src/fmt.rs",
-                    "line": 182,
+                    "line": 190,
                     "severity": "warning",
                     "message": "Function 'explicit_named_args' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1257514,7 +1257634,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror-impl/src/fmt.rs",
-                    "line": 202,
+                    "line": 210,
                     "severity": "warning",
                     "message": "Function 'try_explicit_named_args' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1257522,7 +1257642,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror-impl/src/fmt.rs",
-                    "line": 241,
+                    "line": 249,
                     "severity": "warning",
                     "message": "Function 'fallback_explicit_named_args' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1257530,7 +1257650,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror-impl/src/fmt.rs",
-                    "line": 265,
+                    "line": 273,
                     "severity": "warning",
                     "message": "Function 'is_syn_full' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1257538,7 +1257658,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror-impl/src/fmt.rs",
-                    "line": 274,
+                    "line": 282,
                     "severity": "warning",
                     "message": "Trait 'Trait' sans documentation",
                     "suggestion": "Ajoutez /// avant cette trait",
@@ -1257546,7 +1257666,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror-impl/src/fmt.rs",
-                    "line": 283,
+                    "line": 291,
                     "severity": "warning",
                     "message": "Function 'take_int' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1257554,7 +1257674,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror-impl/src/fmt.rs",
-                    "line": 296,
+                    "line": 304,
                     "severity": "warning",
                     "message": "Function 'take_ident' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1257562,7 +1257682,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror-impl/src/fmt.rs",
-                    "line": 309,
+                    "line": 313,
                     "severity": "warning",
                     "message": "Function 'between' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1258002,7 +1258122,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror-impl/src/attr.rs",
-                    "line": 316,
+                    "line": 323,
                     "severity": "warning",
                     "message": "Function 'follows_path_sep' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1258010,7 +1258130,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror-impl/src/attr.rs",
-                    "line": 326,
+                    "line": 333,
                     "severity": "warning",
                     "message": "Function 'follows_hyphen' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1258018,7 +1258138,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror-impl/src/attr.rs",
-                    "line": 334,
+                    "line": 341,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for Display<' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1258026,7 +1258146,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror-impl/src/attr.rs",
-                    "line": 335,
+                    "line": 342,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1258034,7 +1258154,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror-impl/src/attr.rs",
-                    "line": 340,
+                    "line": 347,
                     "severity": "warning",
                     "message": "Function '_fmt' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",
@@ -1258042,7 +1258162,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror-impl/src/attr.rs",
-                    "line": 374,
+                    "line": 381,
                     "severity": "warning",
                     "message": "Impl 'ToTokens for Trait ' sans documentation",
                     "suggestion": "Ajoutez /// avant cette impl",
@@ -1258050,7 +1258170,7 @@
                 },
                 {
                     "file": "/home/runner/work/The-last-signal-/The-last-signal-/server_rust/vendor/thiserror-impl/src/attr.rs",
-                    "line": 375,
+                    "line": 382,
                     "severity": "warning",
                     "message": "Function 'to_tokens' sans documentation",
                     "suggestion": "Ajoutez /// avant cette function",

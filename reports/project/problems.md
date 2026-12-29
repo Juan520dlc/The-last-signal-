@@ -1,14 +1,14 @@
 # 📚 Documentation Problems
 
-Generated: 2026-12-28 01:08:47
+Generated: 2026-12-29 01:33:46
 
 ## Summary
 
 |Type|Count|
 |---|---:|
 |❌ Errors|469|
-|⚠️ Warnings|159137|
-|**Total**|**159612**|
+|⚠️ Warnings|159152|
+|**Total**|**159627**|
 
 ---
 
@@ -514578,266 +514578,273 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Function 'expr_builtin' sans documentation
-- **line :** 2042
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
 - **Message :** Function 'path_or_macro_or_struct' sans documentation
-- **line :** 2056
+- **line :** 2041
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'rest_of_path_or_macro_or_struct' sans documentation
-- **line :** 2071
+- **line :** 2056
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Parse for ExprMacro ' sans documentation
-- **line :** 2109
+- **line :** 2094
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 2110
+- **line :** 2095
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'paren_or_tuple' sans documentation
-- **line :** 2118
+- **line :** 2103
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'array_or_repeat' sans documentation
-- **line :** 2157
+- **line :** 2142
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Parse for ExprArray ' sans documentation
-- **line :** 2203
+- **line :** 2188
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 2204
+- **line :** 2189
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Parse for ExprRepeat ' sans documentation
-- **line :** 2229
+- **line :** 2214
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 2230
+- **line :** 2215
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'continue_parsing_early' sans documentation
-- **line :** 2243
+- **line :** 2228
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Parse for ExprLit ' sans documentation
-- **line :** 2262
+- **line :** 2247
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 2263
+- **line :** 2248
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'expr_group' sans documentation
-- **line :** 2271
+- **line :** 2256
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Parse for ExprParen ' sans documentation
-- **line :** 2307
+- **line :** 2292
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 2308
+- **line :** 2293
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Parse for ExprLet ' sans documentation
-- **line :** 2320
+- **line :** 2305
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 2321
+- **line :** 2306
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'expr_let' sans documentation
-- **line :** 2328
+- **line :** 2313
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Parse for ExprIf ' sans documentation
-- **line :** 2343
+- **line :** 2328
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 2344
+- **line :** 2329
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Parse for ExprInfer ' sans documentation
-- **line :** 2397
+- **line :** 2382
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 2398
+- **line :** 2383
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Parse for ExprForLoop ' sans documentation
-- **line :** 2408
+- **line :** 2393
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 2409
+- **line :** 2394
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Parse for ExprLoop ' sans documentation
-- **line :** 2438
+- **line :** 2423
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 2439
+- **line :** 2424
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Parse for ExprMatch ' sans documentation
-- **line :** 2460
+- **line :** 2445
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 2461
+- **line :** 2446
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Parse for ' sans documentation
-- **line :** 2491
+- **line :** 2476
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 2492
+- **line :** 2477
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Parse for ExprUnary ' sans documentation
-- **line :** 2523
+- **line :** 2508
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 2524
+- **line :** 2509
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'expr_unary' sans documentation
-- **line :** 2532
+- **line :** 2517
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Parse for ExprClosure ' sans documentation
-- **line :** 2546
+- **line :** 2531
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 2547
+- **line :** 2532
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Parse for ExprRawAddr ' sans documentation
+- **line :** 2540
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'parse' sans documentation
+- **line :** 2541
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'Parse for ExprReference ' sans documentation
 - **line :** 2555
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -514851,294 +514858,294 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Impl 'Parse for ExprReference ' sans documentation
-- **line :** 2570
-- **suggestion :** Ajoutez /// avant cette impl
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'parse' sans documentation
-- **line :** 2571
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
 - **Message :** Impl 'Parse for ExprBreak ' sans documentation
-- **line :** 2584
+- **line :** 2569
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 2585
+- **line :** 2570
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Parse for ExprReturn ' sans documentation
-- **line :** 2593
+- **line :** 2578
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 2594
+- **line :** 2579
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'expr_become' sans documentation
-- **line :** 2610
+- **line :** 2595
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Parse for ExprTryBlock ' sans documentation
-- **line :** 2619
+- **line :** 2604
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 2620
+- **line :** 2605
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Parse for ExprYield ' sans documentation
-- **line :** 2632
+- **line :** 2617
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 2633
+- **line :** 2618
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'expr_closure' sans documentation
-- **line :** 2649
+- **line :** 2634
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Parse for ExprAsync ' sans documentation
-- **line :** 2705
+- **line :** 2690
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 2706
+- **line :** 2691
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'closure_arg' sans documentation
-- **line :** 2718
+- **line :** 2703
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Parse for ExprWhile ' sans documentation
-- **line :** 2756
+- **line :** 2741
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 2757
+- **line :** 2742
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Parse for ExprConst ' sans documentation
-- **line :** 2780
+- **line :** 2765
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 2781
+- **line :** 2766
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Parse for Label ' sans documentation
-- **line :** 2800
+- **line :** 2785
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 2801
+- **line :** 2786
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Parse for Option<Label> ' sans documentation
-- **line :** 2811
+- **line :** 2796
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 2812
+- **line :** 2797
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Parse for ExprContinue ' sans documentation
-- **line :** 2823
+- **line :** 2808
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 2824
+- **line :** 2809
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'expr_break' sans documentation
-- **line :** 2834
+- **line :** 2819
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Parse for FieldValue ' sans documentation
-- **line :** 2866
+- **line :** 2851
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 2867
+- **line :** 2852
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Parse for ExprStruct ' sans documentation
-- **line :** 2895
+- **line :** 2880
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 2896
+- **line :** 2881
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'expr_struct_helper' sans documentation
-- **line :** 2903
+- **line :** 2888
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Parse for ExprUnsafe ' sans documentation
-- **line :** 2950
+- **line :** 2935
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 2951
+- **line :** 2936
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Parse for ExprBlock ' sans documentation
-- **line :** 2969
+- **line :** 2954
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 2970
+- **line :** 2955
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'expr_range' sans documentation
-- **line :** 2988
+- **line :** 2973
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse_range_end' sans documentation
-- **line :** 3000
+- **line :** 2985
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Parse for RangeLimits ' sans documentation
-- **line :** 3037
+- **line :** 3022
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 3038
+- **line :** 3023
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'RangeLimits ' sans documentation
-- **line :** 3054
+- **line :** 3039
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse_obsolete' sans documentation
-- **line :** 3055
+- **line :** 3040
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Parse for ExprPath ' sans documentation
+- **line :** 3059
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'parse' sans documentation
+- **line :** 3060
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'Parse for Member ' sans documentation
 - **line :** 3074
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -515152,707 +515159,707 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Impl 'Parse for Member ' sans documentation
-- **line :** 3089
-- **suggestion :** Ajoutez /// avant cette impl
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'parse' sans documentation
-- **line :** 3090
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
 - **Message :** Impl 'Arm ' sans documentation
-- **line :** 3102
+- **line :** 3087
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse_multiple' sans documentation
-- **line :** 3103
+- **line :** 3088
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Parse for Arm ' sans documentation
-- **line :** 3114
+- **line :** 3099
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 3115
+- **line :** 3100
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Parse for Index ' sans documentation
-- **line :** 3138
+- **line :** 3123
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 3139
+- **line :** 3124
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'multi_index' sans documentation
-- **line :** 3155
+- **line :** 3140
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'check_cast' sans documentation
-- **line :** 3189
+- **line :** 3174
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'printing' sans documentation
-- **line :** 3213
+- **line :** 3198
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'outer_attrs_to_tokens' sans documentation
-- **line :** 3243
+- **line :** 3228
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'inner_attrs_to_tokens' sans documentation
-- **line :** 3248
+- **line :** 3233
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'outer_attrs_to_tokens' sans documentation
-- **line :** 3253
+- **line :** 3238
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'print_subexpression' sans documentation
-- **line :** 3255
+- **line :** 3240
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'print_expr' sans documentation
-- **line :** 3285
+- **line :** 3270
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for ExprArray ' sans documentation
-- **line :** 3374
+- **line :** 3359
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 3375
+- **line :** 3360
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for ExprAssign ' sans documentation
-- **line :** 3385
+- **line :** 3370
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 3386
+- **line :** 3371
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'print_expr_assign' sans documentation
-- **line :** 3392
+- **line :** 3377
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for ExprAsync ' sans documentation
-- **line :** 3425
+- **line :** 3410
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 3426
+- **line :** 3411
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for ExprAwait ' sans documentation
-- **line :** 3436
+- **line :** 3421
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 3437
+- **line :** 3422
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'print_expr_await' sans documentation
-- **line :** 3443
+- **line :** 3428
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for ExprBinary ' sans documentation
-- **line :** 3457
+- **line :** 3442
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 3458
+- **line :** 3443
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'print_expr_binary' sans documentation
-- **line :** 3463
+- **line :** 3448
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for ExprBlock ' sans documentation
-- **line :** 3525
+- **line :** 3510
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 3526
+- **line :** 3511
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for ExprBreak ' sans documentation
-- **line :** 3538
+- **line :** 3523
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 3539
+- **line :** 3524
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'print_expr_break' sans documentation
-- **line :** 3545
+- **line :** 3530
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for ExprCall ' sans documentation
-- **line :** 3562
+- **line :** 3547
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 3563
+- **line :** 3548
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'print_expr_call' sans documentation
-- **line :** 3568
+- **line :** 3553
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for ExprCast ' sans documentation
-- **line :** 3592
+- **line :** 3577
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 3593
+- **line :** 3578
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'print_expr_cast' sans documentation
-- **line :** 3598
+- **line :** 3583
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for ExprClosure ' sans documentation
-- **line :** 3629
+- **line :** 3614
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 3630
+- **line :** 3615
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'print_expr_closure' sans documentation
-- **line :** 3636
+- **line :** 3621
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for ExprConst ' sans documentation
-- **line :** 3663
+- **line :** 3648
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 3664
+- **line :** 3649
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for ExprContinue ' sans documentation
-- **line :** 3676
+- **line :** 3661
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 3677
+- **line :** 3662
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for ExprField ' sans documentation
-- **line :** 3685
+- **line :** 3670
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 3686
+- **line :** 3671
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'print_expr_field' sans documentation
-- **line :** 3691
+- **line :** 3676
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for ExprForLoop ' sans documentation
-- **line :** 3706
+- **line :** 3691
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 3707
+- **line :** 3692
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for ExprGroup ' sans documentation
-- **line :** 3722
+- **line :** 3707
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 3723
+- **line :** 3708
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for ExprIf ' sans documentation
-- **line :** 3733
+- **line :** 3718
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 3734
+- **line :** 3719
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for ExprIndex ' sans documentation
-- **line :** 3771
+- **line :** 3756
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 3772
+- **line :** 3757
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'print_expr_index' sans documentation
-- **line :** 3777
+- **line :** 3762
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for ExprInfer ' sans documentation
-- **line :** 3800
+- **line :** 3785
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 3801
+- **line :** 3786
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for ExprLet ' sans documentation
-- **line :** 3809
+- **line :** 3794
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 3810
+- **line :** 3795
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'print_expr_let' sans documentation
-- **line :** 3816
+- **line :** 3801
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for ExprLit ' sans documentation
-- **line :** 3826
+- **line :** 3811
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 3827
+- **line :** 3812
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for ExprLoop ' sans documentation
-- **line :** 3835
+- **line :** 3820
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 3836
+- **line :** 3821
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for ExprMacro ' sans documentation
-- **line :** 3848
+- **line :** 3833
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 3849
+- **line :** 3834
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for ExprMatch ' sans documentation
-- **line :** 3857
+- **line :** 3842
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 3858
+- **line :** 3843
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for ExprMethodCall ' sans documentation
-- **line :** 3881
+- **line :** 3866
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 3882
+- **line :** 3867
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'print_expr_method_call' sans documentation
-- **line :** 3887
+- **line :** 3872
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for ExprParen ' sans documentation
-- **line :** 3911
+- **line :** 3896
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 3912
+- **line :** 3897
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for ExprPath ' sans documentation
-- **line :** 3921
+- **line :** 3906
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 3922
+- **line :** 3907
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for ExprRange ' sans documentation
-- **line :** 3930
+- **line :** 3915
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 3931
+- **line :** 3916
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'print_expr_range' sans documentation
-- **line :** 3937
+- **line :** 3922
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for ExprRawAddr ' sans documentation
-- **line :** 3973
+- **line :** 3958
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 3974
+- **line :** 3959
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'print_expr_raw_addr' sans documentation
-- **line :** 3980
+- **line :** 3965
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for ExprReference ' sans documentation
-- **line :** 3995
+- **line :** 3980
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 3996
+- **line :** 3981
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'print_expr_reference' sans documentation
-- **line :** 4001
+- **line :** 3986
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for ExprRepeat ' sans documentation
-- **line :** 4020
+- **line :** 4005
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 4021
+- **line :** 4006
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for ExprReturn ' sans documentation
-- **line :** 4033
+- **line :** 4018
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 4034
+- **line :** 4019
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'print_expr_return' sans documentation
-- **line :** 4040
+- **line :** 4025
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for ExprStruct ' sans documentation
-- **line :** 4053
+- **line :** 4038
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 4054
+- **line :** 4039
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for ExprTry ' sans documentation
-- **line :** 4071
+- **line :** 4056
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 4072
+- **line :** 4057
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'print_expr_try' sans documentation
-- **line :** 4078
+- **line :** 4063
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for ExprTryBlock ' sans documentation
-- **line :** 4092
+- **line :** 4077
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 4093
+- **line :** 4078
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for ExprTuple ' sans documentation
+- **line :** 4086
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'to_tokens' sans documentation
+- **line :** 4087
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'ToTokens for ExprUnary ' sans documentation
 - **line :** 4101
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -515866,42 +515873,42 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Impl 'ToTokens for ExprUnary ' sans documentation
-- **line :** 4116
-- **suggestion :** Ajoutez /// avant cette impl
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'to_tokens' sans documentation
-- **line :** 4117
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
 - **Message :** Function 'print_expr_unary' sans documentation
-- **line :** 4122
+- **line :** 4107
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for ExprUnsafe ' sans documentation
-- **line :** 4140
+- **line :** 4125
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 4141
+- **line :** 4126
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for ExprWhile ' sans documentation
+- **line :** 4138
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'to_tokens' sans documentation
+- **line :** 4139
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'ToTokens for ExprYield ' sans documentation
 - **line :** 4153
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -515915,106 +515922,92 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Impl 'ToTokens for ExprYield ' sans documentation
-- **line :** 4168
-- **suggestion :** Ajoutez /// avant cette impl
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'to_tokens' sans documentation
-- **line :** 4169
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
 - **Message :** Function 'print_expr_yield' sans documentation
-- **line :** 4175
+- **line :** 4160
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for Arm ' sans documentation
-- **line :** 4189
+- **line :** 4174
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 4190
+- **line :** 4175
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for FieldValue ' sans documentation
-- **line :** 4200
+- **line :** 4185
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 4201
+- **line :** 4186
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for Index ' sans documentation
-- **line :** 4212
+- **line :** 4197
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 4213
+- **line :** 4198
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for Label ' sans documentation
-- **line :** 4222
+- **line :** 4207
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 4223
+- **line :** 4208
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for Member ' sans documentation
-- **line :** 4230
+- **line :** 4215
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 4231
+- **line :** 4216
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for RangeLimits ' sans documentation
-- **line :** 4241
+- **line :** 4226
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 4242
+- **line :** 4227
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -546529,111 +546522,125 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Impl 'Parse for Type ' sans documentation
-- **line :** 323
+- **line :** 322
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 324
+- **line :** 323
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Type ' sans documentation
-- **line :** 331
+- **line :** 330
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'without_plus' sans documentation
-- **line :** 338
+- **line :** 337
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'ambig_ty' sans documentation
-- **line :** 345
+- **line :** 344
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Parse for TypeSlice ' sans documentation
-- **line :** 683
+- **line :** 673
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 684
+- **line :** 674
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Parse for TypeArray ' sans documentation
-- **line :** 695
+- **line :** 685
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 696
+- **line :** 686
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Parse for TypePtr ' sans documentation
-- **line :** 709
+- **line :** 699
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 710
+- **line :** 700
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Parse for TypeReference ' sans documentation
-- **line :** 721
+- **line :** 711
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 722
+- **line :** 712
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Parse for TypeFnPtr ' sans documentation
-- **line :** 735
+- **line :** 725
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 736
+- **line :** 726
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Parse for TypeNever ' sans documentation
+- **line :** 773
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'parse' sans documentation
+- **line :** 774
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'Parse for TypeInfer ' sans documentation
 - **line :** 783
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -546647,7 +546654,7 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Impl 'Parse for TypeInfer ' sans documentation
+- **Message :** Impl 'Parse for TypeTuple ' sans documentation
 - **line :** 793
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -546661,21 +546668,21 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Impl 'Parse for TypeTuple ' sans documentation
-- **line :** 803
+- **Message :** Impl 'Parse for TypeMacro ' sans documentation
+- **line :** 828
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 804
+- **line :** 829
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Impl 'Parse for TypeMacro ' sans documentation
+- **Message :** Impl 'Parse for TypePath ' sans documentation
 - **line :** 838
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -546689,203 +546696,203 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Impl 'Parse for TypePath ' sans documentation
-- **line :** 848
-- **suggestion :** Ajoutez /// avant cette impl
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'parse' sans documentation
-- **line :** 849
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
 - **Message :** Impl 'ReturnType ' sans documentation
-- **line :** 860
+- **line :** 850
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'without_plus' sans documentation
-- **line :** 862
+- **line :** 852
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 867
+- **line :** 857
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Parse for ReturnType ' sans documentation
-- **line :** 880
+- **line :** 870
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 881
+- **line :** 871
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Parse for TypeTraitObject ' sans documentation
-- **line :** 888
+- **line :** 878
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 889
+- **line :** 879
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'TypeTraitObject ' sans documentation
-- **line :** 895
+- **line :** 885
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'without_plus' sans documentation
-- **line :** 897
+- **line :** 887
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 903
+- **line :** 893
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse_bounds' sans documentation
-- **line :** 914
+- **line :** 904
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Parse for TypeImplTrait ' sans documentation
-- **line :** 950
+- **line :** 940
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 951
+- **line :** 941
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'TypeImplTrait ' sans documentation
-- **line :** 957
+- **line :** 947
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'without_plus' sans documentation
-- **line :** 959
+- **line :** 949
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 964
+- **line :** 954
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Parse for TypeGroup ' sans documentation
-- **line :** 1003
+- **line :** 993
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 1004
+- **line :** 994
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Parse for TypeParen ' sans documentation
-- **line :** 1015
+- **line :** 1005
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 1016
+- **line :** 1006
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'TypeParen ' sans documentation
-- **line :** 1022
+- **line :** 1012
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 1023
+- **line :** 1013
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Parse for NamedArg ' sans documentation
-- **line :** 1037
+- **line :** 1027
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 1038
+- **line :** 1028
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse_fn_ptr_arg' sans documentation
-- **line :** 1044
+- **line :** 1034
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse_fn_ptr_variadic' sans documentation
-- **line :** 1092
+- **line :** 1082
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'Parse for Abi ' sans documentation
+- **line :** 1098
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'parse' sans documentation
+- **line :** 1099
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'Parse for Option<Abi> ' sans documentation
 - **line :** 1108
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -546899,84 +546906,84 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Impl 'Parse for Option<Abi> ' sans documentation
-- **line :** 1118
-- **suggestion :** Ajoutez /// avant cette impl
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'parse' sans documentation
-- **line :** 1119
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
 - **Message :** Impl 'Parse for PointerMutability ' sans documentation
-- **line :** 1129
+- **line :** 1119
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'parse' sans documentation
-- **line :** 1130
+- **line :** 1120
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'printing' sans documentation
-- **line :** 1144
+- **line :** 1134
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for TypeSlice ' sans documentation
-- **line :** 1157
+- **line :** 1147
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 1158
+- **line :** 1148
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for TypeArray ' sans documentation
-- **line :** 1166
+- **line :** 1156
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 1167
+- **line :** 1157
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for TypePtr ' sans documentation
-- **line :** 1177
+- **line :** 1167
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 1178
+- **line :** 1168
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for TypeReference ' sans documentation
+- **line :** 1176
+- **suggestion :** Ajoutez /// avant cette impl
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'to_tokens' sans documentation
+- **line :** 1177
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Impl 'ToTokens for TypeFnPtr ' sans documentation
 - **line :** 1186
 - **suggestion :** Ajoutez /// avant cette impl
 
@@ -546990,211 +546997,197 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** rust
-- **Message :** Impl 'ToTokens for TypeFnPtr ' sans documentation
-- **line :** 1196
-- **suggestion :** Ajoutez /// avant cette impl
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'to_tokens' sans documentation
-- **line :** 1197
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
 - **Message :** Impl 'ToTokens for TypeNever ' sans documentation
-- **line :** 1217
+- **line :** 1207
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 1218
+- **line :** 1208
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for TypeTuple ' sans documentation
-- **line :** 1224
+- **line :** 1214
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 1225
+- **line :** 1215
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for TypePath ' sans documentation
-- **line :** 1238
+- **line :** 1228
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 1239
+- **line :** 1229
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for TypeTraitObject ' sans documentation
-- **line :** 1245
+- **line :** 1235
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 1246
+- **line :** 1236
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for TypeImplTrait ' sans documentation
-- **line :** 1253
+- **line :** 1243
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 1254
+- **line :** 1244
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for TypeGroup ' sans documentation
-- **line :** 1261
+- **line :** 1251
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 1262
+- **line :** 1252
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for TypeParen ' sans documentation
-- **line :** 1270
+- **line :** 1260
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 1271
+- **line :** 1261
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for TypeInfer ' sans documentation
-- **line :** 1279
+- **line :** 1269
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 1280
+- **line :** 1270
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for TypeMacro ' sans documentation
-- **line :** 1286
+- **line :** 1276
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 1287
+- **line :** 1277
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for ReturnType ' sans documentation
-- **line :** 1293
+- **line :** 1283
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 1294
+- **line :** 1284
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for NamedArg ' sans documentation
-- **line :** 1306
+- **line :** 1296
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 1307
+- **line :** 1297
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for FnPtrVariadic ' sans documentation
-- **line :** 1318
+- **line :** 1308
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 1319
+- **line :** 1309
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for Abi ' sans documentation
-- **line :** 1331
+- **line :** 1321
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 1332
+- **line :** 1322
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for PointerMutability ' sans documentation
-- **line :** 1339
+- **line :** 1329
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 1340
+- **line :** 1330
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -547205,7 +547198,21 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Function 'between' sans documentation
-- **line :** 6
+- **line :** 11
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'peek_builtin' sans documentation
+- **line :** 39
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'parse_builtin' sans documentation
+- **line :** 53
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -557044,49 +557051,49 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Function 'follows_path_sep' sans documentation
-- **line :** 316
+- **line :** 323
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'follows_hyphen' sans documentation
-- **line :** 326
+- **line :** 333
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for Display<' sans documentation
-- **line :** 334
+- **line :** 341
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 335
+- **line :** 342
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function '_fmt' sans documentation
-- **line :** 340
+- **line :** 347
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Impl 'ToTokens for Trait ' sans documentation
-- **line :** 374
+- **line :** 381
 - **suggestion :** Ajoutez /// avant cette impl
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'to_tokens' sans documentation
-- **line :** 375
+- **line :** 382
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -557266,63 +557273,63 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Struct 'FmtArguments' sans documentation
-- **line :** 176
+- **line :** 184
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'explicit_named_args' sans documentation
-- **line :** 182
+- **line :** 190
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'try_explicit_named_args' sans documentation
-- **line :** 202
+- **line :** 210
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'fallback_explicit_named_args' sans documentation
-- **line :** 241
+- **line :** 249
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'is_syn_full' sans documentation
-- **line :** 265
+- **line :** 273
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Trait 'Trait' sans documentation
-- **line :** 274
+- **line :** 282
 - **suggestion :** Ajoutez /// avant cette trait
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'take_int' sans documentation
-- **line :** 283
+- **line :** 291
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'take_ident' sans documentation
-- **line :** 296
+- **line :** 304
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'between' sans documentation
-- **line :** 309
+- **line :** 313
 - **suggestion :** Ajoutez /// avant cette function
 
 ---
@@ -558611,498 +558618,547 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 
 - **Module :** rust
 - **Message :** Function 'assert' sans documentation
-- **line :** 12
+- **line :** 13
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_braced' sans documentation
-- **line :** 17
+- **line :** 18
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'Error' sans documentation
-- **line :** 20
+- **line :** 21
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_braced_unused' sans documentation
-- **line :** 29
+- **line :** 30
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'Error' sans documentation
-- **line :** 32
+- **line :** 33
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_tuple' sans documentation
-- **line :** 40
+- **line :** 41
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'Error' sans documentation
-- **line :** 43
+- **line :** 44
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_unit' sans documentation
-- **line :** 49
+- **line :** 50
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'Error' sans documentation
-- **line :** 52
+- **line :** 53
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_enum' sans documentation
-- **line :** 58
+- **line :** 59
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'Error' sans documentation
-- **line :** 60
+- **line :** 61
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_constants' sans documentation
-- **line :** 75
+- **line :** 76
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'Error' sans documentation
-- **line :** 78
+- **line :** 79
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_inherit' sans documentation
-- **line :** 89
+- **line :** 90
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'Error' sans documentation
-- **line :** 92
+- **line :** 93
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_brace_escape' sans documentation
-- **line :** 103
+- **line :** 104
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'Error' sans documentation
-- **line :** 106
+- **line :** 107
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_expr' sans documentation
-- **line :** 112
+- **line :** 113
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'Error' sans documentation
-- **line :** 115
+- **line :** 116
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_nested' sans documentation
-- **line :** 120
+- **line :** 121
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'Error' sans documentation
-- **line :** 123
+- **line :** 124
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'not' sans documentation
-- **line :** 126
+- **line :** 127
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_match' sans documentation
-- **line :** 134
+- **line :** 135
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'Error' sans documentation
-- **line :** 140
+- **line :** 141
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_nested_display' sans documentation
-- **line :** 153
+- **line :** 154
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'Msg' sans documentation
-- **line :** 157
+- **line :** 158
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'fmt' sans documentation
-- **line :** 159
+- **line :** 160
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'Error' sans documentation
-- **line :** 169
+- **line :** 170
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_void' sans documentation
-- **line :** 182
+- **line :** 183
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'Error' sans documentation
-- **line :** 186
+- **line :** 187
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_mixed' sans documentation
-- **line :** 192
+- **line :** 193
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'Error' sans documentation
-- **line :** 195
+- **line :** 196
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_ints' sans documentation
-- **line :** 204
+- **line :** 205
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'Error' sans documentation
-- **line :** 206
+- **line :** 207
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_trailing_comma' sans documentation
-- **line :** 218
+- **line :** 219
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'Error' sans documentation
-- **line :** 224
+- **line :** 225
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_whitespace_in_spec' sans documentation
-- **line :** 230
+- **line :** 231
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'Error' sans documentation
-- **line :** 232
+- **line :** 233
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_field' sans documentation
-- **line :** 244
+- **line :** 245
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'Inner' sans documentation
-- **line :** 246
+- **line :** 247
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'Error' sans documentation
-- **line :** 252
+- **line :** 253
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_nested_tuple_field' sans documentation
-- **line :** 258
+- **line :** 259
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'Inner' sans documentation
-- **line :** 260
+- **line :** 261
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'Error' sans documentation
-- **line :** 264
+- **line :** 265
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_pointer' sans documentation
-- **line :** 270
+- **line :** 271
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'Struct' sans documentation
-- **line :** 273
+- **line :** 274
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_macro_rules_variant_from_call_site' sans documentation
-- **line :** 284
+- **line :** 285
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'Error0' sans documentation
-- **line :** 290
+- **line :** 291
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'Error1' sans documentation
-- **line :** 297
+- **line :** 298
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_macro_rules_message_from_call_site' sans documentation
-- **line :** 310
+- **line :** 311
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'Error' sans documentation
-- **line :** 316
+- **line :** 317
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_raw' sans documentation
-- **line :** 334
+- **line :** 335
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'Error' sans documentation
-- **line :** 337
+- **line :** 338
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_raw_enum' sans documentation
-- **line :** 345
+- **line :** 346
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'Error' sans documentation
-- **line :** 347
+- **line :** 348
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_keyword' sans documentation
-- **line :** 356
+- **line :** 357
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'Error' sans documentation
-- **line :** 359
+- **line :** 360
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_self' sans documentation
-- **line :** 365
+- **line :** 366
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Struct 'Error' sans documentation
-- **line :** 368
+- **line :** 369
 - **suggestion :** Ajoutez /// avant cette struct
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_str_special_chars' sans documentation
-- **line :** 374
+- **line :** 375
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'Error' sans documentation
-- **line :** 376
+- **line :** 377
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_raw_str' sans documentation
-- **line :** 409
+- **line :** 410
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'Error' sans documentation
-- **line :** 411
+- **line :** 412
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Mod 'util' sans documentation
-- **line :** 428
+- **line :** 429
 - **suggestion :** Ajoutez /// avant cette mod
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'octal' sans documentation
-- **line :** 431
+- **line :** 432
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_fmt_path' sans documentation
-- **line :** 437
-- **suggestion :** Ajoutez /// avant cette function
-
-## ⚠️ Warning
-
-- **Module :** rust
-- **Message :** Function 'unit' sans documentation
 - **line :** 438
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
+- **Message :** Function 'unit' sans documentation
+- **line :** 439
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
 - **Message :** Function 'pair' sans documentation
-- **line :** 442
+- **line :** 443
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'Error' sans documentation
-- **line :** 447
+- **line :** 448
 - **suggestion :** Ajoutez /// avant cette enum
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Function 'test_fmt_path_inherited' sans documentation
-- **line :** 474
+- **line :** 475
 - **suggestion :** Ajoutez /// avant cette function
 
 ## ⚠️ Warning
 
 - **Module :** rust
 - **Message :** Enum 'Error' sans documentation
-- **line :** 477
+- **line :** 478
 - **suggestion :** Ajoutez /// avant cette enum
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'test_closing_brace_fill' sans documentation
+- **line :** 496
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'OnlyDebug' sans documentation
+- **line :** 500
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'FillBraceError' sans documentation
+- **line :** 504
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'OtherFill' sans documentation
+- **line :** 510
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Escaped' sans documentation
+- **line :** 518
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'test_unicode_shorthand' sans documentation
+- **line :** 524
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Error' sans documentation
+- **line :** 527
+- **suggestion :** Ajoutez /// avant cette struct
 
 ---
 
@@ -559257,6 +559313,41 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Module :** rust
 - **Message :** Struct 'Error' sans documentation
 - **line :** 146
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'test_shorthand_after_range' sans documentation
+- **line :** 156
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'RangeError' sans documentation
+- **line :** 159
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'RangeToError' sans documentation
+- **line :** 163
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'RangeEndError' sans documentation
+- **line :** 169
+- **suggestion :** Ajoutez /// avant cette struct
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'OtherRanges' sans documentation
+- **line :** 173
 - **suggestion :** Ajoutez /// avant cette struct
 
 ---
@@ -559733,6 +559824,20 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 - **Message :** Function 'test_display' sans documentation
 - **line :** 47
 - **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Function 'test_unicode_path' sans documentation
+- **line :** 57
+- **suggestion :** Ajoutez /// avant cette function
+
+## ⚠️ Warning
+
+- **Module :** rust
+- **Message :** Struct 'Error' sans documentation
+- **line :** 60
+- **suggestion :** Ajoutez /// avant cette struct
 
 ---
 
@@ -1104285,22 +1104390,22 @@ UnboundLocalError: cannot access local variable 'score' where it is not associat
 ## ⚠️ Warning
 
 - **Module :** markdown
-- **Message :** Ligne 39 > 120 caractères.
+- **Message :** Ligne 44 > 120 caractères.
 
 ## ⚠️ Warning
 
 - **Module :** markdown
-- **Message :** Ligne 63 > 120 caractères.
+- **Message :** Ligne 73 > 120 caractères.
 
 ## ⚠️ Warning
 
 - **Module :** markdown
-- **Message :** Ligne 67 > 120 caractères.
+- **Message :** Ligne 79 > 120 caractères.
 
 ## ⚠️ Warning
 
 - **Module :** markdown
-- **Message :** Ligne 69 > 120 caractères.
+- **Message :** Ligne 83 > 120 caractères.
 
 ---
 
